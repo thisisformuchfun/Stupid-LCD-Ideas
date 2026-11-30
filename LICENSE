@@ -4,11 +4,11 @@ Copyright (c) 2026 Stephen Shaffer (Meatbag Labs)
 Everything in this repository is free to use, change and share for noncommercial purposes.
 Commercial use needs a separate license from Meatbag Labs.
 
-1. DESIGNS AND CONTENT
+1. LICENSE
 
-   The catalog, idea descriptions, scores, renders, clips, 3D models, CAD files, drawings and documents
-   are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
-   (CC BY-NC-SA 4.0).
+   Everything in this repository is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+   International (CC BY-NC-SA 4.0), unless a file says otherwise. That covers the catalog, idea descriptions,
+   scores, renders, clips, 3D models, CAD files, drawings and documents.
 
    Full text:  LICENSES/CC-BY-NC-SA-4.0.txt
    Summary:    https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -16,26 +16,16 @@ Commercial use needs a separate license from Meatbag Labs.
    Credit it like this:
    "LCDs On Everything by Meatbag Labs, https://github.com/thisisformuchfun/Stupid-LCD-Ideas, CC BY-NC-SA 4.0"
 
-2. SOFTWARE
+2. COMMERCIAL USE
 
-   Source code, firmware and scripts are licensed under the PolyForm Noncommercial License 1.0.0.
-
-   Full text:  LICENSES/PolyForm-Noncommercial-1.0.0.txt
-   Summary:    https://polyformproject.org/licenses/noncommercial/1.0.0
-
-   Required Notice: Copyright (c) 2026 Stephen Shaffer (Meatbag Labs)
-   (https://github.com/thisisformuchfun/Stupid-LCD-Ideas)
-
-3. COMMERCIAL USE
-
-   Neither license above allows commercial use. Selling products made from this material, or using it
+   The license above does not allow commercial use. Selling products made from this material, or using it
    in a business, requires a commercial license from Meatbag Labs. See COMMERCIAL.txt.
 
-4. NAMES
+3. NAMES
 
    "LCDs On Everything", "Meatbag Labs" and "North Street Labs" are not licensed. Use them to give credit
    as shown above. Do not use them to name or promote your own product.
 
-5. OTHER PEOPLE'S MATERIAL
+4. OTHER PEOPLE'S MATERIAL
 
    Anything in this repository that is marked with its own license keeps that license.
