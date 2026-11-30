@@ -1,0 +1,429 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+59,47,Office chair,"Sitting time, posture tilt and stand-up nudge",Office and school,Office/School,original,Many times a day,Large,Dry indoor,7,7,7,7,7,5,7,7,79.6,10.0,40.99,67,1.9,4,18,78,17.1
+89,65,Library book,Due date countdown on the spine,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,7,8,7,7,7,6,7,7,78.0,6.0,24.99,68,1.9,4,36,83,28.0
+169,111,Combination lock,Last opened time and wrong-code attempts,Office and school,Office/School,original,Daily,Handheld,Dry indoor,6,7,7,7,7,6,6,7,74.9,6.0,24.99,68,1.9,4,18,78,24.0
+189,125,Lunch bag,Food temp and safe-to-eat window,Office and school,Office/School,original,Daily,Handheld,Food contact,6,7,6,7,7,7,6,7,74.4,8.5,34.99,67,5.7,8,16,78,17.1
+318,199,Paper planner,Today's top three and weekly streak,Office and school,Office/School,original,Daily,Handheld,Dry indoor,6,7,6,7,7,4,6,7,71.1,6.5,26.99,67,2.5,6,18,78,22.2
+320,4581,Bell schedule card,Minutes left in period,Office and school,Office,original,Many times a day,Pocket,Dry indoor,6,7,7,7,6,5,4,5,70.9,4.0,16.99,68,2.5,4,5,72,35.3
+372,230,Desk,Sit/stand schedule and focus timer in the edge,Office and school,Office/School,original,Many times a day,Large,Dry indoor,6,7,6,6,6,4,6,6,69.8,10.5,41.99,66,2.5,6,18,72,14.3
+412,4527,Meeting room door,Booked until and next meeting,Office and school,Office,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
+425,257,School locker,Class schedule and combination hint,Office and school,Office/School,original,Daily,Handheld,Dry indoor,6,7,6,6,7,4,6,7,69.1,6.5,25.99,66,2.5,6,18,78,23.1
+451,4607,Planner (student),Homework done check,Office and school,Office,original,Daily,Pocket,Dry indoor,6,7,7,7,6,5,4,5,68.9,4.0,16.99,68,2.5,4,11,72,35.3
+455,4606,School binder,Assignments due this week,Office and school,Office,original,Daily,Pocket,Dry indoor,6,7,7,7,6,5,4,5,68.9,4.0,16.99,68,2.5,4,11,72,35.3
+482,6966,Course syllabus binder,Next deadline,Office and school,Campus,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+494,6963,Meal plan card holder,Swipes left this week,Office and school,Campus,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+504,6973,Thesis binder,Pages written vs goal,Office and school,Campus,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+641,314,Textbook,Assigned pages and progress,Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,6,7,7,4,6,7,67.1,6.5,25.99,66,2.5,6,18,73,19.2
+655,8480,Meeting timer cube,Minutes over and cost in salaries,Office and school,Office,crazy,Daily,Pocket,Dry indoor,4,6,6,8,5,3,5,9,66.9,4.5,17.99,66,3.1,6,11,61,22.2
+707,6979,Scholarship deadline card,Applications due,Office and school,Campus,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
+711,6965,Textbook rental sticker,Return-by date,Office and school,Campus,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
+747,336,Desk name plate,"Name plus status: in, out, focus",Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,6,7,7,3,6,7,66.0,6.5,25.99,66,2.5,6,18,73,19.2
+748,337,File folder,"Owner, due date and status tag",Office and school,Office/School,original,Daily,Pocket,Dry indoor,5,6,6,7,7,3,6,7,66.0,4.5,17.99,66,3.1,6,11,73,27.8
+750,339,Paper wall calendar,Days to next event highlighted,Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,6,7,6,3,6,7,66.0,6.5,25.99,66,2.5,6,18,67,19.2
+760,346,Clipboard,Shift timer and checklist progress,Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,6,7,6,4,6,6,65.8,6.5,25.99,66,2.5,6,18,67,19.2
+761,347,Desk blotter,Today's schedule and sitting timer,Office and school,Office/School,original,Many times a day,Large,Dry indoor,5,6,6,6,6,4,6,6,65.8,10.5,39.99,65,2.5,6,18,67,12.5
+830,6987,Campus shuttle stop sign,Next shuttle,Office and school,Campus,original,Many times a day,Pocket,Dry indoor,5,6,6,7,6,5,4,5,65.3,4.5,17.99,66,3.1,6,5,67,27.8
+831,4580,Classroom door,Class in session and room number,Office and school,Office,original,Many times a day,Pocket,Dry indoor,5,6,6,7,5,5,4,5,65.3,4.5,17.99,66,3.1,6,5,61,27.8
+868,371,Book cover,Due date and reading progress,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,5,6,6,7,7,4,6,7,65.1,6.5,25.99,66,2.5,6,36,73,19.2
+872,373,Mail sorter,Unopened count and bills-due flag,Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,6,6,7,4,6,7,65.1,6.5,24.99,65,2.5,6,18,73,20.0
+893,380,Paper notebook,Pages left and last entry date on the cover,Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,6,7,7,2,6,7,64.9,6.5,25.99,66,2.5,6,18,73,19.2
+949,4586,Bathroom pass,Who is out and how long,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,8,5,4,4,5,64.2,4.5,17.99,66,3.1,6,11,61,27.8
+991,1812,Meeting room door sign (paper),Occupied and until when,Office and school,Office/School,crazy,Daily,Handheld,Dry indoor,4,6,6,6,8,4,6,8,63.8,6.5,24.99,65,2.5,6,18,79,16.0
+996,418,Stapler,Staples left and jam warning,Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,6,7,7,3,5,6,63.6,6.5,25.99,66,2.5,6,18,73,19.2
+1009,6964,Campus ID holder,Balance on card,Office and school,Campus,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1011,4582,Classroom whiteboard,Homework due date,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1015,4520,Coffee mug (desk),Cups today and caffeine total,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1017,4528,Conference table,Meeting minutes running over,Office and school,Office,original,Daily,Handheld,Dry indoor,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,2.5,6,18,61,19.2
+1020,4510,Desk pad calendar,Days to deadline,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1021,7198,Desk whiteboard (small),Today's top three,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1023,6958,Dorm desk organizer,Assignments due this week,Office and school,Campus,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1024,6956,Dorm laundry card holder,Balance and loads left,Office and school,Campus,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1025,6962,Dorm wall calendar,Exams countdown,Office and school,Campus,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1055,7203,Notebook (meeting),Action items open,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1056,7330,Office kanban board,Cards in each column,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1057,7329,Office whiteboard (team),Sprint tasks done,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1082,4514,Seat cushion (office),Sit hours and stand-up nudge,Office and school,Office,original,Daily,Handheld,Dry indoor,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,2.5,6,18,61,19.2
+1083,4562,Shared lunch shelf label,Name and expiry date,Office and school,Office,original,Daily,Pocket,Cold / fridge,5,6,6,7,6,5,4,5,63.3,5.5,21.99,66,4.7,7,8,67,22.7
+1084,4577,Shift schedule board,Who is on now,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1087,4517,Standing mat,Standing minutes today,Office and school,Office,original,Daily,Handheld,Dry indoor,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,2.5,6,18,61,19.2
+1089,6967,Study flashcard box,Cards mastered,Office and school,Campus,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1099,4521,Water bottle (desk),Refills today vs goal,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1138,435,Whiteboard,Last-erased time and meeting schedule in the frame,Office and school,Office/School,original,Daily,Large,Dry indoor,5,6,6,6,6,3,6,6,62.7,10.5,39.99,65,2.5,6,36,67,12.5
+1196,444,Sketchbook,Pages left and daily sketch streak,Office and school,Office/School,original,Daily,Handheld,Dry indoor,5,6,5,6,7,3,6,7,62.4,7.0,26.99,65,3.0,7,18,73,18.5
+1220,4525,Cubicle door sign,In a meeting until,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1225,4585,Hall pass lanyard,Minutes out of class,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1234,4526,Office door hanger,Do not disturb and back at,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1257,453,Dry-erase marker,Ink left before it dies mid-meeting,Office and school,Office/School,original,Daily,Pocket,Dry indoor,5,6,5,7,7,3,5,6,62.0,5.0,19.99,66,3.6,7,11,73,25.0
+1286,4565,Break room coffee pot (stovetop),Who brewed last and freshness,Office and school,Office,original,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1287,8465,Coffee club punch card,Dues paid and freeloaders,Office and school,Office,crazy,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1288,4634,Dorm laundry bag,Days since laundry,Office and school,Office,original,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1289,8464,Lunch order clipboard,Orders and who forgot to pay,Office and school,Office,crazy,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1290,4561,Office kitchen sink,Mugs left in sink count,Office and school,Office,original,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1291,8486,Payday card,Days to payday,Office and school,Office,crazy,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1292,4501,Pen holder (desk),Pens that actually work count,Office and school,Office,original,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1293,6985,Ramen cup stack,Ramen left until payday,Office and school,Campus,original,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1295,8485,Vacation countdown card,Days to PTO,Office and school,Office,crazy,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1299,466,Certificate frame,Expiry and renewal countdown,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,5,6,5,6,6,4,6,7,61.6,7.0,26.99,65,3.0,7,36,67,18.5
+1304,468,Index card box,Flashcard review schedule,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,5,6,5,6,6,4,6,7,61.6,7.0,26.99,65,3.0,7,36,67,18.5
+1309,472,Ruler,Live length readout and unit toggle,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,3,5,6,61.6,4.5,17.99,66,3.1,6,22,67,27.8
+1322,4584,Attendance clipboard,Present count,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1356,6971,Group project folder,Tasks done by member,Office and school,Campus,original,Weekly,Pocket,Dry indoor,5,6,6,7,5,5,4,5,61.3,4.5,17.99,66,3.1,6,22,61,27.8
+1364,6980,Internship application folder,Applications sent and replies,Office and school,Campus,original,Weekly,Pocket,Dry indoor,5,6,6,7,5,5,4,5,61.3,4.5,17.99,66,3.1,6,22,61,27.8
+1368,4559,Key box (office),Keys out and who has them,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1388,4533,Office supply closet,Low items and who took the last stapler,Office and school,Office,original,Weekly,Handheld,Dry indoor,5,6,6,7,6,5,4,5,61.3,6.5,25.99,66,2.5,6,36,67,19.2
+1423,4618,Teacher grade book,Ungraded assignments,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1425,4575,Time sheet clipboard,Hours logged this week,Office and school,Office,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1445,1810,Conference badge,Next session and room,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,4,6,5,6,8,4,5,8,61.1,5.0,19.99,66,3.6,7,11,79,20.0
+1571,6978,Student loan folder,Balance and grace period end,Office and school,Campus,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1604,514,Ballpoint pen,Ink left and words written today,Office and school,Office/School,original,Many times a day,Pocket,Dry indoor,4,5,5,7,8,2,5,7,60.2,5.0,18.99,64,3.6,7,5,74,21.1
+1704,1815,Office plant pot,Water due and who watered,Office and school,Office/School,crazy,Daily,Handheld,Wet / splash,4,6,4,6,8,4,5,8,59.6,9.0,34.99,65,6.8,10,16,79,11.4
+1754,4628,Test booklet,Minutes left in the test,Office and school,Office,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1764,538,Hall pass,Time out of class,Office and school,Office/School,original,Daily,Pocket,Dry indoor,4,6,4,6,8,4,6,7,59.3,5.5,20.99,65,4.1,8,11,79,19.1
+1895,4623,Behavior chart clip,Clip color today,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1907,4626,Classroom pet cage,Feed day and weekend host,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1913,4524,Cubicle wall,Pins and away-until time,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1917,6955,Dorm closet bin,Clean clothes left before laundry,Office and school,Campus,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1918,6953,Dorm key lanyard,Lockouts this semester,Office and school,Campus,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1919,4633,Dorm room door,Roommate home or out,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1938,4609,Locker door,Combination hint and late bell countdown,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1939,4608,Locker shelf,Books for next class,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1941,561,Mechanical pencil,Lead left and eraser wear,Office and school,Office/School,original,Many times a day,Pocket,Dry indoor,4,5,5,6,8,2,5,7,58.2,5.0,18.99,64,3.6,7,5,74,21.1
+1954,4613,School bus seat,Stop number until yours,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1974,4530,Whiteboard eraser holder,Do-not-erase flag,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1975,4508,Whiteboard marker tray,Markers alive,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1991,569,Protractor,Angle readout to 0.1 degree,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,5,6,5,6,6,3,5,6,58.0,5.0,19.99,66,3.6,7,22,67,25.0
+1996,573,Mouse pad,Click count and break timer,Office and school,Office/School,original,Many times a day,Pocket,Dry indoor,4,5,5,6,7,3,5,6,58.0,5.0,18.99,64,3.6,7,5,68,21.1
+2002,8479,Agenda paper,Items covered vs listed,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2009,8468,Climate dial lock box,Attempts to change temp,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2012,8447,Desk calendar (cat),Days to Friday,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2013,8445,Desk drawer of shame,Snacks hidden and wrappers,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2015,8476,Do-not-disturb hat,Interruptions avoided,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2021,8529,Homework folder (crazy),Excuses used,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2022,8497,Inbox paper tower,Height and topple risk,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2024,8461,Jargon jar,Synergy fines collected,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2026,8460,Meeting bingo card,Buzzwords heard,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2027,8478,Meeting talking stick,Turns spoken,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2028,8466,Mug of shame,Unwashed days,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2030,8492,Out-of-order sign,Days the printer has been broken,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2032,8456,Paper clip chain,Length of meeting boredom,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2034,8499,Pen cup (stolen pens),Pens from other desks,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2035,8452,Pen that clicks,Clicks per meeting and coworker rage,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2039,8442,Red stapler,Days since anyone tried to borrow it,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2040,8484,Retirement countdown mug,Days to retirement,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2044,8473,Standing desk sign,Minutes actually standing,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2045,8458,Sticky note wall,Notes and ideas abandoned,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2046,8462,Swear jar (office),Dollars collected,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2047,8444,Swivel chair base,"Spins per meeting, boredom index",Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2048,4619,Teacher apple,Days to summer break,Office and school,Office,original,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2049,4620,Teacher mug,Coffee refills before 10am,Office and school,Office,original,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2252,8446,Mouse pad (wrist rest),Doom-scroll minutes,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2255,8443,Office chair wheel,Distance rolled across the office today,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2256,8511,Periodic table poster,Element of the day,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2272,8471,Under-desk pedals,Pedals during calls,Office and school,Office,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2297,615,Binder clip,What the stack is and due date,Office and school,Office/School,original,Daily,Pocket,Dry indoor,4,5,5,6,8,2,5,7,56.2,5.0,18.99,64,3.6,7,11,74,21.1
+2312,4640,Campus mailbox,Packages waiting,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2320,4624,Classroom jobs chart,Who has which job,Office and school,Office,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2321,4583,Classroom seating chart,Absent students,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2389,4538,Inbox basket,Items waiting,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2400,6974,Library carrel key,Time left,Office and school,Campus,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2402,4639,Library study room key,Time left,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2414,4594,Lunch count clipboard,Hot lunch vs packed,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2446,4576,Punch card rack,Cards punched in,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2464,4627,Science fair board,Days to fair,Office and school,Office,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2484,4638,Study carrel,Booked until,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2486,6989,Study room booking card,Reserved until,Office and school,Campus,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2535,622,Letter tray,Inbox count and oldest item age,Office and school,Office/School,original,Daily,Handheld,Dry indoor,4,5,5,6,7,3,5,6,56.0,7.0,25.99,64,3.0,7,18,68,15.4
+2536,623,Monitor riser,Screen time and break reminder,Office and school,Office/School,original,Many times a day,Handheld,Dry indoor,4,5,5,5,6,3,5,6,56.0,7.0,25.99,64,3.0,7,9,62,15.4
+2539,626,Paperweight,"Room temp, humidity and focus timer",Office and school,Office/School,original,Daily,Handheld,Dry indoor,4,5,5,6,7,3,5,6,56.0,7.0,25.99,64,3.0,7,18,68,15.4
+2540,627,Pencil case,What is missing and test countdown,Office and school,Office/School,original,Daily,Pocket,Dry indoor,4,5,5,6,7,3,5,6,56.0,5.0,18.99,64,3.6,7,11,68,21.1
+2563,8538,Diploma (crazy),Loans left to pay,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2574,8543,Library book (overdue),Days overdue and fine,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2582,8449,Office plant (fake),Waterings by new hires,Office and school,Office,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2583,8463,Office pool bracket,Coworker standings,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2584,8481,Org chart print,Reorgs this year,Office and school,Office,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2585,8475,Out-of-office flag,Days out and emails waiting guess,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2587,8467,Passive-aggressive note pad,Notes posted this month,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2591,8528,Report card (crazy),Days hidden from parents,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2599,8490,Suggestion box (crazy),Suggestions vs implemented (zero),Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2709,4558,Sign-in clipboard,Signed in vs out,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2742,1800,Science beaker,Volume and temp,Office and school,Office/School,crazy,Weekly,Handheld,Dry indoor,4,6,4,5,8,4,5,8,55.6,7.5,27.99,64,3.5,8,36,79,14.3
+2747,1797,Cafeteria token,Lunch balance,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
+2753,1796,Lunch tray,Food eaten score,Office and school,Office/School,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,4,5,8,55.6,7.5,27.99,64,3.5,8,18,74,10.7
+2760,1813,Water cooler cup,Cups drunk today,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
+2809,655,Desk organizer,Supplies running low,Office and school,Office/School,original,Daily,Handheld,Dry indoor,4,5,5,6,7,2,5,6,54.9,7.0,25.99,64,3.0,7,18,68,15.4
+2891,4578,Parking pass hanger,Pass expiry,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2913,4557,Visitor log book,Visitors today,Office and school,Office,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2939,1799,Hall locker magnet,Class schedule,Office and school,Office/School,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,5,8,54.4,7.5,27.99,64,3.5,8,18,74,10.7
+2940,1817,Inbox tray label,Oldest unanswered item,Office and school,Office/School,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,5,8,54.4,7.5,27.99,64,3.5,8,18,74,10.7
+2943,1811,Name tent card,Name and speaking turn timer,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,3,5,8,54.4,5.5,20.99,65,4.1,8,11,74,14.3
+2975,8548,Commencement program,Names until yours,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2984,8546,Finals week coffee mug,Cups today,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3065,4500,Desk drawer organizer,Supplies running low,Office and school,Office,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3075,4612,Field trip permission folder,Forms in vs missing,Office and school,Office,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3100,6972,Lab report folder,Due date,Office and school,Campus,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3105,4597,Library card pocket,Due date,Office and school,Office,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3114,6970,Office hours sign-up sheet,Slot time,Office and school,Campus,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3136,671,Ring binder,Contents summary and due date on the spine,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,2,5,7,54.2,7.0,25.99,64,3.0,7,36,68,15.4
+3188,6954,Dorm door hook,Roommate busy signal,Office and school,Campus,original,Daily,Pocket,Dry indoor,3,4,6,7,5,4,4,5,54.2,4.5,16.99,64,3.1,6,11,51,17.7
+3193,678,Chalkboard,Class timer in the frame,Office and school,Office/School,original,Daily,Large,Dry indoor,4,5,5,5,6,3,5,6,54.0,11.0,39.99,63,3.0,7,36,62,10.0
+3194,679,Corkboard,Expired notices and event countdowns,Office and school,Office/School,original,Daily,Handheld,Dry indoor,4,5,5,5,7,3,5,6,54.0,7.0,25.99,64,3.0,7,18,68,15.4
+3203,688,Rubber stamp,Date auto-set and stamp count,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,3,5,6,54.0,5.0,18.99,64,3.6,7,22,68,21.1
+3282,4554,Paper cutter blade,Cuts and blade safety lock check,Office and school,Office,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3392,708,File cabinet drawer,Contents index and retention dates,Office and school,Office/School,original,Weekly,Large,Dry indoor,4,5,5,5,6,3,6,6,53.1,11.0,39.99,63,3.0,7,72,62,10.0
+3403,4635,Dorm mini-shelf,Ramen packs left,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,6,7,5,3,4,5,53.1,4.5,16.99,64,3.1,6,11,51,17.7
+3409,4568,Office snack basket,Snacks left,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,6,7,5,3,4,5,53.1,4.5,16.99,64,3.1,6,11,51,17.7
+3410,4522,Snack drawer,Snacks left and spend,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,6,7,5,3,4,5,53.1,4.5,16.99,64,3.1,6,11,51,17.7
+3426,721,Wooden pencil,Length left and sharpen count,Office and school,Office/School,original,Many times a day,Pocket,Dry indoor,3,4,4,6,9,2,4,8,52.9,5.5,19.99,63,4.1,8,5,75,15.0
+3468,4545,Archive box,Contents and destroy-by year,Office and school,Office,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3502,4574,Lockbox (cash),Cash count,Office and school,Office,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3662,4615,Crossing guard sign,Crossings today,Office and school,Office,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,5,4,5,51.8,7.5,26.99,62,6.8,9,9,51,11.1
+3702,6986,Coffee punch card (campus),Stamps,Office and school,Campus,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3719,6977,Graduation countdown card,Days to graduation,Office and school,Campus,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3739,4625,Morning meeting calendar,Date and weather,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3745,1802,Petri dish lid,Days growing,Office and school,Office/School,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,8,4,5,8,51.6,7.5,27.99,64,3.5,8,36,74,10.7
+3751,4616,Recess bell rope,Minutes of recess left,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3752,4621,Red grading pen,Papers graded tonight,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3771,1801,Test tube rack,Sample labels and age,Office and school,Office/School,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,8,4,5,8,51.6,7.5,27.99,64,3.5,8,36,74,10.7
+3803,1795,Pencil grip,Writing pressure,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,3,5,4,5,9,3,4,8,51.3,5.5,19.99,63,4.1,8,11,80,15.0
+3807,1798,School bell rope,Period countdown,Office and school,Office/School,crazy,Daily,Handheld,Dry indoor,3,5,4,5,6,3,4,8,51.3,7.5,27.99,64,3.5,8,18,62,10.7
+3853,4589,Hand sanitizer pump (classroom),Pumps left,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3867,4570,Office birthday card,Signatures so far,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,6,7,5,3,4,5,51.1,4.5,16.99,64,3.1,6,22,51,17.7
+3874,4572,Potluck sign-up sheet,Dishes claimed,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,6,7,5,3,4,5,51.1,4.5,16.99,64,3.1,6,22,51,17.7
+3885,769,Sticky note pad,Notes left and stale-note reminder,Office and school,Office/School,original,Daily,Pocket,Dry indoor,3,5,5,6,8,2,4,6,51.1,5.0,18.99,64,3.6,7,11,74,15.8
+3887,4588,Tissue box (classroom),Tissues left in flu season,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3893,770,Drawing compass,Radius and circumference readout,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,4,5,5,5,6,3,4,6,50.9,5.0,18.99,64,3.6,7,22,62,21.1
+3948,4573,Desk drawer lock,Locked check,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3960,4543,Filing cabinet key,Locked check,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3989,4579,Office ID card sleeve,Card expiry,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4003,4611,School ID lanyard,Card present,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4004,779,Scissors,Cut counter and child-safety lock status,Office and school,Office/School,original,Daily,Pocket,Dry indoor,3,5,4,6,8,3,4,6,50.7,5.5,20.99,65,4.1,8,11,74,14.3
+4030,784,Paint palette,Mix ratio for target color,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,4,5,4,5,7,3,5,6,50.4,7.5,27.99,64,3.5,8,36,68,14.3
+4152,4556,Badge reel,Swipes today,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4183,4596,Book return bin,Books returned today,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4210,6975,Campus bike lock,Parked spot,Office and school,Campus,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4234,4600,Composition notebook,Pages left,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4236,7316,Conference room key,Booked until,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4246,7212,Date stamp,Date set check,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4257,4511,Document holder,Page you are on,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4318,817,Highlighter,Ink left and pages highlighted,Office and school,Office/School,original,Daily,Pocket,Dry indoor,3,4,4,6,8,2,4,7,49.6,5.5,19.99,63,4.1,8,11,69,15.0
+4331,4541,Interoffice envelope,Hops and last recipient,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4352,4595,Library cart,Books to reshelve,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4363,4515,Lumbar pillow (office),Sit hours,Office and school,Office,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4368,4540,Mail cart,Deliveries this round,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4396,7318,Office mail slot,Mail waiting,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4397,4569,Office plant rotation card,Who waters this week,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4398,4539,Outbox basket,Items to send,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4410,7468,Pencil box (school),Pencils sharp,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4411,4605,Pencil pouch,Pencils present,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4463,7334,School nurse cot,Visits today,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4473,4636,Shower caddy (dorm),Items present,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4508,821,Tape dispenser,Tape left on the roll,Office and school,Office/School,original,Daily,Handheld,Dry indoor,3,5,4,6,8,2,4,6,49.6,7.5,27.99,64,3.5,8,18,74,10.7
+4515,4598,Textbook cover,Chapter you are on,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4533,7474,Tri-fold board,Science fair countdown,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4554,4599,Workbook,Pages done,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4555,4516,Wrist rest,Typing hours,Office and school,Office,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4608,4534,Paper ream,Sheets left,Office and school,Office,original,Weekly,Handheld,Dry indoor,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,2.5,6,36,51,12.5
+4764,843,Manual paper shredder,Sheets shredded and bin full,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,3,5,4,6,7,2,5,6,48.7,7.5,27.99,64,3.5,8,36,68,10.7
+4771,7320,Office first aid box,Supplies used,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4830,7477,Wall hook (adhesive),Weight vs rating,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4870,1792,Paper clip,What it is clipping and since when,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,2,5,3,6,9,2,4,8,48.0,6.0,22.99,65,4.7,9,11,80,8.7
+4886,864,Report card folder,GPA trend,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,3,5,4,5,6,3,5,6,47.8,5.5,19.99,63,4.1,8,22,62,15.0
+4942,6982,Career fair badge,Booths visited,Office and school,Campus,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4958,4587,Classroom supply bin,Supplies low,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4986,4518,Desk plant,Water day,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4990,6992,Dorm move-out box,Items packed,Office and school,Campus,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5016,4542,File folder label,Contents and retention date,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5062,867,Hole punch,Sheets per punch limit and confetti full alert,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,3,5,4,6,8,2,4,6,47.6,7.5,27.99,64,3.5,8,36,74,10.7
+5076,4602,Lab notebook,Experiments logged,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5092,4560,Lost and found box,Items and days held,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5097,4506,Marker caddy,Markers dried out,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5154,7473,Poster board,Project due date,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5188,4629,Scantron sheet sleeve,Bubbles filled,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5189,7335,School lost and found bin,Items and days,Office and school,Office,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5264,4536,Toner box (spare),Spares left,Office and school,Office,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5304,1814,Coffee break mug rack,Whose mug is clean,Office and school,Office/School,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,3,4,8,47.3,7.5,26.99,62,3.5,8,18,75,7.4
+5353,8523,Class hamster wheel,Miles run,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5359,8470,Desk hammock (feet),Nap minutes,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5360,8450,Desk nameplate (giant),Ego meter,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5361,8498,Desk organizer tower,Items organized vs chaos,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5362,8526,Detention bench,Minutes served,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5371,8539,Dorm door whiteboard,Messages and doodles,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5375,8453,Fidget pen,Spins per call,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5384,8509,Globe (classroom),Spins per class,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5385,8506,Glue stick (purple),Days before it dries out,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5389,8525,Hall monitor sash,Students stopped,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5404,8518,Lab goggles,Wears and fog,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5406,8541,Lecture notes binder,Pages actually read,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5417,8474,Nap pod pillow,Nap minutes and snore warning,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5420,8469,Office blanket,Cold complaints,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5424,8502,Pencil eraser (giant),Mistakes erased,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5426,8522,Petri dish (crazy),Days of growth,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5440,8457,Rubber band ball (office),Bands added this quarter,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5442,8500,School lunch tray (crazy),Tater tots consumed,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5452,8510,Skeleton model,Bones named today,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5459,8515,Spelling bee card,Words survived,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5463,8441,Stapler with a grudge,Jams caused and who it blames,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5468,8542,Textbook (used),Highlight coverage by previous owner,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5486,8459,Whiteboard doodle corner,Doodle age,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5494,4563,Lunch line card,Next in line,Office and school,Office,original,Daily,Pocket,Dry indoor,2,4,6,7,4,2,3,4,46.9,4.5,16.99,64,3.1,6,11,44,11.8
+5498,4590,Student desk,Gum count underneath,Office and school,Office,original,Daily,Pocket,Dry indoor,2,4,6,7,4,2,3,4,46.9,4.5,16.99,64,3.1,6,11,44,11.8
+5504,877,Easel,Painting session timer,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,2,5,6,46.7,7.5,27.99,64,3.5,8,36,62,10.7
+5657,8501,Cafeteria chair,Chairs tipped,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5679,8513,Chalk eraser,Claps outside,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5684,8524,Classroom fish bowl,Feeding turns,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5690,8505,"Compass (drawing, crazy)",Circles drawn,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5691,8507,Construction paper,Sheets left by color,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5702,7202,Desk drawer key (crazy),Times lost,Office and school,Office,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5709,8472,Desk step block,Steps during calls,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5722,8530,Dog-ate-homework tag,Claims filed,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5728,8540,Dorm ramen magnet,Ramen packs,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5792,8519,Lab coat (kids),Experiments,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5796,6969,Lecture seat (crazy),Classes attended,Office and school,Campus,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5800,8533,Locker mirror,Hair checks,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5801,8534,Locker poster,Days up,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5806,8512,Map pull-down,Pull-downs and snaps back,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5808,8477,Meeting room chair (wobbly),Wobbles,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5810,8521,Microscope slide,Specimens,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5825,8514,Old transparency sheet,Slides,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5837,8454,Pen cap (chewed),Chew depth,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5839,8455,Pencil (golf),Scores written,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5856,8527,Principal's chair,Visits this year,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5857,8504,Protractor (crazy),Angles measured all year,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5867,8503,Ruler (wooden),Measurements and pencil snaps,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5869,8508,Safety scissors,Cuts that went straight,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5871,8532,School bus seat belt (crazy),Bounces,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5872,8531,School bus window (crazy),Breath fog drawings,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5873,7331,School cubby (crazy),Forgotten lunches,Office and school,Office,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5911,8517,Test tube rack (crazy),Tubes,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6014,8491,Water cooler gossip stone,Rumors started,Office and school,Office,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6062,4591,Student chair,Lean-back tips,Office and school,Office,original,Daily,Pocket,Dry indoor,2,4,5,7,4,2,3,4,45.3,5.0,18.99,64,3.6,7,11,44,10.5
+6090,8482,Badge photo,Years since this photo was taken,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6134,8451,Business card (gold),Cards handed out vs thrown away,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6218,8545,Finals week candle,Hours of study,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6229,8487,Friday cake plate,Fridays with cake,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6333,8448,Motivational poster frame,Times anyone was motivated,Office and school,Office,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6342,8488,Office birthday crown,Birthdays this month,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6422,8516,Science fair volcano,Eruptions,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6475,8493,Supply closet key,Times borrowed,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6521,8535,Yearbook signature page,Signatures and best one,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6533,4571,Office cake knife,Cakes this month,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,4,6,7,4,2,3,4,44.9,4.5,16.99,64,3.1,6,22,44,11.8
+6630,1816,File box lid,Shred date,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,5,6,43.8,5.5,19.99,63,4.1,8,22,63,10.0
+6841,8536,Class ring box,Years since graduation,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6869,8494,Copy room door,Copies made of the bad joke,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6947,8489,Employee of the month frame,Months on the wall,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6968,8496,File cabinet (bottom drawer),Years unopened,Office and school,Office,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7004,8520,Frog dissection tray,Dissections,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7058,8547,Graduation cap (decorated),Designs,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7060,8537,Graduation tassel (crazy),Flips,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7172,8483,Lanyard (vintage),Companies worn at,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7508,8495,Shred bag,Secrets shredded,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7575,8544,Study group snack bowl,Snacks vs studying,Office and school,Office,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7765,1809,Pointer stick,Slide number,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
+7831,1806,Report folder,Grade average,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
+7875,7201,Desk snack bowl,Snacks left,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7881,6959,Dorm mini cart,Snacks left,Office and school,Campus,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7912,938,Pen cup,Which pens are dead,Office and school,Office/School,original,Daily,Handheld,Dry indoor,2,4,4,5,8,1,4,6,42.4,7.5,26.99,62,3.5,8,18,69,7.4
+8027,4507,Permanent marker,Days since cap left off,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,5,7,4,2,3,4,42.0,5.0,17.99,62,3.6,7,22,39,11.1
+8051,4632,Yearbook,Signatures,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,5,7,4,2,3,4,42.0,5.0,17.99,62,3.6,7,22,39,11.1
+8063,949,Calculator cover,Exam countdown,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,6,41.6,5.5,19.99,63,4.1,8,22,63,10.0
+8078,1804,Globe stand,Time zones,Office and school,Office/School,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,3.5,8,36,69,7.4
+8092,1803,Microscope slide box,Slides labeled,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,6,41.6,5.5,19.99,63,4.1,8,22,63,10.0
+8096,1818,Out-of-office sign,Back in countdown,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+8115,963,Trophy,Event date and stats of the win,Office and school,Office/School,original,Weekly,Handheld,Dry indoor,2,4,4,5,7,1,5,6,41.6,7.5,26.99,62,3.5,8,36,63,7.4
+8119,965,Manual pencil sharpener,Shavings bin full and sharpen count,Office and school,Office/School,original,Daily,Pocket,Dry indoor,2,4,4,5,8,1,3,6,41.3,5.5,19.99,63,4.1,8,11,69,10.0
+8122,968,Eraser,Mistakes erased counter,Office and school,Office/School,original,Daily,Pocket,Dry indoor,2,4,3,5,9,1,3,7,41.1,6.0,20.99,61,4.7,9,11,75,9.5
+8162,4593,Backpack hook (classroom),Backpacks hung,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8193,7470,Binder pencil pouch,Pens present,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8205,4512,Book stand (desk),Pages read,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8214,4564,Break room table,Lunch crowd count,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8226,977,Cable organizer,Label for each cable,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,1,4,6,40.4,5.5,19.99,63,4.1,8,22,63,10.0
+8230,4603,Calculator case,Calculator present check,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8268,6983,Club fair flyer,Clubs joined,Office and school,Campus,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8281,6976,Commuter student locker,Locker items,Office and school,Campus,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8294,978,Crayon box,Colors missing,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,3,6,40.4,5.5,19.99,63,4.1,8,22,69,10.0
+8299,4592,Cubby label,Items left behind,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8309,7195,Desk cable tray,Cables managed,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8310,7200,Desk coaster (cork),Mugs,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8311,7194,Desk drawer label,Contents,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8312,7196,Desk headset hook,Hook used,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8313,7199,Desk mat (felt),Spills,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8314,4523,Desk name tag,Days at this desk,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8315,7193,Desk reading stand,Pages,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8316,7197,Desk shelf riser,Items,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8319,6988,Dining hall tray,Meals today,Office and school,Campus,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8320,4631,Diploma cover,Graduation date,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8331,6960,Dorm bed riser,Storage under bed,Office and school,Campus,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8332,6961,Dorm mattress topper,Nights,Office and school,Campus,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8333,6957,Dorm shower shoes,Showers,Office and school,Campus,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8364,7469,Folder (two-pocket),Papers inside,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8369,4513,Footrest (desk),Hours with feet up,Office and school,Office,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8387,4622,Gold star sticker sheet,Stars left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8416,6968,Highlighter set (student),Colors used,Office and school,Campus,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8418,4552,Hole punch chad tray,Chad full warning,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8457,6984,Intramural team jersey,Games and wins,Office and school,Campus,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8483,4637,Lecture hall seat,Seat claimed,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8512,4529,Meeting room chair,Chairs left,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8535,7326,Office bike rack,Bikes parked,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8536,7317,Office closet hanger,Coats hung,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8537,7328,Office coat rack,Coats,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8538,4566,Office coffee filter stack,Filters left,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8539,7322,Office dish rack,Dishes left,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8540,7321,Office kitchen sponge,Days in use,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8541,7323,Office recycling bin,Fill level,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8542,7327,Office umbrella stand,Umbrellas,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8551,4548,Paper clip dish,Clips left,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8560,4502,Pencil sharpener cup,Shavings full warning,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8581,4617,Playground whistle,Recess duty minutes,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8646,7332,School art smock hook,Smocks present,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8647,4614,School bus window,Rows filled,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8648,7333,School recess ball bin,Balls out,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8720,4567,Tea drawer,Bags left,Office and school,Office,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8808,4504,Correction tape,Tape left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8829,4505,Highlighter pack,Colors drying out,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8859,4551,Staple box,Staples left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8919,1793,Rubber band,Stretch count before snap,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,2,3,8,38.9,6.0,20.99,61,4.7,9,22,75,4.8
+8921,1008,Glue stick,Glue left,Office and school,Office/School,original,Daily,Pocket,Dry indoor,2,3,4,5,8,1,3,5,38.7,5.5,18.99,61,4.1,8,11,64,10.5
+8990,4546,Binder spine label,Contents and updated date,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9047,6991,Calculator sleeve (exam),Exam countdown,Office and school,Campus,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9087,4509,Chalk box,Sticks left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9092,7210,Check stamp,Checks stamped,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9202,4531,Easel pad,Sheets left,Office and school,Office,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9213,7208,Envelope moistener sponge,Envelopes,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9214,4503,Eraser cap pack,Caps left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9216,4630,Exam answer envelope,Sealed until time,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9217,6990,Exam blue book,Pages used,Office and school,Campus,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9254,4532,Flip chart marker,Ink left,Office and school,Office,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9267,7207,Fountain pen ink bottle,Fills left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9306,4604,Geometry set case,Tools present,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9312,7475,Glue dots roll,Dots left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9325,4601,Graph paper pad,Sheets left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9337,4610,Gym locker tag,Clothes washed date,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9347,4544,Hanging folder,Files inside,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9376,7471,Index tab set,Tabs used,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9408,4555,Label tape cartridge,Tape left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9411,4553,Laminating pouch box,Pouches left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9473,7476,Mounting tape roll,Feet left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9491,7211,Notary stamp case,Stamps,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9494,7319,Office plant water can,Plants watered,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9495,7324,Office shred bin,Fill level,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9496,7325,Office supply order form,Items requested,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9518,4535,Paper caddy,Sheets left,Office and school,Office,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9533,7205,Pen refill pack,Refills left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9535,7206,Pencil lead tube,Leads left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9557,7204,Planner sticker sheet,Stickers left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9584,7209,Postage chart,Postage by weight,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9599,4550,Push pin box,Pins left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9615,7472,Report cover,Due date,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9617,6981,Resume folder (paper),Copies left,Office and school,Campus,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9635,4549,Rubber band jar,Bands left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9667,4547,Sheet protector pack,Sheets left,Office and school,Office,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9671,4537,Shipping supplies shelf,Envelopes and tape left,Office and school,Office,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9851,1012,Business card holder,Cards left,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,2,3,4,5,7,1,4,5,37.8,5.5,18.99,61,4.1,8,22,58,10.5
+9867,1805,Detention slip,Minutes remaining,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
+9892,4519,Folding paper fan,Fans per heat wave,Office and school,Office,original,Weekly,Pocket,Dry indoor,1,3,4,7,4,1,3,4,36.7,5.5,19.99,63,4.1,8,22,39,5.0
+9913,1794,Safety pin,Holding status,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,8,36.4,6.0,20.99,61,4.7,9,22,70,4.8
+9921,1808,Chalk holder,Chalk left,Office and school,Office/School,crazy,Daily,Pocket,Dry indoor,1,3,3,5,8,1,3,6,35.8,6.0,20.99,61,4.7,9,11,64,4.8
+9942,1038,Push pin,What it is holding and since when,Office and school,Office/School,original,Daily,Pocket,Dry indoor,1,3,3,5,8,1,3,5,34.4,6.0,20.99,61,4.7,9,11,64,4.8
+9944,1040,Whiteboard eraser,Marker dust count,Office and school,Office/School,original,Daily,Pocket,Dry indoor,1,3,3,5,8,1,3,5,34.4,6.0,20.99,61,4.7,9,11,64,4.8
+9981,1807,Spelling bee placard,Word count spelled,Office and school,Office/School,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9997,1050,Staple remover,Staples removed,Office and school,Office/School,original,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,5,32.4,6.0,20.99,61,4.7,9,22,64,4.8

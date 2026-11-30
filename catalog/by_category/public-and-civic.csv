@@ -1,0 +1,140 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+271,1862,Bus stop bench (no power),Next bus on e-paper strip,Public and civic,Out in public,crazy,Many times a day,Large,Outdoor / UV,6,7,5,6,7,5,7,7,71.8,13.5,53.99,66,6.2,9,14,78,11.1
+656,8563,Pothole,Cars hit today and days unrepaired,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,4,6,6,8,5,3,5,9,66.9,7.0,27.99,66,6.2,8,9,61,14.3
+671,1863,Train platform edge,Train arrival and gap warning,Public and civic,Out in public,crazy,Many times a day,Large,Outdoor / UV,5,6,4,5,7,7,6,8,66.7,14.0,52.99,64,6.8,10,14,73,9.4
+902,1858,Beach lifeguard tower,Rip current and water temp,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,5,6,4,5,8,7,6,8,64.7,14.0,52.99,64,6.8,10,29,79,9.4
+969,1829,Street drain grate,Water level under the street,Public and civic,Out in public,crazy,Many times a day,Large,Outdoor / UV,4,6,4,5,7,7,6,8,64.0,14.0,52.99,64,6.8,10,14,73,7.5
+1130,1850,Swimming pool sign,Water temp and lifeguard on duty,Public and civic,Out in public,crazy,Daily,Large,Wet / splash,4,6,4,6,8,6,6,8,62.9,13.0,49.99,65,6.8,10,32,79,8.0
+1278,1864,Crosswalk paint,Walk countdown in the road,Public and civic,Out in public,crazy,Many times a day,Large,Outdoor / UV,4,6,4,4,7,8,6,7,61.8,14.0,51.99,64,6.8,10,14,73,7.7
+1280,1825,Playground merry-go-round,Spin speed and dizzy warning,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,4,6,4,6,9,6,5,8,61.8,14.0,53.99,65,6.8,10,29,85,7.4
+1294,8631,Recycling sorting game bin,Correctly sorted percent,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,3,5,6,8,5,3,4,9,61.8,7.0,26.99,65,6.2,8,9,56,11.1
+1444,1847,Concert barricade,Crowd pressure warning,Public and civic,Out in public,crazy,Weekly,Large,Outdoor / UV,4,6,4,5,7,8,6,8,61.1,14.0,52.99,64,6.8,10,58,73,7.5
+1512,1827,Zipline handle,Speed and rider weight,Public and civic,Out in public,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,6,6,8,60.9,10.0,38.99,65,6.8,10,29,79,10.3
+1519,1824,Picnic shelter post,Reservation and rain check,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,4,6,4,6,8,4,6,8,60.7,14.0,53.99,65,6.8,10,29,79,7.4
+1520,1838,Zoo enclosure sign,Animal awake or napping,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,4,6,4,6,8,4,6,8,60.7,14.0,53.99,65,6.8,10,29,79,7.4
+1680,1833,Gravestone,"Name, story and visitors who left flowers",Public and civic,Out in public,crazy,Weekly,Large,Outdoor / UV,4,6,4,6,8,5,6,8,59.8,14.0,53.99,65,6.8,10,58,79,7.4
+1701,1852,Dog park gate,Dogs inside count,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,4,6,4,6,8,4,5,8,59.6,14.0,53.99,65,6.8,10,29,79,7.4
+1702,1856,Golf course flag,Pin distance and wind,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,4,6,4,6,8,4,5,8,59.6,14.0,53.99,65,6.8,10,29,79,7.4
+1815,1832,Polling place sign,Wait time to vote,Public and civic,Out in public,crazy,Weekly,Large,Outdoor / UV,5,6,4,5,7,6,6,6,58.9,14.0,52.99,64,6.8,10,58,73,9.4
+1853,1857,Ski trail sign,Run conditions and grooming time,Public and civic,Out in public,crazy,Daily,Large,Cold / fridge,4,6,4,5,8,4,6,8,58.7,12.5,46.99,64,5.2,9,25,79,8.5
+2018,8556,Fire hydrant (dog),Dogs visited today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
+2037,8564,Pothole cone,Days waiting for the city,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
+2087,1826,Monkey bars,Kids crossing count and burn temp,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,6,8,6,5,8,57.8,14.0,51.99,64,6.8,10,29,74,5.8
+2237,8621,Food truck line marker,Wait in minutes,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,56.4,7.5,28.99,65,6.8,9,9,56,6.9
+2556,8582,Carnival goldfish bag,Days survived,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,56.0,7.0,26.99,65,6.2,8,17,56,7.4
+2576,8555,Mailbox (crazy),Letters to Santa received,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,56.0,7.0,26.99,65,6.2,8,17,56,7.4
+2945,1866,Public restroom key paddle,Who has the key and since when,Public and civic,Out in public,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,3,5,8,54.4,7.5,27.99,64,3.5,8,18,80,10.7
+2976,8632,Compost pile (city),Temp of the pile,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3037,8612,Time capsule lid,Years to open,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3184,1844,Arena handrail,Exit nearest you,Public and civic,Out in public,crazy,Daily,Large,Dry indoor,3,5,4,5,7,7,5,6,54.2,11.5,41.99,63,3.5,8,36,68,7.1
+3342,1839,Aquarium tank glass label,Fish species and feeding time,Public and civic,Out in public,crazy,Daily,Large,Dry indoor,3,5,4,5,8,4,5,8,53.6,11.5,41.99,63,3.5,8,36,74,7.1
+3345,1846,Cinema cup holder,Movie time left,Public and civic,Out in public,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,4,5,8,53.6,7.5,27.99,64,3.5,8,36,74,10.7
+3349,1835,Memorial bench plaque,Dedication story and sits today,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,8,4,5,8,53.6,14.0,50.99,63,6.8,10,29,74,5.9
+3352,1860,Pier railing,Fish caught today and tide,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,8,4,5,8,53.6,14.0,50.99,63,6.8,10,29,74,5.9
+3355,1840,Stadium seat,Section stats and snack ETA,Public and civic,Out in public,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,5,8,53.6,10.0,36.99,64,6.8,10,29,74,8.1
+3356,1845,Theater seat armrest,Show time left and intermission,Public and civic,Out in public,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,4,5,8,53.6,7.5,27.99,64,3.5,8,36,74,10.7
+3420,1865,Bike lane marker,Bikes passed today,Public and civic,Out in public,crazy,Many times a day,Large,Outdoor / UV,3,5,4,5,7,4,5,6,52.9,14.0,50.99,63,6.8,10,14,68,5.9
+3699,1834,Cemetery flower vase,Flower freshness and water,Public and civic,Out in public,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,8,4,5,8,51.6,9.0,32.99,63,6.8,10,32,74,9.1
+3896,1848,Festival trash bin,Fill level and sort coach,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,8,4,5,6,50.9,14.0,50.99,63,6.8,10,29,74,5.9
+3898,1861,Harbor buoy,Wave height and boat traffic,Public and civic,Out in public,crazy,Daily,Large,Wet / splash,3,5,4,5,7,4,5,6,50.9,13.0,46.99,63,6.8,10,32,68,6.4
+3899,1849,Ice rink board,Skate session time and ice temp,Public and civic,Out in public,crazy,Daily,Large,Cold / fridge,3,5,4,5,8,4,5,6,50.9,12.5,45.99,63,5.2,9,25,74,6.5
+3900,1831,Library book drop slot,Books returned today,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,7,4,5,6,50.9,14.0,50.99,63,6.8,10,29,68,5.9
+3902,1869,Mall map board,You are here and crowd level,Public and civic,Out in public,crazy,Daily,Large,Dry indoor,3,5,4,5,8,4,5,6,50.9,11.5,41.99,63,3.5,8,36,74,7.1
+3904,1837,Museum rope stanchion,Visitors waiting and exhibit facts,Public and civic,Out in public,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,4,5,6,50.9,7.5,27.99,64,3.5,8,18,74,10.7
+3905,1823,Park entrance sign,Visitors today and closing time,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,8,4,5,6,50.9,14.0,50.99,63,6.8,10,29,74,5.9
+3906,1855,Tennis court net,Court reserved until,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,8,4,5,6,50.9,14.0,50.99,63,6.8,10,29,74,5.9
+3907,1843,Ticket turnstile arm,Fans entered,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,7,4,5,6,50.9,14.0,50.99,63,6.8,10,29,68,5.9
+4063,1821,Fountain coin ledge,Wishes made today and coins value,Public and civic,Out in public,crazy,Daily,Large,Wet / splash,2,5,3,6,9,3,5,8,50.2,13.5,49.99,64,7.3,11,32,80,4.0
+4119,1820,Monument plaque,History fact of the day and visitors,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,3,5,4,5,8,3,5,6,49.8,14.0,50.99,63,6.8,10,29,74,5.9
+4630,1822,Wishing well rim,Coins tossed and wishes pending,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,2,5,3,6,9,2,5,8,49.1,14.5,53.99,64,7.3,11,29,80,3.7
+4649,1851,Public grill (park),Grill temp and who reserved,Public and civic,Out in public,crazy,Weekly,Large,High heat,3,5,4,5,8,4,5,6,48.9,15.0,54.99,63,9.2,11,43,74,5.5
+5300,1854,Basketball court line,Pickup game queue,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,2,4,4,5,9,3,4,8,47.3,14.0,48.99,61,6.8,10,29,75,4.1
+5309,1853,Skate park ramp,Air time record,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,2,4,4,5,9,3,4,8,47.3,14.0,48.99,61,6.8,10,29,75,4.1
+5324,8577,Aquarium glass,Kid fingerprints,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5325,8581,Arcade ticket strip,Tickets won,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5341,8618,Busker guitar case,Songs played and tips,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5364,8596,Diving board (high),Belly flops,Public and civic,City,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5381,8551,Fountain penny,Wishes made today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5395,8600,Ice rink bench,Falls witnessed,Public and civic,City,crazy,Daily,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,47.1,7.0,25.99,64,6.3,10,8,51,3.8
+5407,8571,Library quiet sign,Shushes,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5408,8594,Lifeguard whistle (crazy),Whistles at running kids,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5458,8562,Speed bump (crazy),Cars that bottomed out,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5464,8617,Street performer hat,Coins tossed,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5518,1828,Hopscotch court,Hops counted and winner,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,2,4,3,6,9,2,4,8,46.7,14.5,51.99,62,7.3,11,29,75,3.8
+5522,1819,Town square statue,Pigeon landings today and cleaning due,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,2,4,3,6,9,2,4,8,46.7,14.5,51.99,62,7.3,11,29,75,3.8
+5559,1867,Gas station restroom key fob,Restroom status,Public and civic,Out in public,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,2,4,8,46.2,7.5,26.99,62,3.5,8,18,75,7.4
+5622,1836,Time capsule,Years until opening,Public and civic,Out in public,crazy,Weekly,Large,Outdoor / UV,2,5,3,6,9,2,4,8,46.0,14.5,53.99,64,7.3,11,58,80,3.7
+5629,1830,Newspaper honor box,Papers left and coins in,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,2,4,4,5,7,3,5,6,45.8,14.0,48.99,61,6.8,10,29,63,4.1
+5647,8605,Bleacher seat (cold),Butt freeze minutes,Public and civic,City,crazy,Daily,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,8,46,4.0
+5651,8579,Bowling alley shoe,Feet worn,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5655,8554,Bus stop ad frame,Ads seen,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5682,8567,City hall steps,Protesters today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5694,8568,Courthouse steps,Weddings today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5697,8565,Crosswalk stripe,Pedestrians today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5748,8606,Foul ball glove,Catches (zero),Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5754,8574,Gift shop bin,Magnets sold,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5756,8608,Goal post padding,Collisions,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5759,8615,Graffiti wall,Tags per month,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5778,8566,Jaywalking spot,Jaywalkers today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5789,8604,Kiss cam seat,Kisses on camera,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5795,8598,Lazy river tube,Laps floated,Public and civic,City,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5805,8557,Manhole cover (art),Steps on it,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5807,8607,Mascot costume head (crazy),Hugs given,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5815,8613,Monument steps,Selfies taken,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5817,8616,Mural wall,Photos taken,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5818,8573,Museum bench (art),Minutes contemplated,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5819,8572,Museum velvet rope,Rope touches,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5833,8549,Park bench (talking),Stories heard today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5834,8619,Park chess board,Games today,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5835,8559,Parking cone (crazy),Times moved by drunk people,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5847,8578,Planetarium seat,Naps during the show,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5852,8595,Pool lane (slow),Laps of slow swimmers,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5863,8601,Rink ice scraper,Passes,Public and civic,City,crazy,Daily,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,8,46,4.0
+5866,8580,Roller rink skate,Laps,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5874,8558,Sewer grate,Things dropped through,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5881,8599,Ski lift chair,Rides and snow rating,Public and civic,City,crazy,Daily,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,8,46,4.0
+5896,8603,Stadium hot dog wrapper,Dogs sold this game,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5897,8602,Stadium wave card,Waves started,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5899,8550,Statue pigeon perch,Pigeons on head,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5917,8552,Town crier bell,Announcements,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+6015,8597,Water slide exit,Splashes,Public and civic,City,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+6024,8611,Wishing well bucket,Coins pulled up,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+6029,8576,Zoo monkey rope,Swings,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+6030,8575,Zoo penguin rock,Penguins on it,Public and civic,City,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+6166,8623,Christmas tree lot tag,Trees left,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6179,8633,Community garden plot sign,Tomatoes stolen,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6201,8585,Dunk tank seat,Dunks,Public and civic,City,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6306,8634,Little library book,Readers it has had,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6309,8614,Love lock bridge padlock,Couples still together (unknown),Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6390,8628,Polling place sticker,I voted count,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6470,8584,Strongman bell,Hits to ring,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6493,8560,Traffic cone (stolen),Days in the dorm room,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6580,1868,Mall bench,Shopping time and steps,Public and civic,Out in public,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,9,2,4,8,44.2,7.5,26.99,62,3.5,8,36,75,7.4
+6809,8629,Census door hanger,Households counted,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6873,8625,Corn maze map,Lost visitors count,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6951,8586,Fair ribbon (blue),Pies judged,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6961,8622,Farmers market cowbell,Market open rings,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6971,8592,Fire truck ladder (parade),Kids lifted,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6973,8627,Fireworks viewing blanket,Booms,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7090,8626,Haunted hayride sign,Screams,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7093,8588,Hay ride wagon,Riders,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7137,8569,Jury box chair,Hours deliberated,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7159,8620,Kite festival spool,Kites flying,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7171,8553,Lamppost banner (crazy),Festival countdown,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7190,8570,Library card catalog drawer,Cards still in it,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7225,8591,Marching band shako,Steps in step,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7305,8590,Parade candy bag,Candy caught,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7306,8589,Parade float,Miles traveled,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7389,8593,Police horse saddle,Pats from kids,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7413,8587,Prize pig pen,Pig weight,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7419,8624,Pumpkin patch sign,Pumpkin size guess,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7452,8583,Ring toss bottle,Rings landed,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7573,8561,Street sign (stolen),Days missing,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7645,8630,Town meeting gavel,Gavel bangs,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7662,8610,Trophy case lock,Trophies inside,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7686,8609,Victory bell,Rings after wins,Public and civic,City,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7799,1841,Bleacher plank,Fans seated count,Public and civic,Out in public,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,6,42.7,10.0,34.99,61,6.8,10,29,69,5.7
+7810,1842,Foam stadium cup,Refills left,Public and civic,Out in public,crazy,Weekly,Pocket,Outdoor / UV,2,4,4,5,9,3,4,6,42.7,8.0,27.99,61,7.3,10,17,75,7.1
+8877,1871,Bank pen chain,Pens stolen counter,Public and civic,Out in public,crazy,Daily,Pocket,Dry indoor,1,4,3,5,9,1,3,8,39.8,6.0,20.99,61,4.7,9,11,75,4.8
+8888,1870,Post office counter pen,"Pen still here, stolen count",Public and civic,Out in public,crazy,Daily,Pocket,Dry indoor,1,4,3,5,9,1,3,8,39.8,6.0,20.99,61,4.7,9,11,75,4.8
+9920,1859,Boardwalk plank,Footsteps and tide,Public and civic,Out in public,crazy,Daily,Large,Outdoor / UV,1,3,3,5,8,1,3,6,35.8,14.5,48.99,60,7.3,11,29,64,2.0

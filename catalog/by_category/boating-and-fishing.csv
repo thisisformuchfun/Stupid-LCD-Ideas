@@ -1,0 +1,84 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+191,5465,Boat hull plug,Plug in check before launch,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,7,8,6,6,5,8,6,6,74.2,6.0,24.99,68,6.2,8,19,71,28.0
+192,5473,Life jacket buckle,Buckled check and size fit,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,7,8,6,6,5,8,6,6,74.2,6.0,24.99,68,6.2,8,19,71,28.0
+288,5525,Ice thickness spud bar,Ice thickness check,Boating and fishing,Marina,original,Weekly,Pocket,Cold / fridge,7,8,5,6,5,8,6,5,71.3,6.0,24.99,68,5.2,8,15,71,28.0
+560,5512,Fish measuring board,Length and legal size check,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,6,7,6,6,5,6,5,5,67.6,6.0,23.99,66,6.2,8,10,66,25.0
+562,5480,Fuel tank (portable boat),Gallons left and range,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,6,7,6,7,6,6,5,5,67.6,6.0,24.99,68,6.2,8,19,72,24.0
+608,5502,Tide table card,High and low tide today,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,6,7,6,7,6,5,4,5,67.3,6.0,24.99,68,6.2,8,10,72,24.0
+668,5538,Swim platform,Swimmers in the water count,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,6,7,6,6,5,7,5,5,66.7,6.0,23.99,66,6.2,8,19,66,25.0
+854,5476,Flare kit (boat),Expiry date,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,6,7,5,6,5,7,5,5,65.1,6.5,25.99,66,6.8,9,19,66,23.1
+857,5479,Helm lanyard clip,Clipped on check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,6,7,5,6,5,7,5,5,65.1,6.5,25.99,66,6.8,9,19,66,23.1
+866,5486,Trailer tie-down (boat),Strapped check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,6,7,5,6,5,7,5,5,65.1,6.5,25.99,66,6.8,9,19,66,23.1
+1158,5515,Fish cooler (catch),Fish on ice hours,Boating and fishing,Marina,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,6,4,5,62.4,5.5,20.99,65,4.7,7,8,61,23.8
+1530,5477,Boat registration sticker,Renewal countdown,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,5,5,5,60.4,6.0,22.99,65,6.2,8,19,61,21.7
+1539,5503,Fishing license holder,License expiry and limits,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,5,5,5,60.4,6.0,22.99,65,6.2,8,19,61,21.7
+1789,5537,Boat ladder,Swimmers aboard count,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,6,4,5,58.9,6.5,24.99,65,6.8,9,19,61,20.0
+1809,5523,Ice fishing auger (hand),Holes drilled and ice thickness,Boating and fishing,Marina,original,Weekly,Pocket,Cold / fridge,5,6,5,6,5,6,4,5,58.9,6.0,22.99,65,5.2,8,15,61,21.7
+1824,5475,Throw bag rope,Rope coiled check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,6,4,5,58.9,6.5,24.99,65,6.8,9,19,61,20.0
+1828,5484,Trailer winch strap,Strap wear and tension,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,6,4,5,58.9,6.5,24.99,65,6.8,9,19,61,20.0
+2051,5469,Anchor rode,Line out and scope ratio,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,5,4,5,57.8,6.5,24.99,65,6.8,9,19,61,20.0
+2185,5516,Crab trap,Soak time and crab count,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,4,5,5,7,5,4,4,5,56.7,6.5,24.99,65,6.8,9,10,56,16.0
+2289,5509,Bait bucket,Bait alive check and water temp,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,4,5,6,6,5,4,4,5,56.2,6.0,22.99,65,6.2,8,10,56,17.4
+2677,5510,Live well lid,Fish count and oxygen time,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2678,5517,Lobster trap buoy,Trap number and soak days,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2831,5474,Throw cushion,Packed check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,6,4,5,54.9,6.5,23.99,63,6.8,9,19,56,16.7
+3149,5491,Slip number post,Boat in slip and fees due,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,4,5,6,6,5,4,4,5,54.2,6.0,22.99,65,6.2,8,19,56,17.4
+3215,5467,Boat cleat line,Tie-off check and chafe wear,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,5,4,5,53.8,6.5,23.99,63,6.8,9,19,56,16.7
+3276,5493,Mooring buoy,Boat moored and pennant wear,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,5,4,5,53.8,6.5,23.99,63,6.8,9,19,56,16.7
+3280,5482,Outboard motor cover,Hours since service,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,5,4,5,53.8,6.5,23.99,63,6.8,9,19,56,16.7
+3327,5521,Waders,Hours in water and leak check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,5,4,5,53.8,6.5,23.99,63,6.8,9,19,56,16.7
+3712,5511,Fish stringer,Fish count,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,3,4,5,7,5,3,4,5,51.6,6.5,23.99,63,6.8,9,10,51,12.5
+3713,5518,Fishing net handle,Fish landed,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,3,4,5,7,5,3,4,5,51.6,6.5,23.99,63,6.8,9,10,51,12.5
+4250,5529,Depth sounding line,Depth,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4287,5505,Fishing reel drag knob,Drag setting,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4288,5504,Fishing rod holder,Rods out and lines in,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4289,5526,Fishing vest pocket,Items present,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4670,5466,Boat bailer,Water bailed,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4671,5500,Boat compass mount,Heading,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4672,5478,Boat key float,Key present,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4673,5547,Boat lift cradle,Boat up check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4694,5488,Dock line (marina),Chafe check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4703,5535,Dry box (boat),Contents dry,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4726,5481,Fuel line bulb,Primed check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4753,5524,Ice fishing shelter,Hours on ice,Boating and fishing,Marina,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
+4782,5483,Prop guard,Strikes,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4791,5494,Sail cover,Sail covered and UV hours,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4987,5489,Dock cleat,Boat tied check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5018,5507,Fishing hook box,Hooks left by size,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5019,5506,Fishing line spool,Line left and age,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5020,5519,Fly box,Flies by pattern,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5054,5542,Harbor master sign,Rules and speed limit,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5077,5487,Launch ramp sign,Ramp busy and tide,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5096,5492,Marina fuel dock sign,Fuel price and hours,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5185,5495,Sail tell-tale,Wind trim tip,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5251,5528,Tackle bag,Items present,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5267,5485,Trailer bunk,Boat centered check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+8356,5527,Fishing hat,Hours in sun,Boating and fishing,Marina,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8998,5540,Boat bell,Rings in fog,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+8999,5546,Boat cover snap,Snapped down check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9000,5468,Boat fender line,Fender height set,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9001,5470,Boat hook,Grabs,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9002,5539,Boat horn (air),Toots,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9003,5530,Boat seat cushion,Hours on water,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9004,5544,Boat wash brush,Washes,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9015,5496,Boom vang,Tension setting,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9056,5533,Canoe thwart,Load balance,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9091,5501,Chart case,Charts present,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9171,5490,Dock box,Gear inside,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9235,5514,Fillet board,Fish filleted,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9247,5513,Fish scaler,Fish cleaned,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9251,5508,Fishing sinker tin,Sinkers left,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9255,5536,Floating key case,Keys afloat,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9272,5543,Fuel dock hose hook,Gallons pumped,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9368,5545,Hull scraper,Barnacles removed,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9386,5498,Jib sheet,Trim setting,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9391,5532,Kayak paddle drip ring,Drips stopped,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9392,5531,Kayak spray skirt,Water kept out,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9485,5541,Navigation buoy (private),Channel marker check,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9493,5472,Oarlock,Oar secured,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9505,5471,Paddle (boat),Strokes,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9507,5534,Paddleboard deck pad,Hours on board,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9636,5499,Rudder tiller,Course held,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9763,5520,Tippet spool,Tippet left,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9802,5522,Wading staff,Steps,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9814,5497,Winch handle (sailboat),Cranks,Boating and fishing,Marina,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3

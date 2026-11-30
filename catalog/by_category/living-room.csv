@@ -1,0 +1,179 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+47,39,Drink coaster,"Drink temp, refill nudge, hydration count",Living room,Living room,original,Many times a day,Pocket,Dry indoor,6,7,8,8,7,6,6,7,80.4,3.5,14.99,68,2.0,3,5,78,40.0
+56,45,Key hook,Who is home and what was left behind,Living room,Living room,original,Many times a day,Handheld,Dry indoor,7,8,7,7,6,5,6,7,79.8,6.0,24.99,68,1.9,4,9,77,28.0
+61,48,Window frame,"Outside temp, rain coming, open-or-close advice",Living room,Living room,original,Many times a day,Large,Dry indoor,7,8,6,7,6,5,6,8,79.6,10.5,43.99,68,2.5,6,18,77,15.9
+112,83,Plant pot,"Soil moisture, sun hours, water-me countdown",Living room,Living room,original,Daily,Handheld,Wet / splash,8,7,8,8,5,2,7,4,76.4,7.0,28.99,67,4.5,5,16,66,27.6
+139,97,Candle jar lid,"Burn time today, wax hours left, unattended alert",Living room,Living room,original,Daily,Pocket,High heat,6,7,7,7,7,7,6,7,76.0,7.5,30.99,67,8.1,7,6,78,19.4
+173,115,Bookmark,"Page tracking, reading time, streak, minutes to finish",Living room,Living room,original,Daily,Pocket,Dry indoor,7,7,8,7,7,1,7,7,74.7,3.5,14.99,68,2.0,3,11,78,46.7
+185,121,Candle holder,Unattended-flame timer and burn hours,Living room,Living room,original,Daily,Pocket,High heat,6,7,6,7,7,7,6,7,74.4,8.0,32.99,67,8.7,9,6,78,18.2
+240,158,Coat hook,Weather now and which coat to take,Living room,Living room,original,Daily,Handheld,Dry indoor,6,7,7,7,7,4,6,7,72.7,6.0,24.99,68,1.9,4,18,78,24.0
+317,198,Paper book,Page progress bar and minutes per chapter on the spine,Living room,Living room,original,Daily,Handheld,Dry indoor,6,7,6,8,8,1,6,8,71.1,6.5,26.99,67,2.5,6,18,84,22.2
+438,4404,Key hook rack,Keys home vs out,Living room,Living room,original,Daily,Pocket,Dry indoor,6,7,7,7,6,5,4,5,68.9,4.0,16.99,68,2.5,4,11,72,35.3
+518,278,Umbrella stand,Rain chance today where you grab the umbrella,Living room,Living room,original,Daily,Handheld,Dry indoor,6,7,7,6,7,4,5,6,68.2,6.0,23.99,66,1.9,4,18,78,25.0
+521,281,Acoustic guitar,Tuner in the headstock and practice log,Living room,Living room,original,Daily,Handheld,Dry indoor,7,7,7,7,5,1,6,4,68.0,6.0,24.99,68,1.9,4,18,66,28.0
+588,302,Picture frame,"Date strip: when the photo was taken, years ago today",Living room,Living room,original,Daily,Handheld,Dry indoor,5,6,7,7,6,3,6,7,67.6,6.0,23.99,66,1.9,4,18,67,20.8
+613,305,Couch,"Sit time today, cushion-wear map, lost-remote locator",Living room,Living room,original,Many times a day,Large,Dry indoor,5,6,6,6,9,4,5,8,67.3,10.5,39.99,65,2.5,6,18,85,12.5
+753,341,Board game box,Score keeper and turn timer on the lid,Living room,Living room,original,Weekly,Handheld,Dry indoor,6,7,6,7,7,1,6,7,65.8,6.5,26.99,67,2.5,6,36,78,22.2
+877,375,Wall mirror,Weather and calendar strip at the frame edge,Living room,Living room,original,Many times a day,Large,Dry indoor,6,7,7,7,5,1,5,3,64.9,10.0,40.99,67,1.9,4,18,66,14.6
+888,379,Interior doorknob,Room occupied time and kid bedtime countdown,Living room,Living room,original,Many times a day,Pocket,Dry indoor,5,6,6,6,7,3,5,7,64.9,4.5,17.99,66,3.1,6,5,73,27.8
+950,399,Coffee table,"Coaster zones show drink temp, plus weather glance",Living room,Living room,original,Many times a day,Large,Dry indoor,5,7,6,5,8,3,5,7,64.2,10.5,40.99,65,2.5,6,18,84,12.2
+951,400,Fireplace poker,Fire temp and safe-to-close-flue indicator,Living room,Living room,original,Weekly,Handheld,High heat,5,7,5,5,7,7,6,7,64.2,10.5,40.99,65,8.6,10,22,78,12.2
+1026,4402,Family chore board,Today's chores,Living room,Living room,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1048,4405,Mail organizer (wall),Bills unpaid,Living room,Living room,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1098,4401,Wall calendar (family),Today's events,Living room,Living room,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1210,447,Acoustic piano,"Practice minutes, tuning drift and humidity",Living room,Living room,original,Daily,Large,Dry indoor,6,7,5,5,6,1,6,7,62.2,11.0,42.99,65,3.0,7,36,72,14.0
+1222,4406,Dog leash hook,Leash present and walk time,Living room,Living room,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1223,4318,Entryway tray,"Keys, sunglasses, wallet present",Living room,Living room,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1436,486,Chess board,Move clock in the board edge and move history,Living room,Living room,original,Weekly,Large,Dry indoor,6,7,6,6,6,1,6,5,61.1,10.5,41.99,66,2.5,6,72,72,14.3
+1585,4353,Fiddle leaf fig pot,Water day and rotate-toward-light reminder,Living room,Living room,original,Weekly,Pocket,Dry indoor,5,6,6,7,5,4,4,5,60.2,4.5,17.99,66,3.1,6,22,61,27.8
+1614,515,Bristle dartboard,Auto-score readout,Living room,Living room,original,Weekly,Large,Dry indoor,6,7,6,6,6,1,5,5,60.0,10.5,41.99,66,2.5,6,72,72,14.3
+1728,536,Hanging plant hook,Plant weight as water level,Living room,Living room,original,Weekly,Pocket,Dry indoor,5,6,5,6,7,3,5,7,59.3,5.0,19.99,66,3.6,7,22,73,25.0
+1843,553,Flower vase,"Days since cut, water change alert, bloom life",Living room,Living room,original,Weekly,Handheld,Wet / splash,5,6,6,6,7,1,5,7,58.7,8.0,30.99,65,5.7,8,32,73,16.1
+1871,557,Blinds wand,Sun angle and best tilt for cooling,Living room,Living room,original,Daily,Handheld,Dry indoor,5,6,5,5,7,2,5,7,58.2,7.0,26.99,65,3.0,7,18,73,18.5
+1872,558,Bookshelf,"Reading tracker: started, finished, lent out",Living room,Living room,original,Daily,Large,Dry indoor,5,6,5,5,7,1,6,7,58.2,11.0,41.99,65,3.0,7,36,73,11.9
+1916,4414,Device drawer,Phones parked at dinner count,Living room,Living room,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1927,4392,Fresh flower vase,Days fresh and water change,Living room,Living room,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1969,4391,Vase water level,Water left and flower age,Living room,Living room,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1990,568,Firewood rack,Log moisture content and burn-ready,Living room,Living room,original,Weekly,Large,Outdoor / UV,5,6,4,5,7,5,5,7,58.0,14.0,52.99,64,6.8,10,58,73,9.4
+2082,578,Shoe rack,Miles per pair and which shoes need cleaning,Living room,Living room,original,Daily,Handheld,Dry indoor,4,6,5,5,7,4,5,7,57.8,7.0,26.99,65,3.0,7,18,73,14.8
+2089,579,Dice,Roll stats and auto-sum,Living room,Living room,original,Weekly,Pocket,Dry indoor,5,6,5,7,9,1,6,5,57.6,5.0,19.99,66,3.6,7,22,85,25.0
+2275,613,Wine rack,Bottle count and drink window by vintage,Living room,Living room,original,Weekly,Large,Dry indoor,5,6,5,5,6,1,6,7,56.2,11.0,41.99,65,3.0,7,72,67,11.9
+2542,628,Plant mister,Mist count and humidity,Living room,Living room,original,Daily,Pocket,Wet / splash,4,5,5,6,6,3,5,6,56.0,6.5,23.99,63,6.8,9,10,62,16.7
+2614,4376,Baby gate (living room),Latched check,Living room,Living room,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2798,650,Living room trash can,Fill level and pickup day,Living room,Living room,original,Daily,Handheld,Dry indoor,4,5,6,6,7,2,5,5,55.1,6.5,23.99,63,2.5,6,18,68,16.7
+2804,654,Music stand,Page-turn timer and metronome,Living room,Living room,original,Weekly,Handheld,Dry indoor,5,6,5,5,6,1,6,6,54.9,7.0,26.99,65,3.0,7,36,67,18.5
+3117,4356,Orchid pot,Water by ice cube day,Living room,Living room,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3195,680,Curtains,"Sunlight and UV exposure, room temp",Living room,Living room,original,Daily,Handheld,Dry indoor,4,5,5,5,6,3,5,6,54.0,7.0,25.99,64,3.0,7,18,62,15.4
+3205,690,Remote caddy,Which remote is missing and battery state,Living room,Living room,original,Daily,Handheld,Dry indoor,3,5,6,6,8,2,4,7,54.0,6.5,23.99,63,2.5,6,18,74,12.5
+3211,693,Area rug,Foot traffic heatmap and vacuum-due,Living room,Living room,original,Daily,Handheld,Dry indoor,4,5,4,5,8,3,5,7,53.8,7.5,27.99,64,3.5,8,18,74,14.3
+3395,711,Playing card box,Score tally per game,Living room,Living room,original,Weekly,Pocket,Dry indoor,4,5,5,6,8,1,5,7,53.1,5.0,18.99,64,3.6,7,22,74,21.1
+3417,718,Storage basket,Contents label and count on a tag,Living room,Living room,original,Weekly,Handheld,Dry indoor,4,5,5,6,6,2,5,6,52.9,7.0,25.99,64,3.0,7,36,62,15.4
+3531,726,Side table,Weather and day planner glance,Living room,Living room,original,Daily,Handheld,Dry indoor,4,5,5,5,6,3,5,5,52.7,7.0,25.99,64,3.0,7,18,62,15.4
+3684,755,Jigsaw puzzle box,Pieces placed percentage and time spent,Living room,Living room,original,Weekly,Handheld,Dry indoor,4,5,4,6,8,1,5,7,51.6,7.5,27.99,64,3.5,8,36,74,14.3
+3698,4332,Cat tower,Climbs and nap spot,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,3.0,7,18,51,11.5
+3738,4403,Message board (cork),Notes pinned,Living room,Living room,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3744,4331,Pet bed (living room),Nap minutes,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,3.0,7,18,51,11.5
+3750,4338,Puzzle table,Pieces placed,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,3.0,7,18,51,11.5
+3753,7431,Remote pouch (sofa),Remotes found first try,Living room,Living room,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3773,4374,Toy basket (living room),Toys out vs put away,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,3.0,7,18,51,11.5
+3838,765,Couch cushion,Days since flipped and fluffed,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,6,8,2,4,7,51.1,7.0,24.99,62,3.0,7,18,69,12.0
+3995,4377,Pet gate (living room),Closed check,Living room,Living room,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4061,790,Throw blanket,Warmth readout and time cozy,Living room,Living room,original,Daily,Handheld,Dry indoor,3,5,5,5,8,2,5,6,50.2,7.0,25.99,64,3.0,7,18,74,11.5
+4111,4345,Hearth rug,Ember burns,Living room,Living room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4133,813,Desk globe,Time zones and daylight line,Living room,Living room,original,Weekly,Handheld,Dry indoor,4,6,4,5,7,1,5,6,49.6,7.5,27.99,64,3.5,8,36,73,14.3
+4186,4333,Bookshelf divider,Books read vs unread,Living room,Living room,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4237,4316,Console table,Keys and mail dropped,Living room,Living room,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4267,4317,Entry bench,Shoes off count,Living room,Living room,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4298,4340,Game cabinet,Games and last played,Living room,Living room,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4348,4326,Lap desk,Work minutes on the couch,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4356,4413,Living room humidity card,Humidity band,Living room,Living room,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4357,4412,Living room thermometer card,Room temp band,Living room,Living room,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4485,4308,Sofa arm cover,Spills and wash date,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4654,835,Throw pillow,Room temp and humidity on the zipper tab,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,5,7,2,5,6,48.9,7.0,24.99,62,3.0,7,18,63,12.0
+4722,841,Footstool,Sit-stand counter for seniors,Living room,Living room,original,Weekly,Handheld,Dry indoor,3,4,4,5,6,5,5,6,48.7,7.5,26.99,62,3.5,8,36,57,11.1
+4935,4395,Candle jar (3-wick),Hours left,Living room,Living room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4991,4364,Draft snake,Draft blocked,Living room,Living room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5090,4344,Log holder,Logs left,Living room,Living room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5147,4350,Plant stand,Plants watered,Living room,Living room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5169,4397,Reed diffuser bottle,Flip day and oil left,Living room,Living room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5198,4370,Shelf (floating),Load,Living room,Living room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5213,4354,Snake plant pot,Water day (rarely),Living room,Living room,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5225,4309,Sofa cushion zipper,Flip and rotate date,Living room,Living room,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5240,4357,Succulent bowl,Water day,Living room,Living room,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5529,885,Curtain rod,Open/close schedule and outdoor temp,Living room,Living room,original,Daily,Handheld,Dry indoor,3,4,5,5,6,2,4,5,46.4,7.0,24.99,62,3.0,7,18,57,12.0
+5743,7447,Floor pillow (crazy),Sits,Living room,Living room,original,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+6618,4328,Snack bowl,Refills during the movie,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
+6731,7446,Blanket ladder (crazy),Blankets,Living room,Living room,original,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7784,926,Magazine rack,Unread count and issues to recycle,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,4,5,5,7,2,4,6,43.1,7.0,24.99,62,3.0,7,36,63,8.0
+7851,935,Bean bag chair,Fill level and sit time,Living room,Living room,original,Daily,Large,Dry indoor,2,4,4,5,9,1,4,6,42.4,11.5,39.99,61,3.5,8,36,75,5.0
+7880,937,Doorstop,Draft temp and door-slam counter,Living room,Living room,original,Daily,Pocket,Dry indoor,2,4,4,5,9,1,4,6,42.4,5.5,19.99,63,4.1,8,11,75,10.0
+7886,4327,Folding tray table,Meals in front of the TV,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,3.5,8,18,39,7.4
+7918,4381,Reading chair,Reading hours,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,3.5,8,18,39,7.4
+7919,4335,Reading nook pillow,Reading minutes,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,3.5,8,18,39,7.4
+7920,4311,Recliner lever,Recline hours,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,3.5,8,18,39,7.4
+7921,4382,Rocking chair,Rocks,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,3.5,8,18,39,7.4
+8047,945,Wall art canvas,Hidden strip with artist and piece info,Living room,Living room,original,Weekly,Large,Dry indoor,2,4,5,5,7,1,4,6,42.0,11.0,38.99,62,3.0,7,72,63,5.1
+8095,952,Ottoman,Hidden storage inventory,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,4,4,5,7,2,4,6,41.6,7.5,26.99,62,3.5,8,36,63,7.4
+8142,4383,Accent chair,Who sat there last,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8197,4330,Blanket basket,Blankets in and out,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8198,4416,Board game shelf,Games and missing pieces,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8199,7436,Board game timer cube (sand),Turn time,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8209,4408,Boot mat,Muddy boots count,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8270,4389,Coaster holder,Coasters out,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8271,4320,Coat closet,Coats and guest coats,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8275,7433,Coffee table coaster box,Coasters out,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8276,4314,Coffee table drawer,Items inside,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8289,7430,Couch arm tray,Drinks and snacks,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8290,4312,Couch coaster (arm),Drinks set down,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8291,4313,Couch cup holder,Drink age,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8302,4359,Curtain ring,Open or closed,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8303,4360,Curtain weight,Drafts stopped,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8343,4415,Family photo album,Pages,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8352,4342,Fireplace mantel,"Stockings, photos and candle hours",Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8358,4323,Floor cushion,Sit time,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8368,4325,Footrest,Feet up minutes,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8375,4366,Gallery wall frame,Photo year,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8393,4400,Guest book (living room),Visitors,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8400,4321,Hall tree,Hooks used,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8469,4375,Kids play mat,Play minutes,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8496,4411,Living room trash basket,Fill,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8518,7445,Movie night basket,Snacks packed,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8530,4337,Newspaper rack,Days of papers,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8569,4367,Photo frame (rotating prints),Photo of the week,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8577,4351,Plant mister bottle,Mists,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8594,4329,Popcorn serving bowl,Kernels left,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8601,4355,Pothos vine hook,Vine length,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8602,4324,Pouf ottoman,Feet up minutes,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8613,7434,Puzzle board (portable),Pieces placed,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8624,4341,Record shelf,Records and last spun,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8635,4361,Roman shade cord,Raised percent,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8654,4310,Sectional connector,Pieces drifting apart,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8657,4319,Shoe bench,Pairs inside,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8663,4362,Shutter louver,Open angle,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8674,7429,Sofa throw clip,Throw stays put days,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8692,7443,Stocking holder (mantel),Stockings hung,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8727,4322,Throw blanket ladder,Blankets present,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8746,4390,Tray (decor),Items,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8750,4407,Umbrella basket,Umbrellas present,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8767,4409,Welcome mat (inside),Visitors,Living room,Living room,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8776,4358,Window seat cushion,Sit time,Living room,Living room,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8937,4380,Area rug fringe,Vacuum tangles,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+8938,4384,Armchair slipcover,Wash date,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9010,7437,Book nook shelf,Books,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9014,4334,Bookend (heavy),Books held,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9049,4348,Candle tray,Burn hours,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9050,4349,Candle wick trimmer,Trims,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9065,7435,Card shuffling tray,Games,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9067,4339,Card table,Games played,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9109,4388,Coffee table book stack,Books and dust,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9135,4371,Corner shelf,Items,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9153,4373,Curio shelf,Figurines,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9154,7432,Cushion fluffer card,Fluff day,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9181,4410,Door wreath (inside),Season,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9189,4393,Dried flower jar,Months displayed,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9221,7444,Family game shelf label,Games,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9241,4346,Fire starter jar,Starters left,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9243,7440,Fireplace glove,Logs moved,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9244,4343,Fireplace tool set,Tools present,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9277,4386,Futon cover,Wash date,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9307,4372,Glass curio cabinet,Items and dust date,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9348,4352,Hanging planter rope,Watering day,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9353,7441,Hearth brush,Ash swept,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9375,4398,Incense stick holder,Sticks burned,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9438,4385,Loveseat,Movie nights,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9443,4336,Magazine holder,Issues and how old,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9448,7442,Mantel garland hook,Season,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9455,4347,Matchstick holder,Matches left,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9459,4315,Media console drawer,Cables and manuals,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9464,4369,Mirror (round),Smudges,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9561,7439,Plant ladder shelf,Plants watered,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9586,4394,Potpourri dish,Scent left,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9629,4387,Room divider,Folded or open,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9630,4399,Room spray bottle,Sprays left,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9637,4379,Rug corner gripper,Curl prevented,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9638,4378,Rug pad,Slip prevented,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9803,4365,Wall art hanger,Level check,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9804,4368,Wall mirror hanger,Level and anchor check,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9807,4396,Wax melt dish,Melts left,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9817,4363,Window film corner,Heat blocked estimate,Living room,Living room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9823,7438,Window seat storage,Items,Living room,Living room,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7

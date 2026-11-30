@@ -1,0 +1,250 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+51,41,Retainer case,"Hours worn today vs orthodontist goal, lost-retainer beep",Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,8,7,7,7,6,6,6,7,80.2,4.0,16.99,68,2.5,4,11,72,47.1
+55,2110,Toilet paper roll,Sheets left on the roll and estimated days remaining,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,7,8,7,7,9,5,5,8,80.0,5.5,22.99,68,5.7,6,5,95,30.4
+70,57,Contact lens case,"Case swap and solution change reminders, lens age countdown",Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,7,7,7,7,6,7,6,7,78.7,5.5,22.99,68,5.7,6,10,72,30.4
+83,61,Sunscreen bottle,Live UV index and reapply countdown,Bathroom,Bathroom,original,Daily,Pocket,Outdoor / UV,7,7,7,7,5,8,6,6,78.4,6.5,26.99,67,5.7,6,9,66,25.9
+86,62,Manual toothbrush,"2-minute quadrant timer, bristle wear countdown, brushing streak",Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,7,7,8,8,6,4,6,5,78.2,5.0,20.99,68,5.1,5,5,72,33.3
+87,63,Shower head,"Hydro-powered display: water temp, gallons, shower length",Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,7,8,7,8,5,6,6,5,78.2,7.5,31.99,68,5.1,6,16,71,21.9
+106,78,Medicine cabinet,"Med schedule and expiry dates of what is inside, on the door edge",Bathroom,Bathroom,original,Daily,Handheld,Dry indoor,7,7,6,7,4,7,6,7,77.1,6.5,26.99,67,2.5,6,18,59,25.9
+140,2131,Toothbrush head,Brushes since new and 90-day replace signal,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,6,7,7,7,6,5,5,8,76.0,5.5,22.99,68,5.7,6,5,72,26.1
+154,2175,Contact lens blister pack,Days worn this pair and swap date,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,7,7,7,7,6,5,5,7,75.3,5.5,22.99,68,5.7,6,10,72,30.4
+174,116,Shower valve handle,Scald-warning temp readout at the handle before you step in,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,7,7,6,7,4,8,4,6,74.7,8.0,32.99,67,5.7,8,16,59,21.2
+199,132,Rubber duck,Bath water temp with too-hot warning for babies,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,7,7,8,7,7,7,4,4,74.0,5.0,20.99,68,5.1,5,10,78,33.3
+203,134,Eye drop bottle,"Dose timer, drops left, 28-day toss rule",Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,7,6,6,6,5,7,6,7,73.8,4.5,17.99,66,3.1,6,11,61,38.9
+211,140,Manual soap pump,"20-second wash timer starts on pump, refill level",Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,6,7,8,7,5,4,5,6,73.8,5.0,20.99,68,5.1,5,5,66,28.6
+212,2115,Tampon applicator holder,Time since inserted and 8-hour TSS warning,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,7,8,6,7,6,8,3,5,73.6,6.0,24.99,68,6.2,8,10,77,28.0
+237,155,Bathtub stopper,"Fill level, water temp, alert before overflow",Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,7,7,6,6,6,8,4,6,72.7,6.0,23.99,66,6.2,8,10,72,29.2
+242,160,Manual razor,Shave count and blade dullness countdown,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,6,7,7,7,6,4,6,7,72.7,5.5,22.99,68,5.7,6,10,72,26.1
+257,2133,Kids toothbrush timer cup,Two-minute brush timer with quadrant prompts,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,6,7,7,7,6,5,4,6,72.2,5.5,22.99,68,5.7,6,5,72,26.1
+265,178,Sink faucet handle,"Flow rate, water temp and daily gallons",Bathroom,Bathroom,original,Many times a day,Handheld,Wet / splash,6,7,7,7,5,5,5,5,72.0,7.5,30.99,67,5.1,6,8,66,19.4
+269,2087,Toilet training seat,Potty success streak and sticker rewards count,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,7,7,7,7,6,5,3,6,71.8,7.5,30.99,67,5.1,6,16,72,22.6
+276,2121,Razor holder,Blade shaves remaining and dull warning,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,6,7,7,6,6,5,6,7,71.8,5.5,21.99,66,5.7,6,10,72,27.3
+283,186,Toilet tank lid,"Water per flush, silent-leak alert from flapper drip count, monthly gallons",Bathroom,Bathroom,original,Many times a day,Handheld,Wet / splash,7,6,6,5,5,6,5,7,71.6,8.0,29.99,64,5.7,8,8,61,23.3
+286,2140,Under-sink cabinet door,Leak detected under sink by moisture tab,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,6,7,6,7,5,6,5,8,71.6,8.0,32.99,67,5.7,8,32,66,18.2
+292,188,Shower chair,Seated time and fall alert for elderly users,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,7,6,5,5,5,8,6,7,71.3,8.5,31.99,64,6.2,9,16,61,21.9
+315,2069,Faucet aerator,"Mineral buildup level, flow rate, and soak-in-vinegar reminder",Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,6,7,7,5,5,5,6,8,71.1,5.5,21.99,66,5.7,6,10,66,27.3
+347,217,Grab bar,Grip log and fall-detection prompt,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,7,6,5,5,6,8,5,7,70.2,8.5,31.99,64,6.2,9,16,67,21.9
+357,224,Toothbrush holder,Per-person brushing log and replace-head countdown for each slot,Bathroom,Bathroom,original,Many times a day,Handheld,Wet / splash,6,7,7,6,6,4,5,6,70.2,7.5,29.99,66,5.1,6,8,72,20.0
+360,225,Bathtub rim,"Fill level, temp and fill-time ETA",Bathroom,Bathroom,original,Daily,Large,Wet / splash,7,7,5,6,6,6,5,6,70.0,12.5,49.99,66,6.2,9,32,72,14.0
+373,2075,Foaming soap pump,Pumps left and hand-wash length for 20-second rule,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,6,6,7,7,6,4,4,6,69.8,5.5,21.99,66,5.7,6,5,67,27.3
+429,2187,Bath water thermometer card,Safe-for-baby water temp band,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,6,7,6,6,5,7,4,6,68.9,6.0,23.99,66,6.2,8,10,66,25.0
+450,2180,Pill cup by the sink,Morning pills taken check,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,6,7,7,7,5,5,4,5,68.9,5.5,22.99,68,5.7,6,10,66,26.1
+459,2062,Spare roll holder,Rolls in reserve and estimated days until the house runs out,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,6,7,7,7,7,6,3,5,68.9,7.5,30.99,67,5.1,6,16,78,19.4
+461,2141,Toilet supply line,Hose age and burst-risk warning at 5 years,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,6,7,5,7,5,5,5,8,68.9,6.5,26.99,67,6.8,9,19,66,22.2
+463,2167,Shower timer hourglass,Shower minutes vs goal and gallons saved this month,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,7,7,5,5,4,8,68.9,5.5,21.99,66,5.7,6,10,61,22.7
+537,2086,Kids bath step,"Teeth brushed, hands washed, potty steps checked off",Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,6,7,7,7,6,5,3,5,67.8,7.5,30.99,67,5.1,6,16,72,19.4
+585,299,Bar soap dish,Soap remaining and a 20-second handwash timer,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,5,6,7,6,6,4,5,7,67.6,5.5,20.99,65,5.7,6,5,67,23.8
+587,301,Mascara tube,"Days since opened, 3-month toss rule",Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,5,6,7,7,6,3,6,7,67.6,4.0,15.99,66,2.5,4,11,67,31.3
+634,310,Bathroom door lock,Occupied or vacant plus how long,Bathroom,Bathroom,original,Many times a day,Handheld,Dry indoor,5,6,7,7,6,3,5,6,67.1,6.0,23.99,66,1.9,4,9,67,20.8
+652,2096,Shower diverter knob,"Water wasted waiting for hot water, in gallons",Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,5,6,6,6,5,6,5,6,66.9,6.0,22.99,65,6.2,8,5,61,21.7
+682,2174,Contact lens solution bottle,Days since opened and 90-day discard warning,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,6,6,6,6,5,5,5,6,66.4,6.0,22.99,65,6.2,8,10,61,26.1
+726,327,Analog bathroom scale,Weekly change and 30-day trend added to a dial scale,Bathroom,Bathroom,original,Daily,Handheld,Dry indoor,6,5,8,7,3,4,6,3,66.2,5.5,20.99,65,1.4,3,18,43,28.6
+735,2094,Shower bench,Sit time and fall-risk check-in for elderly users,Bathroom,Bathroom,original,Daily,Large,Wet / splash,6,7,5,6,5,7,4,5,66.0,12.5,49.99,66,6.2,9,32,66,12.0
+742,2080,Bath sponge,Uses since new and bacteria-risk warning at 3 weeks,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,7,7,5,5,5,5,66.0,5.5,21.99,66,5.7,6,10,61,22.7
+795,2139,Medicine organizer shelf,Expired items count and next expiry date,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,6,7,6,6,6,6,5,5,65.6,8.0,31.99,66,5.7,8,32,72,18.8
+905,2076,Hand wash timer cup,20-second hand wash countdown for kids,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,5,6,7,7,5,4,3,5,64.7,5.5,21.99,66,5.7,6,5,61,22.7
+942,2164,Poo-pourri bottle,Spritzes left and courtesy compliance,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,6,7,8,4,4,4,6,64.4,5.5,21.99,66,5.7,6,10,54,18.2
+952,401,Toilet paper holder,"Rolls remaining estimate from roll weight, refill alert",Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,5,7,7,6,6,2,4,6,64.2,5.5,21.99,66,5.7,6,5,72,22.7
+970,406,Toilet plunger,"Seal-pressure gauge, push counter and a big CLOG CLEARED confirmation",Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,6,8,7,5,9,3,2,8,63.8,7.5,29.99,66,5.1,6,32,95,20.0
+988,2100,Towel bar,Towel dry status and days since towels changed,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,5,6,7,7,6,4,4,5,63.8,7.5,29.99,66,5.1,6,16,67,16.7
+990,2112,Wet wipes pack lid,Wipes left and dried-out warning when lid left open,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,7,7,5,4,4,5,63.8,5.5,21.99,66,5.7,6,10,61,22.7
+993,2129,Mouthwash cap,30-second swish timer and dose line,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,5,6,6,6,5,4,4,6,63.6,6.0,22.99,65,6.2,8,5,61,21.7
+1120,2054,Bathtub drain cover,Hair buildup level and days until the drain needs pulling,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,7,5,5,4,5,8,62.9,5.5,20.99,65,5.7,6,19,61,23.8
+1131,2142,Bath faucet spout,Water temp on fill and fill-level estimate,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,6,6,5,5,4,6,62.7,6.0,22.99,65,6.2,8,10,61,21.7
+1191,2109,Sanitary bin,Fill level and discreet empty-me icon,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,5,5,7,7,5,4,4,5,62.4,7.5,28.99,65,5.1,6,16,56,17.2
+1205,2071,Vanity drawer,"Items inventory: floss, razors, swabs, with low-stock flags",Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,5,6,6,6,5,5,5,5,62.4,8.0,30.99,65,5.7,8,16,61,16.1
+1239,2191,Shared bathroom schedule hanger,Whose turn and minutes until free,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,6,7,6,4,4,5,62.2,6.0,23.99,66,6.2,8,10,67,20.8
+1254,2183,Bathroom cabinet lock,Locked status and child-access attempts,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,5,6,5,7,4,5,62.0,6.5,24.99,65,6.8,9,10,61,20.0
+1274,464,Toilet seat,"Days since cleaned, seat-left-up warning, occupancy timer",Bathroom,Bathroom,original,Many times a day,Large,Wet / splash,5,7,6,5,6,3,4,6,61.8,12.0,46.99,66,5.7,8,16,72,10.6
+1275,2101,Towel hook rack,Whose towel is whose and days since each was washed,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,5,6,7,6,5,4,4,5,61.8,7.5,28.99,65,5.1,6,16,61,17.2
+1300,2136,Dental floss dispenser,Floss left in yards and streak,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,6,6,5,4,4,6,61.6,6.0,22.99,65,6.2,8,10,61,21.7
+1305,469,Laundry hamper,"Loads ready, darks vs whites split, wash-day reminder",Bathroom,Bathroom,original,Daily,Large,Dry indoor,5,6,6,6,7,3,5,6,61.6,10.5,39.99,65,2.5,6,36,73,12.5
+1409,2134,Retainer cleaning cup,Soak timer and wear-hours streak,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,6,6,5,5,4,5,61.3,6.0,22.99,65,6.2,8,10,61,21.7
+1429,2130,Toothbrush travel case,Days since brush head swapped and wet-storage warning,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,6,6,5,5,4,5,61.3,6.0,22.99,65,6.2,8,10,61,21.7
+1442,2160,Toilet lid lock (baby),Locked status and times opened by toddler,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,5,6,6,6,5,4,3,5,61.1,6.0,22.99,65,6.2,8,5,61,21.7
+1443,2061,Toilet paper shelf,Rolls left on the shelf and who used the last one,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,5,5,7,7,6,4,4,4,61.1,7.5,28.99,65,5.1,6,16,62,17.2
+1463,2066,Bidet attachment knob,"Water temp guess, spray pressure level, and session time",Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,5,6,5,6,5,3,4,6,60.9,6.5,24.99,65,6.8,9,5,61,20.0
+1521,2158,Toilet sticker target,Aim accuracy fun meter,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,3,6,7,7,5,3,4,6,60.7,5.5,21.99,66,5.7,6,5,61,13.6
+1525,2091,Bath spout cover,Head bump counter and water temp warning for kids,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,5,6,6,6,5,6,4,5,60.4,8.0,30.99,65,5.7,8,32,61,16.1
+1556,7145,Medicine cabinet mirror,Items expiring inside,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,5,5,5,60.4,6.0,22.99,65,6.2,8,19,61,21.7
+1565,2122,Razor blade cartridge pack,Cartridges left and cost per shave,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,5,5,5,60.4,6.0,22.99,65,6.2,8,19,61,21.7
+1575,2143,Tub overflow plate,Fill line reached warning so tubs never spill,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,5,5,5,60.4,6.0,22.99,65,6.2,8,19,61,21.7
+1584,508,Drain hair catcher,"Clog-risk gauge from drain speed, clean-me prompt",Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,5,6,7,3,4,7,60.2,6.5,24.99,65,6.8,9,10,73,20.0
+1596,511,Shower caddy,"Low-bottle list, humidity, shower timer",Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,5,5,6,6,6,3,5,6,60.2,8.0,29.99,64,5.7,8,16,62,16.7
+1649,524,Mouthwash bottle,"60-second swish timer in the cap, doses left",Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,6,6,7,7,2,4,7,60.0,6.0,23.99,66,6.2,8,10,73,16.7
+1668,2179,Hearing aid drying jar,Dry cycle hours and tablet replace date,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,6,5,6,5,5,4,5,59.8,6.5,24.99,65,6.8,9,10,61,20.0
+1725,2113,Feminine pad wrapper bin,Cycle day tracker and pack count left,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,5,4,5,59.3,6.0,22.99,65,6.2,8,19,61,21.7
+1774,545,Shower curtain,Shower timer and gallons used along the liner hem,Bathroom,Bathroom,original,Daily,Large,Wet / splash,5,6,5,5,7,4,5,6,59.1,12.5,46.99,64,6.2,9,32,73,10.6
+1826,2088,Toilet seat reducer ring,Wet-or-dry check and days of potty independence,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,5,5,6,6,5,4,4,5,58.9,8.0,29.99,64,5.7,8,16,56,16.7
+1844,2092,Tub non-slip mat,"Days since cleaned, mildew risk, slip-grip wear level",Bathroom,Bathroom,original,Weekly,Large,Wet / splash,5,5,5,6,5,6,5,5,58.7,12.5,45.99,63,6.2,9,65,56,10.9
+1845,2163,Bathroom air freshener spray cap,Sprays left and the courtesy-spray reminder,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,7,7,5,3,4,5,58.7,5.5,20.99,65,5.7,6,10,56,19.1
+1846,2108,Bathroom wastebasket lid,Fill level and pickup day nudge,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,7,7,5,4,3,5,58.7,7.5,28.99,65,5.1,6,16,56,13.8
+1852,2055,Shower door handle,"Shower length tonight vs your weekly average, door left ajar warning",Bathroom,Bathroom,original,Many times a day,Handheld,Wet / splash,4,5,7,6,6,3,4,5,58.7,7.5,27.99,64,5.1,6,8,62,14.3
+1858,2148,Bathroom door privacy sign,"Occupied, cleaning, or wait 2 minutes, set by turning",Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,6,6,7,5,3,4,5,58.4,6.0,23.99,66,6.2,8,10,61,16.7
+1862,554,Dental floss container,Flossing streak and meters left,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,6,7,7,2,5,6,58.4,6.0,22.99,65,6.2,8,10,68,17.4
+2061,2127,Earwax removal kit,"Drops applied, days in routine, see-a-doctor flag",Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,5,4,5,57.8,6.5,24.99,65,6.8,9,19,61,20.0
+2079,2089,Potty urinal for boys,Aim streak and cleanup reminder,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,6,6,6,4,4,3,6,57.8,6.0,22.99,65,6.2,8,10,54,17.4
+2095,2098,Bathroom vent pull chain,Minutes it ran after showers vs recommended 20,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,6,6,5,4,4,6,57.6,6.0,22.99,65,6.2,8,10,56,17.4
+2100,583,Hairbrush,Stroke count and hair shed tracker,Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,4,6,5,6,8,2,5,7,57.6,5.0,19.99,66,3.6,7,11,79,20.0
+2123,586,Bath mat,"Slip-risk warning when soaked, days since washed",Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,6,4,5,7,6,4,7,57.3,9.0,33.99,64,6.8,10,16,73,11.8
+2124,2147,Bathroom door hook,Occupied timer and knock-before-entering status,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,6,6,7,5,3,3,5,57.3,6.0,23.99,66,6.2,8,10,61,16.7
+2133,2084,Corner shower shelf,Bottles running low by weight bar,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,6,6,5,4,5,5,57.3,8.0,29.99,64,5.7,8,16,56,13.3
+2209,2063,Toilet tank bolts,Bolt torque drift and early leak warning at the tank seal,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,5,4,5,4,5,7,56.4,6.5,23.99,63,6.8,9,19,61,20.8
+2216,2114,Panty liner box,Count left and reorder reminder,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,4,5,6,6,5,5,5,5,56.4,6.0,22.99,65,6.2,8,19,56,17.4
+2220,611,Shampoo bottle,Washes remaining and reorder alert,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,4,7,7,1,7,6,56.4,7.0,26.99,65,7.3,10,10,68,14.8
+2221,2156,Toilet bowl tablet,Tablet life left and blue-water fade warning,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,4,5,6,6,5,5,5,5,56.4,6.0,22.99,65,6.2,8,19,56,17.4
+2292,2085,Bathroom step stool,Kid uses per day and wobble warning,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,6,6,5,5,3,5,56.2,8.0,29.99,64,5.7,8,16,56,13.3
+2469,2123,Shaving cream can cap,Shaves left by weight,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,6,6,5,4,4,5,56.2,6.0,22.99,65,6.2,8,10,56,17.4
+2471,2083,Shower caddy shelf,"Products on shelf, empties to toss, and restock list",Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,6,6,5,4,4,5,56.2,8.0,29.99,64,5.7,8,16,56,13.3
+2500,2161,Toilet paper stand,Rolls on stand and household use rate,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,6,6,5,4,4,5,56.2,8.0,29.99,64,5.7,8,16,56,13.3
+2501,7123,Toilet tissue reserve basket,Rolls in basket,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,6,6,5,4,4,5,56.2,8.0,29.99,64,5.7,8,16,56,13.3
+2502,2132,Toothpaste squeezer,Squeezes left and cost per brush,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,6,6,5,4,4,5,56.2,6.0,22.99,65,6.2,8,10,56,17.4
+2534,2095,Handheld shower hose,Kink count and hose age before burst risk,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,5,6,5,4,4,6,56.0,8.5,31.99,64,6.2,9,16,56,12.5
+2543,2097,Rain shower arm,Flow rate and limescale level,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,5,6,5,4,4,6,56.0,6.5,23.99,63,6.8,9,10,56,16.7
+2642,2178,Denture adhesive tube,Uses left and daily applications,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,5,6,5,4,5,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2736,636,Bath towel,Days since washed and mildew-risk indicator,Bathroom,Bathroom,original,Daily,Handheld,Worn / skin,5,6,4,5,7,1,5,7,55.6,8.5,31.99,64,5.2,9,16,73,15.6
+2737,637,Denture cup,Soak timer and cleaning streak,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,5,4,6,5,6,4,4,5,55.6,6.0,20.99,61,6.2,8,10,57,23.8
+2740,640,Bathroom trash can,Fill level and pickup-day reminder,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,7,6,6,2,4,5,55.6,7.5,27.99,64,5.1,6,16,62,14.3
+2744,641,Toothpaste tube cap,Days of paste left and a pea-size dose meter for kids,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,4,5,4,6,7,2,4,7,55.6,7.0,25.99,64,7.3,10,5,68,15.4
+2780,7136,Shower filter,Months left,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,4,5,6,6,5,4,5,5,55.3,6.0,22.99,65,6.2,8,19,56,17.4
+2788,2151,Caulk bead,Caulk age and mold-break warning,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,6,5,4,5,4,5,6,55.1,6.5,23.99,63,6.8,9,19,61,20.8
+2789,2104,Bath sheet,"Uses since wash, mildew smell risk",Bathroom,Bathroom,original,Daily,Large,Wet / splash,4,5,6,6,5,4,3,5,55.1,12.0,44.99,64,5.7,8,32,56,8.9
+2802,2103,Washcloth stack basket,Clean cloths left and laundry day nudge,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,6,6,5,4,3,5,55.1,8.0,29.99,64,5.7,8,16,56,13.3
+2821,658,Loofah,"Bacteria-risk age: days in use, replace-now alert",Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,5,6,8,2,5,6,54.9,6.5,23.99,63,6.8,9,10,74,16.7
+2832,661,Toilet brush,"Scrub timer, days since last clean, cleaner refill reminder",Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,4,6,7,6,8,3,3,5,54.9,7.5,28.99,65,5.1,6,32,79,13.8
+2868,2126,Ear swab holder,Ear cleaning frequency and too-often warning,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,5,6,4,4,4,5,54.7,6.5,23.99,63,6.8,9,10,49,16.7
+2887,2135,Night guard case,Nights worn and clench-wear check,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,5,6,5,4,4,5,54.7,6.5,23.99,63,6.8,9,10,56,16.7
+2908,7130,Toilet tank lever,Flushes and sticky handle,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,5,6,5,4,4,5,54.7,6.5,23.99,63,6.8,9,10,56,16.7
+3048,2168,Bathroom cleaning caddy,Products low and chore rotation,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,4,5,54.2,8.0,29.99,64,5.7,8,32,56,13.3
+3208,692,Air freshener can,Sprays left and odor-level readout,Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,4,5,5,6,8,2,4,6,53.8,5.0,18.99,64,3.6,7,11,74,21.1
+3336,2058,Bath mat runner,"Steps logged, wet-time since last shower, and wash-me after 7 days",Bathroom,Bathroom,original,Daily,Large,Wet / splash,3,5,6,6,5,3,4,6,53.8,12.0,44.99,64,5.7,8,32,56,6.7
+3341,2057,Shower curtain liner,Days since washed and a mildew-risk bar from humidity exposure,Bathroom,Bathroom,original,Weekly,Large,Wet / splash,4,5,6,5,5,3,5,6,53.6,12.0,43.99,63,5.7,8,65,56,9.1
+3347,2117,Hair tie jar,Hair ties left in the house (always zero),Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,7,8,4,2,4,5,53.6,5.5,20.99,65,5.7,6,19,44,14.3
+3359,2074,Soap dispenser refill bottle,Refills remaining and cost per refill vs bar soap,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,4,5,6,5,5,4,5,5,53.3,8.0,28.99,63,5.7,8,32,56,13.8
+3397,2155,Toilet tank flush handle chain,Chain slack warning before the flapper won't seal,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,4,5,5,5,5,4,5,6,53.1,6.5,23.99,63,6.8,9,19,56,16.7
+3405,715,Hand towel ring,Damp or dry status and swap reminder,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,3,5,5,6,7,2,4,6,53.1,6.5,23.99,63,6.8,9,5,68,12.5
+3412,716,Tissue box,Tissues left and cold-season sneeze counter,Bathroom,Bathroom,original,Daily,Handheld,Dry indoor,3,5,5,7,8,2,4,6,53.1,7.0,26.99,65,3.0,7,18,74,11.1
+3558,727,Conditioner bottle,Leave-in timer and uses remaining,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,5,4,7,7,1,6,6,52.7,7.0,26.99,65,7.3,10,10,68,11.1
+3571,729,Sink stopper,Drain speed trend and early clog warning,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,4,5,5,6,7,2,4,5,52.4,6.5,23.99,63,6.8,9,10,68,16.7
+3572,2195,Toilet water shutoff valve,Valve turned check and exercise-it reminder,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,4,5,5,4,5,4,5,7,52.4,6.5,22.99,62,6.8,9,19,56,17.4
+3613,2068,Sink drain plug chain,Plug-in duration so the sink never overflows,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,5,6,6,5,4,3,5,52.4,6.0,22.99,65,6.2,8,10,56,13.0
+3638,2059,Toilet seat hinge,Lid slam counter and a soft-close failure warning,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,3,5,6,6,5,3,2,5,52.2,6.0,22.99,65,6.2,8,5,56,13.0
+3643,740,Towel rack,Per-towel wash countdown and humidity readout,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,4,5,6,5,6,2,4,5,52.0,8.0,28.99,63,5.7,8,16,62,13.8
+3653,2150,Bathroom grout sealer bottle,Last sealed date and next reseal year,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,4,5,5,5,5,4,5,5,51.8,6.5,23.99,63,6.8,9,19,56,16.7
+3680,753,Toilet paper roll core,Sheets-left gauge on a disposable segment strip,Bathroom,Bathroom,original,Many times a day,Pocket,Wet / splash,3,5,3,6,9,1,3,9,51.8,7.5,27.99,64,7.9,11,5,80,10.7
+3810,2159,Toilet glow ring,Seat-down reminder for midnight trips,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,5,6,6,4,3,3,5,51.3,6.0,22.99,65,6.2,8,10,49,13.0
+3811,2157,Toilet rim block,Days of fragrance left,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,4,5,5,51.3,6.0,21.99,63,6.2,8,19,51,13.6
+3879,2153,Shower glass squeegee hook,Squeegee streak and hard-water spot risk,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,3,4,6,6,5,3,4,5,51.1,8.0,28.99,63,5.7,8,16,51,10.3
+3939,775,Compact mirror,UV index and touch-up timer,Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,3,5,4,6,8,2,5,6,50.7,5.5,20.99,65,4.1,8,11,74,14.3
+3947,776,Deodorant stick,Days left and reapply timer,Bathroom,Bathroom,original,Daily,Pocket,Worn / skin,3,5,4,6,7,2,5,6,50.7,6.5,23.99,63,5.8,9,10,68,12.5
+3981,777,Makeup brush,Days since washed and bacteria warning,Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,3,5,4,6,8,2,5,6,50.7,5.5,20.99,65,4.1,8,11,74,14.3
+4007,7140,Sink drain stopper (pop-up),Clog warning,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,4,4,5,50.7,6.5,23.99,63,6.8,9,10,51,12.5
+4042,2078,Pumice stone,Uses left before it wears flat,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,5,6,6,5,3,4,5,50.4,6.0,22.99,65,6.2,8,19,56,13.0
+4065,2145,Bath tray wine holder,"Glasses poured during soak, with hydration nudge",Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,5,6,7,5,3,3,4,50.0,6.0,22.99,65,6.2,8,19,56,13.0
+4067,791,Body wash bottle,Uses remaining and refill countdown,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,4,7,7,1,6,5,50.0,7.0,25.99,64,7.3,10,10,63,11.5
+4135,2185,Toilet auger,Clogs cleared and crank depth,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,4,5,5,5,5,3,4,5,49.6,8.5,30.99,63,6.2,9,32,56,12.9
+4159,7143,Bath towel hook (kids),Towel hung check,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4161,2125,Beard comb,Strokes and beard length since last trim,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4248,2177,Denture brush,Brushings and wear,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4437,7117,Razor stand,Blade dry status,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4474,2182,Shower window blind,Open or closed status for privacy,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,3,4,5,6,5,4,3,5,49.6,8.5,30.99,63,6.2,9,16,51,9.7
+4522,2065,Toilet bowl brush caddy,Brush drip-dry time and days since brush replaced,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,7,6,5,3,3,5,49.6,7.5,26.99,62,5.1,6,32,51,11.1
+4524,7115,Toothpaste dispenser (squeeze),Squeezes left,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,5,49.6,6.5,23.99,63,6.8,9,10,51,12.5
+4580,2090,Bath toy scoop,"Toys in the net, drying status, mold risk after soak",Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,6,6,4,3,4,5,49.1,8.0,28.99,63,5.7,8,32,44,10.3
+4620,2169,Toilet brush holder insert,Germ-risk after 2 weeks and bleach-soak reminder,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,6,6,5,3,4,5,49.1,8.0,28.99,63,5.7,8,32,51,10.3
+4639,2166,Bathroom candle,Burn hours left and unattended warning,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,5,3,4,48.9,6.0,21.99,63,6.2,8,19,51,13.6
+4642,2079,Foot file,Strokes per session and callus progress over weeks,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,5,5,6,5,3,4,5,48.9,6.5,23.99,63,6.8,9,19,56,12.5
+4647,832,Nail clippers,"Days since last trim, per-kid trim log",Bathroom,Bathroom,original,Weekly,Pocket,Dry indoor,3,5,4,6,8,2,4,7,48.9,5.5,20.99,65,4.1,8,22,74,14.3
+4652,2154,Shower door track,Grime buildup and clean-the-track reminder,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,6,48.9,8.5,30.99,63,6.2,9,32,51,9.7
+4815,7129,Toilet flapper chain,Slack check,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4825,2093,Tub suction appliques,Grip wear and days until replace,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4839,2171,Bathroom laundry chute door,Load count heading to laundry,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,3,4,5,6,5,3,3,5,48.4,8.5,30.99,63,6.2,9,16,51,9.7
+4840,2081,Body brush,Dry-brush strokes and daily streak,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,3,4,5,6,5,2,4,5,48.4,8.5,30.99,63,6.2,9,16,51,9.7
+4842,2137,Mouth rinse cup dispenser,Cups left and daily rinse count,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,3,5,48.4,6.5,23.99,63,6.8,9,10,51,12.5
+4844,847,Shower squeegee,Mildew-prevention streak and humidity,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,7,2,4,5,48.4,6.5,23.99,63,6.8,9,10,63,12.5
+4845,2070,Sink splash guard,Water spotting days since wipe and a hard-water warning,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,3,4,5,6,5,2,4,5,48.4,8.5,30.99,63,6.2,9,16,51,9.7
+4849,2064,Wax ring seal,Seal age and rock-test count so you know when the toilet wobbles,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,5,5,4,2,5,4,5,6,48.2,7.0,23.99,61,7.3,10,19,56,20.8
+4851,2116,Cotton pad dispenser,Pads left and makeup removal streak,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,4,48.2,6.5,23.99,63,6.8,9,10,51,12.5
+4853,2105,Hair towel turban,Wrap time and frizz-dry estimate,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,3,4,5,6,5,3,4,4,48.2,8.5,30.99,63,6.2,9,16,51,9.7
+4855,2056,Shower curtain rings,Curtain mildew risk from days hung and dry time after showers,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,3,7,6,4,2,4,5,48.2,5.5,18.99,61,5.7,6,19,39,15.8
+4856,2128,Tongue cleaner cup,Days since tongue scrape and bad-breath streak,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,5,6,5,3,4,4,48.2,6.5,23.99,63,6.8,9,10,51,12.5
+4869,853,Lipstick,Days since opened and shade name,Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,2,5,4,6,7,1,6,6,48.0,5.5,20.99,65,4.1,8,11,68,9.5
+4888,2118,Bobby pin dish,Pins counted in and out,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,4,7,7,4,2,3,5,47.8,5.5,19.99,63,5.7,6,19,44,10.0
+4904,2149,Bathroom rug,Steps logged and wash date,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+4905,7146,Bathroom shelf baskets,Items low,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+4906,2073,Bathroom tumbler,Rinse count and days since washed,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,6,6,5,2,3,4,47.6,6.0,21.99,63,6.2,8,10,51,13.6
+4907,2099,Bathroom vent grille,Dust buildup and airflow loss,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+4965,2120,Comb holder cup,Comb cleaning days and lice check reminder for kids,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,3,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5085,2172,Linen closet shelf,"Towels and sheet sets stocked, by size",Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5202,7137,Shower head cleaner bag,Soak hours,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5299,2102,Heavy towel rail,Towel hang time and dryness level,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,3,4,5,6,5,2,3,5,47.3,8.5,30.99,63,6.2,9,16,51,9.7
+5505,2119,Hairbrush cleaner tool,Days since brush was cleaned,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,3,3,4,46.7,6.0,21.99,63,6.2,8,19,51,13.6
+5524,2188,Baby bath kneeler,Bath minutes and knee-time,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,3,5,46.4,8.5,30.99,63,6.2,9,32,51,9.7
+5526,2189,Bath toy bin,Toys clean vs moldy count,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,3,5,46.4,8.5,30.99,63,6.2,9,32,51,9.7
+5527,2193,Bathroom plant pot,Humidity-loving plant water status,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,3,5,46.4,6.5,23.99,63,6.8,9,19,51,12.5
+5530,2176,Eye mask gel,Cold time remaining after fridge pull,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,3,5,46.4,6.5,23.99,63,6.8,9,19,51,12.5
+5531,2192,Guest bathroom towel ring,Guest towel freshness and replace after visit,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,3,5,46.4,6.5,23.99,63,6.8,9,19,51,12.5
+5534,2077,Nail brush,Scrub time and bristle wear level,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,3,5,46.4,6.5,23.99,63,6.8,9,19,51,12.5
+5548,2190,Bathroom tissue cover,Boxes left in the house,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,4,3,4,4,46.2,8.5,30.99,63,6.2,9,32,44,9.7
+5551,2111,Toilet paper wrapper,Rolls per pack and cost per use,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,3,4,5,6,4,3,4,4,46.2,8.5,30.99,63,6.2,9,32,44,9.7
+5573,2184,Toilet plunger bag,Plunge events this year,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,2,4,6,7,4,2,3,5,46.2,8.0,28.99,63,5.7,8,32,44,6.9
+5574,2072,Vanity mirror cabinet hinge,Opens per day and a cabinet-door-left-open nag,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,4,6,6,4,2,3,5,46.2,6.0,21.99,63,6.2,8,10,44,9.1
+5624,894,Lotion bottle,Uses left and room humidity,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,3,4,4,6,7,1,4,5,45.8,7.0,24.99,62,7.3,10,10,63,12.0
+5737,7141,Faucet handle (crazy),Turns,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+6069,904,Toilet bowl cleaner bottle,Squirts left and next-clean date,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,4,6,8,2,3,6,45.1,7.0,24.99,62,7.3,10,19,69,12.0
+6523,2053,Bath tray caddy,"Bath water cooling estimate, soak time, and a book-page bookmark count",Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,4,5,5,5,5,2,2,4,44.9,8.5,30.99,63,6.2,9,32,56,12.9
+6627,917,Bath bomb puck,Fizz timer in a recyclable puck,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,6,3,6,9,1,3,7,43.8,7.5,28.99,65,7.9,11,19,85,6.9
+7506,7385,Shower curtain hook (crazy),Hooks fallen off,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7507,7138,Shower drain cover (crazy),Hair caught,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7665,7122,Tub tray (crazy),Snacks in the tub,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7748,2067,Sink overflow cover,Overflow trigger count and gunk buildup level,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,4,4,5,2,4,7,43.6,7.0,23.99,61,7.3,10,19,51,12.5
+7781,2106,Hair towel clip,Time in towel and dry-hair estimate,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,4,5,6,4,2,3,4,43.3,6.5,23.99,63,6.8,9,10,44,8.3
+7795,930,Plunger caddy,Days since last plunge and drip-dry status,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,2,4,5,6,9,1,3,6,42.9,8.5,30.99,63,6.2,9,32,75,6.5
+7927,2082,Shower steamer tablet tin,Tablets left and favorite scent ratings,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,4,5,6,4,2,4,4,42.4,6.5,23.99,63,6.8,9,19,44,8.3
+7948,2146,Bath bomb dish,Fizz time remaining and color of the day,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,4,5,7,4,1,3,4,42.2,6.5,23.99,63,6.8,9,19,44,8.3
+7965,2170,Bath robe hook,Robe days since wash,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,5,6,4,2,3,4,42.0,6.5,22.99,62,6.8,9,10,39,8.7
+7966,2181,Bathroom mirror defog wipe,Last wiped and fog-free hours left,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,5,6,4,2,3,4,42.0,6.5,22.99,62,6.8,9,10,39,8.7
+7967,2173,Bathroom sink caddy,Items used today and clutter level,Bathroom,Bathroom,original,Daily,Handheld,Wet / splash,2,3,5,6,4,2,3,4,42.0,8.5,28.99,60,6.2,9,16,39,6.9
+8053,947,Cotton swab jar,Count remaining and ear-safety reminder,Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,2,3,4,6,8,2,3,5,41.8,5.5,18.99,61,4.1,8,11,64,10.5
+8088,2165,Matchbox (bathroom),Matches left for odor control,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,6,6,4,2,3,4,41.6,6.0,20.99,61,6.2,8,19,39,9.5
+8121,967,Comb,Tangle force meter,Bathroom,Bathroom,original,Daily,Pocket,Dry indoor,2,4,3,5,9,1,3,7,41.1,6.0,20.99,61,4.7,9,11,75,9.5
+8128,2144,Bathtub pillow suction,Soak minutes and wrinkly-finger forecast,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,2,3,5,7,4,1,3,4,40.9,8.5,29.99,62,6.2,9,32,39,6.7
+8140,2124,Aftershave bottle,Splashes left and skin-irritation streak log,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,5,6,4,2,3,3,40.7,6.5,22.99,62,6.8,9,10,39,8.7
+8141,2107,Shower cap hook,Cap uses and replace after 30 days,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,5,6,4,2,3,3,40.7,6.5,22.99,62,6.8,9,10,39,8.7
+8173,7121,Bath stool (wood),Uses,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8174,7144,Bathrobe pocket,Items forgotten,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8283,7377,Contact lens tweezers,Uses,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8288,7381,Cotton pad jar,Pads left,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8361,7116,Floss holder (wall),Pulls left,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8394,7376,Hair clip tray,Clips,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8395,7135,Hair comb (shower),Detangles,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8397,7382,Hair spray shield,Sprays,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8398,7134,Hair towel wrap,Dry minutes,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8661,7120,Shower mat (teak),Dry time,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8662,7119,Shower squeegee (pro),Glass streak-free days,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8664,7139,Sink basin,Toothpaste spots,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8735,7125,Toilet rim guard,Splashes,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8736,7124,Toilet seat cover (paper),Covers left,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8737,7114,Toothbrush air-dry cup,Brush air-dry hours,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8753,7131,Vent run card,Minutes to run,Bathroom,Bathroom,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8908,2162,Magazine rack (bathroom),Issues in the rack and how old they are,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,2,4,38.9,8.5,28.99,60,6.2,9,32,39,6.9
+8914,2060,Toilet lid cover,Washes since new and days on the seat,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,1,3,4,38.9,8.5,28.99,60,6.2,9,32,39,6.9
+8963,7133,Bathroom caulk tube,Recaulk year,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+8964,2186,Bathroom fan cover,Dust level and wipe reminder,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+8965,7132,Bathroom grout brush (pro),Lines scrubbed,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+8966,2138,Bathroom shelf liner,Spill events and wipe-down due date,Bathroom,Bathroom,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+8969,7118,Beard catcher bib,Trims caught,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9339,7384,Hair color brush,Applications,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9340,7383,Hair dye bowl,Mix time,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9345,7142,Hand towel (guest),Uses,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9416,7378,Lash curler pad box,Pads left,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9483,7379,Nail polish rack,Colors,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9537,7380,Perfume tray,Bottles and days open,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9764,7126,Toilet bowl brush (silicone),Scrubs,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9765,7128,Toilet fill tube clip,Clip present,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9766,7127,Toilet pumice,Ring removed,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9861,1022,Tweezers,Grip force readout,Bathroom,Bathroom,original,Weekly,Pocket,Dry indoor,2,4,3,5,7,1,3,6,37.8,6.0,20.99,61,4.7,9,22,63,9.5
+9890,1025,Shaving brush,Lather timer and water temp,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,3,4,4,3,7,1,3,5,36.7,7.0,23.99,61,7.3,10,19,63,12.5
+9898,2152,Shower tile spacer,Tile job progress count,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,5,3,2,3,4,36.4,7.0,23.99,61,7.3,10,19,33,8.3
+9899,2194,Toilet seat bumpers,Bumper wear and seat-shift warning,Bathroom,Bathroom,original,Weekly,Pocket,Wet / splash,2,3,4,5,4,2,3,4,36.4,7.0,23.99,61,7.3,10,19,39,8.3
+9994,1047,Nail file,Stroke counter per nail,Bathroom,Bathroom,original,Weekly,Pocket,Dry indoor,2,3,3,4,8,1,2,6,33.3,6.0,19.99,59,4.7,9,22,64,10.0

@@ -1,0 +1,251 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+28,25,Deadbolt (mechanical),Locked status visible from inside and last unlocked time,Home infrastructure,Around the house,original,Many times a day,Handheld,Dry indoor,7,8,7,7,7,7,6,7,82.0,6.0,24.99,68,1.9,4,9,83,28.0
+30,27,Front door,"Locked, who is home and weather outside",Home infrastructure,Around the house,original,Many times a day,Large,Dry indoor,7,8,7,7,7,6,7,7,82.0,10.0,41.99,68,1.9,4,18,83,16.7
+62,49,Main water shutoff valve,"Flow rate, leak alert and valve state",Home infrastructure,Around the house,original,Weekly,Handheld,Wet / splash,8,8,6,6,6,8,7,7,79.3,8.0,32.99,67,5.7,8,32,77,24.2
+67,54,Fire extinguisher,"Pressure, expiry and last inspection",Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,8,8,7,7,7,8,7,4,78.9,6.0,24.99,68,1.9,4,36,83,32.0
+85,3955,Gas range knob,Burner left on warning after cooking,Home infrastructure,House,original,Many times a day,Pocket,High heat,7,8,6,6,5,8,6,6,78.2,8.0,32.99,67,8.7,9,3,71,21.2
+95,71,Propane tank,Fuel level percentage and refill countdown,Home infrastructure,Around the house,original,Weekly,Large,Outdoor / UV,8,8,7,7,6,7,7,4,77.8,12.5,51.99,68,5.1,6,58,77,15.4
+136,94,HVAC air filter,Filter life left and airflow drop,Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,7,8,7,8,6,6,7,4,76.0,6.0,25.99,69,1.9,4,36,77,26.9
+180,3999,Home maintenance binder,Next task due this month,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,7,8,7,7,6,6,5,6,74.4,6.0,24.99,68,1.9,4,36,77,28.0
+205,136,Mechanical water meter,Daily gallons and leak flag at the curb,Home infrastructure,Around the house,original,Weekly,Handheld,Outdoor / UV,7,7,5,6,6,8,7,7,73.8,9.5,37.99,66,6.2,9,29,72,18.4
+208,138,Sump pit lid,Water level and pump failure alert,Home infrastructure,Around the house,original,Weekly,Handheld,Wet / splash,7,8,5,6,6,8,7,6,73.8,8.5,34.99,67,6.2,9,32,77,20.0
+227,3863,Washer supply hose,Hose age and burst-risk at 5 years,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,7,8,5,6,5,7,5,8,73.1,5.0,20.99,68,3.6,7,22,71,33.3
+232,3949,Toilet fill valve,Refill time and running-toilet warning,Home infrastructure,House,original,Daily,Pocket,Dry indoor,6,7,7,6,5,6,5,8,73.1,4.0,15.99,66,2.5,4,11,66,37.5
+249,166,Window latch,Locked status and break-in tamper,Home infrastructure,Around the house,original,Daily,Handheld,Dry indoor,6,7,6,6,7,7,6,7,72.4,6.5,25.99,66,2.5,6,18,78,23.1
+262,175,Air vent register,Airflow temp and filter-change alert,Home infrastructure,Around the house,original,Daily,Handheld,Dry indoor,6,7,6,7,6,6,6,6,72.0,6.5,26.99,67,2.5,6,18,72,22.2
+282,185,Heating oil tank gauge,Gallons left and delivery due,Home infrastructure,Around the house,original,Weekly,Large,Outdoor / UV,7,8,6,6,6,7,7,4,71.6,13.0,52.99,67,5.7,8,58,77,13.2
+337,211,Key lockbox,Last opened and code change due,Home infrastructure,Around the house,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,7,7,6,7,70.4,9.0,35.99,66,5.7,8,29,78,16.7
+367,228,Garage door handle,Open/closed and left-open alert,Home infrastructure,Around the house,original,Daily,Handheld,Dry indoor,6,7,6,6,7,6,6,6,70.0,6.5,25.99,66,2.5,6,18,78,23.1
+377,233,Mechanical gas meter,Daily use readout and leak flag,Home infrastructure,Around the house,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,6,8,7,6,69.8,9.5,37.99,66,6.2,9,29,72,15.8
+406,3869,Furnace filter slot cover,Filter age and size,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,6,7,7,7,6,5,5,6,69.3,6.0,24.99,68,1.9,4,36,72,24.0
+519,279,House key,Lost-key beep and which door,Home infrastructure,Around the house,original,Many times a day,Pocket,Dry indoor,5,6,6,6,7,5,6,7,68.2,4.5,17.99,66,3.1,6,5,73,27.8
+526,3990,Fire extinguisher bracket,Present and gauge green,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,7,5,6,68.0,4.5,17.99,66,3.1,6,22,66,33.4
+532,287,Toilet flapper,Silent leak alert,Home infrastructure,Around the house,original,Weekly,Handheld,Wet / splash,6,7,6,6,6,6,6,6,68.0,8.0,31.99,66,5.7,8,32,72,18.8
+540,6922,Rent drop box,Rent due countdown,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,6,67.8,4.5,18.99,68,3.1,6,22,72,31.6
+578,3909,Stair gate (top),Latched check,Home infrastructure,House,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,4,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+645,3959,Oil tank fill cap,Gallons left and order date,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,6,7,6,6,5,6,5,6,66.9,7.0,27.99,66,6.2,8,17,66,21.4
+649,3865,Shutoff valve tag,Which valve this is and last exercised,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,6,66.9,4.5,17.99,66,3.1,6,22,66,33.4
+651,3902,Water filter housing,Cartridge age and swap date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,6,66.9,4.5,17.99,66,3.1,6,22,66,33.4
+663,3989,Fire escape plan card,Meet point and drill date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,7,5,5,66.7,4.5,17.99,66,3.1,6,22,66,33.4
+688,3866,Gas shutoff valve tag,Location card and wrench nearby check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,6,66.4,5.0,19.99,66,3.6,7,22,66,30.0
+695,6921,Lease renewal envelope,Renewal deadline,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
+699,6876,Moving box label,"Room, contents and box number",Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,6,7,6,7,6,5,5,5,66.4,6.5,26.99,67,2.5,6,36,72,22.2
+700,6885,Moving checklist card,Tasks done before move day,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,6,7,6,7,6,5,5,5,66.4,6.5,26.99,67,2.5,6,36,72,22.2
+704,3905,Radon test kit,Test dates and last result,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,6,66.4,5.0,19.99,66,3.6,7,22,66,30.0
+709,3896,Sump pit cover,Water level and pump cycled check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,6,66.4,5.0,19.99,66,3.6,7,22,66,30.0
+717,3859,Water heater relief valve,Test date and drip warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,6,66.4,5.0,19.99,66,3.6,7,22,66,30.0
+773,358,Basement floor drain,Backflow and flood alert,Home infrastructure,Around the house,original,Weekly,Handheld,Wet / splash,6,7,5,5,6,8,5,6,65.6,8.5,32.99,65,6.2,9,32,72,18.2
+781,359,Dryer vent cap,Lint blockage and fire warning,Home infrastructure,Around the house,original,Weekly,Handheld,Outdoor / UV,6,7,5,5,6,8,5,6,65.6,9.5,36.99,65,6.2,9,29,72,16.2
+784,3993,Emergency kit bin,Items expiring,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+788,3994,Go bag,Days since packed and expired items,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+803,3904,Water softener brine well,Salt left and refill date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+809,3893,Basement wall,Moisture tab readout after storms,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,6,5,6,65.3,5.0,19.99,66,3.6,7,22,66,30.0
+814,3892,Foundation crack monitor card,Crack width over time,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,6,5,6,65.3,5.0,19.99,66,3.6,7,22,66,30.0
+821,3861,Pipe insulation sleeve,Freeze risk tonight for this pipe,Home infrastructure,House,original,Weekly,Handheld,Cold / fridge,6,7,5,6,5,6,5,6,65.3,8.0,31.99,66,4.6,8,25,66,18.8
+823,3899,Septic riser lid,Pump-out countdown,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,6,7,5,6,5,6,5,6,65.3,7.5,29.99,66,6.8,9,17,66,20.0
+824,365,Septic tank lid,Fill level and pump-out countdown,Home infrastructure,Around the house,original,Weekly,Large,Outdoor / UV,6,7,4,5,6,7,6,7,65.3,14.0,54.99,66,6.8,10,58,72,10.9
+826,366,Water softener salt tank,Salt level,Home infrastructure,Around the house,original,Weekly,Handheld,Wet / splash,6,7,6,6,6,6,6,4,65.3,8.0,31.99,66,5.7,8,32,72,18.8
+827,3900,Well cap,Water test date,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,6,7,5,6,5,6,5,6,65.3,7.5,29.99,66,6.8,9,17,66,20.0
+864,3947,Thermostatic mixing valve,Scald-safe temp set,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,5,65.1,5.0,19.99,66,3.6,7,22,66,30.0
+957,3878,Chimney flue damper handle,Open or closed status,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,4,5,64.0,5.0,19.99,66,3.6,7,22,66,30.0
+962,3908,Stair railing bracket,Loose bracket warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,4,5,64.0,5.0,19.99,66,3.6,7,22,66,30.0
+981,410,Mail slot,Mail delivered and count,Home infrastructure,Around the house,original,Daily,Pocket,Dry indoor,5,6,6,6,7,4,6,6,63.8,4.5,17.99,66,3.1,6,11,73,27.8
+1003,6900,Apartment door number plate,Packages waiting at the desk,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1044,6904,Laundry room door (building),Machines free estimate,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1059,6903,Package room shelf,Packages per unit,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1178,443,Mechanical safe,Last opened and humidity,Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,5,6,5,6,6,7,5,6,62.4,7.0,26.99,65,3.0,7,36,67,18.5
+1183,3919,Patio door latch,Locked check,Home infrastructure,House,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1230,3922,Mail slot flap,Mail arrived,Home infrastructure,House,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1352,3906,Gas leak check card,Last leak test date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,6,61.3,5.0,19.99,66,3.6,7,22,61,25.0
+1353,3957,Gas line flex connector,Age and replace,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,6,61.3,5.0,19.99,66,3.6,7,22,61,25.0
+1374,6920,Maintenance request box,Requests open,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1384,6930,Move-out checklist,Items done for deposit,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1407,3958,Propane regulator,Tank level and leak test date,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,6,5,6,61.3,7.5,28.99,65,6.8,9,17,61,17.2
+1419,481,Steam radiator,Radiator temp and bleed-me alert,Home infrastructure,Around the house,original,Daily,Handheld,High heat,5,6,5,5,6,6,5,6,61.3,10.5,39.99,65,8.6,10,11,67,12.5
+1479,3975,Handrail (outdoor),Loose check and ice warning,Home infrastructure,House,original,Daily,Pocket,Cold / fridge,5,6,5,6,5,6,4,5,60.9,6.0,22.99,65,5.2,8,8,61,21.7
+1482,491,Hose bib,Freeze warning and drip,Home infrastructure,Around the house,original,Daily,Pocket,Outdoor / UV,5,6,4,5,6,7,5,6,60.9,8.0,29.99,64,7.3,10,9,67,16.7
+1494,492,Radiator valve,Room temp vs setpoint,Home infrastructure,Around the house,original,Daily,Handheld,High heat,5,6,5,6,6,5,5,5,60.9,10.5,39.99,65,8.6,10,11,67,12.5
+1501,3918,Sliding door bar lock,Locked at night check,Home infrastructure,House,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1563,4005,Property tax envelope,Due date and amount,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1577,4003,Warranty folder,Appliance warranties expiring,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1589,3864,Ice maker supply line,Line age and kink check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,6,60.2,5.0,19.99,66,3.6,7,22,61,25.0
+1598,6888,Storage bin (attic),Contents and last opened,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,5,6,6,7,5,4,4,5,60.2,6.5,25.99,66,2.5,6,36,61,19.2
+1600,3858,Water heater drain valve,Last flush date and sediment reminder,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,6,60.2,5.0,19.99,66,3.6,7,22,61,25.0
+1615,3884,Ash can (metal),Ash cooling days before disposal,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1616,3897,Backwater valve cap,Inspection date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1617,3944,Boiler pressure tag,Pressure range check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1621,516,Chimney cap,Flue temp and creosote warning,Home infrastructure,Around the house,original,Weekly,Large,Outdoor / UV,5,6,4,5,5,8,5,6,60.0,14.0,52.99,64,6.8,10,58,61,9.4
+1622,3879,Chimney cleanout door,Creosote check date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1641,3883,Stove pipe,Creosote risk by burn hours,Home infrastructure,House,original,Weekly,Pocket,High heat,5,6,5,6,5,7,4,5,60.0,8.5,32.99,65,9.2,10,13,61,15.2
+1720,6886,Change of address card,Accounts updated,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,4,5,59.3,6.5,24.99,65,2.5,6,36,61,20.0
+1737,6897,New house key ring,Keys and which door,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,4,5,59.3,6.5,24.99,65,2.5,6,36,61,20.0
+1745,3953,Range hood filter,Grease level and wash date,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,5,5,59.3,6.5,24.99,65,2.5,6,36,61,20.0
+1751,537,Sink P-trap,Clog and leak alert,Home infrastructure,Around the house,original,Weekly,Handheld,Wet / splash,5,6,5,5,6,6,5,6,59.3,8.5,31.99,64,6.2,9,32,67,15.6
+1760,6898,Utility setup card,Services connected,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,4,5,59.3,6.5,24.99,65,2.5,6,36,61,20.0
+1786,3874,Attic insulation ruler,Depth vs recommended,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1798,3971,Deck ledger bolt,Corrosion check year,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,7.5,28.99,65,6.8,9,17,61,17.2
+1801,3992,Emergency water barrel,Gallons and rotation date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1814,3862,Outdoor faucet cover,Covered before freeze check,Home infrastructure,House,original,Weekly,Handheld,Cold / fridge,5,6,5,6,5,6,4,5,58.9,8.0,30.99,65,4.6,8,25,61,16.1
+1823,3995,Storm shutter,Up or down,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,7.5,28.99,65,6.8,9,17,61,17.2
+1835,549,Banister,Fall alert and night light,Home infrastructure,Around the house,original,Many times a day,Large,Dry indoor,4,5,4,5,7,7,5,6,58.9,11.5,41.99,63,3.5,8,18,68,9.5
+1869,556,Attic hatch,Attic temp and humidity,Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,5,6,5,5,6,5,5,6,58.2,7.0,26.99,65,3.0,7,36,67,18.5
+1948,564,Peephole,Visitor time log,Home infrastructure,Around the house,original,Daily,Pocket,Dry indoor,4,5,5,6,7,5,5,6,58.2,5.0,18.99,64,3.6,7,11,68,21.1
+1992,570,Rain gutter,Clog alert and water flow,Home infrastructure,Around the house,original,Weekly,Large,Outdoor / UV,5,6,4,5,6,5,5,7,58.0,14.0,52.99,64,6.8,10,58,67,9.4
+2052,3987,Bed bug interceptor cup,Bugs caught check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,4,5,57.8,5.0,19.99,66,3.6,7,22,61,25.0
+2055,3867,Breaker panel door label,"Which circuit is which, written on the door",Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,4,5,57.8,5.0,19.99,66,3.6,7,22,61,25.0
+2060,3932,Drywall anchor,Load rating vs hung weight,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,4,5,57.8,5.0,19.99,66,3.6,7,22,61,25.0
+2070,3984,Termite bait station,Inspection date and activity,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,7.5,28.99,65,6.8,9,17,61,17.2
+2073,3901,Well pressure tank tag,Pressure range and pre-charge check date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,4,5,57.8,5.0,19.99,66,3.6,7,22,61,25.0
+2176,605,Crawl space door,Moisture and pest alert,Home infrastructure,Around the house,original,Weekly,Handheld,Outdoor / UV,5,6,4,5,6,5,5,6,56.7,10.0,37.99,64,6.8,10,29,67,13.2
+2307,6911,Building gym door,People inside,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2308,6902,Building mailroom slot,Mail delivered today,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2345,3921,Doggy door flap,Pet trips in and out,Home infrastructure,House,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2369,6924,Guest parking hanger,Valid until,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2397,6905,Laundry room sign-up sheet,Slots taken,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2413,6918,Lobby notice board,Notices,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2432,6925,Pet waste station (building),Bags left,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2489,6919,Super's door,On-call hours,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2513,6896,Unpacking tracker card,Boxes unpacked of total,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2541,3956,Pilot light cover,Pilot lit check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,6,5,5,56.0,5.0,18.99,64,3.6,7,22,56,21.1
+2544,3948,Shower anti-scald cartridge,Cartridge age,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,6,5,5,56.0,5.0,18.99,64,3.6,7,22,56,21.1
+2647,3923,Door chain lock,Chain on check,Home infrastructure,House,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2649,3978,Driveway gate latch,Closed check,Home infrastructure,House,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2654,3980,Garage door slide lock,Locked check,Home infrastructure,House,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2712,6915,Stairwell door,Floor number and exit route,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2808,3942,Baseboard heater cover,Furniture-too-close warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,6,4,5,54.9,5.0,18.99,64,3.6,7,22,56,21.1
+2812,3991,Escape hood bag,Expiry,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,6,4,5,54.9,5.0,18.99,64,3.6,7,22,56,21.1
+2813,657,Escape ladder,Check date and floor,Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,7,5,6,54.9,7.5,27.99,64,3.5,8,36,62,14.3
+2818,4004,Home inventory binder,Items logged for insurance,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,5,5,54.9,5.0,18.99,64,3.6,7,22,56,21.1
+2892,3986,Pest trap (snap),Trap tripped,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,7,5,4,4,5,54.7,5.0,18.99,64,3.6,7,22,56,21.1
+3145,6931,Security deposit envelope,Deposit and deductions,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3159,6887,Storage unit door,Contents map and visits,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3207,691,Stair tread,Step count and night glow,Home infrastructure,Around the house,original,Many times a day,Large,Dry indoor,3,5,4,5,7,5,5,6,54.0,11.5,41.99,63,3.5,8,18,68,7.1
+3213,3891,Basement window,Leak check after rain,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3224,3972,Deck joist hanger,Rust check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3240,694,Fire blanket,Check date,Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,6,5,6,53.8,7.5,27.99,64,3.5,8,36,62,14.3
+3242,3880,Fireplace damper chain,Closed when not in use reminder,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3249,3868,Fuse box door,Spare fuses left,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3255,3964,Gutter downspout elbow,Clog warning,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3257,3925,House key tag,"Which door, and who has copies",Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3265,3924,Key safe lid,Code changed date and visitors,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3277,4007,Mortgage folder,Payments left,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,5,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3296,3985,Rodent bait box,Bait left and activity,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3297,3877,Roof flashing,Last sealed date,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3299,3876,Roof shingle,Missing shingle report after storms,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3303,3934,Shelf bracket,Load vs rating,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3328,3931,Wall stud marker,"Stud found here, depth to pipe warning",Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3334,3890,Window well cover,Debris and egress clear check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3335,3882,Wood stove door handle,Burn time and next log,Home infrastructure,House,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
+3482,3894,Dehumidifier drain hose,Drain flowing check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3489,3871,Floor register,Airflow open or closed and season tip,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3513,3928,Outlet cover plate,Circuit number and breaker location,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3514,4000,Paint can shelf,Room colors and leftover amounts,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3521,3943,Radiator bleed key,Rooms bled this season,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3523,3870,Return air grille,Dust level and blocked-by-furniture warning,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3548,3889,Window caulk line,Draft check and recaulk year,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3683,754,Downspout,Flow rate and freeze warning,Home infrastructure,Around the house,original,Weekly,Large,Outdoor / UV,4,5,4,5,6,4,5,6,51.6,14.0,50.99,63,6.8,10,58,62,7.8
+3952,3913,Door closer arm,Close speed and slam warning,Home infrastructure,House,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4010,3917,Sliding door track,Debris level,Home infrastructure,House,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4086,3981,Attic ladder,Spring tension and steps,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4106,3941,Floor transition strip,Trip hazard check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4112,3998,House number reflector,Visible at night check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,7.5,26.99,62,6.8,9,17,51,11.1
+4113,3997,Hurricane strap,Inspection date,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,7.5,26.99,62,6.8,9,17,51,11.1
+4115,3930,Junction box cover,Contents note for the next electrician,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4124,3996,Sandbag stack,Bags placed,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,7.5,26.99,62,6.8,9,17,51,11.1
+4131,3976,Walkway paver,Heave trip hazard,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,7.5,26.99,62,6.8,9,17,51,11.1
+4144,6901,Apartment directory card,Units and names,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4171,6908,Bike room rack,Spots free,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4334,6932,Key fob holder (building),Doors accessed,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4403,6923,Parking garage spot sign,Spot assigned,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4426,6912,Pool room door (building),Hours open,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4439,6907,Recycling room bin,Fill level,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4447,6910,Rooftop deck gate,Hours open,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4528,6906,Trash chute door,Chute open hours,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4638,828,Backyard fence,Gate open and fence-check date,Home infrastructure,Around the house,original,Weekly,Large,Outdoor / UV,3,5,4,5,6,4,5,6,48.9,14.0,50.99,63,6.8,10,58,62,5.9
+4662,3875,Attic vent,Blocked check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4683,3898,Cleanout plug,Last snaked date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4684,3935,Closet rod bracket,Hanger load,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4689,3982,Crawl space vapor barrier,Tear check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4690,3983,Crawl space vent cover,Open or closed by season,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4693,6880,Dish pack box,Plates and fragile,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4696,3911,Door sweep,Draft blocked check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4697,3910,Door threshold,Draft check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4698,3912,Door weatherstripping,Gap check by season,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4713,3945,Expansion tank tag,Install date and check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4714,3970,Exterior caulk joint,Recaulk year,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4723,3895,French drain grate,Clog check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4727,3979,Garage door bottom seal,Gap and pests,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4731,3951,Garbage disposal reset tag,Reset steps,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4740,4006,HOA notice board,Dues date and rules,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4749,3946,Hot water recirculation valve,Wait time saved,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4757,3954,Kitchen exhaust grease cup,Fill level,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4760,3929,Light switch plate,Circuit and switch-leg note,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4762,3926,Lock cylinder,Rekey date and keys out,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4770,6884,Moving truck ramp,Loads up,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4781,3973,Porch post base,Rot check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4800,3952,Sink air gap cap,Clog warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4803,3885,Smoke vent window,Open check when using fireplace,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4810,6909,Storage cage lock,Locked check,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4816,3950,Toilet shutoff knob,Exercised date,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4828,3961,Utility box door,Reading log by month,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4834,3903,Whole-house filter wrench,Filter changes logged,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4836,3886,Window sash cord,Fray warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4876,856,Garage floor,Oil leak spot alert,Home infrastructure,Around the house,original,Weekly,Large,Dry indoor,3,5,4,5,6,3,5,6,47.8,11.5,41.99,63,3.5,8,72,62,7.1
+4995,3977,Driveway crack,Seal year,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5004,6914,Elevator moving pad,Moving day booked,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5055,3939,Hardwood floor board,Refinish year and scratch level,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5063,6892,Holiday storage tote,Contents and year,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5109,6877,Moving tape gun,Boxes sealed,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5127,6913,Party room key,Booked dates,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5228,4001,Spare tile box,Tiles left for repairs and room,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5237,3888,Storm window clip,Up or down by season,Home infrastructure,House,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
+5271,6889,Vacuum bag (storage),Contents and season,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5276,3860,Water heater blanket,Heat saved estimate,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5279,6929,Welcome packet folder,Move-in steps,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+6035,896,Door hinge,Door open count and squeak alert,Home infrastructure,Around the house,original,Many times a day,Pocket,Dry indoor,2,4,4,5,8,2,4,6,45.6,5.5,19.99,63,4.1,8,5,69,10.0
+6039,897,Cellar door,Temp and humidity,Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,3,4,4,5,6,3,4,6,45.3,7.5,26.99,62,3.5,8,36,57,11.1
+6044,902,Skylight,UV and sun hours,Home infrastructure,Around the house,original,Weekly,Handheld,Dry indoor,3,4,4,5,6,3,4,6,45.3,7.5,26.99,62,3.5,8,36,57,11.1
+7782,925,Baseboard,Floor temp and draft,Home infrastructure,Around the house,original,Daily,Large,Dry indoor,2,4,3,5,7,3,4,6,43.1,12.0,41.99,61,4.1,9,36,63,4.8
+7847,6927,Balcony chair,Sunset sits,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7868,936,Closet door,What is inside label,Home infrastructure,Around the house,original,Daily,Large,Dry indoor,2,4,4,5,7,1,4,6,42.4,11.5,39.99,61,3.5,8,36,63,5.0
+8163,6926,Balcony railing,Plants watered,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8169,3916,Barn door track,Track stop check,Home infrastructure,House,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8330,3914,Door stop hinge pin,Wall holes prevented,Home infrastructure,House,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8401,6916,Hallway carpet,Vacuumed date,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8448,6899,Housewarming guest book,Guests,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8462,6893,Keepsake box (moving),Contents,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8498,6917,Lobby chair,Waiting,Home infrastructure,Building,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8533,6928,Noise complaint slip,Complaints,Home infrastructure,Building,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8584,3915,Pocket door pull,Off-track warning,Home infrastructure,House,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8650,3920,Screen door closer,Slam count,Home infrastructure,House,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+9021,6895,Box cutter (moving),Boxes opened,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9040,3936,Cabinet hinge,Door sag adjust reminder,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9071,3940,Carpet seam,Lift warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9082,3872,Ceiling vent,Dust ring warning,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9105,3960,Coal bin door,Tons left,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9186,3937,Drawer slide,Load and stuck warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9196,3873,Duct tape seam,Leak patched date,Home infrastructure,House,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9242,3881,Fireplace glass door,Soot level,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9258,3938,Floor tile,Cracked tile count,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9268,6894,Fragile sticker roll,Stickers left,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9275,6882,Furniture blanket (moving),Pieces wrapped,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9300,6890,Garment bag (storage),Contents,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9333,3962,Ground rod clamp,Inspection date,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9336,3965,Gutter hanger,Sag check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9367,3969,House wrap tape,Seams sealed,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9432,3963,Lightning rod tag,Inspection date,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9456,6881,Mattress bag,Bagged check,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9476,6883,Moving dolly strap,Loads,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9504,6878,Packing paper bundle,Sheets left,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9549,3933,Picture rail hook,Weight held,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9582,3974,Porch ceiling hook,Swing weight,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9683,3968,Siding panel,Damage after storm,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9702,3967,Soffit vent,Blocked check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9706,4002,Spare carpet roll,Room and square feet,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9709,3966,Splash block,Positioned check,Home infrastructure,House,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9719,3907,Stair stringer,Squeak count,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9793,6891,Under-stairs bin,Contents,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9805,3927,Wall plate (blank),Wire behind this plate warning,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9806,6879,Wardrobe box,Clothes hung inside,Home infrastructure,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9811,3988,Weep hole cover,Blocked check,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9821,3887,Window screen latch,Screens in or out by season,Home infrastructure,House,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

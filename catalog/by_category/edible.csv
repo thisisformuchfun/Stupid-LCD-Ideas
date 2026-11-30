@@ -1,0 +1,389 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+435,1087,Holiday turkey,Pop-up timer replaced with real doneness by zone,Edible,Kitchen,crazy,Weekly,Large,Food contact,6,7,4,6,8,6,6,9,68.9,13.5,53.99,66,6.8,10,65,84,11.1
+502,1075,Sushi roll tray,Fish freshness clock since cut,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,6,7,3,6,9,7,6,9,68.4,8.0,31.99,66,7.9,11,19,90,18.8
+635,1116,Bread clip tag,Bake date auto-printed on the clip,Edible,Kitchen,crazy,Daily,Pocket,Food contact,5,6,6,7,9,4,6,7,67.1,6.5,25.99,66,6.2,8,10,85,19.2
+848,7624,Ice cream cone,Drip ETA in minutes,Edible,Kitchen,crazy,Daily,Pocket,Cold / fridge,4,6,5,8,5,4,4,9,65.3,6.0,23.99,66,5.2,8,8,61,16.7
+873,7500,Steak tag,Rest time countdown before cutting,Edible,Kitchen,crazy,Weekly,Handheld,High heat,5,7,5,7,5,5,4,8,65.1,10.5,42.99,67,8.6,10,22,66,11.6
+887,7499,Hamburger patty,"Doneness from internal temp, edible tag",Edible,Kitchen,crazy,Weekly,Handheld,High heat,5,6,5,7,5,5,5,8,64.9,10.5,40.99,65,8.6,10,22,61,12.2
+907,1097,Steak,Branded-in doneness readout through the sear,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,5,7,3,6,9,6,6,9,64.7,10.0,39.99,66,7.3,11,32,90,12.5
+943,9400,Potato salad,Hours unrefrigerated warning,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,4,6,5,8,5,4,5,9,64.4,6.0,23.99,66,5.2,8,15,61,16.7
+992,7508,Ramen bowl,Noodle sog countdown,Edible,Kitchen,crazy,Daily,Pocket,High heat,4,6,4,8,5,4,4,9,63.8,9.0,35.99,66,9.8,11,6,61,11.1
+1105,7566,Ghost pepper,Danger level and glove reminder,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,5,8,5,4,4,9,63.3,7.0,27.99,66,6.8,9,19,61,14.3
+1126,7591,Clam,Open or closed: safe to eat,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,4,8,4,5,4,9,62.9,7.5,29.99,66,7.3,10,19,54,13.3
+1129,7592,Shrimp ring,Hours out of fridge,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,4,6,4,8,4,5,4,9,62.9,6.5,25.99,66,5.8,9,15,54,15.4
+1133,1098,Egg carton lid,Which eggs are hard-boiled vs raw,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,5,6,4,6,8,5,5,9,62.7,9.5,36.99,65,6.8,10,32,79,13.5
+1209,7630,Tea cup,Steep time and too-hot warning,Edible,Kitchen,crazy,Daily,Pocket,High heat,4,6,4,8,5,4,4,8,62.4,9.0,35.99,66,9.8,11,6,61,11.1
+1213,1054,Avocado,"Pit-mounted readout: ripe now, ripe tomorrow, or too late",Edible,Kitchen,crazy,Weekly,Pocket,Food contact,5,7,3,7,9,2,6,9,62.2,8.0,32.99,67,7.9,11,19,90,15.2
+1279,7539,Peanut,"Allergy warning flag, edible-safe",Edible,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,4,8,4,4,4,9,61.8,7.5,29.99,66,7.3,10,19,54,13.3
+1314,7559,Banana bunch hook,Bananas ripening order,Edible,Kitchen,crazy,Daily,Handheld,Food contact,3,6,5,8,5,3,4,9,61.6,9.0,35.99,66,6.2,9,16,61,8.3
+1315,7527,Cookie,Chip count and dunk timer for milk,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,6,5,8,5,3,4,9,61.6,7.0,27.99,66,6.8,9,10,61,10.7
+1317,7628,Iced coffee,Ice melt dilution percent,Edible,Kitchen,crazy,Daily,Pocket,Cold / fridge,3,6,5,8,5,3,4,9,61.6,6.0,23.99,66,5.2,8,8,61,12.5
+1318,7623,Popsicle,Melt-drip countdown,Edible,Kitchen,crazy,Daily,Pocket,Cold / fridge,3,6,5,8,5,3,4,9,61.6,6.0,23.99,66,5.2,8,8,61,12.5
+1361,1131,Hot pot divider,Broth temp per side and food-in timers,Edible,Kitchen,crazy,Weekly,Handheld,High heat,5,6,4,6,8,5,5,8,61.3,11.0,41.99,65,9.2,11,22,79,11.9
+1373,1057,Loaf of bread,Crust-clip shows slices left and stale-o-meter,Edible,Kitchen,crazy,Daily,Handheld,Food contact,5,6,5,6,9,2,6,7,61.3,9.0,34.99,65,6.2,9,16,85,14.3
+1434,7518,Soft-boiled egg,Minutes cooked and jammy level,Edible,Kitchen,crazy,Daily,Pocket,High heat,4,6,4,8,5,3,4,8,61.3,9.0,35.99,66,9.8,11,6,61,11.1
+1435,1081,Tea bag tag,Steep timer printed on the tag,Edible,Kitchen,crazy,Daily,Pocket,Food contact,4,6,5,6,9,3,5,9,61.3,7.0,26.99,65,6.8,9,10,85,14.8
+1450,7501,Roast chicken,Carve-ready timer and juicy-o-meter,Edible,Kitchen,crazy,Weekly,Handheld,High heat,4,6,5,7,5,5,4,8,61.1,10.5,40.99,65,8.6,10,22,61,9.8
+1451,7613,Soup,Too-hot-to-sip warning,Edible,Kitchen,crazy,Daily,Pocket,High heat,4,5,4,8,5,4,4,8,61.1,9.0,34.99,65,9.8,11,6,56,11.4
+1580,7505,Dumpling,Soup inside temp: wait 30 seconds,Edible,Kitchen,crazy,Weekly,Pocket,High heat,4,6,4,8,5,4,4,8,60.4,9.0,35.99,66,9.8,11,13,61,11.1
+1605,1053,Banana,Peel sticker counts down to perfect ripeness and banana bread day,Edible,Kitchen,crazy,Daily,Pocket,Food contact,4,6,3,7,9,2,6,9,60.2,8.0,30.99,65,7.9,11,10,85,12.9
+1650,1127,S'mores stick,Marshmallow toast level and flame-on alert,Edible,Kitchen,crazy,Weekly,Handheld,High heat,4,6,4,6,9,5,5,9,60.0,11.0,41.99,65,9.2,11,22,85,9.5
+1652,7536,Bubble gum,Chew time and flavor left percent,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,6,4,8,5,3,4,9,60.0,7.5,29.99,66,7.3,10,10,61,10.0
+1653,7631,Espresso shot,Crema age in seconds,Edible,Kitchen,crazy,Daily,Pocket,High heat,3,6,4,8,5,3,4,9,60.0,9.0,35.99,66,9.8,11,6,61,8.3
+1681,1074,Hard-boiled egg,Boil time and peel difficulty prediction,Edible,Kitchen,crazy,Daily,Pocket,Food contact,4,6,4,6,9,3,5,9,59.8,7.5,28.99,65,7.3,10,10,85,13.8
+1707,1108,Smoothie cup,Fruit vs sugar breakdown,Edible,Kitchen,crazy,Daily,Pocket,Food contact,4,6,4,6,9,4,5,8,59.6,7.5,28.99,65,7.3,10,10,85,13.8
+1713,7565,Jalapeno,Heat level in Scoville guess,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,6,5,8,5,3,4,9,59.6,7.0,27.99,66,6.8,9,19,61,10.7
+1856,7577,Spinach bag,Slime countdown,Edible,Kitchen,crazy,Daily,Pocket,Cold / fridge,3,5,4,8,4,3,4,9,58.7,6.5,24.99,65,5.8,9,8,49,12.0
+1857,1117,Banana hanger,Ripeness of each banana on the hook,Edible,Kitchen,crazy,Daily,Handheld,Food contact,4,6,4,6,9,3,5,8,58.4,9.5,36.99,65,6.8,10,16,85,10.8
+1865,1095,Pasta strainer spoon,Al dente detector,Edible,Kitchen,crazy,Daily,Handheld,Food contact,4,6,4,6,8,3,5,8,58.4,9.5,36.99,65,6.8,10,16,79,10.8
+1977,7658,Bay leaf,Remove-before-serving reminder,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,5,8,5,3,4,9,58.2,7.0,26.99,65,6.8,9,19,56,11.1
+1999,7542,Mango,Ripeness and pit location arrow,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,6,4,8,4,3,4,9,58.0,7.5,29.99,66,7.3,10,19,54,10.0
+2000,7551,Peach,Bruise map and ripe-today flag,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,6,4,8,4,3,4,9,58.0,7.5,29.99,66,7.3,10,19,54,10.0
+2001,7552,Pear,Ripe window (pears are a trap),Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,6,4,8,4,3,4,9,58.0,7.5,29.99,66,7.3,10,19,54,10.0
+2084,1096,Spaghetti measurer,Portions measured and calories,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,5,6,8,4,5,7,57.8,7.0,26.99,65,6.8,9,19,79,14.8
+2103,1130,Kebab skewer tag,Which skewer is whose and doneness,Edible,Kitchen,crazy,Weekly,Handheld,High heat,4,6,4,6,8,4,5,8,57.6,11.0,41.99,65,9.2,11,22,79,9.5
+2109,1089,Oyster shell,Shucked-at time and safe window,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,3,5,8,6,5,9,57.6,8.0,29.99,64,7.9,11,19,79,13.3
+2120,1069,Popsicle stick,Melt countdown and drip warning,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,6,3,7,9,4,4,9,57.6,8.0,30.99,65,7.9,11,10,85,9.7
+2203,7497,Burrito,Bite map: which end has the most guac,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,6,4,8,5,3,4,8,56.7,7.5,29.99,66,7.3,10,19,61,10.0
+2204,7504,Calzone,Steam vent warning for the first bite,Edible,Kitchen,crazy,Weekly,Pocket,High heat,3,6,4,8,5,3,4,8,56.7,9.0,35.99,66,9.8,11,13,61,8.3
+2205,7653,Egg (raw),Float test result,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,8,4,3,4,9,56.7,7.5,28.99,65,7.3,10,19,49,10.3
+2206,7619,Hot pot ladle,Items in the pot and cook times,Edible,Kitchen,crazy,Weekly,Pocket,High heat,3,5,4,8,4,3,4,9,56.7,9.0,34.99,65,9.8,11,13,49,8.6
+2207,7597,Meatball,Internal temp,Edible,Kitchen,crazy,Weekly,Pocket,High heat,3,5,4,8,4,3,4,9,56.7,9.0,34.99,65,9.8,11,13,49,8.6
+2208,7569,Potato,Sprout risk and green-skin warning,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,8,4,3,4,9,56.7,7.5,28.99,65,7.3,10,19,49,10.3
+2211,1065,Birthday cake board,"Candle count, slices claimed, frosting ratio",Edible,Kitchen,crazy,Weekly,Large,Food contact,4,6,4,6,8,3,5,8,56.4,13.5,51.99,65,6.8,10,65,79,7.7
+2212,1113,Cake knife,Slice size equalizer for fair portions,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,4,6,9,3,5,8,56.4,7.5,28.99,65,7.3,10,19,85,13.8
+2222,1123,Tortilla warmer,Tortillas left warm and temp,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,4,6,4,6,8,3,5,8,56.4,9.5,36.99,65,6.8,10,32,79,10.8
+2226,1090,Ice cream cone sleeve,Melt rate and drip ETA,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,6,3,7,9,3,4,9,56.4,8.0,30.99,65,7.9,11,10,85,9.7
+2229,7596,Chicken nugget,Dunk count,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,6.8,9,10,56,7.4
+2313,1102,Candy bowl,Candy taken by whom and when,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,4,6,4,6,9,4,5,7,56.2,9.5,36.99,65,6.8,10,32,85,10.8
+2520,1055,Watermelon,Thump-test result and sugar level on a rind sticker,Edible,Kitchen,crazy,Weekly,Large,Food contact,4,6,3,6,8,2,6,9,56.2,14.0,53.99,65,7.3,11,65,79,7.4
+2529,7510,Taco,Shell crack probability,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,6,4,8,5,2,4,9,56.2,7.5,29.99,66,7.3,10,10,61,6.7
+2548,9395,Avocado toast,Avocado thickness and price,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,6.2,8,19,56,8.0
+2567,9356,Guacamole bowl (party),Brown spots and minutes out,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,6.2,8,19,56,8.0
+2580,9352,Nutella jar (shared),Who took the last scoop,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,6.2,8,19,56,8.0
+2589,9378,Pumpkin spice latte cup,Days of the season left,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,6,8,5,2,4,9,56.0,8.0,30.99,65,8.7,9,13,56,6.5
+2593,9355,Salsa bowl (party),Chips double-dipped,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,6.2,8,19,56,8.0
+2601,9470,Trail mix (crazy),M&M to raisin ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,6.2,8,19,56,8.0
+2605,9360,Veggie tray (party),Celery left (all of it),Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,6.2,8,19,56,8.0
+2759,1082,Sugar cube box,Cubes used today vs limit,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,5,4,6,8,4,5,8,55.6,7.5,27.99,64,7.3,10,10,74,10.7
+2786,7509,Pho bowl,Herb-add timing and broth temp,Edible,Kitchen,crazy,Weekly,Pocket,High heat,3,5,4,8,5,3,4,8,55.3,9.0,34.99,65,9.8,11,13,56,8.6
+2787,7507,Sushi plate,Minutes since rolled and rice temp,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,3,5,4,8,5,3,4,8,55.3,6.5,24.99,65,5.8,9,15,56,12.0
+2837,7555,Blueberry pint,Berries left and mold count,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,4,2,4,9,54.9,7.5,28.99,65,7.3,10,10,49,6.9
+2838,7537,Breath mint,Minty-fresh hours remaining,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,5,2,4,9,54.9,7.5,28.99,65,7.3,10,10,56,6.9
+2839,7524,Donut,Glaze coverage and hole diameter,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,5,2,4,9,54.9,7.5,28.99,65,7.3,10,10,56,6.9
+2840,7517,Fried egg,Yolk runniness rating,Edible,Kitchen,crazy,Daily,Pocket,High heat,2,5,4,8,5,2,4,9,54.9,9.0,34.99,65,9.8,11,6,56,5.7
+2841,7632,Latte art,Art survival time,Edible,Kitchen,crazy,Daily,Pocket,High heat,2,5,4,8,5,2,4,9,54.9,9.0,34.99,65,9.8,11,6,56,5.7
+2842,7526,Muffin top,Top-to-stump ratio,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,5,2,4,9,54.9,7.5,28.99,65,7.3,10,10,56,6.9
+2843,7503,Pizza crust,Crust-to-topping ratio and fold advice,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,5,2,4,9,54.9,7.5,28.99,65,7.3,10,10,56,6.9
+2844,7557,Raspberry,Hours until mush,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,4,2,4,9,54.9,7.5,28.99,65,7.3,10,10,49,6.9
+2847,7556,Strawberry,Sweetness and ripeness,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,4,2,4,9,54.9,7.5,28.99,65,7.3,10,10,49,6.9
+2963,7633,Beer pint,Head height and minutes warming,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+2965,9369,Boba cup,Pearls left,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+2966,7528,Brownie,Edge or middle piece badge,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+2969,7593,Caviar tin,Spoonfuls and cost per bite,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+2970,9382,Cereal (marshmallow),Marshmallows per bowl,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+2971,7614,Chili,Heat level and beans debate flag,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,5,8,5,2,4,9,54.4,8.5,32.99,65,9.2,10,13,56,6.1
+2974,7635,Cocktail,Dilution and strength level,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+2977,7649,Cotton candy,Shrink time in humidity,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+2980,7545,Durian,Smell radius in meters,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+2986,7618,Fondue pot,Bread pieces lost in the pot,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,5,8,5,2,4,9,54.4,8.5,32.99,65,9.2,10,13,56,6.1
+2987,7640,Fortune cookie paper,"Lucky numbers and your fortune, live",Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+2988,9366,Frozen yogurt cup,Weight and price,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+2998,7598,Hot dog,Grill marks and bun fit ratio,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,5,8,5,2,4,9,54.4,8.5,32.99,65,9.2,10,13,56,6.1
+3003,9410,Lobster roll,Price per bite,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3007,7622,Marshmallow,Toast color: golden or torched,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,5,8,5,2,4,9,54.4,8.5,32.99,65,9.2,10,13,56,6.1
+3009,7626,Milkshake,Thickness and straw stand test,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+3013,7567,Onion,Tear level forecast,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3024,7655,Saffron thread vial,Threads left and price per thread,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3029,7621,Smores,Marshmallow toast level,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,5,8,5,2,4,9,54.4,8.5,32.99,65,9.2,10,13,56,6.1
+3030,7625,Snow cone,Syrup soak and brain freeze risk,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+3031,9462,Souffle,Collapse countdown,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,5,8,5,2,4,9,54.4,8.5,32.99,65,9.2,10,13,56,6.1
+3036,9449,Tamale,Unwrap check (do not eat the husk),Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3039,7654,Truffle (mushroom),Grams and cost per shave,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3042,7641,Wedding cake tier,Tier number and guests served,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3044,7634,Wine glass rim tag,Pours and wine identity,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3045,7572,Zucchini,Size vs eat-it-now urgency,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3187,1063,Burrito foil,Heat map shows which end is still lava,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,3,7,9,4,4,9,54.2,8.0,29.99,64,7.9,11,19,80,10.0
+3190,7511,Nachos,Chip-to-cheese ratio and soggy forecast,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,6,4,8,5,2,4,9,54.2,7.5,29.99,66,7.3,10,19,61,6.7
+3357,7498,Sandwich,Structural integrity score and drip risk,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,4,8,4,2,4,8,53.6,7.5,28.99,65,7.3,10,10,49,6.9
+3363,1121,Chopstick rest,Meal pace and pause timer,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,5,4,6,9,3,4,8,53.3,7.5,27.99,64,7.3,10,10,80,10.7
+3379,1122,Rice paddle,Rice temp and stickiness,Edible,Kitchen,crazy,Daily,Handheld,Food contact,3,5,4,6,8,3,4,8,53.3,9.5,34.99,63,6.8,10,16,74,8.6
+3390,7494,Baguette,Crust crunch rating that decays by the hour,Edible,Kitchen,crazy,Daily,Handheld,Food contact,2,5,3,8,5,2,4,9,53.3,10.0,38.99,65,7.3,11,16,56,5.1
+3401,1112,Champagne cage,Pressure inside and launch angle warning,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,3,6,8,6,4,8,53.1,8.0,29.99,64,7.9,11,19,74,10.0
+3419,1111,Beer cap,Brew date and freshness under the cap,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,5,3,6,8,3,5,8,52.9,8.0,29.99,64,7.9,11,10,74,10.0
+3423,1092,Granola bar wrapper,Calories per bite as you eat,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,5,3,6,9,3,5,8,52.9,8.0,29.99,64,7.9,11,10,80,10.0
+3427,7521,Birthday cake slice,Candle wax drips and frosting ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3428,7599,Bratwurst,Burst risk on the grill,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,4,8,4,2,4,9,52.9,9.0,34.99,65,9.8,11,13,49,5.7
+3429,7585,Brie wheel,Gooey readiness,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3430,7574,Broccoli crown,Yellowing countdown,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,4,8,4,2,4,9,52.9,6.5,24.99,65,5.8,9,15,49,8.0
+3432,7584,Cheese wedge,Rind age and serving temp,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3433,7522,Cheesecake,Crack count and chill hours,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,4,8,4,2,4,9,52.9,6.5,24.99,65,5.8,9,15,49,8.0
+3434,7530,Chocolate truffle,Melt minutes in a warm hand,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3435,7493,Corn on the cob,Kernel count and butter coverage percent,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3436,7520,Cupcake,Frosting height and sprinkle count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3437,7616,Curry,Spice level and rice ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3438,7547,Grapefruit,Sour level and sugar recommendation,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3439,7629,Hot chocolate,Marshmallow melt percent,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,4,8,5,2,4,9,52.9,9.0,34.99,65,9.8,11,13,56,5.7
+3442,7543,Kiwi,Days to ripe,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3443,7609,Lasagna,Layer count and rest time,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,4,8,4,2,4,9,52.9,9.0,34.99,65,9.8,11,13,49,5.7
+3444,7548,Lemon,Juice volume estimate,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3445,7576,Lettuce head,Wilt clock,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,4,8,4,2,4,9,52.9,6.5,24.99,65,5.8,9,15,49,8.0
+3446,7589,Lobster,Hours since caught,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,4,8,4,2,4,9,52.9,6.5,24.99,65,5.8,9,15,49,8.0
+3447,7610,Mac and cheese,Crust ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3448,7579,Mushroom,Days fresh and safe-forage disclaimer,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,4,8,4,2,4,9,52.9,6.5,24.99,65,5.8,9,15,49,8.0
+3449,7652,Olive,Pit inside warning,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3450,7550,Orange,Peel-in-one-piece difficulty,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3451,7617,Paella pan,Socarrat crust status,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,4,8,5,2,4,9,52.9,9.0,34.99,65,9.8,11,13,56,5.7
+3452,7514,Pancake stack,Height and flip count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3453,7544,Papaya,Ripe percent,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3454,7651,Pickle (deli),Crunch level and days in brine,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3455,7560,Plantain,Sweet vs starchy stage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3456,7546,Pomegranate,Arils left inside,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3459,7594,Salmon fillet,Pin bones left,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,4,8,4,2,4,9,52.9,6.5,24.99,65,5.8,9,15,49,8.0
+3460,7604,Samosa,Spice level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3461,7608,Spaghetti strand,Al dente test result,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,5,4,8,5,2,4,9,52.9,9.0,34.99,65,9.8,11,13,56,5.7
+3462,7570,Sweet potato,Bake time by size,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,4,2,4,9,52.9,7.5,28.99,65,7.3,10,19,49,6.9
+3464,7513,Waffle,Syrup pocket fill status,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3646,1126,Bone-in rib,Doneness by bone temp,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,3,6,9,5,4,8,52.0,8.0,29.99,64,7.9,11,19,80,10.0
+3659,1107,Boba straw,Pearls remaining in the cup,Edible,Kitchen,crazy,Daily,Pocket,Food contact,3,5,3,6,9,2,5,8,51.8,8.0,29.99,64,7.9,11,10,80,10.0
+3685,1058,Wheel of cheese,Aging day counter and flavor intensity bar,Edible,Kitchen,crazy,Weekly,Large,Food contact,4,5,3,5,8,3,5,8,51.6,14.0,50.99,63,7.3,11,65,74,7.8
+3787,1078,Cocktail umbrella,Drink strength and sip count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,6,9,3,4,8,51.3,7.5,27.99,64,7.3,10,19,80,10.7
+3805,1071,Popcorn bucket,Kernels left and refill status at the movies,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,4,6,8,2,5,8,51.3,9.5,34.99,63,6.8,10,32,74,8.6
+3816,1125,Wing bucket,Wings left and heat level of each,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,4,6,9,3,4,8,51.3,9.5,34.99,63,6.8,10,32,80,8.6
+3817,7534,Rock candy stick,Crystal growth days,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,8,5,2,4,9,51.3,8.0,30.99,65,7.9,11,19,56,6.5
+3897,1128,Fondue fork,Dip time and cheese temp,Edible,Kitchen,crazy,Weekly,Handheld,High heat,3,5,3,6,8,4,4,8,50.9,11.5,42.99,64,9.7,12,22,74,7.0
+3909,1110,Wine cork,Cork date and taint warning,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,3,6,8,3,5,8,50.9,8.0,29.99,64,7.9,11,19,74,10.0
+4060,1114,Pie server,Slice angle readout,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,6,8,2,4,8,50.2,7.5,27.99,64,7.3,10,19,74,10.7
+4070,1061,Donut box,Which donut is whose and freshness by flavor,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,6,9,2,5,7,50.0,7.5,27.99,64,7.3,10,19,80,10.7
+4120,1079,Olive pick,Martini temp and dilution,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,3,6,9,3,4,8,49.8,8.0,29.99,64,7.9,11,19,80,10.0
+4303,1085,Gelatin mold,Set status and wobble rating,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,4,5,8,2,4,9,49.6,9.5,34.99,63,6.8,10,32,74,8.6
+4561,1064,Fortune cookie,Fortune revealed on a tiny screen instead of paper,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,6,3,7,9,1,4,9,49.6,8.0,30.99,65,7.9,11,19,85,6.5
+4585,1073,Coconut,Water volume inside before you crack it,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,3,5,8,2,5,9,49.1,10.0,36.99,64,7.3,11,32,74,8.1
+4629,1104,Soy sauce packet,Sodium per packet,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,3,6,9,3,4,8,49.1,8.0,29.99,64,7.9,11,10,80,6.7
+4631,7525,Cinnamon roll,Icing spiral completeness,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,5,4,8,5,1,4,9,49.1,7.5,28.99,65,7.3,10,19,56,3.4
+4632,7512,Quesadilla,Cheese pull length estimate,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,5,4,8,5,1,4,9,49.1,7.5,28.99,65,7.3,10,19,56,3.4
+4646,1088,Lobster band,Tank time and freshness,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,3,5,8,3,5,8,48.9,8.0,28.99,63,7.9,11,19,74,10.3
+4848,1105,Hot sauce dropper,Scoville per drop and regret forecast,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,6,9,3,4,9,48.4,8.0,29.99,64,7.9,11,19,80,6.7
+4866,1091,Chocolate bar wrapper,Squares left and cocoa percentage,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,3,6,9,2,4,8,48.0,8.0,29.99,64,7.9,11,10,80,6.7
+4871,1077,Sandwich toothpick,Assembled-at time and layer count,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,3,6,9,2,4,8,48.0,8.0,29.99,64,7.9,11,10,80,6.7
+4881,1056,Pineapple,Crown tag says sweetness and days to cut,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,3,5,8,2,5,8,47.8,10.0,36.99,64,7.3,11,32,74,8.1
+4890,7637,Jello shot,Wobble count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,4,8,5,1,4,9,47.8,7.5,27.99,64,7.3,10,19,51,3.6
+5297,7532,Candy corn,Days since Halloween,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,5,3,8,5,1,4,9,47.6,8.0,30.99,65,7.9,11,19,56,3.2
+5320,1120,Edamame bowl,Pods eaten and protein total,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,6,9,3,4,8,47.1,8.0,29.99,64,7.9,11,19,80,6.7
+5387,7558,Grapes,Grapes left on the stem,Edible,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,4,1,3,9,47.1,8.0,29.99,64,7.9,11,10,44,3.3
+5432,7538,Popcorn kernel,Pop probability,Edible,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,4,1,3,9,47.1,8.0,29.99,64,7.9,11,10,44,3.3
+5490,1094,Cereal spoon,Sog-o-meter for the last bite,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,3,6,9,1,4,8,46.9,8.0,29.99,64,7.9,11,10,80,6.7
+5491,1109,Coffee stirrer,Sugar dissolved status,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,3,6,9,2,3,8,46.9,8.0,29.99,64,7.9,11,10,80,6.7
+5492,1101,Gummy bear jar,Bears eaten by color,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,3,6,9,1,4,8,46.9,8.0,29.99,64,7.9,11,10,80,6.7
+5493,1068,Lollipop stick,Lick counter and sugar tally,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,5,3,6,9,1,4,8,46.9,8.0,29.99,64,7.9,11,10,80,6.7
+5543,1059,Pizza slice,Grease meter and reheat recommendation,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,2,7,9,2,4,8,46.4,8.5,31.99,64,8.5,12,19,80,6.3
+5547,7529,Macaron,Foot height and ideal-chew score,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,5,3,8,5,1,3,9,46.4,8.0,30.99,65,7.9,11,19,56,3.2
+5563,1084,Jawbreaker,Layers left and color of the next layer,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,6,9,1,4,9,46.2,8.0,29.99,64,7.9,11,19,80,6.7
+5577,9388,Bacon strip,Crisp score,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5578,9384,Bagel (everything),Seeds left on the plate,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5579,9407,Brisket slice,Smoke ring depth,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5580,9346,Candy heart,Message decoded,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5581,9340,Candy necklace,Beads eaten,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5582,9458,Cannoli,Shell crunch hours left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5583,9358,Charcuterie board,Pieces left and fancy rating,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5584,9357,Cheese board,Cheese types left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5585,9405,Chicken wing,Sauce heat and wet-nap need,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5586,9348,Chocolate egg (surprise),Toy inside guess,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5587,9412,Crab cake,Crab to filler ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5588,9461,Creme brulee,Crack crunch,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5589,9402,Deviled egg plate,Eggs left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5590,9337,Everlasting gobstopper,Days licked so far,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5591,9350,Fudge sauce jar,Spoonfuls from the jar,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5592,9417,Grilled cheese,Cheese pull,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5593,9335,Gumball,Flavor layers left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5594,9354,Hot sauce collection shelf,Scoville average,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5595,9363,Ice cream sandwich,Melt seconds,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,4,9,46.2,7.0,25.99,64,6.3,10,15,51,3.8
+5596,9336,Jawbreaker layer guide,Layers remaining and color next,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5597,9371,Lemonade pitcher (stand),Cups left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5598,9345,Marshmallow peep,Days stale (some prefer),Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5599,9351,Peanut butter spoon,Spoonfuls eaten straight,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5600,9403,Pigs in a blanket,Pigs left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5601,9342,Pixie stick,Sugar grams,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5602,9471,Popcorn (movie),Butter layers,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5603,9437,Poutine,Gravy soak,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5604,9339,Push pop,Pushes left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5605,9338,Ring pop,Licks to the ring,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5606,9368,Slushie cup,Brain freeze risk,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,4,9,46.2,7.0,25.99,64,6.3,10,15,51,3.8
+5607,9343,Sour candy,Pucker level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5608,9468,Stroopwafel,Mug steam time,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5609,9448,Taco (birria),Dip count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5610,9383,Toast,Brownness level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,4,9,46.2,8.0,29.99,64,7.9,11,19,51,3.3
+5618,1106,Milk shake straw,Thickness meter and sip effort,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,6,9,2,4,8,46.0,8.0,29.99,64,7.9,11,19,80,6.7
+5619,1124,Nacho tray,Cheese coverage map,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,6,9,2,4,8,46.0,8.0,29.99,64,7.9,11,19,80,6.7
+6084,7580,Artichoke,Leaves left to eat,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6097,7506,Bao bun,Fluff index,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6116,7564,Bell pepper,Color ripeness,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6130,7638,Bread roll,Butter coverage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6142,7643,Candy apple,Stick-to-teeth risk,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6143,7644,Caramel corn,Clump count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6147,7561,Carrot,Crunch score and days in the fridge,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,4,1,3,9,45.1,7.0,25.99,64,6.3,10,15,44,3.8
+6151,7575,Cauliflower head,Days fresh,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,4,1,3,9,45.1,7.0,25.99,64,6.3,10,15,44,3.8
+6153,7562,Celery stalk,Limp level,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,4,1,3,9,45.1,7.0,25.99,64,6.3,10,15,44,3.8
+6158,7554,Cherry,Pit warning,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6167,7646,Churro,Cinnamon sugar coverage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6169,7657,Cinnamon stick,Uses left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6173,7659,Clove,Count in the dish,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6181,7647,Corn dog,Mustard coverage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6182,7581,Corn husk,Days since picked and sweetness loss,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6188,7590,Crab leg,Crack points map,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6191,7495,Croissant,Flake count and lamination layers claimed,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6193,7563,Cucumber,Days to soft,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,4,1,3,9,45.1,7.0,25.99,64,6.3,10,15,44,3.8
+6205,7603,Egg roll,Dip count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6208,7573,Eggplant,Bitterness warning,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6209,7605,Empanada,Filling type flag,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6220,7595,Fish stick,Minutes in oven,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6228,7515,French toast,Soak level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6232,7650,Fudge square,Sugar crystal grain,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6233,7645,Funnel cake,Powdered sugar density,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6238,7639,Garlic bread,Garlic level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6239,7568,Garlic bulb,Cloves left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6244,7648,Giant pretzel,Salt count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6247,7642,Gingerbread brick,Structural rating,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6250,7607,Gnocchi,Float-done count,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6257,7612,Gravy,Skin forming warning,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6262,7531,Gummy worm,Stretch length,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6269,7588,Ham hock,Simmer hours,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6286,7578,Kale bunch,Days fresh,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,4,1,3,9,45.1,7.0,25.99,64,6.3,10,15,44,3.8
+6287,7600,Kebab,Rotation count on the grill,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6302,7535,Licorice rope,Length remaining,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6305,7549,Lime,Juice and zest left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6316,7611,Mashed potatoes,Lump count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6344,7516,Omelet,Fold quality and fillings list,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6356,7586,Parmesan rind,Soup reuse count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6365,7533,Peppermint stick,Lick count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6370,7519,Pickled egg,Days in brine,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,1,4,3,8,4,1,3,9,45.1,10.0,36.99,64,7.3,11,32,44,2.7
+6373,7523,Pie slice,Fruit vs filling ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6374,7606,Pierogi,Boil-and-float timer,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6380,7540,Pistachio,Shell-open difficulty score,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6388,7553,Plum,Ripeness,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6397,7496,Pretzel (soft),Salt crystals remaining,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6400,7571,Pumpkin (pie),Puree yield estimate,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6404,7620,Raclette wheel,Melt scrape count,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6407,7601,Rice ball,Filling flavor,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6417,7587,Salami,Cure days,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6418,7661,Salt grain,Sodium shamer,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6430,7636,Shot glass (edible),"Shots, edible cup",Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6439,7627,Smoothie bowl,Topping count,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,4,1,3,9,45.1,7.0,25.99,64,6.3,10,15,44,3.8
+6459,7602,Spring roll,Crunch countdown,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6465,7615,Stew,Simmer hours,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6471,7660,Sugar cube,Dissolve time,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6481,7583,Tempeh slab,Ferment age,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6487,7582,Tofu block,Press time,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6502,7502,Turkey leg,Bites left and caveman rating,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6509,7656,Vanilla bean,Seeds scraped percent,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6512,7541,Walnut,Crack difficulty,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6556,1062,Bagel,Toast level target per slice,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,4,3,6,9,1,3,8,44.4,8.0,28.99,63,7.9,11,10,75,6.9
+6559,1083,Gum wrapper,Chew time and flavor fade bar,Edible,Kitchen,crazy,Daily,Pocket,Food contact,2,4,3,6,9,1,3,8,44.4,8.0,28.99,63,7.9,11,10,75,6.9
+6573,1066,Gingerbread house base,Structural collapse countdown,Edible,Kitchen,crazy,Weekly,Large,Food contact,2,5,3,5,9,1,4,9,44.2,14.0,50.99,63,7.3,11,65,80,3.9
+6616,1099,Salt block,Uses left and salinity of the slab,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,3,5,6,2,4,8,44.0,10.0,36.99,64,7.3,11,32,62,5.4
+6640,9394,Acai bowl,Instagram score,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6663,9375,Apple cider jug,Days fresh,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6667,9452,Arepa,Fill level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6679,9457,Baklava,Layers,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6683,9364,Banana split boat,Scoops,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6684,9440,Bangers and mash,Mash peaks,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6685,9447,Banh mi,Crunch,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6716,9445,Bibimbap bowl,Crispy rice level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6730,9386,Biscuit and gravy,Gravy coverage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6761,9380,Breakfast burrito,Bites left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6762,9381,Breakfast sandwich,Egg drip warning,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6764,9370,Bubble tea straw (giant),Pearls sucked,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6779,9397,Caesar salad,Crouton count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6781,9361,Cake pop,Pops left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6785,9341,Candy bracelet,Pieces left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6811,9453,Ceviche,Lime cure time,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6825,9419,Chicken soup,Noodle count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6830,9347,Chocolate coin,Real value: zero,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6831,9349,Chocolate fountain fork,Dips,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6838,9454,Churro (crazy),Sugar coverage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6839,9411,Clam chowder bowl,Clams found,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6849,9399,Cobb salad,Ingredient rows,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6856,9401,Coleslaw,Crunch,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6868,9362,Cookie cake,Slices,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6878,9474,Cotton candy (crazy),Fluff left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6879,9344,Cotton candy grape,Confusion level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6894,9426,Curry bowl (crazy),Rice to curry ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6897,9465,Dango skewer,Balls left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6910,9424,Dim sum basket,Pieces left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6938,9463,Eclair,Cream left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6942,9374,Eggnog carton,Days to holiday,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6945,9450,Elote,Mayo coverage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6946,9451,Empanada (crazy),Filling,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6948,9385,English muffin,Nooks and crannies,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6958,9429,Falafel ball,Crunch,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6974,9439,Fish and chips,Vinegar level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6975,9409,Fish taco,Lime squeezed,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6980,9455,Flan,Wobble,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6985,9436,Fondue (cheese),Bread lost count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6988,9423,Fortune cookie (crazy),Fortune accuracy,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7001,9422,Fried rice box,Rice left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7007,9359,Fruit platter,Pieces left by fruit,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7008,9393,Fruit salad bowl,Fruit ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7038,9460,Gelato cup,Melt minutes,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7044,9379,Gingerbread latte cup,Holiday countdown,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,3,3,8,5,1,3,9,43.8,9.5,33.99,62,10,12,13,46,2.9
+7061,9392,Granola parfait,Layers,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7065,9390,Grits bowl,Butter melt,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7071,9430,Gyro wrap,Sauce drip,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7073,9438,Haggis,Courage level required,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7086,9387,Hash brown,Crisp level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7111,9473,Hot dog (stadium),Price,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7113,9376,Hot toddy mug,Cold cured (claimed),Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,3,3,8,5,1,3,9,43.8,9.5,33.99,62,10,12,13,46,2.9
+7138,9396,Kale salad,Massage minutes,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7144,9431,Kebab plate,Meat count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7154,9444,Kimchi pot,Ferment days,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7201,9421,Lo mein container,Noodles left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7231,9420,Matzo ball,Float or sink,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7232,9404,Meatball skewer,Meatballs,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7245,9464,Mochi ice cream,Melt minutes,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7254,9466,Mooncake (crazy),Yolk inside,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7262,9377,Mulled wine pot,Spice level,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,3,3,8,5,1,3,9,43.8,9.5,33.99,62,10,12,13,46,2.9
+7268,9427,Naan basket,Pieces left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7269,9472,Nacho cheese cup,Cheese temp,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7279,9391,Oatmeal bowl,Toppings,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7283,9442,Onigiri,Filling flavor,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7290,9413,Oyster (raw),Shuck time,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7292,9425,Pad thai plate,Peanuts,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7293,9432,Paella (crazy),Socarrat crisp,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7330,9467,Pastel de nata,Char spots,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7332,9416,Peanut butter sandwich,Jelly ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7348,9446,Pho broth,Simmer hours,Edible,Kitchen,crazy,Weekly,Pocket,High heat,1,3,3,8,5,1,3,9,43.8,9.5,33.99,62,10,12,13,46,2.9
+7352,9353,Pickle juice jar,Sips,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7359,9434,Pierogi plate,Pierogi left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7410,9469,Pretzel rod,Salt,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7417,9408,Pulled pork bun,Sauce drip risk,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7421,9373,Punch bowl (party),Ladles left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7439,9443,Ramen egg,Jammy level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7449,9406,Rib rack,Bones left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7478,9389,Sausage link,Snap test,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7483,9435,Schnitzel,Size vs plate ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7495,9367,Shaved ice cone,Syrup colors,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7509,9414,Shrimp cocktail glass,Shrimp left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7580,9365,Sundae glass,Toppings count,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7585,9441,Sushi roll (crazy),Pieces left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7587,9372,Sweet tea pitcher,Sugar level,Edible,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7597,9433,Tapas plate,Plates ordered,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7614,9428,Tikka skewer,Char level,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7618,9459,Tiramisu,Coffee soak,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7635,9418,Tomato soup,Dip count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7657,9456,Tres leches cake,Milk soak,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7668,9415,Tuna can (lunch),Sandwiches left,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7710,9398,Wedge salad,Dressing ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7792,1070,Cotton candy cone,Humidity melt timer,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,5,9,1,4,8,42.9,8.0,28.99,63,7.9,11,19,80,6.9
+7793,1093,Cupcake liner,Frosting height and sprinkle count,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,5,9,1,4,8,42.9,8.0,28.99,63,7.9,11,19,80,6.9
+7838,1060,Taco shell holder,Crunch integrity gauge before it splits,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,9,2,4,8,42.7,8.0,27.99,61,7.9,11,19,75,7.1
+8056,1103,Ketchup packet,Squeeze percentage left,Edible,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,6,9,1,3,8,41.8,8.0,28.99,63,7.9,11,10,75,3.4
+8065,1115,Cheese knife,Rind vs paste ratio,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,8,2,3,8,41.6,8.0,27.99,61,7.9,11,19,69,7.1
+8070,1129,Corn dog stick,Batter crisp timer,Edible,Kitchen,crazy,Weekly,Pocket,High heat,2,4,3,5,9,2,3,8,41.6,9.5,32.99,61,10,12,13,75,6.1
+8077,1086,Fruitcake tin,Age of the fruitcake in years,Edible,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,3,5,9,1,4,7,41.6,10.0,36.99,64,7.3,11,32,80,5.4
+8285,1072,Corn cob holder,Rows eaten and butter coverage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,9,1,3,8,40.4,8.0,27.99,61,7.9,11,19,75,7.1
+8558,1119,Peanut shell bucket,Shells cracked tonight,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,9,1,3,8,40.4,8.0,27.99,61,7.9,11,19,75,7.1
+9875,1080,Lemon wedge holder,Juice left in the wedge,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,5,8,1,3,8,37.8,8.0,27.99,61,7.9,11,19,69,3.6
+9878,1100,Pickle spear,Brine age and crunch rating,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,5,9,1,3,8,37.8,8.0,27.99,61,7.9,11,19,75,3.6
+9887,1118,Apple core holder,Bites per apple,Edible,Kitchen,crazy,Daily,Pocket,Food contact,1,4,2,5,8,1,2,8,37.1,8.5,29.99,62,8.5,12,10,69,3.3
+9893,1076,Hot dog bun,Mustard coverage percentage,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,5,9,1,2,8,36.7,8.0,27.99,61,7.9,11,19,75,3.6
+9933,1067,Candy cane hook,Licks remaining estimate,Edible,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,2,5,9,1,2,8,35.1,8.5,29.99,62,8.5,12,19,75,3.3

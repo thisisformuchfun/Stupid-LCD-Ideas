@@ -1,0 +1,61 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+218,6068,Lift safety lock,Engaged check,Auto shop,Garage,original,Daily,Pocket,Dry indoor,7,8,5,6,5,8,6,5,73.3,5.0,20.99,68,3.6,7,11,71,33.3
+490,6048,Key tag (shop),"Car, bay and status",Auto shop,Garage,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+512,6047,Work order clipboard (auto),Job status and promised time,Auto shop,Garage,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+1167,6095,Inspection checklist card,Items passed,Auto shop,Garage,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1264,6051,Torque stick set,Torque per wheel,Auto shop,Garage,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,5,5,62.0,5.0,19.99,66,3.6,7,11,61,25.0
+1393,6071,Parts bin (auto),Parts for this job,Auto shop,Garage,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1485,6069,Jack stand (shop),Load,Auto shop,Garage,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1487,6067,Lift arm pad,Lifts and pad wear,Auto shop,Garage,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1547,6096,Inspection sticker (auto),Expiry,Auto shop,Garage,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1673,6083,Paint mixing cup,Mix ratio and pot life,Auto shop,Garage,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
+1914,6097,Customer waiting room chair,Wait time,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2333,6073,Core charge tag,Refund owed,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2412,6099,Loaner car key,Due back,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2429,6072,Parts return tag,Core return due,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2499,6053,Tire pressure chart card,Specs for this car,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2679,6050,Lug nut tray,Nuts present,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2689,6082,Paint booth door,Booth in use and cure time,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2723,6054,Tread depth card,Readings,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2730,6049,Wheel lock key box,Key present,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2856,6084,Body filler can,Working time,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2857,6055,Brake pad box,Pads left by vehicle,Auto shop,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3162,6092,Tire storage rack,Customer sets stored,Auto shop,Garage,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3163,6093,Tire storage tag,Owner and season,Auto shop,Garage,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3325,6105,Used oil tank,Fill level and pickup,Auto shop,Garage,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3942,6061,Coolant freeze card,Freeze point,Auto shop,Garage,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3955,6058,Drain pan (shop),Fill level,Auto shop,Garage,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3990,6057,Oil filter shelf,Filters by model,Auto shop,Garage,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4012,6104,Solvent tank lid,Solvent life,Auto shop,Garage,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4466,6080,Sealant tube (gasket),Cure time,Auto shop,Garage,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+7925,6098,Shop coffee pot,Freshness,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8176,6091,Bead breaker,Tires done,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8220,6076,Bulb kit (auto),Bulbs left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8253,6087,Car wash bay sign,Wash in progress,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8264,6089,Clay bar,Panels done,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8296,6070,Creeper (shop),Hours under cars,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8317,6088,Detail bucket,Water dirty level,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8346,6063,Fender cover,Cars protected,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8359,6065,Floor mat paper,Mats used,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8363,6060,Fluid funnel rack,Funnels clean,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8373,6075,Fuse kit (auto),Fuses left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8379,6079,Gasket set,Sets left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8403,6103,Hand cleaner tub,Washes left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8427,6074,Hose bin,Hoses by size,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8497,6062,Load test card,Cells tested,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8507,6086,Masking paper roll,Feet left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8510,6101,Mechanic glove bin,Pairs left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8544,6059,Oil sticker pad,Stickers left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8585,6090,Polish pad,Uses,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8636,6056,Rotor stack,Rotors in stock,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8642,6085,Sanding board (auto),Panels done,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8653,6064,Seat cover (shop),Cars protected,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8660,6102,Shop rag (auto),Rags left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8675,6078,Spark plug box,Plugs left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8688,6066,Steering wheel cover (shop),Cars,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8726,6081,Thread locker bottle,Cure time,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8732,6094,Toe plate,Alignments,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8740,6100,Tow hook (shop),Tows today,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8768,6052,Wheel weight bin,Weights left,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8779,6077,Wiper blade rack,Sizes in stock,Auto shop,Garage,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+9652,6106,Scrap tire pile tag,Count and pickup,Auto shop,Garage,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

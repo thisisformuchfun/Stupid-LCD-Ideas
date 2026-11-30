@@ -1,0 +1,255 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+900,8117,Gift card (blank),Balance and expiry,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,4,6,6,8,5,3,5,9,64.9,4.5,17.99,66,3.1,6,22,61,22.2
+941,8151,Firework fuse cap,Do-not-relight warning,Party and holidays,Party,crazy,Weekly,Pocket,Outdoor / UV,4,6,5,8,5,4,5,9,64.4,7.5,29.99,66,6.8,9,17,61,13.3
+954,8142,Iftar dates bowl,Minutes to sunset,Party and holidays,Party,crazy,Daily,Pocket,Dry indoor,4,6,5,8,5,3,4,9,64.2,5.0,19.99,66,3.6,7,11,61,20.0
+1117,8127,Elf on the shelf,Days left in the season and new hiding spot idea,Party and holidays,Party,crazy,Daily,Pocket,Dry indoor,3,6,6,8,5,3,4,9,63.1,4.5,17.99,66,3.1,6,11,61,16.7
+1281,1522,Red party cup,Whose cup it is and what is in it,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,4,6,4,7,9,5,6,8,61.8,5.5,21.99,66,4.1,8,22,85,18.2
+1285,8121,Advent calendar door,Days left until Christmas,Party and holidays,Party,crazy,Daily,Pocket,Dry indoor,3,5,6,8,5,3,4,9,61.8,4.5,17.99,66,3.1,6,11,56,16.7
+1453,8154,Candy bowl (Halloween),Candy left and trick-or-treaters,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,3,6,6,8,5,3,4,9,61.1,4.5,17.99,66,3.1,6,22,61,16.7
+1455,8160,Leftovers turkey bag,Days until no more sandwiches,Party and holidays,Party,crazy,Weekly,Pocket,Cold / fridge,3,6,6,8,5,3,4,9,61.1,5.5,21.99,66,4.7,7,15,61,13.6
+1608,8141,Eid lantern,Days of Ramadan,Party and holidays,Party,crazy,Daily,Pocket,Dry indoor,3,5,5,8,5,3,4,9,60.2,5.0,19.99,66,3.6,7,11,56,15.0
+1610,8136,Menorah,Night number and candles lit,Party and holidays,Party,crazy,Daily,Pocket,Dry indoor,3,5,5,8,5,3,4,9,60.2,5.0,19.99,66,3.6,7,11,56,15.0
+1688,8185,Fantasy draft board,Picks and rounds,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,3,5,6,8,5,3,4,9,59.8,4.5,17.99,66,3.1,6,22,56,16.7
+1694,8183,Super Bowl square board,Squares sold and winners,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,3,5,6,8,5,3,4,9,59.8,4.5,17.99,66,3.1,6,22,56,16.7
+1695,8115,Thank-you card stack,Cards still to write,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,3,5,6,8,5,3,4,9,59.8,4.5,17.99,66,3.1,6,22,56,16.7
+1837,1532,Gift card envelope,Balance on the card,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,4,6,5,6,8,4,6,7,58.9,5.0,19.99,66,3.6,7,22,79,20.0
+1981,8116,Gift receipt envelope,Return-by countdown,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,3,5,5,8,5,3,4,9,58.2,5.0,19.99,66,3.6,7,22,56,15.0
+1984,8107,Party RSVP card,"Yes, no, maybe count",Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,3,5,5,8,5,3,4,9,58.2,5.0,19.99,66,3.6,7,22,56,15.0
+1985,8189,Party cooler lid,Drinks left and ice melt,Party and holidays,Party,crazy,Weekly,Pocket,Cold / fridge,3,5,5,8,5,3,4,9,58.2,6.0,22.99,65,5.2,8,15,56,13.0
+1997,1529,Place card,Guest name and dietary note,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,4,6,5,6,8,3,5,8,58.0,5.0,19.99,66,3.6,7,22,79,20.0
+2008,8122,Christmas tree skirt,Gifts under the tree count,Party and holidays,Party,crazy,Daily,Handheld,Dry indoor,2,5,6,8,5,2,4,9,58.0,6.5,24.99,65,2.5,6,18,56,8.0
+2246,8137,Kinara,Principle of the day,Party and holidays,Party,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2260,8167,Retirement mug,Days retired,Party and holidays,Party,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2549,8202,Birthday banner hook,Days the banner stays up after the party,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2553,8184,Bracket board,Busted brackets count,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2557,9736,Christmas list scroll,Items wished vs received,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2558,8092,Confetti bag,Pieces still found in March,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2564,8144,Easter egg (plastic),Eggs found vs hidden,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2586,9719,Party cup (named),Cups lost and refilled,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2590,8118,Regift box,Times regifted,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2592,8164,Resolution card,Days kept,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2595,8120,Secret Santa card,Your target (hidden),Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2606,8090,Water balloon bucket,Balloons left and direct hits,Party and holidays,Party,crazy,Weekly,Pocket,Wet / splash,2,5,6,8,5,2,4,9,56.0,6.0,22.99,65,6.2,8,19,56,8.7
+2608,9742,Wrapping paper roll (crazy),Feet left before the last gift,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2958,8208,Air mattress (party),Leak status,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2972,8205,Clean-up checklist,Rooms cleaned after party,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2990,8175,Funeral guest book,Guests and messages,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2993,8123,Gift tag (holiday),Days until opening,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2994,8206,Guest coat pile,Coats per bed,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2995,8135,Hanukkah dreidel,Spins and gelt won,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2996,8089,Helium balloon weight,Float hours left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2997,8128,Holiday card ribbon,Cards received this year,Party and holidays,Party,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3004,8148,Love note jar,Notes left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3005,8139,Lunar New Year red envelope,Envelopes received,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3011,9775,New Year countdown banner,Hours to midnight,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3012,8181,Office party badge,Drinks tickets left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3016,9728,Party invitation (paper),RSVPs back,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3017,8143,Passover seder plate,Order step of the seder,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3019,8159,Pie lineup labels,Pies left by flavor,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3022,8153,Pumpkin stem,Days carved and rot forecast,Party and holidays,Party,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3026,8108,Seating chart board,Guests seated vs empty,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3032,8112,Sparkler,Burn seconds left,Party and holidays,Party,crazy,Weekly,Pocket,High heat,2,5,5,8,5,2,4,9,54.4,8.5,32.99,65,9.2,10,13,56,6.1
+3034,8182,Tailgate flag,Hours to kickoff,Party and holidays,Party,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3038,8098,Treasure hunt map,Clues found,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3424,1511,Halloween candy bucket,Candy haul total and trade value,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,3,7,9,3,5,8,52.9,6.0,22.99,65,4.7,9,22,80,13.0
+3575,1543,Anniversary frame,Years together and days to next,Party and holidays,Celebrations,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,9,3,5,8,52.4,7.5,27.99,64,3.5,8,36,80,10.7
+3578,1547,Beach cooler bag,Drinks left and ice life,Party and holidays,Celebrations,crazy,Weekly,Handheld,Cold / fridge,3,5,4,6,8,4,4,8,52.4,8.5,31.99,64,5.2,9,25,74,9.4
+3581,1518,Bouquet wrap,Flower life countdown,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,5,8,52.4,5.5,20.99,65,4.1,8,22,80,14.3
+3587,1550,Concert wristband,Set time of your band,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,5,8,52.4,5.5,20.99,65,4.1,8,22,80,14.3
+3592,1551,Festival tent pole,Your tent location ping,Party and holidays,Celebrations,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,8,3,5,8,52.4,8.0,29.99,64,7.3,10,17,74,10.0
+3597,1531,Guest book,Signatures count and missing guests,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3615,1548,Tailgate table,Kickoff countdown and grill temp,Party and holidays,Celebrations,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,3,5,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
+3681,1560,Trick-or-treat bag,Candy weight and stop-now warning,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,3,7,9,3,4,8,51.8,6.0,22.99,65,4.7,9,22,80,13.0
+3908,1514,Tree topper,Tree water level and lean angle,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,3,6,8,4,4,8,50.9,6.0,22.99,65,4.7,9,22,74,13.0
+4094,1513,Christmas ornament,Years on the tree and family story,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,3,6,9,2,5,8,49.8,6.0,22.99,65,4.7,9,22,80,13.0
+4114,1512,Jack-o-lantern lid,Candle hours and rot countdown,Party and holidays,Celebrations,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,6,9,3,4,8,49.8,8.5,31.99,64,7.9,11,17,80,9.4
+4573,1503,Balloon,Helium hours left,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,5,3,7,9,2,4,9,49.3,6.0,22.99,65,4.7,9,22,80,8.7
+4577,1504,Pinata,Hits until it breaks estimate,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,5,3,7,9,2,4,9,49.3,6.0,22.99,65,4.7,9,22,80,8.7
+4706,1510,Easter basket,Eggs found and candy count,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,3,6,9,2,4,8,48.7,6.0,22.99,65,4.7,9,22,80,13.0
+4707,1509,Easter egg,Hidden location hint when found,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,3,5,3,6,9,2,4,8,48.7,6.0,22.99,65,4.7,9,22,80,13.0
+5321,1549,Foam finger,Team score live,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,3,4,8,47.1,6.0,22.99,65,4.7,9,22,80,8.7
+5613,1521,Champagne flute,Toast count and fizz level,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,2,4,8,46.0,6.0,22.99,65,4.7,9,22,80,8.7
+5623,1520,Wedding cake stand,Tiers left and frosting temp,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,8,2,4,8,46.0,6.0,22.99,65,4.7,9,22,74,8.7
+6057,1539,Party favor bag,Items inside and allergy note,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,8,45.3,5.5,19.99,63,4.1,8,22,69,10.0
+6080,8174,Anniversary candle,Years lit,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6087,8168,Baby shower game card,Guesses,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6115,8191,Beer pong cup,Cups standing,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6120,9712,Birthday candle (sparkler),Wishes made per candle,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6121,8165,Birthday crown,Years,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6122,8200,Bonfire marshmallow fork,Marshmallows roasted,Party and holidays,Party,crazy,Weekly,Pocket,High heat,1,4,3,8,5,1,3,9,45.1,9.5,34.99,63,10,12,13,51,2.9
+6139,8173,Cake topper couple,Years married,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6141,8110,Candle (trick),Relights per blow,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6156,8163,Champagne glass (party),Toasts made,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6163,8146,Chocolate bunny,Ears eaten first,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6165,9739,Christmas stocking (crazy),Coal pieces,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6189,9774,Cranberry can,Ridges counted,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6194,8104,Dance floor tile,Steps danced on it,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6196,8138,Diya (oil),Burn hours,Party and holidays,Party,crazy,Weekly,Pocket,High heat,1,4,3,8,5,1,3,9,45.1,9.5,34.99,63,10,12,13,51,2.9
+6204,8100,Egg and spoon race spoon,Distance before drop,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6227,8150,Fourth of July flag,Days flown,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6235,8188,Game day foam hand,Cheers,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6236,8187,Game night chips bowl,Refills,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6245,9744,Gift bag (reused),Years reused,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6246,9743,Gift bow (reused),Years reused,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6248,8134,Gingerbread house roof,Days before it collapses,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6253,8114,Goody bag,Treats inside,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6256,8161,Gratitude tree,Notes added,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6259,8106,Guest book pen,Messages written,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6267,9764,Halloween bucket (pumpkin),Candy weight,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6268,8152,Halloween mask,Scares,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6273,9732,Holiday cookie jar,Cookies left for Santa,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6274,9730,Holiday sweater (crazy),Parties worn,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6288,8190,Keg cup,Refills,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6296,8203,Leftover cake box,Slices left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6299,9761,Leprechaun trap,Leprechauns caught (zero),Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6304,8103,Limbo pole,Lowest height cleared,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6319,8176,Memorial program,Service schedule,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6325,8125,Mistletoe,Kisses under it,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6329,8140,Mooncake,Days to festival,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6334,8096,Musical chairs chair,Rounds survived,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6338,8162,New Year noise maker,Midnight countdown,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6339,9776,New Year resolution jar,Resolutions kept,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6340,9735,North Pole letter box,Letters sent,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6341,8111,Number candle,Years celebrated,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6348,8129,Ornament box,Ornaments safe vs broken,Party and holidays,Party,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6357,9716,Party balloon (number),Days floating,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6358,8088,Party balloon arch,Balloons popped and deflate forecast,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6359,8194,Party bingo card,Squares hit,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6360,8095,Party game bag,Game of the night,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6361,8197,Party playlist card,Songs requested,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6362,8195,Party trivia card,Questions left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6368,8105,Photo booth prop,Photos taken with it,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6376,8097,Pin the tail board,Closest guess,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6377,8087,Pinata stick,Swings and candy released percent,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6398,8179,Prom ticket,Hours to prom,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6416,8099,Sack race sack,Hops and falls,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6434,8091,Silly string can,Sprays left and cleanup minutes,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6468,8124,Stocking,Treats inside count,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6483,8158,Thanksgiving turkey platter,Carving progress,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6499,8186,Trophy cup (fantasy),Seasons won,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6501,8102,Tug of war rope,Pulls and winner,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6506,9758,Valentine box (school),Cards collected,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6507,8147,Valentine heart box,Chocolates left and best one gone,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6516,8119,White elephant gift,Steals before frozen,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6534,1516,Santa cookie plate,Cookies eaten overnight,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,1,4,8,44.9,6.0,22.99,65,4.7,9,22,80,8.7
+6537,1508,Cake topper,Age and candle count,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,3,6,9,2,4,8,44.7,6.0,21.99,63,4.7,9,22,75,9.1
+6542,1507,Gift bow,Opened yet or not,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,3,6,9,2,4,8,44.7,6.0,21.99,63,4.7,9,22,75,9.1
+6566,1538,Birthday banner,Age and days to next birthday,Party and holidays,Celebrations,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,9,2,4,8,44.2,7.5,26.99,62,3.5,8,36,75,7.4
+6574,1540,Graduation cap,Days to graduation and GPA,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
+6581,1563,Pie crust shield,Edge brown level,Party and holidays,Celebrations,crazy,Weekly,Pocket,High heat,2,4,4,5,8,2,4,8,44.2,9.0,31.99,62,9.8,11,13,69,6.3
+6687,8178,Bar mitzvah kippah,Guests,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6728,9714,Birthday candy bag,Candy collected per kid,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6729,9713,Birthday card (crazy),Times reopened,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6750,8171,Bouquet,Days fresh and tossed status,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6769,9757,Bunny ears (crazy),Hops,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6780,8109,Cake knife ribbon,Cakes cut,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6786,8133,Candy cane (giant),Licks,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6787,9766,Candy corn jar (crazy),Candy corn left (lots),Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6806,8155,Cauldron candy bowl,Kids served,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6814,9779,Champagne flute (crazy),Toasts,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6836,9737,Christmas ornament (baby's first),Years hung,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6837,9738,Christmas tree topper (crazy),Tilts,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6864,9777,Confetti popper (New Year),Pops,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6867,9759,Conversation heart bag,Hearts left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6876,8157,Costume contest ribbon,Votes,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6915,9752,Diwali rangoli stencil,Designs drawn,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6924,9746,Dreidel (crazy),Spins,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6934,9754,Easter basket (crazy),Eggs found,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6935,9755,Easter egg dye cup,Eggs dyed,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6936,8145,Easter grass,Strands in the vacuum,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6943,9753,Eid gift box,Gifts,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6953,9768,Fake cobweb,Spiders added,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6978,9763,Flag pin (crazy),Days worn,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6981,8192,Flip cup,Flips,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6999,9762,Fourth of July sparkler bucket,Sparklers left,Party and holidays,Party,crazy,Weekly,Pocket,High heat,1,3,3,8,5,1,3,9,43.8,9.5,33.99,62,10,12,13,46,2.9
+7039,9747,Gelt bag,Coins,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7040,8169,Gender reveal balloon,Pop countdown,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7043,9741,Gift tag (from Santa),Kids believing count,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7059,8166,Graduation lei,Days since graduation,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7076,9765,Halloween costume box,Costumes,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7083,9748,Hanukkah candle box,Candles left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7091,8156,Haunted house prop,Screams,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7101,9745,Holiday card (photo),Cards on the fridge,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7102,8131,Holiday garland,Days up and needles dropped,Party and holidays,Party,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7103,9731,Holiday mug (crazy),Cocoa refills,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7126,9767,Jack-o-lantern candle,Flicker hours,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7141,8196,Karaoke mic stand,Songs sung,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7143,8094,Kazoo band,Songs played,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7165,9749,Kwanzaa candle holder,Nights lit,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7178,8199,Lawn games bag,Games played,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7210,9751,Lucky envelope (crazy),Envelopes,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7213,9750,Lunar new year lantern,Days of the festival,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7274,9778,Noisemaker (New Year),Toots,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7278,8126,Nutcracker soldier,Nuts cracked,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7309,8093,Party blower,Toots,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7310,9715,Party crown (giant),Hours worn by the birthday kid,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7311,8193,Party dice,Rolls,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7312,9725,Party game spinner,Spins,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7314,9780,Party hat (New Year),Hours worn,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7315,8113,Party hat elastic,Snaps under the chin,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7316,9724,Party horn (crazy),Honks,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7317,8198,Party lights hook,Strands up,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7318,9717,Party napkin (themed),Napkins left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7319,9727,Party photo frame prop,Photos,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7320,9718,"Party plate (paper, crazy)",Cake pieces served,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7321,9723,Party popper (crazy),Pops,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7322,9726,Party prize box,Prizes left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7323,9720,Party straw (crazy),Loops,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7324,9722,Party streamer (crazy),Feet hung,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7325,9721,Party tablecloth (plastic),Spills absorbed,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7326,9729,Party thank-you bag,Bags handed out,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7328,8204,Party trash bag,Bags filled,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7358,9772,Pie server (holiday),Slices,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7375,9756,Plastic egg (golden),Hunt days,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7397,8201,Pool party float,Floaters on it,Party and holidays,Party,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7425,8177,Quinceanera tiara,Dances,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7444,9734,Reindeer food bag,Lawn sprinkles,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7448,8180,Reunion name tag,Years since graduation,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7477,9733,Santa magic key,Chimney-free entries,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7494,9760,Shamrock pin,Pinches avoided,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7515,9769,Skeleton hand (yard),Neighbors spooked,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7554,8207,Spare toothbrush (guest),Guests stayed,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7561,8149,St Patrick's hat,Pinches avoided,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7576,9773,Stuffing bowl,Scoops left,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7604,9770,Thanksgiving hand turkey,Feathers,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7607,8101,Three-legged race band,Stumbles,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7617,8130,Tinsel strand,Strands found in July,Party and holidays,Party,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7670,9771,Turkey wishbone (crazy),Wishes,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7675,9740,Ugly sweater contest ribbon,Wins,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7708,8172,Wedding favor box,Favors taken,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7709,8170,Wedding garter,Throws,Party and holidays,Party,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7739,8132,Wreath hook,Wreath days up,Party and holidays,Party,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7763,1554,New Year hat,Countdown to midnight,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,3,6,9,1,4,8,43.6,6.0,21.99,63,4.7,9,22,75,9.1
+7776,1517,Valentine card,Days since sent and reply pending,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,3,6,9,1,4,8,43.6,6.0,21.99,63,4.7,9,22,75,9.1
+7821,1525,Karaoke song book,Next singer and song,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,2,4,8,42.7,6.0,20.99,61,4.7,9,22,75,9.5
+7827,1530,Name card holder,Seat swap detector lol,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,2,4,8,42.7,6.0,20.99,61,4.7,9,22,75,9.5
+7837,1528,Tablecloth,Spill map,Party and holidays,Celebrations,crazy,Weekly,Handheld,Dry indoor,2,4,3,5,9,2,4,8,42.7,8.0,27.99,61,4.1,9,36,75,7.1
+7955,1502,Party hat,Party duration and fun meter,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,5,3,6,9,1,4,8,42.2,6.0,22.99,65,4.7,9,22,80,4.3
+8064,1555,Calendar party countdown sign,Days until the party,Party and holidays,Celebrations,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,3.5,8,36,69,7.4
+8068,1564,Cookie exchange tin,Cookies per family,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,6,41.6,5.5,19.99,63,4.1,8,22,75,10.0
+8071,1559,Costume bag,Costume parts checklist,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+8081,1535,Holiday wreath ribbon,Days until holiday,Party and holidays,Celebrations,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,2,4,6,41.6,10.0,34.99,61,6.8,10,29,69,5.7
+8091,1537,Menu card (event),Course countdown,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+8112,1536,Stocking hook,Stocking weight on Christmas morning,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,1,4,8,41.6,6.0,20.99,61,4.7,9,22,75,9.5
+8879,1506,Confetti cannon,Mess radius estimate,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,6,9,1,3,8,39.8,6.0,21.99,63,4.7,9,22,75,4.5
+8882,1545,Gender reveal box,Reveal countdown,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,6,9,1,3,8,39.8,6.0,21.99,63,4.7,9,22,75,4.5
+8886,1553,Noise maker,Decibels,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,6,9,1,3,8,39.8,6.0,21.99,63,4.7,9,22,75,4.5
+8887,1505,Party popper,Pops fired,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,6,9,1,3,8,39.8,6.0,21.99,63,4.7,9,22,75,4.5
+8916,1524,Drinking game dice,Roll history and fairness,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,2,3,8,38.9,6.0,20.99,61,4.7,9,22,75,4.8
+8917,1523,Ping pong party ball,Cups hit,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,4,8,38.9,6.0,20.99,61,4.7,9,22,75,4.8
+9843,1552,Glow stick,Glow hours left,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,8,1,3,8,38.4,6.0,20.99,61,4.7,9,22,64,4.8
+9872,1533,Gift box lid,Shake guess meter,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
+9873,1515,Gingerbread man,Cookie count left on the plate,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
+9901,1519,Boutonniere pin,Dance time,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,8,36.4,6.0,20.99,61,4.7,9,22,70,4.8
+9910,1527,Paper lantern,Hours glowing,Party and holidays,Celebrations,crazy,Weekly,Pocket,High heat,1,3,3,5,8,1,3,8,36.4,9.5,31.99,60,10,12,13,64,3.1
+9911,1526,Party streamer,Hours hanging,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,8,36.4,6.0,20.99,61,4.7,9,22,70,4.8
+9948,1544,Baby shower diaper cake,Diapers in the cake,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,6,33.8,6.0,20.99,61,4.7,9,22,70,4.8
+9955,1541,Diploma tube,Years since earned,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9957,1546,Fire pit marshmallow bag,Marshmallows left,Party and holidays,Celebrations,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,9,1,3,6,33.8,8.5,28.99,60,7.9,11,17,70,3.4
+9963,1558,Haunted house sign,Fright level,Party and holidays,Celebrations,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,9,1,3,6,33.8,8.5,28.99,60,7.9,11,17,70,3.4
+9967,1556,Menorah drip tray,Wax dripped,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,7,1,3,6,33.8,6.0,20.99,61,4.7,9,22,58,4.8
+9973,1557,Pumpkin carving kit,Carve time,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9974,1542,Retirement clock (wind-up),Days retired,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,6,33.8,6.0,20.99,61,4.7,9,22,70,4.8
+9986,1561,Thanksgiving place setting,Seconds requested,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,6,33.8,6.0,20.99,61,4.7,9,22,70,4.8
+9988,1562,Turkey baster bulb,Juice drawn,Party and holidays,Celebrations,crazy,Weekly,Pocket,High heat,1,3,3,5,8,1,3,6,33.8,9.5,31.99,60,10,12,13,64,3.1
+9991,1534,Wrapping tape,Gifts wrapped,Party and holidays,Celebrations,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8

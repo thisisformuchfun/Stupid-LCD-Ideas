@@ -1,0 +1,148 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+255,1481,Firefighter helmet shield,Heat exposure and air time,Clothing and accessories,On you,crazy,Daily,Handheld,High heat,6,7,4,5,7,9,6,9,72.2,11.0,42.99,65,9.2,11,11,78,14.0
+359,1436,Zipper pull,Fly-down alert,Clothing and accessories,On you,crazy,Many times a day,Pocket,Worn / skin,5,6,5,7,9,5,5,9,70.2,6.0,23.99,66,5.2,8,5,85,20.8
+476,1480,Nurse badge reel,Hours on shift and break due,Clothing and accessories,On you,crazy,Daily,Handheld,Worn / skin,5,6,6,6,8,6,6,8,68.7,7.5,28.99,65,4.1,7,16,79,17.2
+1139,1491,Cane topper,Steps and gait,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,4,6,4,6,7,7,6,7,62.7,6.5,24.99,65,5.8,9,10,73,16.0
+1140,1492,Walking cane tip,Grip and ice warning,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,4,6,4,6,7,7,6,7,62.7,6.5,24.99,65,5.8,9,10,73,16.0
+1282,1479,Scrubs pocket,Shift time and patient next,Clothing and accessories,On you,crazy,Daily,Handheld,Worn / skin,4,6,4,6,8,5,6,8,61.8,8.5,32.99,65,5.2,9,16,79,12.1
+2023,8082,Jacket with 20 pockets,Items lost inside,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,2,5,6,8,5,2,4,9,58.0,5.5,20.99,65,4.7,7,10,56,9.5
+2029,8010,Novelty socks,Pairs worn this month and compliments,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,2,5,6,8,5,2,4,9,58.0,5.5,20.99,65,4.7,7,10,56,9.5
+2105,1478,Lab coat pocket,Experiment timers,Clothing and accessories,On you,crazy,Daily,Handheld,Worn / skin,4,6,4,5,8,4,5,8,57.6,8.5,31.99,64,5.2,9,16,79,12.5
+2238,8063,Friendship bracelet,Days friends,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,2,5,5,8,5,2,4,9,56.4,6.0,22.99,65,5.2,8,10,56,8.7
+2245,8045,Keychain bottle opener,Bottles opened,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,2,5,5,8,5,2,4,9,56.4,6.0,22.99,65,5.2,8,10,56,8.7
+2254,8034,Name tag sticker,Names forgotten saved,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,2,5,5,8,5,2,4,9,56.4,6.0,22.99,65,5.2,8,10,56,8.7
+2752,1438,Hat brim clip,Sun angle and UV under the brim,Clothing and accessories,On you,crazy,Daily,Pocket,Outdoor / UV,3,5,4,6,8,4,5,8,55.6,8.0,29.99,64,7.3,10,9,74,10.0
+2927,1458,Belt buckle,Waist trend and buffet warning,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,3,5,4,6,9,4,4,8,54.4,6.5,23.99,63,5.8,9,10,80,12.5
+2934,1477,Chef hat,Kitchen temp and order queue,Clothing and accessories,On you,crazy,Daily,Handheld,High heat,3,5,4,6,8,4,4,8,54.4,11.0,40.99,64,9.2,11,11,74,7.3
+2947,1493,Reading glasses chain,Where your glasses are,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,3,5,4,6,9,3,5,8,54.4,6.5,23.99,63,5.8,9,10,80,12.5
+2950,1440,Sweat wristband,Sweat loss and hydration nudge,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,3,5,4,6,8,4,4,8,54.4,6.5,23.99,63,5.8,9,10,74,12.5
+2951,1471,Swim cap,Lap count and pool temp,Clothing and accessories,On you,crazy,Daily,Pocket,Wet / splash,3,5,4,6,8,4,4,8,54.4,7.0,25.99,64,7.3,10,10,74,11.5
+2956,1496,Wallet chain,Wallet theft alert,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,3,5,4,6,9,4,4,8,54.4,6.5,23.99,63,5.8,9,10,80,12.5
+2964,8033,Birthday badge,Happy birthdays received,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,19,56,8.7
+3021,8083,Puffer coat (sleeping bag),Cold days survived,Clothing and accessories,Closet,crazy,Weekly,Handheld,Cold / fridge,2,5,5,8,5,2,4,9,54.4,8.0,30.99,65,4.6,8,25,56,6.5
+3351,1497,Money belt,Cash inside and travel exchange rate,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,3,5,4,6,8,4,5,8,53.6,6.5,23.99,63,5.8,9,19,74,12.5
+3373,1495,Keychain carabiner,Keys on and missing,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,3,5,4,6,9,3,4,8,53.3,6.5,23.99,63,5.8,9,10,80,12.5
+3376,1432,Necktie,Knot symmetry score and meeting countdown,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,3,5,4,6,9,3,4,8,53.3,6.5,23.99,63,5.8,9,10,80,12.5
+3408,1446,Lapel pin,"Name, title and next meeting",Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,3,5,4,6,9,3,5,7,53.1,6.5,23.99,63,5.8,9,10,80,12.5
+3568,1469,Thermal socks,Foot temp and frostbite risk,Clothing and accessories,On you,crazy,Weekly,Handheld,Cold / fridge,3,5,4,5,8,6,4,8,52.7,8.5,30.99,63,5.2,9,25,74,9.7
+3586,1457,Clogs,Standing hours on shift,Clothing and accessories,On you,crazy,Daily,Handheld,Worn / skin,3,5,4,5,8,4,4,8,52.4,8.5,30.99,63,5.2,9,16,74,9.7
+3599,1456,High heels,Pain forecast and hours worn,Clothing and accessories,On you,crazy,Weekly,Handheld,Worn / skin,3,5,4,6,9,4,4,8,52.4,8.5,31.99,64,5.2,9,32,80,9.4
+3611,1453,Rain boots,Puddle depth and wet sock alert,Clothing and accessories,On you,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,9,4,4,8,52.4,10.0,36.99,64,6.8,10,29,80,8.1
+3619,1464,Visor,UV index and sweat,Clothing and accessories,On you,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,4,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
+3792,1498,Fanny pack,Contents checklist,Clothing and accessories,On you,crazy,Weekly,Handheld,Worn / skin,3,5,4,6,9,3,4,8,51.3,8.5,31.99,64,5.2,9,32,80,9.4
+4044,1470,Ski goggles strap,Lift count and UV,Clothing and accessories,On you,crazy,Weekly,Handheld,Cold / fridge,3,5,4,5,8,4,4,8,50.4,8.5,30.99,63,5.2,9,25,74,9.7
+4050,1474,Wetsuit zipper tab,Water temp and session time,Clothing and accessories,On you,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,8,4,4,8,50.4,9.0,32.99,63,6.8,10,32,74,9.1
+4574,1448,Earring back,Lost-earring alert,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,6,9,3,4,8,49.3,6.5,23.99,63,5.8,9,10,75,8.3
+4575,1454,Flip flops,Steps and sun time,Clothing and accessories,On you,crazy,Daily,Pocket,Outdoor / UV,2,4,4,6,9,3,4,8,49.3,8.0,28.99,63,7.3,10,9,75,6.9
+4626,1439,Beanie pom-pom,Outside temp and wind chill,Clothing and accessories,On you,crazy,Daily,Pocket,Cold / fridge,2,5,3,6,9,3,4,8,49.1,7.0,25.99,64,6.3,10,8,80,7.7
+4628,1437,Shoelace aglet,Laces untied warning,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,5,3,6,9,4,3,8,49.1,7.0,25.99,64,6.3,10,10,80,7.7
+4846,1460,Bandana,Sweat and heat index,Clothing and accessories,On you,crazy,Daily,Pocket,Outdoor / UV,2,4,4,5,8,4,4,8,48.4,8.0,27.99,61,7.3,10,9,69,7.1
+4858,1455,Clog charm,Steps and shoe age,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,6,9,2,4,8,48.2,6.5,23.99,63,5.8,9,10,75,8.3
+5351,8064,Charm bracelet,Charms and memories,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,4,3,8,5,1,3,9,47.1,7.0,25.99,64,6.3,10,10,51,3.8
+5399,8081,Kangaroo pocket,Snacks stored,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,4,3,8,5,1,3,9,47.1,7.0,25.99,64,6.3,10,10,51,3.8
+5400,8044,Keychain multitool,Tools used,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,4,3,8,5,1,3,9,47.1,7.0,25.99,64,6.3,10,10,51,3.8
+5429,8012,Pocket protector,Pens in pocket,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,4,3,8,5,1,3,9,47.1,7.0,25.99,64,6.3,10,10,51,3.8
+5457,8041,Sock with grip,Slips prevented,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,4,3,8,5,1,3,9,47.1,7.0,25.99,64,6.3,10,10,51,3.8
+5540,1463,Bucket hat,UV and rain,Clothing and accessories,On you,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,4,4,8,46.4,10.0,34.99,61,6.8,10,29,69,5.7
+5542,1467,Earmuffs (warm),Ear temp and wind chill,Clothing and accessories,On you,crazy,Weekly,Handheld,Cold / fridge,2,4,4,5,8,4,4,8,46.4,8.5,29.99,62,5.2,9,25,69,6.7
+5544,1475,Rash guard,UV blocked,Clothing and accessories,On you,crazy,Weekly,Handheld,Wet / splash,2,4,4,5,8,4,4,8,46.4,9.0,31.99,62,6.8,10,32,69,6.3
+5546,1472,Swim trunks drawstring,Water time and sunscreen timer,Clothing and accessories,On you,crazy,Weekly,Pocket,Wet / splash,2,4,4,5,9,4,4,8,46.4,7.0,24.99,62,7.3,10,19,75,8.0
+5556,1499,Coin pouch,Coins value,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,5,9,2,4,8,46.2,6.5,22.99,62,5.8,9,10,75,8.7
+5560,1450,Hair bow,School pickup time for kids,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,5,8,2,4,8,46.2,6.5,22.99,62,5.8,9,10,69,8.7
+5571,1433,Tie clip,Tie straightness and coffee spill warning,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,5,9,2,4,8,46.2,6.5,22.99,62,5.8,9,10,75,8.7
+5627,1452,Hairnet,Hours on shift,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,5,7,4,4,6,45.8,6.5,22.99,62,5.8,9,10,63,8.7
+5633,8065,Ankle bracelet bell,Steps jingled,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5638,8051,Banana clip,Hair held,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5652,8052,Braid band,Braids made,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5680,8049,Change purse (squeeze),Coins,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5688,8048,Coin purse (frog),Coins,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5734,8067,Ear cuff,Wears,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5764,8050,Hair claw (giant),Hair held,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5781,8046,Keychain whistle,Toots,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5822,8066,Nose ring,Days since pierced,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+5908,8014,Suspenders (clip-on),Pants falls prevented,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+6012,8047,Wallet chain (giant),Pickpockets foiled,Clothing and accessories,Closet,crazy,Daily,Pocket,Worn / skin,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,10,46,4.0
+6048,1461,Cowboy hat,Sun hours under the brim,Clothing and accessories,On you,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,8,45.3,10.0,34.99,61,6.8,10,29,69,5.7
+6053,1465,Knit scarf,Neck warmth and outside temp,Clothing and accessories,On you,crazy,Weekly,Handheld,Cold / fridge,2,4,4,5,8,3,4,8,45.3,8.5,29.99,62,5.2,9,25,69,6.7
+6055,1466,Mittens,Hand temp and snowball readiness,Clothing and accessories,On you,crazy,Weekly,Handheld,Cold / fridge,2,4,4,5,9,3,4,8,45.3,8.5,29.99,62,5.2,9,25,75,6.7
+6056,1501,Parasol,UV blocked and shade temp,Clothing and accessories,On you,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,3,4,8,45.3,10.0,34.99,61,6.8,10,29,75,5.7
+6059,1443,Rain cape,Rain intensity and wetness,Clothing and accessories,On you,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,8,45.3,10.0,34.99,61,6.8,10,29,69,5.7
+6071,1476,Apron string,Cooking time on the clock,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,5,9,2,3,8,45.1,6.5,22.99,62,5.8,9,10,75,8.7
+6088,8032,Bachelorette sash,Drinks bought for you,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,4,3,8,5,1,3,9,45.1,9.0,33.99,64,5.7,10,32,51,2.9
+6171,8038,Clip-on tie,Seconds to dress,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,19,51,3.8
+6184,8056,Corsage wrist band,Wilt hours left,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,19,51,3.8
+6187,8016,Cowboy boots,Line dances,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,4,3,8,5,1,3,9,45.1,9.0,33.99,64,5.7,10,32,51,2.9
+6202,8085,Ear muffs (fuzzy),Cold ears saved,Clothing and accessories,Closet,crazy,Weekly,Handheld,Cold / fridge,1,4,3,8,5,1,3,9,45.1,9.0,33.99,64,5.7,10,25,51,2.9
+6215,8013,Fanny pack (neon),Ironic wears,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,4,3,8,5,1,3,9,45.1,9.0,33.99,64,5.7,10,32,51,2.9
+6293,8035,Lanyard (conference),Booths visited,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,19,51,3.8
+6328,8062,Mood ring,Mood colors,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,19,51,3.8
+6345,8077,Onesie (adult),Lazy days,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,19,51,3.8
+6420,8030,Santa hat,Ho ho hos,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,4,3,8,5,1,3,9,45.1,9.0,33.99,64,5.7,10,32,51,2.9
+6445,8078,Snuggie-style blanket,Couch hours,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,19,51,3.8
+6503,8075,Tutu,Spins,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,19,51,3.8
+6518,8084,Wool insole,Cold toes saved,Clothing and accessories,Closet,crazy,Weekly,Handheld,Cold / fridge,1,4,3,8,5,1,3,9,45.1,9.0,33.99,64,5.7,10,25,51,2.9
+6546,1494,Lanyard clip,Badge scans today,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,4,5,8,3,4,6,44.7,6.5,22.99,62,5.8,9,10,69,8.7
+6552,1442,Suspender clip,Pants tension and posture,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,2,4,3,5,9,2,4,8,44.7,7.0,24.99,62,6.3,10,10,75,8.0
+6575,1500,Hand fan,Breeze speed and body temp,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,2,4,4,5,9,2,4,8,44.2,6.5,22.99,62,5.8,9,19,75,8.7
+6635,1483,Referee cap,Game clock,Clothing and accessories,On you,crazy,Weekly,Handheld,Worn / skin,2,4,3,5,8,3,4,8,43.8,9.0,31.99,62,5.7,10,32,69,6.3
+6662,8028,Antlers headband,Holiday parties,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+6738,8015,Bolo tie,Rodeo wears,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+6751,8055,Boutonniere,Hours fresh,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+6768,8026,Bunny ears,Hops,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+6792,8023,Cape (vampire),Dramatic swishes,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+6802,8027,Cat ears headband,Meows,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+6816,8061,Championship ring,Wins,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+6840,8060,Class ring,Years since graduation,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+6859,8042,Compression wedding garter,Dances,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+6889,8021,Crown (paper),Royal decrees,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+6944,8029,Elf hat,Bells jingled,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+6955,8036,Fake glasses,Disguises worn,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+6957,8070,Fake tattoo sleeve,Days worn,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+6962,8054,Fascinator (crazy),Compliments,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+6983,8071,Flower crown,Wilt hours,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7037,8068,Gauges (ear plugs),Size and stretch weeks,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7062,8074,Grass skirt,Dances,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7064,8069,Grillz,Smiles,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7067,8037,Groucho glasses,Laughs,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7088,8053,Hat pin,Hats held in wind,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7095,8058,Heirloom chain fob,Generations owned,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7104,8080,Hoodie with ears,Cuteness rating,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7116,8073,Hula skirt,Hulas,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7187,8072,Lei,Hours worn,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7188,8076,Leotard,Cartwheels,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7212,8043,Lucky rabbit foot (faux),Luck counted,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7248,8057,Monocle chain,Squints,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7327,8031,Party tiara,Birthday wears,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7368,8020,Pirate hat,Arrs said,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7510,8059,Signet ring,Wax seals pressed,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7517,8079,Slanket sleeve,Snacks reached,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7528,8039,Snap-on bow tie,Formal events,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7536,8086,Snow goggles (vintage),Snow days,Clothing and accessories,Closet,crazy,Weekly,Handheld,Cold / fridge,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,25,46,3.1
+7546,8018,Sombrero,Shade minutes,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7560,8017,Spurs,Jingles,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7609,8022,Tiara (play),Princess minutes,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7612,8011,Tie with a hidden pocket,Secrets stored,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7624,8040,Toe socks,Toes accounted for,Clothing and accessories,Closet,crazy,Weekly,Pocket,Worn / skin,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,19,46,4.0
+7688,8019,Viking helmet,Raids attended (parties),Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7730,8025,Witch hat,Broom miles,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7731,8024,Wizard hat,Spells cast,Clothing and accessories,Closet,crazy,Weekly,Handheld,Worn / skin,1,3,3,8,5,1,3,9,43.8,9.0,31.99,62,5.7,10,32,46,3.1
+7785,1482,Police badge holder (non-electronic),Shift time,Clothing and accessories,On you,crazy,Daily,Handheld,Worn / skin,2,4,3,5,6,3,4,6,43.1,9.0,31.99,62,5.7,10,16,57,6.3
+7958,1488,Superhero cape,Wind speed for dramatic flapping,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,5,3,6,9,1,4,8,42.2,7.0,25.99,64,6.3,10,19,80,3.8
+8060,1435,Shirt button,Buttons undone count lol,Clothing and accessories,On you,crazy,Many times a day,Pocket,Worn / skin,1,4,3,5,9,1,3,8,41.8,7.0,24.99,62,6.3,10,5,75,4.0
+8126,1473,Bikini tie,Sun exposure,Clothing and accessories,On you,crazy,Weekly,Pocket,Wet / splash,1,4,3,5,9,3,4,8,41.1,7.5,26.99,62,7.9,11,19,75,3.7
+8127,1451,Bobby pin,Hold time and slip alert,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,1,3,4,5,9,2,3,8,41.1,6.5,21.99,60,5.8,9,10,70,4.5
+8872,1444,Kilt pin,Wind gust warning,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,4,3,5,9,2,4,8,40.0,7.0,24.99,62,6.3,10,19,75,4.0
+8900,1489,Fake mustache,Twirl count,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,4,3,5,9,1,3,9,39.1,7.0,24.99,62,6.3,10,19,75,4.0
+8902,1490,Monocle,Distance to the thing you are judging,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,4,3,5,9,1,3,9,39.1,7.0,24.99,62,6.3,10,19,75,4.0
+8920,1485,Wedding veil,Countdown to I do,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,4,3,5,9,1,4,8,38.9,7.0,24.99,62,6.3,10,19,75,4.0
+9845,1441,Sock garter,Sock droop alert,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,1,3,3,5,9,1,3,8,38.4,7.0,23.99,61,6.3,10,10,70,4.2
+9847,1449,Toe ring,Steps,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,1,3,3,5,9,1,3,8,38.4,7.0,23.99,61,6.3,10,10,70,4.2
+9866,1487,Costume mask,Wearer anonymity: ON,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,4,3,5,9,1,3,8,37.8,7.0,24.99,62,6.3,10,19,75,4.0
+9885,1486,Tuxedo cummerbund,Dinner capacity remaining,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,3,3,5,9,1,4,8,37.6,7.0,23.99,61,6.3,10,19,70,4.2
+9900,1459,Bolo tie slide,Temp and wind,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,3,3,5,8,1,3,8,36.4,7.0,23.99,61,6.3,10,19,64,4.2
+9906,1484,Graduation tassel,Days since graduation,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,3,3,5,9,1,3,8,36.4,7.0,23.99,61,6.3,10,19,70,4.2
+9908,1468,Leg warmers,Leg temp,Clothing and accessories,On you,crazy,Weekly,Pocket,Cold / fridge,1,3,3,5,8,1,3,8,36.4,7.0,23.99,61,6.3,10,15,64,4.2
+9915,1462,Top hat,Height added and wind risk,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,3,3,5,9,1,3,8,36.4,7.0,23.99,61,6.3,10,19,70,4.2
+9922,1434,Collar stay,Collar curl level,Clothing and accessories,On you,crazy,Daily,Pocket,Worn / skin,1,3,3,5,8,1,3,6,35.8,7.0,23.99,61,6.3,10,10,64,4.2
+9932,1447,Brooch,Mood of the day ring,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,4,3,5,9,1,3,6,35.1,7.0,24.99,62,6.3,10,19,75,4.0
+9972,1445,Pocket square,Fold style of the day,Clothing and accessories,On you,crazy,Weekly,Pocket,Worn / skin,1,3,3,5,9,1,3,6,33.8,7.0,23.99,61,6.3,10,19,70,4.2

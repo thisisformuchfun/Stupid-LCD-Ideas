@@ -1,0 +1,31 @@
+COMMERCIAL LICENSE
+
+The public licenses in this repository cover noncommercial use only. See LICENSE.
+
+
+YOU NEED A COMMERCIAL LICENSE IF YOU
+
+  - sell a product made from these designs, renders, 3D models, CAD files, documents or code
+  - use any of them in a paid product, service, crowdfunding campaign or advertisement
+  - use them inside a for-profit business for anything past evaluating them
+
+
+YOU DO NOT NEED ONE TO
+
+  - build things for yourself
+  - teach, study, research or write about them
+  - share your own noncommercial versions, with credit, under the same license
+
+
+HOW TO GET ONE
+
+  Terms are set per product, by written agreement with Meatbag Labs.
+  Open an issue titled "Commercial license" at
+  https://github.com/thisisformuchfun/Stupid-LCD-Ideas/issues
+  and say which items you want to make.
+
+
+WHAT WE ARE BUILDING OURSELVES
+
+  The top-ranked items will be built and launched on Kickstarter by the Meatbag Labs and
+  North Street Labs teams. If you want to make one of them, talk to us first.

@@ -1,0 +1,241 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+313,1590,Climbing rope,Falls caught and retire alert,Sports and games,Gym,crazy,Weekly,Handheld,Dry indoor,6,7,4,6,8,8,6,9,71.1,7.5,29.99,66,3.5,8,36,84,20.0
+1454,8212,Dartboard cabinet,Score and checkout suggestion,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,3,6,6,8,5,3,4,9,61.1,4.5,17.99,66,3.1,6,22,61,16.7
+1691,8222,Monopoly money tray,Bank balance and who is cheating,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,3,5,6,8,5,3,4,9,59.8,4.5,17.99,66,3.1,6,22,56,16.7
+1692,8221,Scrabble tile rack,Rack value and best word,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,3,5,6,8,5,3,4,9,59.8,4.5,17.99,66,3.1,6,22,56,16.7
+1979,8249,Bounce house stake,Jumpers inside and capacity,Sports and games,Game room,crazy,Weekly,Pocket,Outdoor / UV,3,5,5,8,5,3,4,9,58.2,7.5,28.99,65,6.8,9,17,56,10.3
+1983,8328,Mascot head,Hours in the suit and heat warning,Sports and games,Game room,crazy,Weekly,Pocket,High heat,3,5,5,8,5,3,4,9,58.2,8.5,32.99,65,9.2,10,13,56,9.1
+2096,1627,Bike chain,Wear stretch and lube due,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,4,5,8,57.6,10.0,38.99,65,6.8,10,29,79,10.3
+2113,1587,Ski goggles,Speed and run count,Sports and games,Gym,crazy,Weekly,Handheld,Cold / fridge,4,6,4,6,8,4,5,8,57.6,8.5,32.99,65,5.2,9,25,79,12.1
+2550,9782,Board game box lid (crazy),Rules disputes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2928,1625,Bike pedal,Cadence and power estimate,Sports and games,Gym,crazy,Daily,Pocket,Outdoor / UV,3,5,4,6,8,3,5,8,54.4,8.0,29.99,64,7.3,10,9,74,10.0
+2982,8318,Escape room padlock,Attempts left,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2999,8298,Ice fishing tip-up,Flag up: fish on,Sports and games,Game room,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+3020,8290,Pinewood derby car,Weight and race time,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3346,1566,Golf ball,Shots taken on this ball and lost-ball ping,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,4,5,8,53.6,8.0,29.99,64,7.3,10,17,80,10.0
+3565,1622,Snorkel,Dive time and depth,Sports and games,Gym,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,8,6,4,8,52.7,9.0,32.99,63,6.8,10,32,74,9.1
+3590,1585,Dart,Throw speed and score,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3594,1567,Golf ball marker,Putt distance to hole,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,8,3,5,8,52.4,8.0,29.99,64,7.3,10,17,74,10.0
+3595,1568,Golf scorecard pencil,Running score,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,3,5,8,52.4,8.0,29.99,64,7.3,10,17,80,10.0
+3596,1565,Golf tee,Drive distance and ball speed,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,3,5,8,52.4,8.0,29.99,64,7.3,10,17,80,10.0
+3598,1611,Gym mirror strip,Form check angle,Sports and games,Gym,crazy,Daily,Large,Dry indoor,3,5,4,5,8,4,4,8,52.4,11.5,41.99,63,3.5,8,36,74,7.1
+3607,1618,Pool ladder,Water temp and people in,Sports and games,Gym,crazy,Daily,Handheld,Wet / splash,3,5,4,5,8,4,4,8,52.4,9.0,32.99,63,6.8,10,16,74,9.1
+3637,1610,Squat rack safety pin,Fail catches,Sports and games,Gym,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,7,5,6,52.2,7.5,27.99,64,3.5,8,36,68,10.7
+3780,1570,Badminton shuttlecock,Smash speed,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,4,8,51.3,5.5,20.99,65,4.1,8,22,74,14.3
+3781,1613,Balance board,Balance time,Sports and games,Gym,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,4,8,51.3,7.5,27.99,64,3.5,8,36,74,10.7
+3784,1607,Battle rope,Wave count and calories,Sports and games,Gym,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,4,8,51.3,7.5,27.99,64,3.5,8,36,74,10.7
+3785,1598,Bocce ball,Distance to the pallino,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,3,4,8,51.3,8.0,29.99,64,7.3,10,17,80,10.0
+3795,1574,Hockey puck,Shot speed,Sports and games,Gym,crazy,Weekly,Pocket,Cold / fridge,3,5,4,6,8,3,4,8,51.3,6.5,23.99,63,5.8,9,15,74,12.5
+3804,1616,Pool lane rope,Lap counter per lane,Sports and games,Gym,crazy,Daily,Large,Wet / splash,3,5,4,5,8,3,4,8,51.3,13.0,46.99,63,6.8,10,32,74,6.4
+4041,1621,Paddleboard leash,Session time and distance,Sports and games,Gym,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,8,4,4,8,50.4,9.0,32.99,63,6.8,10,32,74,9.1
+4053,1595,Basketball net,Swishes counted,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,9,2,4,8,50.2,10.0,36.99,64,6.8,10,29,80,8.1
+4057,1596,Cornhole bag,Toss count and accuracy,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,2,4,8,50.2,8.0,29.99,64,7.3,10,17,80,10.0
+4563,1629,Archery arrow,Arrow speed and score,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,3,4,8,49.3,10.0,36.99,64,6.8,10,29,74,8.1
+4564,1630,Archery target,Score per end,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,3,4,8,49.3,10.0,36.99,64,6.8,10,29,74,8.1
+4566,1604,Boxing hand wraps,Punch count,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,8,3,4,8,49.3,5.5,19.99,63,4.1,8,22,74,15.0
+4568,1605,Jump box,Box jump height,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,8,3,4,8,49.3,5.5,19.99,63,4.1,8,22,74,15.0
+4570,1602,Soccer goal post,Shot speed and saves,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,3,4,8,49.3,10.0,36.99,64,6.8,10,29,74,8.1
+4572,1601,Volleyball net,Serve speed and score,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,3,4,8,49.3,10.0,36.99,64,6.8,10,29,74,8.1
+4854,1592,Home plate,Pitch count,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,9,2,4,8,48.2,10.0,36.99,64,6.8,10,29,80,8.1
+4859,1579,Jenga block,Tower wobble meter,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,4,4,8,48.2,6.0,22.99,65,4.7,9,22,80,8.7
+4864,1626,Bike spoke card,Wheel speed and distance,Sports and games,Gym,crazy,Daily,Pocket,Outdoor / UV,2,5,3,6,9,2,4,8,48.0,8.5,31.99,64,7.9,11,9,80,6.3
+5541,1617,Diving board,Bounce height and dive count,Sports and games,Gym,crazy,Weekly,Large,Wet / splash,2,4,4,5,9,4,4,8,46.4,13.0,45.99,62,6.8,10,65,75,4.3
+5545,1589,Roller derby knee pad,Falls taken,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,4,4,8,46.4,5.5,19.99,63,4.1,8,22,75,10.0
+5616,1583,Hacky sack,Kicks in a row,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,2,4,8,46.0,6.0,22.99,65,4.7,9,22,80,8.7
+6054,1606,Medicine ball handle,Throw height,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,8,45.3,5.5,19.99,63,4.1,8,22,69,10.0
+6061,1614,Stepper platform,Steps and calories,Sports and games,Gym,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,8,45.3,7.5,26.99,62,3.5,8,36,69,7.4
+6064,1612,Yoga strap,Stretch reach progress,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,8,45.3,5.5,19.99,63,4.1,8,22,69,10.0
+6076,8210,Air hockey mallet,Hits and goals,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6083,8283,Archery bow string,Shots and wax date,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6093,8279,Balance beam,Walks without falling,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6112,8270,Batting tee,Swings,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6118,8229,Bingo cage,Balls drawn,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6125,8292,Boomerang,Returns caught,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6144,9783,Card deck (missing card),Missing card name,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6162,8314,Chili cook-off ladle,Votes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6178,8232,Coin flip coin,Heads vs tails record,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6192,9791,Crossword (Sunday),Squares filled,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6197,8255,Dodgeball,Hits and catches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6207,9822,Egg toss egg,Distance before break,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6223,8209,Foosball rod,Spins and goals,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6230,8293,Frisbee (ultimate),Throws and catches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6242,8321,Geocache logbook,Finders logged,Sports and games,Game room,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6243,8265,Giant jenga block,Tower height before fall,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6252,8269,Golf hole cup,Hole-in-ones,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6263,8244,Hacky sack (crazy),Kicks in a row,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6276,8311,Hot sauce challenge bottle,Drops survived,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6308,9788,Lottery ticket (crazy),Days of hope,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6315,8236,Marbles bag,Marbles won,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6324,8267,Mini golf putter,Strokes per hole,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6335,8319,Mystery party envelope,Clues revealed,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6337,8253,Nerf dart bin,Darts found,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6350,8240,Paddle ball,Hits in a row,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6351,8286,Paintball hopper (gravity),Balls left,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6354,8291,Paper airplane,Flight distance,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6379,8211,Ping pong net,Net balls count,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6381,8271,Pitching net,Strikes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6391,8213,Pool table rail,Bank shots,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6392,8214,Pool triangle rack,Racks and break count,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6402,8225,Puzzle box,Pieces and edge-first progress,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6403,8317,Quiz night answer sheet,Points,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6405,8230,Raffle drum,Tickets inside,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6408,8284,Rifle target paper,Groups and best score,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6415,9830,Rule book (house rules),Rules invented,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6421,8322,Scavenger hunt clipboard,Items found,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6423,8231,Scratch card,Scratches left,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6435,8285,Skeet clay box,Clays left,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6437,8295,Sled (crazy),Runs and speed claims,Sports and games,Game room,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,15,51,3.8
+6438,8239,Slinky,Stairs descended,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6441,8297,Snow fort brick mold,Bricks made,Sports and games,Game room,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,15,51,3.8
+6443,8296,Snowball maker,Balls made,Sports and games,Game room,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,15,51,3.8
+6446,8289,Soapbox derby car,Runs and best time,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6482,8258,Tetherball,Wraps to win,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6484,8219,Tic tac toe board,Draw percentage,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6495,8248,Trampoline mat,Bounces and flips,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6498,9826,Trophy (fantasy football),Seasons held,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6500,8304,Tube (river),Hours floated,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6504,9797,Twister mat,Falls,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6513,8252,Water blaster tank,Shots left,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6514,8250,Water slide mat,Slides,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6519,9792,Word game tile (Q),Times stuck with the Q,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6568,1575,Chess piece,Moves made by this piece,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
+6576,1632,Karate belt,Rank and practice hours,Sports and games,Gym,crazy,Weekly,Pocket,Worn / skin,2,4,4,5,9,2,4,8,44.2,6.5,22.99,62,5.8,9,19,75,8.7
+6579,1578,Mahjong tile,Hand score,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,8,44.2,5.5,19.99,63,4.1,8,22,69,10.0
+6584,1573,Referee yellow card,Cards shown this game,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
+6589,1634,Trophy shelf,Trophies won this season,Sports and games,Gym,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,9,2,4,8,44.2,7.5,26.99,62,3.5,8,36,75,7.4
+6629,1631,Fencing mask,Touches scored,Sports and games,Gym,crazy,Weekly,Handheld,Dry indoor,2,4,3,5,7,3,4,8,43.8,8.0,27.99,61,4.1,9,36,63,7.1
+6631,1588,Ice skate guard,Blade edge sharpness,Sports and games,Gym,crazy,Weekly,Pocket,Cold / fridge,2,4,3,5,8,3,4,8,43.8,7.0,24.99,62,6.3,10,15,69,8.0
+6639,1633,Wrestling mat,Pins counted,Sports and games,Gym,crazy,Weekly,Large,Dry indoor,2,4,3,5,8,3,4,8,43.8,12.0,41.99,61,4.1,9,72,69,4.8
+6647,9807,Air hockey puck,Goals,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6652,8287,Airsoft bb bottle,Pellets left,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6665,9810,Arcade token,Games played,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6668,8308,Arm wrestling table,Wins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6689,8274,Basketball return chute,Shots returned,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6712,9800,Beer pong ball (crazy),Cups sunk,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6722,9787,Bingo card (crazy),Near misses,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6723,8228,Bingo dauber,Dabs,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6735,8223,Board game spinner,Spins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6737,8261,Bocce court rake,Matches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6744,9815,Boomerang (crazy),Returns,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6753,9803,Bowling ball (crazy),Strikes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6754,8215,Bowling pin,Times knocked down,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6755,9804,Bowling pin (crazy),Times knocked down,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6794,8254,Capture the flag flag,Captures,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6800,8226,Card table cover,Games hosted,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6804,8238,Cat's cradle string,Figures made,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6815,9827,Championship belt (fake),Days held,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6817,9795,Charades card,Cards acted,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6819,9786,Checkers board (crazy),Kings,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6820,8217,Checkers king,Kings crowned,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6822,9785,Chess knight,Moves,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6844,8277,Climbing wall hold,Grabs,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6865,8218,Connect four disc,Wins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6875,9801,Cornhole bag (crazy),Bags in,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6888,8262,Croquet wicket,Passes through,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6892,8241,Cup and ball,Catches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6893,8299,Curling broom,Sweeps,Sports and games,Game room,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6899,9805,Dart (crazy),Bullseyes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6904,8243,Devil sticks,Flips,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6906,8242,Diabolo,Tosses,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6909,9784,"Dice (lucky, crazy)",Sixes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6914,8306,Diving ring,Dives,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6937,8312,Eating contest plate,Items eaten,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6967,8282,Fencing piste,Touches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6970,8324,Finish line tape,Breaks,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6986,9808,Foosball man,Goals,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6995,8257,Four square court ball,Kings dethroned,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7002,9814,Frisbee (crazy),Roofs landed on,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7012,8224,Game piece (lost),Days missing,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7042,8266,Giant chess piece,Moves,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7052,8288,Go-kart helmet,Laps,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7070,8278,Gymnastics mat,Landings,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7072,9817,Hacky sack (championship),Kicks,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7082,8220,Hangman board,Letters guessed,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7100,8275,Hockey net,Goals,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7105,8234,Hopscotch stone,Throws,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7108,9802,Horseshoe (crazy),Ringers,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7115,9819,Hula hoop (championship),Minutes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7127,8235,Jacks set,Onesies to tensies,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7130,9798,Jenga block (crazy),Pulls,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7134,8245,Juggling clubs,Catches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7135,9818,Jump rope (championship),Jumps,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7150,8256,Kickball,Kicks,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7158,9813,Kite (crazy),Trees caught in,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7161,8294,Kite tail,Flight minutes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7168,8276,Lacrosse wall,Catches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7177,8263,Lawn darts (safe),Throws,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7239,9809,Mini golf ball,Holes in one,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7240,8268,Mini golf windmill,Balls blocked,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7249,9781,Monopoly hotel (crazy),Hotels built,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7307,8280,Parallel bars,Swings,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7308,8327,Participation ribbon,Events attended,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7313,9794,Party game timer (sand),Rounds,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7353,8237,Pickup sticks,Sticks picked,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7354,9796,Pictionary pad,Drawings,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7357,8313,Pie eating bib,Pies,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7364,9799,Ping pong ball (crazy),Rallies,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7384,8326,Podium step,Times on podium,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7385,8247,Pogo ball,Bounces,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7386,9820,Pogo stick (championship),Bounces,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7387,9789,Poker chip (crazy),Bluffs,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7388,8227,Poker visor,Hands won,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7390,8281,Pommel horse,Circles,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7394,8305,Pool basketball hoop,Dunks,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7395,9806,Pool cue (crazy),Scratches,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7400,8307,Pool volleyball net,Rallies,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7412,9811,Prize bag (arcade),Prizes won,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7422,9790,Puzzle piece (corner),Corners found,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7440,8272,Rebounder net,Returns,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7445,8323,Relay baton,Handoffs and drops,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7446,9825,Relay baton (crazy),Drops,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7459,8233,Rock paper scissors glove,Win streak,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7470,9821,Sack race (school),Wins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7513,9812,Skee ball (crazy),Points,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7514,8216,Skee-ball ring,Points,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7516,8300,Ski jump ramp,Jumps,Sports and games,Game room,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7519,8251,Slip and slide,Slides and grass ruined,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7544,8273,Soccer rebounder,Passes,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7547,9829,Sore loser card,Flips,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7555,8315,Spelling bee bell,Words spelled,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7566,8310,Staring contest card,Seconds without blinking,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7567,8325,Starting block,Starts and reaction claims,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7584,8301,Surfboard fin,Waves,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7608,8309,Thumb wrestling ring,Pins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7652,8320,Treasure chest (toy),Treasure inside,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7659,8316,Trivia bell,Buzz-ins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7660,9793,Trivia card (crazy),Questions right,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7666,9824,Tug of war rope (crazy),Wins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7680,8246,Unicycle (crazy),Pedals before falling,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7687,9828,Victory flag,Wins,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7693,8302,Wakeboard,Rides,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7697,8264,Washer toss board,Points,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7699,9823,Water balloon toss,Distance,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7701,8303,Water ski rope,Pulls,Sports and games,Game room,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7716,8259,Wiffle ball,Strikeouts,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7717,8260,Wiffle bat,Hits,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7743,9816,Yo-yo (championship),Tricks,Sports and games,Game room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7779,1609,Weight plate tree,Plates stored and missing,Sports and games,Gym,crazy,Daily,Large,Dry indoor,2,4,4,5,8,2,4,6,43.6,11.5,39.99,61,3.5,8,36,69,5.0
+7786,1624,Sled rope,Runs today,Sports and games,Gym,crazy,Weekly,Pocket,Cold / fridge,2,4,4,5,9,2,3,8,43.1,6.5,22.99,62,5.8,9,15,75,8.7
+7787,1581,Spinning top,Spin time record,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,3,8,43.1,5.5,19.99,63,4.1,8,22,75,10.0
+7797,1591,Baseball base,Steals and slides,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,2,4,3,5,9,2,4,8,42.7,10.5,36.99,62,7.3,11,29,75,5.4
+7811,1593,Football tee,Kick angle,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,8,2,4,8,42.7,8.5,29.99,62,7.9,11,17,69,6.7
+7829,1584,Pool ball,Shots and speed,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,8,2,4,8,42.7,6.0,20.99,61,4.7,9,22,69,9.5
+7834,1603,Shin guard strap,Kicks taken,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,8,3,3,8,42.7,6.0,20.99,61,4.7,9,22,69,9.5
+7841,1619,Water polo ball,Shot speed,Sports and games,Gym,crazy,Weekly,Pocket,Wet / splash,2,4,3,5,8,2,4,8,42.7,7.5,26.99,62,7.9,11,19,69,7.4
+7844,1594,Yard marker,Yards to the first down,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,2,4,3,5,8,2,4,8,42.7,10.5,36.99,62,7.3,11,29,69,5.4
+8062,1571,Bowling shoe,Steps to the lane and slide,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,2,3,8,41.6,6.0,20.99,61,4.7,9,22,75,9.5
+8072,1599,Croquet mallet,Hit strength,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,8,2,3,8,41.6,8.5,29.99,62,7.9,11,17,69,6.7
+8074,1577,Domino,Running total,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,2,3,8,41.6,6.0,20.99,61,4.7,9,22,75,9.5
+8083,1597,Horseshoe (game),Ringer count,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,9,2,3,8,41.6,8.5,29.99,62,7.9,11,17,75,6.7
+8105,1572,Scorecard (bowling),Running score,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+8113,1600,Tetherball pole,Wraps and game timer,Sports and games,Gym,crazy,Weekly,Handheld,Outdoor / UV,2,4,3,5,9,2,3,8,41.6,10.5,36.99,62,7.3,11,29,75,5.4
+8885,1582,Kazoo,Note being hummed,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,1,4,3,6,9,1,3,8,39.8,6.0,21.99,63,4.7,9,22,75,4.5
+8915,1586,Cue chalk,Chalks applied and miscue warning,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,2,3,8,38.9,6.0,20.99,61,4.7,9,22,75,4.8
+9865,1576,Checkers piece,King status lol,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
+9877,1580,Marble,Speed and bounce count,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
+9884,1615,Swim noodle,Water time,Sports and games,Gym,crazy,Weekly,Pocket,Wet / splash,1,3,3,5,9,2,3,8,37.6,7.5,25.99,61,7.9,11,19,70,3.8
+9919,1623,Ski wax iron rest,Wax temp,Sports and games,Gym,crazy,Weekly,Pocket,High heat,1,3,3,5,7,2,4,6,36.0,9.5,31.99,60,10,12,13,58,3.1
+9960,1569,Golf divot tool,Divots repaired,Sports and games,Gym,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,8.5,28.99,60,7.9,11,17,64,3.4
+9961,1608,Gym chalk bowl,Chalk left,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9980,1628,Skate tool,Truck tightness,Sports and games,Gym,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9984,1620,Surf wax,Wax layers and grip,Sports and games,Gym,crazy,Weekly,Pocket,Wet / splash,1,3,3,5,8,1,3,6,33.8,7.5,25.99,61,7.9,11,19,64,3.8

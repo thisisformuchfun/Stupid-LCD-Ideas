@@ -1,0 +1,40 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+477,6534,Airlock,Bubbles per minute and fermentation done check,Home brewing and wine,Basement,original,Daily,Handheld,Food contact,6,7,6,7,5,5,5,5,68.4,8.5,34.99,67,5.7,8,16,66,17.1
+686,6533,Fermenter lid,Days fermenting and bubble rate trend,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,6,7,6,7,5,5,5,5,66.4,8.5,34.99,67,5.7,8,32,66,17.1
+692,6541,Hydrometer jar,Gravity readings and ABV,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,6,7,6,7,5,5,5,5,66.4,8.5,34.99,67,5.7,8,32,66,17.1
+810,6537,Brew kettle,Boil minutes and hop addition times,Home brewing and wine,Basement,original,Weekly,Handheld,High heat,6,7,6,7,6,5,4,5,65.3,10.0,40.99,67,8.1,9,22,72,14.6
+819,6538,Mash tun lid,Mash temp hold and minutes left,Home brewing and wine,Basement,original,Weekly,Handheld,High heat,6,7,6,7,6,5,4,5,65.3,10.0,40.99,67,8.1,9,22,72,14.6
+1328,6546,Bottle conditioning crate,Days to carbonated,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,5,6,6,7,5,5,4,5,61.3,8.5,32.99,65,5.7,8,32,61,15.2
+1367,6547,Keg lid (homebrew),Pints left and carbonation days,Home brewing and wine,Basement,original,Weekly,Handheld,Cold / fridge,5,6,6,7,5,5,4,5,61.3,7.5,29.99,66,4.1,7,25,61,16.7
+1371,6563,Kombucha crock,Brew day and taste-test day,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,5,6,6,7,5,5,4,5,61.3,8.5,32.99,65,5.7,8,32,61,15.2
+1431,6561,Wine rack (cellar),Bottles by drink-by year,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,5,6,6,7,5,5,4,5,61.3,8.5,32.99,65,5.7,8,32,61,15.2
+1532,6535,Carboy,"Batch name, gravity log and rack date",Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,5,6,6,6,5,5,5,5,60.4,8.5,32.99,65,5.7,8,32,61,15.2
+1749,6542,Sanitizer bucket (brew),Mix date and contact time,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,5,6,6,6,5,5,4,5,59.3,8.5,32.99,65,5.7,8,32,61,15.2
+1762,6555,Wine kit box,Days into the kit schedule,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,5,6,6,6,5,5,4,5,59.3,8.5,32.99,65,5.7,8,32,61,15.2
+2917,6558,Wine bottle (homemade),Bottled date and drink window,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,5,7,5,4,4,5,54.7,9.0,33.99,64,6.2,9,32,56,11.8
+3054,6552,Brew log book,Batches and ratings,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3085,6539,Grain bag,Pounds and steep time,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3092,6540,Hop bag,Hops added and minute,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3134,6551,Recipe card (brew),Steps done,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3520,6569,Priming sugar bag,Dose for batch size,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,5,6,5,4,4,5,52.7,9.0,33.99,64,6.2,9,32,56,11.8
+3549,6556,Wine barrel bung,Topping-up due date,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,5,6,5,4,4,5,52.7,9.0,33.99,64,6.2,9,32,56,11.8
+3553,6550,Wort ice bath tub,Cool-down minutes,Home brewing and wine,Basement,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,25,56,13.3
+3555,6549,Yeast starter flask,Starter age,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,4,5,5,6,5,4,4,5,52.7,9.0,33.99,64,6.2,9,32,56,11.8
+4166,6548,Beer label,Brew date and batch,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,7,5,3,4,5,49.6,9.0,32.99,63,6.2,9,32,51,9.1
+4544,6565,Water kefir jar,Ferment hours,Home brewing and wine,Basement,original,Daily,Handheld,Food contact,3,4,5,6,5,3,4,5,49.6,9.0,31.99,62,6.2,9,16,51,9.4
+4922,6543,Bottle capper,Bottles capped,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+4923,6545,Bottling wand,Bottles filled,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+4925,6536,Brew bucket spigot,Volume left,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+4952,6553,Cider press,Gallons pressed,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5103,6562,Mead jug,Months aging,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5183,6564,SCOBY hotel jar,Feed date,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5284,6557,Wine barrel (oak),Months aging,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+8383,6566,Ginger bug jar,Feed date,Home brewing and wine,Basement,original,Daily,Handheld,Food contact,2,3,4,6,4,2,3,4,40.4,9.5,32.99,61,6.8,10,16,39,6.1
+8715,6571,Tasting glass (brew),Batches tasted,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,7,4,2,3,4,40.4,9.5,33.99,62,6.8,10,32,39,5.9
+9017,6544,Bottle tree,Bottles drying,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9127,6560,Cork bag,Corks left,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9128,6559,Corker,Corks driven,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9170,6568,Distilled water jug (brew),Gallons left,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9269,6554,Fruit crusher,Pounds crushed,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9362,6570,Hop scoop,Scoops,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9642,6567,Sake jar,Ferment days,Home brewing and wine,Basement,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1

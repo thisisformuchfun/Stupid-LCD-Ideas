@@ -1,0 +1,184 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+91,67,Shopping cart,"Running total, aisle map and item count",Public and city,Out in public,original,Daily,Large,Dry indoor,7,8,7,6,7,6,7,7,78.0,10.0,40.99,67,1.9,4,36,83,17.1
+134,92,Paper price tag,"Live price, unit price and sale countdown",Public and city,Out in public,original,Many times a day,Pocket,Dry indoor,6,7,8,8,4,7,6,3,76.2,3.5,14.99,68,2.0,3,5,59,40.0
+135,93,Shelf label,Live price and stock level,Public and city,Out in public,original,Many times a day,Pocket,Dry indoor,6,7,8,8,4,7,6,3,76.2,3.5,14.99,68,2.0,3,5,59,40.0
+225,147,Playground slide,Surface temp burn warning in summer,Public and city,Out in public,original,Daily,Large,Outdoor / UV,7,8,6,5,7,8,5,6,73.1,13.0,51.99,66,5.7,8,29,83,13.5
+310,195,Public trash can,Fill level for crews and pickup ETA,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,6,7,6,5,6,6,6,7,71.3,13.0,50.99,66,5.7,8,14,72,11.8
+355,222,Shopping basket,Running total of items inside,Public and city,Out in public,original,Daily,Handheld,Dry indoor,6,7,6,6,7,5,6,7,70.2,6.5,25.99,66,2.5,6,18,78,23.1
+378,234,Manual soap dispenser,Soap level for janitors and wash timer,Public and city,Out in public,original,Many times a day,Handheld,Wet / splash,5,6,7,6,6,5,6,7,69.8,7.5,28.99,65,5.1,6,8,67,17.2
+400,4754,Bus shelter bench,Next bus and crowding,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,6,7,6,7,6,5,4,5,69.3,7.0,28.99,67,6.2,8,4,72,20.7
+401,4755,Bus stop pole,Route numbers and next arrival from timetable,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,6,7,6,7,6,5,4,5,69.3,7.0,28.99,67,6.2,8,4,72,20.7
+447,263,Park bench,"Next bus, weather and air quality, solar powered",Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,6,7,6,5,6,5,6,6,68.9,13.0,50.99,66,5.7,8,14,72,11.8
+493,4824,Little free pantry box,Items available,Public and city,Street,original,Daily,Pocket,Outdoor / UV,6,7,6,7,5,6,4,5,68.4,7.0,28.99,67,6.2,8,9,66,20.7
+522,282,Blue mailbox,Last pickup done and next pickup time,Public and city,Out in public,original,Daily,Large,Outdoor / UV,6,7,6,5,6,5,7,6,68.0,13.0,50.99,66,5.7,8,29,72,11.8
+545,4783,Beach flag pole,Surf conditions flag color reason,Public and city,Street,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,6,5,5,67.6,7.0,27.99,66,6.2,8,9,66,21.4
+555,292,Drinking fountain,Water quality and filter status,Public and city,Out in public,original,Daily,Handheld,Wet / splash,6,7,5,5,6,7,6,6,67.6,8.5,32.99,65,6.2,9,16,72,18.2
+559,293,Fire hydrant,"Water pressure, last inspection and flow rating for crews",Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,6,7,5,4,6,8,5,6,67.6,13.5,51.99,65,6.2,9,14,72,11.5
+573,4770,Playground slide surface,Surface temp burn warning in summer,Public and city,Street,original,Daily,Pocket,High heat,6,7,6,6,5,7,4,5,67.6,8.0,31.99,66,8.7,9,6,66,18.8
+594,4835,DMV ticket stub,Number called vs yours,Public and city,Street,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,5,4,5,67.3,7.0,28.99,67,6.2,8,9,72,20.7
+728,329,Public recycling bin,What goes in which slot today,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,5,6,6,5,6,6,5,7,66.2,13.0,48.99,64,5.7,8,14,67,10.2
+729,330,Queue stanchion,Wait time from here,Public and city,Out in public,original,Daily,Handheld,Dry indoor,5,6,6,6,7,5,6,7,66.2,6.5,24.99,65,2.5,6,18,73,20.0
+842,4788,Public toilet door,Cleaned at time,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,5,6,6,7,6,5,4,5,65.3,7.0,27.99,66,6.2,8,4,67,17.9
+847,4756,Train station bench,Next departures,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,65.3,7.0,27.99,66,6.2,8,4,61,17.9
+928,4766,Dog waste bag dispenser,Bags left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,5,6,6,7,6,5,5,5,64.4,7.0,27.99,66,6.2,8,9,67,17.9
+934,4764,Park trash can lid,Fill level for the crew,Public and city,Street,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,5,5,64.4,7.0,27.99,66,6.2,8,9,61,17.9
+940,4780,Trail head sign,Trail conditions and closures,Public and city,Street,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,5,5,64.4,7.0,27.99,66,6.2,8,9,61,17.9
+985,413,Retail clothing hanger,"Size, price and other colors in stock",Public and city,Out in public,original,Daily,Pocket,Dry indoor,5,6,6,6,7,4,6,6,63.8,4.5,17.99,66,3.1,6,11,73,27.8
+1002,4883,Amusement park queue rail,Wait time from here,Public and city,Street,original,Daily,Pocket,Outdoor / UV,5,6,6,7,6,5,4,5,63.3,7.0,27.99,66,6.2,8,9,67,17.9
+1050,4822,Mailbox (blue) door,Last pickup today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,7.0,27.99,66,6.2,8,9,61,17.9
+1208,446,Handrail,Floor number and ice warning,Public and city,Out in public,original,Many times a day,Handheld,Outdoor / UV,4,5,5,6,6,7,5,6,62.4,9.5,34.99,63,6.2,9,7,62,11.4
+1263,457,Stop sign,Cross-traffic warning,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,5,6,4,4,6,8,5,6,62.0,14.0,51.99,64,6.8,10,14,67,9.6
+1269,459,Tip jar,Running total for the shift,Public and city,Out in public,original,Daily,Handheld,Dry indoor,4,6,5,6,7,5,6,7,62.0,7.0,26.99,65,3.0,7,18,73,14.8
+1323,4792,Baby changing station,Last sanitized,Public and city,Street,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,7.0,26.99,65,6.2,8,9,61,18.5
+1490,4769,Playground swing chain,Wear level for inspectors,Public and city,Street,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1517,496,Public restroom stall door,Occupied and time occupied,Public and city,Out in public,original,Daily,Handheld,Wet / splash,5,6,6,5,6,4,5,6,60.7,8.0,29.99,64,5.7,8,16,67,16.7
+1644,520,Wheelchair ramp,Slope and ice warning,Public and city,Out in public,original,Daily,Large,Outdoor / UV,5,6,4,4,6,8,5,6,60.0,14.0,51.99,64,6.8,10,29,67,9.6
+1647,522,Donation jar,Running total and goal,Public and city,Out in public,original,Weekly,Handheld,Dry indoor,4,6,5,6,7,5,6,7,60.0,7.0,26.99,65,3.0,7,36,73,14.8
+1777,547,Door push plate,Open hours and occupancy,Public and city,Out in public,original,Many times a day,Handheld,Outdoor / UV,4,5,5,6,7,4,5,6,59.1,9.5,34.99,63,6.2,9,7,68,11.4
+1803,4817,Fire hydrant cap,Flushed date and flow test,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,7.5,28.99,65,6.8,9,17,61,17.2
+1840,551,Stair step,Step count and slip warning,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,4,5,4,5,6,7,5,6,58.9,14.0,50.99,63,6.8,10,14,62,7.8
+1926,4848,Food truck window,Order number up,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
+1937,4825,Little free library,Books in and out,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
+1942,562,Mechanical turnstile,Crowd count and wait time,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,4,5,5,5,6,4,6,6,58.2,13.5,48.99,63,6.2,9,14,62,8.2
+1947,4790,Paper towel bin (public),Fill level,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,58.2,7.0,25.99,64,6.2,8,4,56,15.4
+1949,4775,Pickleball court net,Wait list count,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
+1953,4789,Public restroom sink,Soap left,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,58.2,7.0,25.99,64,6.2,8,4,56,15.4
+1966,4781,Trail marker post,Distance to the summit,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
+1995,572,Manhole cover,Water level below and gas warning,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,4,5,4,4,6,8,5,6,58.0,14.0,49.99,62,6.8,10,14,62,8.0
+2068,4815,Snow emergency route sign,Parking ban active,Public and city,Street,original,Weekly,Pocket,Cold / fridge,5,6,5,6,5,5,4,5,57.8,6.0,22.99,65,5.2,8,15,61,21.7
+2081,4884,Ride height sign,Kid tall enough check,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,5,7,5,5,4,5,57.8,7.5,28.99,65,6.8,9,9,56,13.8
+2085,4761,Stair rail (public),Last cleaned time,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,57.8,7.5,27.99,64,6.8,9,4,56,14.3
+2141,4765,Park recycling bin,Fill level,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,5,4,5,57.3,7.0,25.99,64,6.2,8,9,56,15.4
+2192,4752,Pay stub post,Spaces paid until when,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,56.7,7.5,27.99,64,6.8,9,4,56,14.3
+2201,4876,Zoo enclosure rail,Feeding time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,5,7,5,4,4,5,56.7,7.5,28.99,65,6.8,9,9,56,13.8
+2296,614,Bike rack (public),Open spots and secure check,Public and city,Out in public,original,Daily,Large,Outdoor / UV,4,5,5,5,6,5,5,6,56.2,13.5,48.99,63,6.2,9,29,62,8.2
+2322,4847,Clinic sign-in clipboard,Patients ahead,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2356,4869,Ferry gangway,Boarding countdown,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2401,4833,Library door,Hours and returns due,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2411,4799,Loading zone sign,Minutes allowed and time left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2421,4840,Mosque shoe rack,Shoes and prayer times,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2437,4834,Post office counter,Line length estimate,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2455,4801,Rideshare pickup sign,Zone and code,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2494,4774,Tennis court gate,Court reserved until,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2509,4757,Train ticket stub holder,Valid until,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2675,4784,Lifeguard chair,Swimmers counted,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2690,4767,Park water fountain spout,Last cleaned and water safe,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2705,4809,School zone sign,Active hours,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2735,635,Manual paper towel dispenser,Towels left,Public and city,Out in public,original,Many times a day,Handheld,Dry indoor,3,5,6,6,6,2,5,6,55.8,6.5,23.99,63,2.5,6,9,62,12.5
+2796,648,Gym locker,Locked and time used,Public and city,Out in public,original,Daily,Handheld,Dry indoor,4,5,5,5,6,4,5,6,55.1,7.0,25.99,64,3.0,7,18,62,15.4
+2815,4818,Fire hydrant marker flag,Hydrant location under snow,Public and city,Street,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,6,4,5,54.9,6.0,22.99,65,5.2,8,15,56,17.4
+2823,4771,Playground mulch,Depth below swings,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,6,4,5,54.9,7.5,27.99,64,6.8,9,17,56,14.3
+2879,4845,Hospital waiting chair,Wait estimate,Public and city,Street,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
+3391,707,Community notice board,Event countdowns and expired flyer removal,Public and city,Out in public,original,Weekly,Large,Outdoor / UV,4,5,5,5,6,3,6,6,53.1,13.5,48.99,63,6.2,9,58,62,8.2
+3394,710,Library return slot,Item checked in receipt,Public and city,Out in public,original,Weekly,Handheld,Outdoor / UV,4,5,5,5,6,4,5,6,53.1,9.5,34.99,63,6.2,9,29,62,11.4
+3421,720,Bollard,Pedestrian count and event info,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,3,5,4,5,6,4,5,6,52.9,14.0,50.99,63,6.8,10,14,62,5.9
+3469,722,Ballot drop box,Last pickup time,Public and city,Out in public,original,Weekly,Large,Outdoor / UV,4,5,4,5,6,5,5,6,52.7,14.0,50.99,63,6.8,10,58,62,7.8
+3483,4812,Detour sign,Detour end date,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,7.5,27.99,64,6.8,9,17,56,14.3
+3524,4811,Road work sign,Work end date,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,7.5,27.99,64,6.8,9,17,56,14.3
+3556,4753,Bike lane bollard,Bikes passed today,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,52.7,7.5,26.99,62,6.8,9,4,51,11.1
+3560,4760,Elevator button panel cover,Floors and wait estimate,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,52.7,7.5,26.99,62,6.8,9,4,51,11.1
+3561,4759,Escalator handrail,Rides and handrail cleaned time,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,52.7,7.5,26.99,62,6.8,9,4,51,11.1
+3566,4758,Subway turnstile arm,Riders through,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,52.7,7.5,26.99,62,6.8,9,4,51,11.1
+3633,736,Hotel do-not-disturb hanger,Room status,Public and city,Out in public,original,Daily,Pocket,Dry indoor,3,5,5,6,7,3,4,6,52.2,5.0,18.99,64,3.6,7,11,68,15.8
+3651,743,Swing set,Swing count and turn queue,Public and city,Out in public,original,Daily,Large,Outdoor / UV,3,5,4,5,7,5,5,6,52.0,14.0,50.99,63,6.8,10,29,68,5.9
+3696,4826,Bulletin board (park),Events this week,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,51.6,7.5,27.99,64,6.8,9,9,51,10.7
+3704,4808,Crossing flag bucket,Flags taken and returned,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,7,4,3,4,5,51.6,7.5,27.99,64,6.8,9,9,44,10.7
+3710,4863,Dog park bench,Dogs inside count,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,51.6,7.5,27.99,64,6.8,9,9,51,10.7
+3715,4779,Fitness trail sign,Exercise of the station and reps,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,51.6,7.5,27.99,64,6.8,9,9,51,10.7
+3747,4762,Public bench plaque,Sits today and memorial name,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,51.6,7.5,27.99,64,6.8,9,9,51,10.7
+3754,4791,Restroom towel roll,Towels left,Public and city,Street,original,Many times a day,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,51.6,7.5,26.99,62,6.8,9,4,51,11.1
+3925,4855,Bike repair stand (public),Tools present,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+3965,4798,Handicap parking sign,Space reserved and enforcement,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+3993,4782,Park map board,You are here and hours,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+4013,4768,Splash pad sign,Open hours and water temp,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+4117,810,Mannequin,Outfit price total,Public and city,Out in public,original,Daily,Large,Dry indoor,3,5,4,5,7,3,5,6,49.8,11.5,41.99,63,3.5,8,36,68,7.1
+4155,4836,Bank line rope,Wait time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4170,4802,Bike rack (sidewalk),Spots free,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4220,4797,Cart return sign,Carts out in the lot,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4230,4832,City hall door,Office hours,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4258,4862,Dog park water bowl,Water left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4278,4849,Farmers market stall sign,Market hours and today's picks,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,7.5,27.99,64,6.8,9,17,51,10.7
+4282,4816,Fire lane sign,Tow warning,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4286,4866,Fishing pier sign,Catch limits,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4372,4793,Mall directory,You are here and store hours,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4416,4846,Pharmacy counter bell,Line length,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4420,4787,Pier fishing rail,Tide time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4454,4778,Running track lane marker,Laps of this lane,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4472,4796,Shopping center cart corral,Carts returned,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4492,4879,Stadium seat back,Seat number and concession wait,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4493,4878,Stadium turnstile,Fans in,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4511,4800,Taxi stand sign,Cabs waiting,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4518,4888,Ticket booth window,Tickets left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4526,4873,Tour bus sign,Next tour,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4557,4889,Wristband check,Wristband level and expiry,Public and city,Street,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4664,4838,Ballot privacy sleeve,Ballot steps,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4889,866,Revolving door,Visitor count,Public and city,Out in public,original,Many times a day,Large,Outdoor / UV,2,4,4,5,6,3,5,6,47.8,14.0,48.99,61,6.8,10,14,57,4.1
+4902,4776,Baseball dugout bench,Innings and pitch count,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+4951,4839,Church door,Service times,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+4970,4813,Construction barrier,Days in place,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5124,4763,Park picnic table,Reserved until,Public and city,Street,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5151,4837,Polling station booth,Voters today,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5222,4777,Soccer field goal,Field reserved until,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5236,4819,Storm drain marker,Drains to river reminder,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5238,4804,Street tree grate,Water need for the tree,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5247,4842,Synagogue door,Service times,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+6558,4865,Duck pond sign,Do not feed bread count,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,8,4,2,3,4,44.4,8.0,28.99,63,7.3,10,9,39,6.9
+6560,4858,Public piano,Songs played today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,8,4,2,3,4,44.4,8.0,28.99,63,7.3,10,9,39,6.9
+6564,911,Ticket stub,Seat and countdown to show,Public and city,Out in public,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,2,4,5,44.2,5.5,19.99,63,4.1,8,22,68,15.0
+6626,916,Church pew,Hymn number and service time,Public and city,Out in public,original,Weekly,Large,Dry indoor,3,4,3,5,6,2,5,6,43.8,12.0,41.99,61,4.1,9,72,57,7.1
+7790,927,Coat check tag,Your coat number and claim time,Public and city,Out in public,original,Weekly,Pocket,Dry indoor,3,4,4,5,7,2,4,5,42.9,5.5,19.99,63,4.1,8,22,63,15.0
+7796,931,Public bathroom hand rail,Hand hygiene reminder,Public and city,Out in public,original,Daily,Handheld,Wet / splash,2,4,3,5,6,4,4,5,42.9,9.5,32.99,61,7.3,11,16,57,6.1
+7845,4877,Aquarium touch tank rail,Touches,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7849,4773,Basketball court backboard,Games today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7856,4864,Bird feeder (park),Seed left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7858,4786,Boardwalk bench,Sunset countdown,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7863,4885,Carousel horse pole,Rides today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7867,4859,Chess table (park),Games today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7869,4854,Coffee cart,Cups sold,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7871,4880,Concert venue rail,Show countdown,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7882,4887,Fairground stall sign,Prizes left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7884,4886,Ferris wheel gondola,Rotations,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7887,4795,Fountain coin rim,Coins tossed today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7895,4853,Hot dog cart umbrella,Dogs sold,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7898,4852,Ice cream cart,Flavors left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7906,4827,Lost pet poster board,Posters up,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7909,4882,Movie theater cup holder,Minutes to end,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7910,4875,Museum guestbook,Visitors from where,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7928,4861,Skate park rail,Grinds,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7933,4810,Speed bump,Cars over today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7935,4829,Statue plaque,Who and when,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7937,4841,Temple bell rope,Rings today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7938,4881,Theater seat number,Show time and intermission,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7949,939,Checkout divider bar,Next customer total,Public and city,Out in public,original,Daily,Pocket,Dry indoor,2,4,4,5,7,2,4,5,42.2,5.5,19.99,63,4.1,8,11,63,10.0
+7952,942,Voting booth,Booth number and time in use,Public and city,Out in public,original,Weekly,Large,Dry indoor,2,4,3,5,6,3,5,6,42.2,12.0,41.99,61,4.1,9,72,57,4.8
+8125,969,Seesaw,Balance meter,Public and city,Out in public,original,Weekly,Large,Outdoor / UV,2,4,3,5,9,3,4,6,41.1,14.5,50.99,62,7.3,11,58,75,3.9
+8175,4785,Beach shower,Water on time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8200,4867,Boat launch dock,Boats launched,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8201,4860,Bocce court (park),Games,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8292,4831,Courthouse bench,Wait time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8370,4857,Fountain spout cover,Bottles filled,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8409,4806,Hanging flower basket (city),Water day,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8410,4870,Harbor bollard,Ships tied,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8461,4868,Kayak rack (public),Kayaks out,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8492,4871,Lighthouse door,Visit hours,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8505,4794,Mall bench (food court),Sit time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8521,4874,Museum bench,Rest time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8528,4823,Newspaper box (city),Papers left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8610,4856,Public bike pump,Uses today,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8641,4772,Sandbox (park),Raked today check,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8649,4803,Scooter parking corral,Scooters parked,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8697,4807,Street sign post,Street name and block numbers,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8698,4851,Street vendor cart,Items left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8739,4872,Tourist map stand,Maps left,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8748,4890,Turnstile counter card,Daily attendance,Public and city,Street,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8758,4830,War memorial,Names and remembrance day,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8875,992,Offering plate,Total given,Public and city,Out in public,original,Weekly,Handheld,Dry indoor,2,4,3,5,7,3,4,5,39.8,8.0,27.99,61,4.1,9,36,63,7.1
+8906,1002,Hymnal,Page and verse,Public and city,Out in public,original,Weekly,Pocket,Dry indoor,2,4,3,5,6,1,4,6,38.9,6.0,20.99,61,4.7,9,22,57,9.5
+8926,4828,Town square sundial,Sun time,Public and city,Street,original,Daily,Pocket,Outdoor / UV,1,3,4,7,4,1,3,4,38.7,8.0,27.99,61,7.3,10,9,39,3.6
+9084,4844,Cemetery bench,Visits,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9085,4843,Cemetery gate,Hours,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9383,4814,Jersey barrier,Days in place,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9447,4820,Manhole cover (marked),Inspection date,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9451,4850,Market produce crate,Pounds left,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9563,4805,Planter box (city),Water day,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9797,4821,Utility pole tag,Pole number and inspection,Public and city,Street,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1

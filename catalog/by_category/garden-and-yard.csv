@@ -1,0 +1,258 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+25,22,Mailbox,"Mail has arrived, delivery time and outgoing-flag status",Garden and yard,Yard,original,Many times a day,Handheld,Outdoor / UV,8,8,7,7,6,5,7,6,82.2,8.5,35.99,68,5.1,6,7,77,22.2
+110,81,Cooler,Ice life left and internal temp for food safety,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,7,8,7,7,6,7,6,6,76.7,7.0,28.99,67,3.5,5,25,77,24.1
+120,86,Outdoor planter box,"Soil moisture, temp and harvest countdown",Garden and yard,Yard,original,Daily,Handheld,Wet / splash,7,7,7,7,6,5,6,7,76.4,7.5,30.99,67,5.1,6,16,72,22.6
+121,3530,Package drop box,Package inside and hours waiting,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,7,8,7,7,6,6,5,6,76.4,8.5,35.99,68,5.1,6,14,77,19.4
+149,102,Charcoal grill,Grate temp and coal life left on the lid,Garden and yard,Yard,original,Weekly,Large,High heat,7,8,7,7,6,6,6,6,75.6,13.5,55.99,67,7.5,7,43,77,12.5
+151,3496,Propane tank collar,Gas left and cook hours,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,7,8,7,7,6,7,5,6,75.6,8.5,35.99,68,5.1,6,29,77,19.4
+164,3541,Pool gate,Closed and latched check,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,7,8,6,6,5,8,6,5,74.9,9.0,36.99,67,5.7,8,14,71,18.9
+188,124,House number plaque,Backlit number for emergency responders at night,Garden and yard,Yard,original,Many times a day,Handheld,Outdoor / UV,6,7,6,6,7,7,6,7,74.4,9.0,35.99,66,5.7,8,7,78,16.7
+204,135,Floating pool thermometer,Temp plus chlorine and pH,Garden and yard,Yard,original,Daily,Handheld,Wet / splash,7,8,7,7,6,6,5,4,73.8,7.5,30.99,67,5.1,6,16,77,22.6
+245,162,Garden gate,Left-open alert for pets and kids,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,7,6,7,72.4,9.0,35.99,66,5.7,8,14,78,16.7
+281,3476,Fence gate latch,Closed check for dogs and pools,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,7,8,6,6,5,7,4,5,71.6,9.0,36.99,67,5.7,8,14,71,18.9
+319,200,Patio umbrella,UV index and wind warning to close it,Garden and yard,Yard,original,Daily,Large,Outdoor / UV,6,7,6,6,6,7,6,6,71.1,13.0,51.99,66,5.7,8,29,72,11.5
+328,205,Smoker,Chamber temp and wood chip timer,Garden and yard,Yard,original,Weekly,Large,High heat,7,7,6,6,6,6,6,6,70.7,14.0,55.99,66,8.1,9,43,72,12.5
+334,209,Fire pit,"Fire temp, ember safety and burn-ban notice",Garden and yard,Yard,original,Weekly,Large,High heat,6,7,6,6,7,7,6,7,70.4,14.0,55.99,66,8.1,9,43,78,10.7
+335,210,Hose nozzle,"Flow rate, gallons per plant and timer",Garden and yard,Yard,original,Weekly,Pocket,Wet / splash,6,7,7,7,7,5,6,6,70.4,5.5,22.99,68,5.7,6,19,78,26.1
+342,214,Snow shovel,Snow weight per scoop and strain warning,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,6,7,6,6,7,7,6,7,70.4,7.5,29.99,66,4.1,7,25,78,20.0
+344,216,Trampoline,Bounce height and simultaneous-jumper warning,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,6,7,6,6,7,7,6,7,70.4,13.0,51.99,66,5.7,8,58,78,11.5
+369,3528,Mailbox post,Mail waiting flag and pickup time,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,6,7,7,7,6,5,5,5,70.0,8.5,34.99,67,5.1,6,14,72,17.1
+387,238,Garden trowel,Soil temp and pH at the tip,Garden and yard,Yard,original,Weekly,Pocket,Outdoor / UV,6,7,6,6,6,5,6,8,69.6,7.0,27.99,66,6.2,8,17,72,21.4
+416,250,Bird feeder,Seed level and visits today,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,4,6,7,69.1,9.0,35.99,66,5.7,8,14,78,16.7
+437,3512,Hummingbird feeder,Nectar age and refill,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,6,7,7,7,5,5,4,5,68.9,8.5,34.99,67,5.1,6,14,66,17.1
+516,3491,Grill thermometer dome,Lid temp and cook progress,Garden and yard,Yard,original,Weekly,Handheld,High heat,6,7,7,7,6,5,4,6,68.2,9.5,38.99,67,7.5,7,22,72,15.4
+566,294,Kiddie pool,"Water temp, chlorine level, drain day",Garden and yard,Yard,original,Weekly,Large,Wet / splash,6,7,5,6,6,7,6,6,67.6,12.5,49.99,66,6.2,9,65,72,12.0
+646,3537,Pool chemical float,Chlorine left and refill,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,6,7,6,6,5,6,5,6,66.9,8.0,31.99,66,5.7,8,32,66,18.8
+665,321,Pool skimmer,Debris load and chlorine level,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,6,7,5,6,6,6,5,7,66.7,8.5,33.99,66,6.2,9,32,72,17.7
+666,322,Rain barrel,Gallons stored and overflow warning,Garden and yard,Yard,original,Weekly,Large,Wet / splash,6,7,5,6,6,5,6,7,66.7,12.5,49.99,66,6.2,9,65,72,12.0
+705,3409,Raised bed corner,Soil moisture and plant date,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,5,5,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
+822,3412,Plant marker,"Variety, planted date and harvest countdown",Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,6,7,6,7,6,5,4,5,65.3,9.0,36.99,67,5.7,8,29,72,16.2
+871,372,Garden stake,"Plant name, planted date and days to harvest",Garden and yard,Yard,original,Daily,Pocket,Outdoor / UV,5,6,6,6,7,4,6,7,65.1,7.0,26.99,65,6.2,8,9,73,18.5
+884,377,Garden hose,Gallons used and leak detection at the spigot end,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,6,7,6,5,6,6,64.9,9.0,34.99,65,5.7,8,29,67,14.3
+901,383,Analog rain gauge,Rain total and weekly trend,Garden and yard,Yard,original,Daily,Pocket,Outdoor / UV,5,6,6,7,6,4,5,6,64.7,7.0,27.99,66,6.2,8,9,67,17.9
+929,390,Doormat,Steps in and out today and mud alert,Garden and yard,Yard,original,Many times a day,Handheld,Outdoor / UV,5,6,5,6,8,4,5,7,64.4,9.5,36.99,65,6.2,9,7,79,13.5
+1032,421,Garden gnome,Soil moisture and frost warning for the bed,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,5,7,6,5,8,4,5,7,63.3,9.0,34.99,65,5.7,8,14,84,14.3
+1112,425,Watering can,Water poured per plant and plant-by-plant log,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,5,6,6,6,7,4,6,7,63.1,8.0,30.99,65,5.7,8,32,73,16.1
+1147,436,Bird bath,"Water temp, freeze warning and refill alert",Garden and yard,Yard,original,Daily,Handheld,Wet / splash,5,6,5,6,6,4,5,7,62.4,8.5,32.99,65,6.2,9,16,67,15.2
+1159,440,Grill brush,Bristle loss warning,Garden and yard,Yard,original,Weekly,Handheld,High heat,5,6,5,6,7,7,5,6,62.4,10.5,39.99,65,8.6,10,22,73,12.5
+1212,448,Analog outdoor thermometer,Min/max and frost alert,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,5,6,7,7,5,4,5,3,62.2,8.5,32.99,65,5.1,6,14,61,15.2
+1216,3511,Bird bath bowl,"Water level, algae, and refill",Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,5,6,6,7,5,4,4,5,62.2,9.0,34.99,65,5.7,8,14,61,14.3
+1302,467,Fertilizer bag,Dose for area and last applied,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,7,4,6,7,61.6,9.5,36.99,65,6.2,9,29,73,13.5
+1310,473,Seed packet,Planting countdown for your frost dates,Garden and yard,Yard,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,7,4,6,7,61.6,7.5,28.99,65,6.8,9,17,73,17.2
+1334,3493,Charcoal chimney,Coals ready countdown,Garden and yard,Yard,original,Weekly,Handheld,High heat,5,6,6,7,5,5,4,5,61.3,10.0,38.99,65,8.1,9,22,61,12.8
+1420,482,Sun lounger,UV exposure and sunscreen reapply timer,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,5,6,5,6,7,6,5,6,61.3,13.5,51.99,65,6.2,9,58,73,9.6
+1516,495,Mechanical sprinkler,Coverage time and inches applied,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,5,6,6,6,7,4,5,6,60.7,8.0,30.99,65,5.7,8,32,73,16.1
+1545,3543,Hot tub cover,Locked and chemical check day,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,6,4,5,60.4,9.0,34.99,65,5.7,8,29,61,14.3
+1562,3538,Pool test strip vial,Strips left and last reading,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,5,6,6,6,5,5,5,5,60.4,8.0,30.99,65,5.7,8,32,61,16.1
+1586,3408,Grow bag,Water need by weight,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,4,4,5,60.2,9.0,34.99,65,5.7,8,14,61,14.3
+1587,3447,Hanging basket hook,Water need by weight,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,4,4,5,60.2,9.0,34.99,65,5.7,8,14,61,14.3
+1594,3406,Seed starting tray,Days to germination and water status,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,4,4,5,60.2,9.0,34.99,65,5.7,8,14,61,14.3
+1595,3449,Self-watering pot reservoir,Water left days,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,4,4,5,60.2,9.0,34.99,65,5.7,8,14,61,14.3
+1658,526,Birdhouse,Nesting status and egg count,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,5,5,6,4,5,8,59.8,9.5,35.99,64,6.2,9,29,67,13.9
+1744,3459,Rain barrel spigot,Gallons stored and overflow,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,9.0,34.99,65,5.7,8,29,61,14.3
+1759,3571,Tree watering bag,Gallons left and refill,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,9.0,34.99,65,5.7,8,29,61,14.3
+1766,540,Patio chair,Seat surface temp warning in summer,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,4,5,5,6,6,6,5,6,59.3,9.5,34.99,63,6.2,9,14,62,11.4
+1804,3501,Fire pit cover,Fire out check before covering,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1808,3458,Hose bib cover,Freeze protection on,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,5,6,5,6,5,6,4,5,58.9,8.0,30.99,65,4.6,8,25,61,16.1
+1842,552,Welcome sign,Rotating message and weather,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,4,6,6,6,7,3,5,6,58.9,9.0,34.99,65,5.7,8,14,73,11.4
+1864,555,Ice scraper,Windshield temp and refreeze countdown,Garden and yard,Yard,original,Daily,Pocket,Cold / fridge,4,6,5,6,7,4,5,6,58.4,6.0,22.99,65,5.2,8,8,73,17.4
+1875,3434,Compost bin lid,Green-brown ratio and turn reminder,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,4,4,5,58.2,9.0,34.99,65,5.7,8,29,61,14.3
+1876,3433,Compost tumbler handle,Turns and days to finished compost,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,4,4,5,58.2,9.0,34.99,65,5.7,8,29,61,14.3
+1880,3431,Garden thermometer stake,Soil temp for planting,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,4,4,5,58.2,9.0,34.99,65,5.7,8,29,61,14.3
+2066,3488,Patio table umbrella base,Wind warning to close umbrella,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
+2091,581,Pond,"Water temp, oxygen and fish feed",Garden and yard,Yard,original,Daily,Large,Wet / splash,5,6,4,5,6,4,5,6,57.6,13.0,48.99,64,6.8,10,32,67,10.2
+2155,3514,Squirrel baffle,Squirrel attempts foiled,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,5,7,8,4,3,4,6,57.3,8.5,32.99,65,5.1,6,29,49,9.1
+2165,604,Firewood stack,Seasoning moisture percentage,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,5,6,4,5,7,4,5,7,56.9,14.0,52.99,64,6.8,10,58,73,9.4
+2166,3553,Backyard zip line trolley,Rides and cable tension,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,7,5,6,4,5,56.9,9.5,35.99,64,6.2,9,29,56,11.1
+2483,3418,Strawberry pot,Berries ripe and water,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2523,3448,Window box liner,Water need,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2546,630,Wind chime,Wind speed and gust alert,Garden and yard,Yard,original,Daily,Pocket,Outdoor / UV,4,5,5,6,7,3,5,6,56.0,7.5,27.99,64,6.8,9,9,68,14.3
+2696,3540,Pool ladder rail,Climbs and slip warning,Garden and yard,Yard,original,Daily,Handheld,Wet / splash,4,5,5,6,5,5,4,5,55.8,8.5,31.99,64,6.2,9,16,56,12.5
+2724,3552,Treehouse ladder,Climbs and weight warning,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,7,5,5,4,5,55.8,9.5,35.99,64,6.2,9,29,56,11.1
+2776,642,Salt spreader,Rate per square foot and pet-safe check,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,4,5,5,5,6,6,5,6,55.3,8.0,28.99,63,4.6,8,25,62,13.8
+2794,647,Flagpole,Wind speed and half-staff notice,Garden and yard,Yard,original,Daily,Large,Outdoor / UV,4,5,5,5,6,4,5,6,55.1,13.5,48.99,63,6.2,9,29,62,8.2
+2833,3550,Tree swing rope,Rope wear and branch check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,6,4,5,54.9,9.5,34.99,63,6.2,9,29,56,11.4
+2855,3515,Bird nesting box,Eggs and fledge countdown,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,7,5,4,4,5,54.7,9.5,35.99,64,6.2,9,29,56,11.1
+3081,3422,Fruit tree ring,Water need and fertilizer date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3083,3429,Garden journal,Planting log and frost dates,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3128,3559,Plant food bottle,Feeds left and next feed,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3141,3546,Sandbox lid,Covered check for cats,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3150,3432,Soil test kit cap,pH and NPK readings saved,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3165,3413,Tomato stake clip,Fruit count and blight check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3183,3471,Yard waste bag,Bags filled and pickup day,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3225,3483,Deck railing,Loose post check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3248,3430,Frost cloth,Frost nights covered,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
+3250,3457,Garden hose hanger,Hose drained before freeze,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
+3253,3490,Grill cover,Grill cooled before covering,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3256,3544,Hot tub step,Soaks and time-limit warning,Garden and yard,Yard,original,Weekly,Handheld,High heat,4,5,5,6,5,5,4,5,53.8,10.5,38.99,64,8.6,10,22,56,10.3
+3281,3506,Outdoor fireplace guard,Ember warning,Garden and yard,Yard,original,Weekly,Handheld,High heat,4,5,5,6,5,5,4,5,53.8,10.5,38.99,64,8.6,10,22,56,10.3
+3290,3410,Raised bed cover hoop,Frost cover on check,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
+3324,3569,Tree tie,Tie tightness and girdling warning,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3331,3466,Weed killer jug,Area sprayed and rain-free hours needed,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3339,702,Pool float,Sun exposure and UV warning,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,4,5,4,6,7,5,4,6,53.6,9.0,33.99,64,6.8,10,32,68,11.8
+3396,712,Shed door,Tool-out list and lock status,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,4,5,5,5,6,4,5,6,53.1,13.5,48.99,63,6.2,9,58,62,8.2
+3418,719,Tomato cage,Plant height and ripe count,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,4,5,7,4,5,7,52.9,10.0,36.99,64,6.8,10,29,68,10.8
+3471,3568,Bypass pruners,Cuts and blade sharpness,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3488,3502,Firewood rack cover,Wood dryness months,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3494,3453,Hose shutoff valve,Minutes open,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3500,3465,Lawn fertilizer bag,Area covered and next feed date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3509,3510,Mosquito dunk tub,Dunks left and 30-day replace,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3517,3487,Patio cushion bin,Cushions stored before rain,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3518,724,Pet waste station,Bags left and refill alert,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,4,5,5,5,6,3,5,5,52.7,9.5,34.99,63,6.2,9,14,62,11.4
+3533,3498,Smoker water pan,Water left and refill time,Garden and yard,Yard,original,Weekly,Handheld,High heat,4,5,5,6,5,4,4,5,52.7,10.5,38.99,64,8.6,10,22,56,10.3
+3534,3454,Soaker hose,Run time and water used,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3538,3456,Sprinkler head (pop-up),Coverage check and broken head flag,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3564,3548,Slide ladder,Kid climbs,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,3,4,5,7,5,4,4,5,52.7,9.5,34.99,63,6.2,9,14,51,8.6
+3567,3547,Swing seat,Swings and chain wear,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,3,4,5,7,5,4,4,5,52.7,9.5,34.99,63,6.2,9,14,51,8.6
+3641,738,Clothesline,Dryness estimate from humidity and wind,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,4,5,5,5,6,3,5,6,52.0,13.5,48.99,63,6.2,9,58,62,8.2
+3679,3551,Tire swing,Spins and rope wear,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,5,4,5,51.8,9.5,34.99,63,6.2,9,29,51,8.6
+4105,3500,Fire pit grate,Burn hours and ash full,Garden and yard,Yard,original,Weekly,Handheld,High heat,3,4,5,6,5,5,4,5,49.8,10.5,37.99,63,8.6,10,22,51,7.9
+4127,3563,Slug pellet jar,Pellets left and pet warning,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,9.5,33.99,62,6.2,9,29,51,8.8
+4165,3517,Bee watering dish,Water left,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4197,3442,Bulb planter,Bulbs planted and bloom forecast,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4260,3531,Doorstep planter,Water and bloom,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4294,3444,Flower bed sign,Bloom schedule,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4375,3518,Mason bee house,Tubes filled,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4394,3529,Newspaper box,Papers waiting count,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4436,3460,Rain chain basin,Rain fallen this storm,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4468,3407,Seedling humidity dome,Humidity dome vent reminder,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4542,3509,Wasp trap,Wasps caught and empty reminder,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,4,3,4,5,49.6,9.5,34.99,63,6.2,9,29,44,8.6
+4551,3499,Wood-fired pizza peel,Pizzas launched,Garden and yard,Yard,original,Weekly,Handheld,High heat,3,4,5,7,5,3,4,5,49.6,10.5,37.99,63,8.6,10,22,51,7.9
+4582,3494,Charcoal bag,Cooks left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,6,6,5,3,4,5,49.1,9.0,31.99,62,5.7,8,29,51,9.4
+4645,831,Lawn chair,Sun exposure time,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,4,5,6,48.9,10.0,36.99,64,6.8,10,29,74,8.1
+4700,3455,Drip line emitter,Clog check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4701,3533,Driveway reflector,Plow line,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
+4724,3423,Fruit tree trunk guard,Rodent damage check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4742,3554,Hammock stand,Swing minutes and load,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4754,3561,Insecticidal soap bottle,Spray date and repeat reminder,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4779,3450,Plant saucer (outdoor),Standing water mosquito warning,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4780,3539,Pool cover reel,Covered days,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4797,3534,Sidewalk salt shaker,Ice zones salted,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
+4809,3417,Squash vine stake,Vine borer check reminder,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4823,3570,Tree stake,Years staked and remove date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4877,857,Lawn edge marker,Mow height and next mow date,Garden and yard,Yard,original,Weekly,Pocket,Outdoor / UV,3,5,4,5,6,3,5,6,47.8,8.0,28.99,63,7.3,10,17,62,10.3
+4883,862,Pruning shears,Cut count and blade sanitize reminder,Garden and yard,Yard,original,Weekly,Pocket,Outdoor / UV,3,5,4,5,7,3,5,6,47.8,8.0,28.99,63,7.3,10,17,68,10.3
+4908,3416,Bean teepee,Days to harvest,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4931,3516,Butterfly feeder,Nectar left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4953,3507,Citronella candle bucket,Burn hours left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4981,3415,Cucumber trellis net,Cukes ready count,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4984,3481,Deck board,Stain date and splinter check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4985,3520,Deer fence post,Breach check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5012,3477,Fence board,Rot check and stain date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5029,7243,Garden hose nozzle (pro),Gallons used today,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5030,3404,Garden kneeler,Kneeling minutes and weeding streak,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5031,7256,Garden rain gauge (pro),Rain this week,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5032,7249,Garden sprayer (pump),Pressure and mix,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5033,3421,Garlic bed marker,Harvest countdown,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5039,3425,Grape vine wire,Bunches and spray date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5040,3464,Grass seed bag,Area covered and germination days,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5046,3492,Grill grate,Cooks since cleaned,Garden and yard,Yard,original,Weekly,Handheld,High heat,3,4,5,6,5,3,4,5,47.6,10.5,37.99,63,8.6,10,22,51,7.9
+5057,3567,Hedge shears,Hedge trimmed date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5059,3419,Herb spiral,Herbs ready to cut,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5113,3562,Neem oil bottle,Spray days,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5117,3555,Outdoor shower head,Water temp and minutes,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5129,3414,Pepper plant cage,Peppers ripe count,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5145,7395,Plant cover dome,Frost nights,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5155,3420,Potato grow bag,Days to dig,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5160,3521,Rabbit fence,Damage check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5191,7398,Seed bank tin,Seed packets and viability years,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5217,3535,Snow stake marker,Depth,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5241,3513,Suet cage,Suet left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5277,3452,Watering can rose,Gallons poured,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5281,3475,Wheelbarrow tire,Pressure,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5290,3435,Worm tower lid,Feed day,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5315,3503,Log splitter maul,Logs split,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,4,3,3,4,47.1,9.5,34.99,63,6.2,9,29,44,8.6
+5506,878,Hammock,Swing time and load,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,3,5,4,5,8,3,4,6,46.7,14.0,50.99,63,6.8,10,58,74,5.9
+6040,898,Loppers,Branch diameter readout,Garden and yard,Yard,original,Weekly,Pocket,Outdoor / UV,3,4,4,5,7,3,4,6,45.3,8.0,27.99,61,7.3,10,17,63,10.7
+6041,899,Mulch bag,Coverage area left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,3,4,4,5,6,2,5,6,45.3,10.0,34.99,61,6.8,10,29,57,8.6
+6042,900,Picnic table,Shade time and bug forecast,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,3,4,4,5,7,2,5,6,45.3,14.0,48.99,61,6.8,10,58,63,6.1
+6615,3549,Playhouse door,Kids inside count,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,9.5,33.99,62,6.2,9,14,39,5.9
+7019,7255,Garden hat (crazy),Sun hours,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,10.5,37.99,63,7.3,11,29,46,2.6
+7994,3443,Daffodil bulb bag,Bulbs left to plant,Garden and yard,Yard,original,Weekly,Pocket,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,7.5,26.99,62,6.8,9,17,39,7.4
+7995,3468,Dandelion digger,Weeds dug,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+7999,3424,Fruit picker pole,Fruit picked,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8000,3523,Garden scarecrow hat,Birds scared,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8002,3508,Hanging fly trap,Flies caught,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8013,3462,Lawn aerator shoes,Holes punched,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8021,3522,Mole hill flag,New hills count,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8030,3536,Pool noodle,Swims,Garden and yard,Yard,original,Weekly,Handheld,Wet / splash,2,3,5,7,4,2,3,4,42.0,8.5,29.99,62,6.2,9,32,39,6.7
+8048,3467,Weed puller lever,Weeds pulled,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8050,3524,Yard flamingo,Days in yard and wind count,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8103,956,Porch swing,Swing count and load,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,2,4,4,5,8,2,4,6,41.6,14.0,48.99,61,6.8,10,58,69,4.1
+8376,3486,Garden bench plaque,Sit minutes,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8377,3525,Garden spinner,Wind spins,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8591,3542,Pool towel rack,Towels dry,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8690,3485,Stepping stone path,Steps,Garden and yard,Yard,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8846,3557,Potting soil bag,Pots filled left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,40.0,9.5,32.99,61,6.2,9,29,39,6.1
+8871,3495,Wood chips bag,Smoke sessions left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,40.0,9.5,32.99,61,6.2,9,29,39,6.1
+8936,3479,Arbor,Vine growth,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8939,3428,Asparagus bed sign,Harvest days left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8982,3426,Berry cane tie,Canes and pruning year,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9007,3560,Bone meal box,Feeds left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9028,3472,Brush pile tag,Burn permit date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9118,7257,Compost turn stick,Turn reminder,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9159,3446,Dahlia tuber tag,Variety and dig-up date,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9163,3482,Deck stain bucket,Boards stained,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9167,3441,Dibber,Holes made,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9206,7252,Edging spade,Feet edged,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9230,3478,Fence paint can,Panels painted,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9282,3405,Garden apron pocket,Seed packets in pocket,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9283,3411,Garden bed edging,Weeds pulled this week,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9284,7254,Garden boot rack,Boots dry,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9285,3474,Garden cart handle,Loads hauled,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9286,3526,Garden flag pole,Flag up days,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9287,7250,Garden fork,Beds turned,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9288,7244,Garden glove clip,Gloves present,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9289,3438,Garden hoe,Rows weeded,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9290,7246,Garden kneeling bench,Weeding minutes,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9291,7392,Garden path edging,Feet edged,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9292,3439,Garden rake,Area raked,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9293,3556,Garden sink,Veggies washed,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9294,3519,Garden snake guard,Snake spotted log,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9295,7251,Garden spade,Holes dug,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9296,7245,Garden tote,Tools present,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9297,3564,Garden twine,Ties made,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9298,7248,Garden twist tie,Ties,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9326,7386,Grass catcher bag,Fill level,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9332,3497,Grill tool hook,Tools present,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9342,3461,Half-moon lawn edger,Feet edged,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9343,3440,Hand cultivator,Minutes worked,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9365,3532,House number post,Visibility check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9401,3505,Kindling box,Kindling left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9418,7390,Lawn bag holder,Bags filled,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9419,3463,Lawn roller,Passes,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9420,3470,Lawn sign stake,Days posted,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9421,7253,Lawn spike shoes,Holes,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9422,3436,Leaf mold bag,Months to ready,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9423,7389,Leaf scoop hands,Scoops,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9425,3473,Leaf tarp,Loads dragged,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9472,3469,Moss scraper,Area cleared,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9479,3437,Mulch fork,Loads moved,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9480,7393,Mulch ring,Ring depth,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9502,3489,Outdoor rug,Days since hosed,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9526,3527,Path reflector stake,Path marked check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9527,3484,Patio paver,Weeds between pavers,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9538,3480,Pergola beam,Shade hours,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9539,3558,Perlite bag,Mix ratio,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9559,3565,Plant clips,Clips in use,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9560,7247,Plant label (copper),Variety,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9564,3451,Planter wheels,Pot moved for sun,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9594,3566,Pruning saw,Cuts,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9621,3427,Rhubarb crown marker,Harvest window,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9631,3572,Root barrier,Roots blocked,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9632,3445,Rose cone,Winter cover check,Garden and yard,Yard,original,Weekly,Handheld,Cold / fridge,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,25,39,6.9
+9634,7396,Row marker string,Rows planted,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9658,7399,Seed swap envelope,Seeds traded,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9659,7397,Seed tape,Feet planted,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9664,7388,Shears holster,Shears present,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9710,3545,Splash pad drain,Clog check,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9711,3504,Splitting wedge,Logs split,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9731,7387,String trimmer line spool,Line left,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9736,3573,Stump marker,Rot progress,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9786,7394,Tree ring mat,Weeds blocked,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9837,7391,Yard cart (dump),Loads,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9852,1013,Deck brush,Board coverage,Garden and yard,Yard,original,Weekly,Pocket,Outdoor / UV,2,3,4,5,7,2,3,5,37.8,8.0,26.99,60,7.3,10,17,58,7.4
+9854,1015,Leaf bag,Fill level,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,5,8,2,3,5,37.8,10.0,33.99,60,6.8,10,29,64,5.9
+9855,1016,Leaf rake,Area raked,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,4,5,8,2,3,5,37.8,10.0,33.99,60,6.8,10,29,64,5.9
+9886,1024,Fence post,Property line marker and fence check date,Garden and yard,Yard,original,Weekly,Large,Outdoor / UV,2,3,3,5,6,2,4,5,37.3,14.5,48.99,60,7.3,11,58,52,4.1
+9918,1034,Wheel hoe,Rows cultivated,Garden and yard,Yard,original,Weekly,Handheld,Outdoor / UV,2,3,3,5,6,2,3,5,36.2,10.5,35.99,61,7.3,11,29,52,5.6

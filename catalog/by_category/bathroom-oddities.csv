@@ -1,0 +1,143 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+725,1199,Toilet flush lever,Flush count and full vs half flush coach,Bathroom oddities,Bathroom,crazy,Many times a day,Pocket,Wet / splash,4,6,5,7,8,4,5,9,66.4,6.5,25.99,66,6.8,9,5,79,15.4
+944,1201,Urinal,Aim score and hydration color hint,Bathroom oddities,Bathroom,crazy,Many times a day,Handheld,Wet / splash,4,6,5,6,8,4,5,9,64.4,8.5,32.99,65,6.2,9,8,79,12.1
+1319,7681,Squatty stool,Posture score,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,3,6,5,8,5,3,4,9,61.6,6.5,25.99,66,6.8,9,10,61,11.5
+1320,7682,Toilet seat ring cushion,Sit minutes and leg numbness warning,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,3,6,5,8,5,3,4,9,61.6,6.5,25.99,66,6.8,9,10,61,11.5
+1697,1200,Urinal cake,Days of freshness left and aim accuracy,Bathroom oddities,Bathroom,crazy,Many times a day,Pocket,Wet / splash,3,5,4,7,9,4,4,9,59.8,7.0,26.99,65,7.3,10,5,80,11.1
+1768,7671,Shower thinking bench,Ideas had in the shower log,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,6,6,8,5,2,4,9,59.3,6.0,23.99,66,6.2,8,10,61,8.3
+1866,1225,Shower drain grate,Hair clog countdown,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,4,6,4,6,8,4,4,8,58.4,7.0,26.99,65,7.3,10,10,79,14.8
+2156,7679,Plunger trophy stand,Clogs defeated this year,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Wet / splash,2,6,6,8,5,2,4,9,57.3,8.0,31.99,66,5.7,8,32,61,6.3
+2175,1217,Toilet bowl rim,Cleanliness score by zone,Bathroom oddities,Bathroom,crazy,Daily,Large,Wet / splash,3,5,4,6,9,4,5,9,56.9,13.0,47.99,63,6.8,10,32,80,6.3
+2197,1216,Toilet tank float,Silent refill counter,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Wet / splash,4,6,4,5,8,5,5,8,56.7,9.0,33.99,64,6.8,10,32,79,11.8
+2202,1226,Bath tub appliques,Slip warning when wet,Bathroom oddities,Bathroom,crazy,Daily,Handheld,Wet / splash,3,5,4,6,8,6,4,8,56.7,9.0,33.99,64,6.8,10,16,74,8.8
+2227,7684,Bathroom key fob (giant),Times borrowed,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,5,8,5,2,4,9,56.4,6.5,24.99,65,6.8,9,10,56,8.0
+2236,7705,Floss medal,Flossing streak award,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,5,8,5,2,4,9,56.4,6.5,24.99,65,6.8,9,10,56,8.0
+2251,7703,Mirror sticky note,Affirmations of the day,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,5,8,5,2,4,9,56.4,6.5,24.99,65,6.8,9,10,56,8.0
+2266,7674,Shower song lyrics card,Songs sung per shower,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,5,8,5,2,4,9,56.4,6.5,24.99,65,6.8,9,10,56,8.0
+2270,7665,Toilet lid book stand,Pages read per session,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,5,8,5,2,4,9,56.4,6.5,24.99,65,6.8,9,10,56,8.0
+2271,7704,Toothbrush race card,Family brush race leaderboard,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,5,8,5,2,4,9,56.4,6.5,24.99,65,6.8,9,10,56,8.0
+2751,1238,Face cloth,Bacteria age,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,3,5,4,6,9,4,5,8,55.6,7.0,25.99,64,7.3,10,10,80,11.5
+2754,1228,Makeup sponge,Days in use and bacteria warning,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,4,5,8,55.6,5.5,20.99,65,4.1,8,11,80,14.3
+2845,7673,Shower fog mirror,Fog-free minutes,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,4,8,4,2,4,9,54.9,7.0,26.99,65,7.3,10,10,49,7.4
+2846,7672,Shower whiteboard crayon,Notes written in the steam,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,5,4,8,5,2,4,9,54.9,7.0,26.99,65,7.3,10,10,56,7.4
+2955,1219,Toothbrush cap,Germ age of the brush head,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,3,5,8,54.4,5.5,20.99,65,4.1,8,11,74,14.3
+2979,7686,Decorative towel,Days since anyone dared use it,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,2,5,5,8,5,2,4,9,54.4,6.5,24.99,65,6.8,9,19,56,8.0
+3027,7670,Shower beer holder,Sips per shower,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,2,5,5,8,5,2,4,9,54.4,6.5,24.99,65,6.8,9,19,56,8.0
+3366,1232,Cologne cap,"Sprays applied today, too-many warning",Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3368,1221,Floss pick,Teeth flossed count,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,3,5,4,6,9,3,4,8,53.3,7.0,25.99,64,7.3,10,10,80,11.5
+3369,1213,Hair gel jar,Hold level today vs humidity,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,2,5,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3377,1231,Perfume bottle,Sprays left and projection strength,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,2,5,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3380,1208,Rinse cup,Rinse timer for kids,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,3,5,4,6,8,3,4,8,53.3,7.0,25.99,64,7.3,10,10,74,11.5
+3382,1227,Shaving mirror,Fog-free countdown and stubble length,Bathroom oddities,Bathroom,crazy,Daily,Handheld,Wet / splash,3,5,4,6,8,3,4,8,53.3,9.0,33.99,64,6.8,10,16,74,8.8
+3385,1206,Tongue scraper,Scrape count and breath score,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,3,5,4,6,9,3,4,8,53.3,7.0,25.99,64,7.3,10,10,80,11.5
+3577,1243,Bath thermometer duck (adult),Adult soak temp and timer,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Wet / splash,3,5,4,6,8,4,4,8,52.4,9.0,33.99,64,6.8,10,32,74,8.8
+3690,1234,Bath toy net,Mold check on toys,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,8,4,5,8,51.6,9.0,32.99,63,6.8,10,32,74,9.1
+3783,1215,Bath pillow,Soak time and water temp,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Wet / splash,3,5,4,6,8,3,4,8,51.3,9.0,33.99,64,6.8,10,32,74,8.8
+3794,1210,Hair curler,Curl time and hold rating,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,2,5,8,51.3,5.5,20.99,65,4.1,8,22,74,14.3
+3801,1209,Nail polish bottle,Days since applied and chip forecast,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,2,5,8,51.3,5.5,20.99,65,4.1,8,22,74,14.3
+3892,1236,Septic-safe paper roll,Sheets used per visit,Bathroom oddities,Bathroom,crazy,Many times a day,Pocket,Dry indoor,2,5,3,6,9,3,4,8,51.1,6.0,22.99,65,4.7,9,5,80,8.7
+3894,1224,Bathroom tile grout line,Mold creep tracker,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,3,5,3,6,9,4,4,8,50.9,7.5,27.99,64,7.9,11,19,80,10.7
+3895,1220,Dental pick,Plaque spots found,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Dry indoor,3,5,3,6,8,4,4,8,50.9,6.0,22.99,65,4.7,9,22,74,13.0
+3915,1204,Back scrubber,Reach coverage map of your back,Bathroom oddities,Bathroom,crazy,Daily,Handheld,Wet / splash,3,5,3,6,9,2,4,8,50.7,9.5,34.99,63,7.3,11,16,80,8.6
+4064,1202,Toilet seat cover dispenser,Covers left,Bathroom oddities,Bathroom,crazy,Many times a day,Pocket,Dry indoor,2,4,4,6,8,2,4,8,50.2,5.5,19.99,63,4.1,8,5,69,10.0
+4633,7680,Toilet flush rope (pull chain),Flushes per hour,Bathroom oddities,Bathroom,crazy,Many times a day,Pocket,Wet / splash,1,4,3,8,4,1,3,9,49.1,7.5,27.99,64,7.9,11,5,44,3.6
+4861,7702,Toilet paper menu,Sheets per use stats,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,4,9,48.2,7.5,27.99,64,7.9,11,10,51,3.6
+5322,1237,Hand towel hook,Hands dried today,Bathroom oddities,Bathroom,crazy,Many times a day,Pocket,Wet / splash,2,4,4,5,9,2,3,8,47.1,7.0,24.99,62,7.3,10,5,75,8.0
+5326,9495,Back scratcher,Itches solved,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5328,7683,Bathroom door mustache,"Occupied or free, fancy",Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5329,7695,Bathroom joke book,Jokes read,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5330,7706,Bathroom lock sign (fancy),Royal throne occupied,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5331,9486,Bathroom mirror note,Pep talks,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5377,9501,Floss (crazy),Feet flossed this year,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5447,7693,Shower curtain map,"Your location on the world map, today",Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5448,7694,Shower curtain periodic table,Element of the day,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5449,7675,Shower poof,Lather level,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,4,1,3,9,47.1,7.5,27.99,64,7.9,11,10,44,3.6
+5473,7692,Toilet goldfish sticker,Aim encouragement,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5474,9484,Toilet paper (printed),Puzzles solved,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5475,7677,Toilet paper fold point,Hotel fold detected,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,4,3,8,5,1,3,9,47.1,7.5,27.99,64,7.9,11,10,51,3.6
+5515,1229,Eyelash curler,Squeeze time and pressure,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,2,4,3,6,9,2,4,8,46.7,6.0,21.99,63,4.7,9,11,75,9.1
+5520,1212,Scrunchie,Hours in ponytail and tension,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Worn / skin,2,4,3,6,9,2,4,8,46.7,7.0,24.99,62,6.3,10,10,75,8.0
+5521,1211,Shower cap,Steam level and hair-safe check,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,4,3,6,9,2,4,8,46.7,7.5,26.99,62,7.9,11,10,75,7.4
+5523,1207,Wooden toothpick,Picks used and gum warning,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,2,4,3,6,9,2,4,8,46.7,6.0,21.99,63,4.7,9,11,75,9.1
+5538,1235,Toilet roll storage tower,Rolls in reserve,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Dry indoor,3,4,5,6,8,2,4,5,46.4,7.0,24.99,62,3.0,7,36,69,12.0
+5552,1218,Bath salts jar,Scoops left and soak mood,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Dry indoor,2,4,4,6,8,2,4,8,46.2,7.5,26.99,62,3.5,8,36,69,7.4
+5640,9505,Bathroom rug (crazy),Toes,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5816,9500,Mouthwash cup (crazy),Gargles,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5864,7708,Robe belt,Knot count,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,4,1,3,9,45.8,7.5,26.99,62,7.9,11,10,39,3.7
+5878,9487,Shower curtain (funny),Guest laughs,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5879,9475,Shower singing shelf,Songs performed,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5880,7707,Shower song stone,Songs sung on the stone,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5912,9485,Toilet golf mat,Putts,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5913,9482,Toilet lid cover (crazy),Laughs,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5914,9481,Toilet seat (themed),Sits,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5915,9483,Toilet tank decal,Flushes,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+6100,9479,Bath bomb (crazy),Fizz seconds,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6101,7690,Bath crayons,Wall art minutes,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,4,1,3,9,45.1,7.5,27.99,64,7.9,11,19,44,3.6
+6102,7676,Bath duck army,Ducks in formation,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6103,7701,Bath salt hourglass,Soak time,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6104,7662,Bath sponge on a stick,Back coverage map,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,4,1,3,9,45.1,7.5,27.99,64,7.9,11,19,44,3.6
+6105,7688,Bath tea bag,Steep time for you,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6106,9506,Bathroom door lock (crazy),Toddler lock-ins,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6107,9509,Bathroom grout (moldy),Mold spread,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6108,7696,Bathroom guest book,Visitors signed,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6109,7669,Bathroom tile coaster,Drink on the tub ledge,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,4,1,3,9,45.1,7.5,27.99,64,7.9,11,19,44,3.6
+6110,7716,Bathroom tile mosaic,Missing tiles count,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,4,1,3,9,45.1,7.5,27.99,64,7.9,11,19,44,3.6
+6111,9476,Bathtub book tray,Pages wet,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6131,9478,Bubble bath bottle,Bubble height,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6260,7685,Guest soap,Days unused because it is too pretty,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6265,9503,Hair clog (drain),Mass,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6320,7689,Mermaid tail blanket,Fin swish count,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6413,7691,Rubber duck (giant),Bath laps around it,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6432,9504,Shower drain (crazy),Hair-ball size,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6433,7663,Shower loofah rope,Swing count,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,4,1,3,9,45.1,7.5,27.99,64,7.9,11,19,44,3.6
+6486,7697,Tissue box cover (knitted),Tissues left,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,4,1,3,9,45.1,7.5,27.99,64,7.9,11,19,44,3.6
+6488,7666,Toilet roll origami holder,Fold quality for guests,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6489,7664,Toilet seat warmer cover,Seat warmth estimate from body heat,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6490,7667,Toilet spray guard,Splash events blocked,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,4,1,3,9,45.1,7.5,27.99,64,7.9,11,19,44,3.6
+6543,1233,Hair dryer hook,Drying time estimate,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,2,4,3,5,8,2,4,8,44.7,6.0,20.99,61,4.7,9,11,69,9.5
+6557,1205,Bath glove,Scrub pressure,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,4,3,6,9,1,3,8,44.4,7.5,26.99,62,7.9,11,10,75,7.4
+6562,1203,Soap on a rope,Washes left on the rope,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Wet / splash,2,4,3,6,9,1,3,8,44.4,7.5,26.99,62,7.9,11,10,75,7.4
+6691,9480,Bath confetti,Pieces in the drain,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6692,7719,Bath fizz rocket,Launch fizz time,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6693,9477,Bath pillow (crazy),Naps in the tub,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6694,7712,Bath pirate ship,Voyages in the tub,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6695,9490,Bath salts (crazy),Soaks,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6696,9510,Bathroom calendar,Days until spa day,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6697,9512,Bathroom candle (crazy),Spa nights,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6698,9507,Bathroom fan cover (crazy),Dust bunnies,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6699,9489,Bathroom plant (fern),Steam hours,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6700,9511,Bathroom seashell,Ocean sounds,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6701,7711,Bathroom snorkel,Underwater minutes in the tub,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6702,9508,Bathroom tile (cracked),Cracks,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6704,9513,Bathtub rubber duck (captain),Voyages,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6877,7710,Cotton ball pyramid,Balls stacked,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,4,1,3,9,43.8,7.5,26.99,62,7.9,11,19,39,3.7
+7074,7699,Hair catcher sculpture,Hair collected art,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7079,7714,Hand towel animal,Towel art rating,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7203,9494,Loofah (crazy),Scrubs,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7275,9497,Nose hair tweezers,Hairs plucked,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7418,9496,Pumice stone (crazy),Feet smoothed,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7447,9502,Retainer (lost),Days lost,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7496,7718,Shaving foam sculpture,Height of the beard,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7505,9493,Shower cap (shower-singer),Concerts,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7520,7709,Slipper boat,Wet slippers count,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,4,1,3,9,43.8,7.5,26.99,62,7.9,11,19,39,3.7
+7540,9491,Soap (novelty),Shape lost per use,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7541,7700,Soap bar sculpture,Carving progress,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,4,1,3,9,43.8,7.5,26.99,62,7.9,11,19,39,3.7
+7543,9492,Soap on a rope (crazy),Drops avoided,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7626,7678,Toilet brush with a face,Mood of the brush,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7627,7687,Toilet paper crown,Rolls worn as hat,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7629,7698,Toilet roll doll cover,Rolls hidden,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7630,7713,Toilet roll pyramid,Rolls stacked by the kids,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7632,7668,Toilet tank aquarium lid,Pretend fish count,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7633,7715,Toilet tank lid clay sculpture,Art pieces exhibited,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7639,9499,"Toothbrush (old, cleaning)",Grout scrubbed,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7640,9498,Toothpaste cap (lost),Days missing,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7643,9488,Towel (monogram),Guests forbidden from using,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7644,7717,Towel turban crown,Royal minutes,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7752,1240,Body scrub jar,Scoops left,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,2,4,3,6,9,1,4,8,43.6,7.5,26.99,62,7.9,11,19,75,7.4
+7843,1214,Wig stand,Last washed and style age,Bathroom oddities,Bathroom,crazy,Weekly,Handheld,Dry indoor,2,4,3,5,8,2,4,8,42.7,8.0,27.99,61,4.1,9,36,69,7.1
+8076,1241,Foot pumice,Callus smoothness meter,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,2,4,3,5,9,2,3,8,41.6,7.5,26.99,62,7.9,11,19,75,7.4
+8733,1242,Toe separator,Polish dry timer,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,1,3,8,40.4,6.0,20.99,61,4.7,9,22,75,9.5
+9850,1223,Q-tip box lid,Ear safety reminder flash,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,1,3,4,5,9,3,3,5,38.2,5.5,18.99,61,4.1,8,11,70,5.3
+9869,1239,Exfoliating mitt,Dead skin removed estimate,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Wet / splash,1,4,3,5,9,1,3,8,37.8,7.5,26.99,62,7.9,11,19,75,3.7
+9888,1222,Cotton round pad,Pads left,Bathroom oddities,Bathroom,crazy,Daily,Pocket,Dry indoor,1,3,4,5,8,2,3,5,37.1,5.5,18.99,61,4.1,8,11,64,5.3
+9998,1230,Tweezer case,Hairs plucked today,Bathroom oddities,Bathroom,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,5,32.4,6.0,20.99,61,4.7,9,22,70,4.8

@@ -1,0 +1,51 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+1469,6764,Child bike seat,Kid aboard and buckled,Cycling,Road,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,9.5,36.99,65,6.2,9,14,61,13.5
+1788,6785,Bike rack strap (car),Strapped check,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1793,6742,Chain wear card,Chain stretch percent,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,5,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+2338,6757,Cycling bottle,Sips per ride and refills,Cycling,Road,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2458,6746,Saddle bag (bike),Tools present,Cycling,Road,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+3214,6778,Bike registration sticker,Serial number and registry,Cycling,Road,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3310,6745,Spare tube bag,Tubes present and size,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3473,6748,Chain lube bottle,Miles since lube,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3919,6775,Bike flag (tall),Visibility rides,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+3920,6776,Bike lock holder,Lock present,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+3921,6774,Bike mirror,Cars behind checks,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+3922,6762,Bike pannier clip,Locked on check,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+3924,6771,Bike reflector (wheel),Clean check,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+3926,6779,Bike route map holder,Turns left,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+3927,6763,Bike trailer cover,Kids aboard,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+4314,6754,Handlebar tape,Miles and tear check,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4525,6759,Top tube bag,Snacks left on ride,Cycling,Road,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4667,6744,Bike patch kit,Patches left,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4827,6777,U-lock key,Spare key present,Cycling,Road,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4913,6747,Bike multi-tool,Fixes,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4914,6791,Bike pump head (floor),Pumps,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4915,6743,Bike tire lever,Flats fixed,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5047,6781,Group ride sign-in sheet,Riders present,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5698,6767,Cycling cap (crazy),Rides,Cycling,Road,original,Daily,Handheld,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,10.5,37.99,63,7.3,11,14,46,2.6
+7855,6773,Bike horn (squeeze),Honks,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,10.0,34.99,61,6.8,10,14,39,5.7
+8164,6755,Bar end plug,Plugged check,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8184,6772,Bike bell (commuter),Rings per ride,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8185,6756,Bike bottle cage,Bottles carried,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8187,6766,Bike glove gel pad,Miles,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8188,6765,Bike helmet visor,Rides,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8190,6782,Bike race number,Race countdown,Cycling,Road,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8191,6783,Bike trainer mat,Indoor ride hours,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8265,6769,Cleat cover,cafe walks,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8304,6780,Cycling club jersey,Group rides,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8305,6768,Cycling shoe buckle,Tension setting,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8371,6760,Frame bag,Gear inside,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8408,6761,Handlebar bag,Items inside,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8559,6770,Pedal straps,Rides,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8689,6758,Stem cap ride card,Ride distance logged,Cycling,Road,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8983,6749,Bike cleaning brush,Washes,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8984,6753,Bike cover (outdoor),Rain nights covered,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8985,6752,Bike hook (ceiling),Bikes hung,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8986,6784,Bike shoe bag,Pairs packed,Cycling,Road,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+8987,6751,Bike stand (repair),Repairs,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8988,6786,Bike tube box,Tubes in stock,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8989,6750,Bike wash bucket,Washes,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9076,6788,Cassette tool,Swaps,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9086,6789,Chain whip,Uses,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9531,6790,Pedal wrench,Pedals installed,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9712,6787,Spoke wrench,Truing done,Cycling,Road,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
