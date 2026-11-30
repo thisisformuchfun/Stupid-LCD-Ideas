@@ -1,0 +1,109 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+183,5303,Suitcase handle,Bag weight vs airline limit as you lift it,Travel and luggage,Airport,original,Weekly,Handheld,Dry indoor,7,8,7,7,6,6,5,6,74.4,6.0,24.99,68,1.9,4,36,77,28.0
+398,5330,Baggage claim tag stub,Carousel number and bags out,Travel and luggage,Airport,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
+408,5326,Gate seat,Boarding group called,Travel and luggage,Airport,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
+488,5387,Itinerary card,Next leg and check-in time,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+535,5306,Carry-on tag,"Gate, seat and boarding group",Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,6,67.8,4.5,18.99,68,3.1,6,22,72,31.6
+658,5314,Boarding pass wallet,Gate and boarding time,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,4,6,66.7,4.5,18.99,68,3.1,6,22,72,31.6
+802,5386,Visa folder,Entry deadline and stay days left,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+813,7299,Flight connection card,Minutes to make the connection,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,4,5,65.3,4.5,18.99,68,3.1,6,22,72,31.6
+828,5328,Airport security bin,Items in bin checklist,Travel and luggage,Airport,original,Many times a day,Pocket,Dry indoor,5,6,6,7,5,5,4,5,65.3,4.5,17.99,66,3.1,6,5,61,27.8
+839,5333,Immigration line rope,Wait time,Travel and luggage,Airport,original,Many times a day,Pocket,Dry indoor,5,6,6,7,5,5,4,5,65.3,4.5,17.99,66,3.1,6,5,61,27.8
+999,5325,Airport cart,Gate distance and walking time,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1034,5335,Hotel key card holder,Room number and checkout,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1096,5388,Trip budget envelope,Spent vs budget today,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1354,7300,Gate change card,New gate and walk time,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1395,5310,Passport cover,Expiry and stamps count,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1408,5368,Rental car key fob holder,Return time and fuel due,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1428,5308,Toiletry bag,Liquids count vs 3-1-1 rule,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1558,5369,Parking ticket (airport),Days parked and cost,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1607,5324,Lavatory door (plane),Occupied and line,Travel and luggage,Airport,original,Many times a day,Pocket,Dry indoor,4,5,6,7,5,4,4,5,60.2,4.5,16.99,64,3.1,6,5,56,23.5
+1723,5313,Document pouch,Docs present check,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1734,5331,Lost luggage form folder,Claim number and status,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1741,5356,Pet travel carrier tag,Pet ID and flight,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1746,7302,Rental car return card,Return time and fuel level,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1758,5311,Travel wallet,Currencies held and exchange rate cheat,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1884,5340,Luggage weight strap,Pounds on the hook,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,4,4,5,58.2,4.5,17.99,66,3.1,6,22,61,27.8
+1905,5367,City pass card,Attractions left and value,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1946,5323,Overhead bin door,Space left,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2277,5370,Airport shuttle ticket,Next shuttle,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2336,5363,Cruise lanyard,Excursion times,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2396,5353,Kids travel bag,Activities left for the flight,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2467,5321,Seat back pocket card,Flight time left and meal time,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2504,5364,Tour group flag,Group count and meet time,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2505,5365,Tour ticket,Entry time slot,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2511,5347,Travel guidebook,Places visited vs planned,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2621,5375,Beach umbrella pole,Wind warning,Travel and luggage,Airport,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2667,5336,Hotel door latch (travel),Locked check,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2880,5382,Jet lag card,Hours to shift sleep by,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,5,7,5,4,4,5,54.7,5.0,18.99,64,3.6,7,22,56,21.1
+2907,5383,Time zone card,Home time vs local time,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,5,7,5,4,4,5,54.7,5.0,18.99,64,3.6,7,22,56,21.1
+3060,7298,Checked bag receipt,Bag tag number and status,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3108,5305,Luggage strap,Bag ID and flight number,Travel and luggage,Airport,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3119,5307,Packing cube,Contents and outfits per cube,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3160,5354,Stroller gate tag,Stroller check status,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3161,5304,Suitcase zipper pull,Locked check and TSA lock code hint,Travel and luggage,Airport,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3167,7306,Travel day bag,Items for the plane checklist,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3168,7315,Travel medicine pouch,Doses packed,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3220,5319,Compression socks (flight),Flight hours worn,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3671,5337,Portable door wedge,Placed check,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,3,4,5,6,5,5,4,5,51.8,5.0,17.99,62,3.6,7,11,51,16.7
+3740,5366,Museum pass,Museums left on pass,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3761,5374,Ski pass holder,Lifts ridden today,Travel and luggage,Airport,original,Daily,Pocket,Cold / fridge,3,4,5,7,5,3,4,5,51.6,6.0,21.99,63,5.2,8,8,51,13.6
+3774,5322,Tray table (seat),Locked upright reminder before landing,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+4200,5360,Bus luggage tag,Destination stop,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4238,5377,Cooler bag (beach),Ice hours left,Travel and luggage,Airport,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4243,5389,Currency coin purse,Coins and value,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4324,5372,Hostel locker padlock,Locked and code,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4406,5334,Passport stamp page,Countries this year,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4417,5348,Phrasebook,Phrases learned,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4486,5351,Souvenir bag,Items bought and weight,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4519,5390,Tip guide card,Tip customs for this country,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4530,5349,Travel journal,Days logged,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4531,5357,Travel water bottle,Refills on trip,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4678,5339,Cable lock (luggage),Locked to rack,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4681,5355,Car seat travel bag,Car seat checked or carried,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4708,5385,Embassy contact card,Address and phone,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4819,5380,Travel first aid pouch,Items used,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4820,5384,Travel insurance card,Policy and hotline,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4821,5338,Travel lock,Locked status,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4979,7305,Cruise excursion ticket,Meet time,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4980,5362,Cruise luggage tag,Cabin and deck,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5001,5352,Duty-free bag seal,Seal intact for connection,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5008,5318,Eye mask (travel),Sleep hours on flight,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5014,7304,Ferry vehicle tag,Lane and boarding time,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5068,7301,Hotel shuttle card,Next pickup,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5079,5343,Laundry bag (travel),Dirty clothes count,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5106,5312,Money belt (travel),Cash hidden,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5108,5381,Motion sickness band,Hours worn,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5112,5315,Neck wallet,Items present,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5268,7303,Train seat reservation card,Car and seat,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5269,5316,Travel adapter pouch,Countries supported list,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5270,5309,Travel bottle set,Ounces left per bottle,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+6561,5329,Shoe bin (security),Shoes back on count,Travel and luggage,Airport,original,Many times a day,Pocket,Dry indoor,2,3,4,7,4,2,3,4,44.4,5.5,19.99,63,4.1,8,5,39,10.0
+7650,7307,Travel shoe bag (crazy),Shoes packed vs worn,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7850,5376,Beach chair,Sun hours,Travel and luggage,Airport,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7894,5373,Hostel bunk curtain,Bed occupied,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7923,5378,Sand-shedding beach mat,Sand shaken off,Travel and luggage,Airport,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7929,5358,Snack pouch (travel),Snacks left,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8144,7297,Airport lounge pass,Visits left,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8347,5361,Ferry luggage cart,Bags,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8380,5327,Gate bench seat,Charging-free hours waited,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8595,5350,Postcard set (travel),Cards to send,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8666,5344,Sink stopper (travel),Hotel sink laundry,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8716,5371,Taxi receipt,Fare and tip,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8744,5359,Train luggage rack,Bags placed,Travel and luggage,Airport,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+9155,5332,Customs form pen,Forms filled,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9301,5341,Garment bag (travel),Suits packed,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9439,7296,Luggage cart coin,Cart returned,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9440,7313,Luggage stretch strap,Weight estimate by stretch,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9673,5342,Shoe bag (travel),Pairs packed,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9699,5379,Snorkel bag,Gear present,Travel and luggage,Airport,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9775,5320,Travel blanket,Flights,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9776,7311,Travel blanket bag,Flights,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9777,7308,Travel bottle (silicone),Ounces left,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9778,5345,Travel clothesline,Items drying,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9779,7314,Travel jewelry roll,Pieces packed,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9780,5317,Travel pillow strap,Flights used,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9781,7310,Travel pillowcase,Nights used,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9783,7309,Travel toothbrush case,Days wet,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9784,5346,Travel umbrella,Rain days on trip,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9785,7312,Travel umbrella case,Rain days,Travel and luggage,Airport,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

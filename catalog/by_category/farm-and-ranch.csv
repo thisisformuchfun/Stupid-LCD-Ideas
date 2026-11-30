@@ -1,0 +1,149 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+396,5699,Water tank float,Tank level and fill rate,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,7,6,6,5,5,69.6,9.0,36.99,67,5.7,8,14,72,16.2
+483,5689,Feed bucket,Scoops fed and next feeding time,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,9.0,36.99,67,5.7,8,14,72,16.2
+550,5729,Cattle ear tag (visual),Animal number and treatment record,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,5,5,67.6,9.0,35.99,66,5.7,8,14,66,16.7
+551,5708,Chicken run gate,Closed at dusk check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,7,4,5,67.6,9.0,35.99,66,5.7,8,14,66,16.7
+552,5709,Coop door latch,Locked against raccoons,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,7,4,5,67.6,9.0,35.99,66,5.7,8,14,66,16.7
+598,5704,Egg nest box,Eggs today per box,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,7,6,5,4,5,67.3,9.0,36.99,67,5.7,8,14,72,16.2
+631,5776,Tractor PTO shield,Guard on check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,9.5,37.99,66,6.2,9,14,66,15.8
+677,5706,Brooder box,Chick age and temp band,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
+678,5819,Calving pen sign,Due date and checks,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
+689,5697,Hay barn door,Bales left in storage and days of feed,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,6,7,6,7,6,5,5,5,66.4,9.0,36.99,67,5.7,8,29,72,16.2
+791,5835,Medicated feed tag,Withdrawal period countdown,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,5,6,5,5,65.6,9.0,35.99,66,5.7,8,29,66,16.7
+801,5834,Vet kit (farm),Meds and withdrawal dates,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,5,6,5,5,65.6,9.0,35.99,66,5.7,8,29,66,16.7
+856,5782,Grain bin ladder,Entry log and safety lockout,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,65.1,9.5,37.99,66,6.2,9,29,66,15.8
+914,5690,Feed bin lid,Pounds left and reorder date,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,5,5,5,5,64.4,9.0,35.99,66,5.7,8,29,66,16.7
+959,5810,Livestock trailer gate,Latched check,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,4,5,64.0,9.5,37.99,66,6.2,9,29,66,15.8
+1027,5836,Farm chore board,Chores done today,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,7,6,5,4,5,63.3,9.0,34.99,65,5.7,8,14,67,14.3
+1028,5791,Farm stand cash box,Sales and honor box count,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,9.0,34.99,65,5.7,8,14,61,14.3
+1051,5801,Maple sap bucket,Sap gallons and pour day,Farm and ranch,Farm,original,Daily,Pocket,Cold / fridge,5,6,6,7,5,5,4,5,63.3,5.5,21.99,66,4.7,7,8,61,22.7
+1331,5727,Calf bottle,Feedings and ounces,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1332,5728,Calf hutch,Calf age and weaning date,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1335,5702,Chicken feeder (hanging),Feed left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1336,5703,Chicken waterer (gallon),Water left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1355,5719,Goat milking stand,Milk pounds today,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1357,5695,Hay feeder ring,Hay left and waste estimate,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1360,5735,Horse stall nameplate,Horse feeding plan,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1372,5820,Lambing jug,Ewe due date and lamb count,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1484,5777,Implement hitch pin,Pinned check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,9.5,36.99,65,6.2,9,14,61,13.5
+1488,5746,Paddock gate,Closed check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,9.5,36.99,65,6.2,9,14,61,13.5
+1502,5700,Stock tank ice breaker,Ice thickness on the tank,Farm and ranch,Farm,original,Daily,Handheld,Cold / fridge,5,6,5,6,5,6,4,5,60.9,8.0,30.99,65,4.6,8,13,61,16.1
+1542,5781,Grain bin hatch,Bushels stored and moisture,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,9.0,34.99,65,5.7,8,29,61,14.3
+1666,5818,Frost alert flag,Frost tonight for crops,Farm and ranch,Farm,original,Daily,Handheld,Cold / fridge,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,13,61,16.1
+1714,5813,4-H record book,Animal weight gain and expenses,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,9.0,34.99,65,5.7,8,29,61,14.3
+1718,5795,Beehive frame,Honey fill and brood check date,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,9.0,34.99,65,5.7,8,29,61,14.3
+1739,5752,Pasture gate sign,Rotation day for this paddock,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,9.0,34.99,65,5.7,8,29,61,14.3
+1740,5753,Pasture stake,Grass height and rotate date,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,9.0,34.99,65,5.7,8,29,61,14.3
+1922,5792,Farm stand price board,Prices and sold-out items,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,9.0,33.99,64,5.7,8,14,56,11.8
+2067,5698,Silage bag,Days since filled and feed left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
+2349,5793,Egg sales cooler,Dozens left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2350,5705,Egg skelter,Eggs and oldest date,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2366,5691,Grain scoop,Scoops per animal,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2377,5694,Hay bale twine,Bales fed this week,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2380,5743,Horse feed scoop,Pounds per horse,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2410,5701,Livestock water bucket,Refills today,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2617,5817,Barn thermometer card,Barn temp for animals,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2652,5807,Farm gate padlock,Locked check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2655,5750,Gate chain,Chained check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2656,5714,Goose pen gate,Closed check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2663,5826,Hog pen gate,Latched check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2699,5716,Rabbit hutch door (farm),Latched check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2720,5775,Tractor seat,Hours on tractor,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2729,5773,Water trough float valve,Fill check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2860,5707,Chick feeder tray,Feed left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
+2875,5718,Goat feeder,Feed left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
+2876,5823,Goat kid bottle,Feedings,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
+2894,5824,Pig trough,Feed left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
+2898,5717,Rabbit water crock,Water left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
+3076,5804,Firewood cord stack,Cords left this winter,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3086,5754,Grazing chart,Days on this pasture,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3219,5730,Cattle chute,Head caught count,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3228,5771,Ditch gate,Water turn schedule,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3239,5833,Farm first aid box,Supplies left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3251,5783,Grain probe,Moisture readings,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3252,5780,Grain sample cup,Moisture test result,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3263,5770,Irrigation gate valve,Water on minutes,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3279,5786,Orchard ladder,Picks and stable check,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3301,5696,Round bale cover,Bales stored and moisture,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3312,5803,Sugaring pan,Boil progress to syrup,Farm and ranch,Farm,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
+3470,5799,Bee feeder (hive),Syrup left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3474,5724,Cheese cave shelf,Wheel age and flip day,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3475,5723,Cheese press,Press time and weight,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3507,5692,Mineral feeder,Mineral left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3529,5764,Seed bag (farm),Acres planted,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3530,5765,Seed drill hopper lid,Seed left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3689,5759,Barn cat bowl,Cat fed and mouse count,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,51.6,9.5,34.99,63,6.2,9,14,51,8.6
+3969,5742,Horse fly spray bottle,Sprays and last applied,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+4018,5726,Teat dip cup,Dips,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+4021,5725,Udder wash bucket,Cows washed,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+4091,5751,Cattle guard,Cattle escapes,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,9.5,33.99,62,6.2,9,29,51,8.8
+4145,5787,Apple picking bag,Pounds picked,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4167,5789,Berry flat,Pints picked,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4203,5722,Butter churn (hand),Churn minutes and butter forming,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4263,5828,Duck egg basket,Eggs collected,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4275,5814,Fair entry tag,Entry class and judging time,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4277,5809,Farm dog bowl,Fed check,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4297,5788,Fruit bin (orchard),Bins filled,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4315,5745,Hay net (slow),Hay left,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4322,5741,Horse grooming box,Grooming done today,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4369,5808,Mailbox (farm road),Mail waiting,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4373,5755,Manure fork,Stalls mucked,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4374,5802,Maple tap spile,Days tapped,Farm and ranch,Farm,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4434,5827,Rabbit nesting box,Kits count and age,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4448,5710,Roost bar,Birds roosting count,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4546,5816,Weather vane (barn),Wind and rain coming,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4665,5748,Barbed wire fence clip,Breaks found,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4716,5766,Fertilizer spreader hopper,Acres spread,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4746,5797,Hive entrance reducer,Setting by season,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4748,5733,Hoof trimming knife,Hooves trimmed,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4772,5747,Pasture fence post,Post count and down post,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4783,5798,Queen excluder,Queen check date,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4826,5715,Turkey pen tag,Days to processing,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4899,5779,Baler twine box,Twine left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4976,5768,Crop row marker,Variety and harvest date,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4997,5713,Duck pond tub,Water change day,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5015,5767,Field stake,Row and planting date,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5038,5763,Grain sack,Pounds left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5060,5796,Hive tool,Inspections,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5064,5794,Honey jar label,Harvest date and hive,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5095,5756,Manure pile,Compost days and temp,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5120,5712,Oyster shell feeder,Shell left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5161,5772,Rain barrel (farm),Gallons stored,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5184,5736,Saddle rack,Saddle cleaned date,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5186,5693,Salt lick holder,Lick left,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5196,5821,Sheep shearing stand,Fleeces sheared,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5250,5738,Tack trunk,Tack inventory,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+7892,5744,Horse treat bag,Treats given,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,10.0,34.99,61,6.8,10,14,39,5.7
+7913,5825,Pig wallow marker,Mud level in heat,Farm and ranch,Farm,original,Daily,Handheld,High heat,2,3,4,7,4,2,3,4,42.4,11.0,38.99,62,9.2,11,11,39,5.1
+8168,5758,Barn broom,Aisles swept,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8170,5760,Barn swallow nest,Fledge countdown,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8215,5737,Bridle hook,Bridle present,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8295,5721,Cream skimming ladle,Cream skimmed,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8335,5711,Dust bath box,Uses,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8344,5832,Farm truck tailgate,Loads hauled,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8411,5761,Hay hook,Bales moved,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8421,5734,Hoof pick (barn),Picks,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8424,5739,Horse lead rope,Hours used,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8495,5811,Livestock show halter,Shows entered,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8501,5740,Lunge line,Lunge minutes,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8514,5720,Milk strainer,Strains,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8575,5762,Pitchfork,Forkfuls,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8614,5829,Quail cage,Eggs and feed,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8628,5815,Ribbon board (barn),Ribbons won,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8643,5769,Scarecrow (farm),Birds deterred,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8769,5757,Wheelbarrow (barn),Loads mucked,Farm and ranch,Farm,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8932,5830,Alpaca halter,Walks,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9023,5732,Branding iron rack,Brands per day,Farm and ranch,Farm,original,Weekly,Handheld,High heat,2,3,4,6,4,2,3,4,38.4,11.0,37.99,61,9.2,11,22,39,5.3
+9079,5731,Cattle sorting stick,Cattle sorted,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9130,5784,Corn crib,Bushels stored,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9227,5785,Feed mixing barrel,Ration batches,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9229,5806,Fence line marker,Last checked,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9351,5778,Hay rake tine,Tines broken,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9435,5831,Llama pack saddle,Load,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9596,5790,Pumpkin cart,Pumpkins sold,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9678,5812,Show stick,Shows,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9741,5749,T-post driver,Posts driven,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9791,5800,Uncapping knife,Frames uncapped,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9816,5774,Windmill well cap,Water drawn,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9831,5805,Woodlot marker,Trees cut and regrowth,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9832,5822,Wool bag,Pounds of wool,Farm and ranch,Farm,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7

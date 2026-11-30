@@ -1,0 +1,134 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+745,1725,Chicken waterer,Water left and freeze alert,Pets and farm,Pets,crazy,Daily,Handheld,Outdoor / UV,5,6,5,6,7,5,6,8,66.0,9.5,36.99,65,6.2,9,14,73,13.5
+975,1707,Fish bowl,Water temp and fish feed log,Pets and farm,Pets,crazy,Daily,Handheld,Wet / splash,5,6,5,6,8,4,5,8,63.8,8.5,32.99,65,6.2,9,16,79,15.2
+984,1733,Pet vaccine booklet,Shots due countdown,Pets and farm,Pets,crazy,Weekly,Pocket,Dry indoor,5,6,5,6,7,5,7,7,63.8,5.0,19.99,66,3.6,7,22,73,25.0
+1446,1739,Fish food pinch cup,Pinches fed today,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,4,6,5,6,8,4,5,8,61.1,7.0,26.99,65,3.0,7,18,79,14.8
+1449,1731,Pet water fountain bowl (non-electric),Water freshness hours,Pets and farm,Pets,crazy,Daily,Handheld,Wet / splash,4,6,5,6,8,4,5,8,61.1,8.5,32.99,65,6.2,9,16,79,12.1
+1705,1726,Rabbit hutch,Temp and hay level,Pets and farm,Pets,crazy,Daily,Handheld,Outdoor / UV,4,6,4,6,8,4,5,8,59.6,10.0,38.99,65,6.8,10,14,79,10.3
+1834,1749,Aquarium thermometer strip,Exact temp readout,Pets and farm,Pets,crazy,Daily,Handheld,Wet / splash,4,6,5,7,6,5,5,4,58.9,8.5,32.99,65,6.2,9,16,67,12.1
+1847,1705,Cow bell,Grazing distance and cow location,Pets and farm,Pets,crazy,Daily,Handheld,Outdoor / UV,4,6,4,5,8,4,6,8,58.7,10.0,37.99,64,6.8,10,14,79,10.5
+2005,9252,Cat bed (ignored),Days ignored,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2006,9249,Cat cardboard box,Hours the cat sat in it instead of the bed,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2007,9255,Cat food bowl (empty),Meows per empty minute,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2016,9265,Dog bed (stolen by cat),Hours occupied by cat,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2017,9271,Dog treat jar (crazy),Begging stares,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2075,1740,Horse trailer latch,Latched and horse temp inside,Pets and farm,Pets,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,7,6,5,8,57.8,10.0,37.99,64,6.8,10,29,73,10.5
+2224,1711,Cat collar bell,Hunts attempted,Pets and farm,Pets,crazy,Many times a day,Pocket,Worn / skin,3,5,4,6,9,3,5,8,56.4,6.5,23.99,63,5.8,9,5,80,12.5
+2233,9278,Dog car window,Ears flapping minutes,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2234,9302,Egg (backyard),Eggs this year by hen name,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2240,9282,Hamster wheel (crazy),Miles run,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2749,1736,Dog training clicker,Clicks and treats balance,Pets and farm,Pets,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
+2756,1746,Pet stairs,Climbs per day for old dogs,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,4,5,8,55.6,7.5,27.99,64,3.5,8,18,74,10.7
+2920,1743,Cow ear tag,Cow name and milk today,Pets and farm,Pets,crazy,Daily,Pocket,Outdoor / UV,3,5,4,5,7,4,6,8,54.7,8.0,28.99,63,7.3,10,9,68,10.3
+2921,1710,Dog bandana,Body temp in summer,Pets and farm,Pets,crazy,Daily,Pocket,Worn / skin,3,5,4,5,8,6,4,8,54.7,6.5,23.99,63,5.8,9,10,74,12.5
+2929,1706,Bird perch,Bird weight and song count,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,5,8,54.4,7.5,27.99,64,3.5,8,18,74,10.7
+3018,9327,Pet adoption certificate frame,Days since gotcha day,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3348,1724,Hay net,Hay eaten,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,3,5,4,5,7,4,5,8,53.6,7.5,27.99,64,3.5,8,18,68,10.7
+3350,1721,Milking stool,Milk yield per cow,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,3,5,4,5,7,4,5,8,53.6,7.5,27.99,64,3.5,8,18,68,10.7
+3370,1709,Hamster ball,Speed and distance rolled,Pets and farm,Pets,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3559,1747,Dog seat belt clip,Clipped in and trip time,Pets and farm,Pets,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,7,6,4,8,52.7,5.5,19.99,63,4.1,8,22,68,15.0
+3618,1728,Tortoise basking rock,Rock temp,Pets and farm,Pets,crazy,Daily,Handheld,High heat,3,5,4,5,8,3,5,8,52.4,11.0,39.99,63,9.2,11,11,74,7.5
+3756,1714,Saddle pad,Horse back temp and sweat,Pets and farm,Pets,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,7,4,5,8,51.6,10.0,36.99,64,6.8,10,29,68,8.1
+4025,1729,Parrot toy,Chew progress and word count spoken,Pets and farm,Pets,crazy,Daily,Pocket,Dry indoor,2,5,4,6,9,2,5,8,50.7,5.5,20.99,65,4.1,8,11,80,9.5
+4036,1719,Deer feeder,Feed level and visits,Pets and farm,Pets,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,3,5,8,50.4,10.0,36.99,64,6.8,10,29,74,8.1
+4066,1712,Bee smoker,Smoke level and bee calm meter,Pets and farm,Pets,crazy,Weekly,Handheld,High heat,3,5,3,5,7,4,5,8,50.0,11.5,41.99,63,9.7,12,22,68,7.1
+4071,1704,Horseshoe (horse),Hoof wear and steps,Pets and farm,Pets,crazy,Weekly,Handheld,Outdoor / UV,3,5,3,5,8,4,5,8,50.0,10.5,37.99,63,7.3,11,29,74,7.9
+4074,1732,Pet ID microchip card,Chip number and vet,Pets and farm,Pets,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,7,5,5,6,50.0,5.5,19.99,63,4.1,8,22,68,15.0
+4083,1717,Ant farm,Tunnel progress and ant count,Pets and farm,Pets,crazy,Weekly,Handheld,Dry indoor,3,5,3,6,8,2,5,8,49.8,8.0,29.99,64,4.1,9,36,74,10.0
+4560,1716,Catnip mouse,Play minutes and catnip potency,Pets and farm,Pets,crazy,Daily,Pocket,Dry indoor,2,5,4,6,9,2,4,8,49.6,5.5,20.99,65,4.1,8,11,80,9.5
+4627,1741,Goat collar,Goat location and climb height,Pets and farm,Pets,crazy,Daily,Pocket,Outdoor / UV,2,5,3,6,9,3,4,8,49.1,8.5,31.99,64,7.9,11,9,80,6.3
+5306,1715,Dog bone (chew),Chew time and wear,Pets and farm,Pets,crazy,Daily,Pocket,Dry indoor,2,4,4,5,9,3,4,8,47.3,5.5,19.99,63,4.1,8,11,75,10.0
+5307,1723,Lead rope,Walk distance,Pets and farm,Pets,crazy,Daily,Pocket,Dry indoor,2,4,4,5,7,3,4,8,47.3,5.5,19.99,63,4.1,8,11,63,10.0
+5333,9287,Bird mirror,Selfies the bird took,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5347,9257,Cat collar bell (crazy),Birds warned,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5348,9251,Cat paper-nap mat,Naps on your papers,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5349,9253,Cat scratch couch guard,Scratches blocked,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5350,9256,Cat window perch (crazy),Birds stared at,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5356,9309,Cow brush (scratching),Scratches,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5365,9275,Dog poop bag (crazy),Bags used this year,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5366,9272,Dog tag (crazy),Squirrels chased,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5367,9261,Dog toy (squeaker removed),Days since surgery on the toy,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5368,9274,Dog walk route card,Pee stops,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5390,9281,Hamster ball (crazy),Laps,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5392,9297,Hermit crab shell,Shell swaps,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5423,9289,Parrot vocabulary card,Words learned,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5439,9301,Rooster perch (crazy),Crows at 5am,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5445,9316,Sheep (counting) card,Sheep counted before sleep,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5455,9295,Snake hide rock,Days since shed,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5555,1737,Cat litter mat,Litter tracked out,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,2,4,8,46.2,7.5,26.99,62,3.5,8,18,75,7.4
+5561,1722,Horse grooming brush,Strokes and shedding,Pets and farm,Pets,crazy,Daily,Pocket,Dry indoor,2,4,4,5,7,2,4,8,46.2,5.5,19.99,63,4.1,8,11,63,10.0
+5634,9298,Ant farm (crazy),Tunnels dug,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5644,9288,Bird cage swing,Swings,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5660,9290,Canary perch (crazy),Songs,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5674,9250,Cat feather toy,Pounces,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5675,9260,Cat tree top shelf,Hours ruling the house,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5676,9258,Cat tunnel (crazy),Ambushes,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5677,9259,Catnip plant,Cat visits,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5695,9308,Cow bell (crazy),Moos,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5712,9262,Dog ball (slobber),Slobber level,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5713,9266,"Dog bowl (water, splash)",Splash radius,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5714,9268,Dog door (cat uses it),Trips,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5715,9263,Dog frisbee (chewed),Catches,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5716,9267,Dog leash (chewed),Chews,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5717,9273,Dog park ball (lost),Balls lost,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5718,9279,Dog seat belt (crazy),Trips,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5719,9264,Dog stick (favorite),Days kept,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5720,9280,Dog stroller (crazy),Walks pushed,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5733,9303,Duck pool,Splashes,Pets and farm,Farm,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+5740,9286,Ferret hammock,Naps,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5742,9291,Fish tank castle (crazy),Fish hiding,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5757,9304,Goat climbing platform,Climbs,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5758,9292,Goldfish bowl (crazy),Laps swum,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5763,9283,Guinea pig hideout (crazy),Wheeks,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5769,9312,Horse carrot bag,Carrots given,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5799,9294,Lizard log,Push-ups,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5841,9331,Pet stairs (crazy),Climbs instead of jumps,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5842,9332,Pet treat tosser,Tosses,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5843,9306,Pig mud wallow,Wallow minutes,Pets and farm,Farm,crazy,Daily,Pocket,High heat,1,3,3,8,5,1,3,9,45.8,9.5,33.99,62,10,12,6,46,2.9
+5844,9307,Pig snout ring,Rooting,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5860,9284,Rabbit carrot,Bites,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5861,9285,Rabbit hop ramp,Binkies,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5875,9317,Sheep bell,Flock location,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5909,9296,Tarantula water dish,Molts,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6010,9293,Turtle rock (crazy),Basking hours,Pets and farm,Farm,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6046,1745,Bee feeder jar,Syrup level,Pets and farm,Pets,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,7,3,4,8,45.3,10.0,34.99,61,6.8,10,29,63,5.7
+6072,1738,Cat scratcher pad,Scratches today,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,2,3,8,45.1,7.5,26.99,62,3.5,8,18,75,7.4
+6098,9321,Barn owl box,Mice caught,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6113,9318,Bee (honey) jar,Bee trips per jar (lots),Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6149,9254,Cat hairball tray,Hairballs this month,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6198,9276,Dog bath tub,Escapes,Pets and farm,Farm,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6199,9269,Dog costume (crazy),Minutes tolerated,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6216,9326,Farm sign (fresh eggs),Dozens sold,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6251,9305,Goat yoga mat,Goats on backs,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6366,9330,Pet name tag (crazy),Nicknames used,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6529,1713,Beekeeper veil,Sting count,Pets and farm,Pets,crazy,Weekly,Handheld,Dry indoor,2,4,3,5,7,4,4,8,44.9,8.0,27.99,61,4.1,9,36,63,7.1
+6637,1720,Sheep shears,Fleece weight,Pets and farm,Pets,crazy,Weekly,Handheld,Outdoor / UV,2,4,3,5,6,3,4,8,43.8,10.5,36.99,62,7.3,11,29,57,5.4
+6653,9315,Alpaca fleece bag,Pounds of fluff,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6773,9319,Butterfly garden net,Butterflies released,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6824,9299,Chicken (pet) saddle,Rides (joke),Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6826,9300,Chicken sweater,Cold days,Pets and farm,Farm,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6871,9324,Corn cob (feed),Squirrels fed,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6881,9310,Cow tail ribbon,Show wins,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6919,9270,Dog birthday hat,Birthdays,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6920,9277,Dog grooming brush (crazy),Fur tumbleweeds,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7092,9323,Hay maze bale,Lost kids,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7107,9311,"Horse shoe (lucky, crazy)",Luck,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7200,9314,Llama selfie stand,Selfies taken,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7343,9334,Pet Halloween costume (crazy),Costumes,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7344,9333,Pet birthday cake,Candles,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7346,9329,Pet portrait,Compliments,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7347,9328,Pet rock adoption papers,Days owned,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7393,9313,Pony ride saddle,Kids ridden,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7481,9322,Scarecrow (barn),Crows,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7647,9325,Tractor tire swing,Swings,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7736,9320,Worm farm (crazy),Worms,Pets and farm,Farm,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7780,1703,Pet rock,Mood ring readout for your rock,Pets and farm,Pets,crazy,Weekly,Pocket,Dry indoor,1,5,3,6,9,1,4,9,43.6,6.0,22.99,65,4.7,9,22,80,4.3
+7788,1748,Cat window perch,Birds watched lol,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,1,5,3,6,9,1,3,8,43.1,8.0,29.99,64,4.1,9,18,80,3.3
+7789,1744,Rooster perch,Crow count at dawn,Pets and farm,Pets,crazy,Daily,Pocket,Outdoor / UV,1,5,3,6,9,1,3,8,43.1,8.5,31.99,64,7.9,11,9,80,3.1
+7836,1718,Snail terrarium,Humidity and snail mileage,Pets and farm,Pets,crazy,Weekly,Handheld,Dry indoor,2,4,3,5,8,2,4,8,42.7,8.0,27.99,61,4.1,9,36,69,7.1
+8073,1735,Dog agility hoop,Jump count,Pets and farm,Pets,crazy,Weekly,Handheld,Outdoor / UV,2,4,3,5,9,2,3,8,41.6,10.5,36.99,62,7.3,11,29,75,5.4
+8075,1730,Fish tank gravel vac,Gunk collected,Pets and farm,Pets,crazy,Weekly,Pocket,Wet / splash,2,4,4,5,7,2,4,6,41.6,7.0,24.99,62,7.3,10,19,63,8.0
+8097,1734,Pet grooming table,Groom time,Pets and farm,Pets,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,7,2,4,6,41.6,7.5,26.99,62,3.5,8,36,63,7.4
+8876,1708,Aquarium castle ornament,Fish visits counted,Pets and farm,Pets,crazy,Daily,Handheld,Wet / splash,1,4,3,5,9,1,3,8,39.8,9.5,32.99,61,7.3,11,16,75,3.0
+8880,1742,Duck pond marker,Ducks present count,Pets and farm,Pets,crazy,Daily,Pocket,Wet / splash,1,4,3,5,9,1,3,8,39.8,7.5,26.99,62,7.9,11,10,75,3.7
+8883,1727,Guinea pig hidey house,Time spent hiding,Pets and farm,Pets,crazy,Daily,Handheld,Dry indoor,1,4,3,5,9,1,3,8,39.8,8.0,27.99,61,4.1,9,18,75,3.6

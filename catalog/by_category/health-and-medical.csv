@@ -1,0 +1,217 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+1,1,Weekly pill organizer,Which slot is due now and missed-dose alert,Health and medical,Medicine cabinet,original,Many times a day,Handheld,Dry indoor,9,9,8,8,6,9,8,6,95.3,5.5,23.99,69,1.4,3,9,82,37.5
+4,4,Pill bottle cap,"Last opened time, doses today and missed-dose alert",Health and medical,Medicine cabinet,original,Many times a day,Pocket,Dry indoor,9,9,8,8,6,9,7,5,92.9,3.5,15.99,70,2.0,3,5,82,56.3
+5,5,Inhaler,Puffs left and daily use log,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,9,9,7,8,6,9,7,6,90.7,6.0,25.99,69,1.9,4,18,82,34.6
+6,6,Insulin pen,Last dose time and units,Health and medical,Medicine cabinet,original,Many times a day,Pocket,Dry indoor,9,9,6,7,5,9,8,5,88.9,4.5,19.99,70,3.1,6,5,76,45.0
+8,3574,Pill bottle lid,"Doses left, last taken time, and refill date",Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,8,8,7,8,7,8,6,8,87.1,4.0,16.99,68,2.5,4,11,83,47.1
+10,9,Epinephrine auto-injector case,Expiry countdown and temp exposure warning,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,9,8,7,7,6,9,7,5,86.0,4.0,16.99,68,2.5,4,11,77,53.0
+13,12,Prescription bottle,Refill countdown and pharmacy pickup,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,8,8,8,8,7,8,7,5,85.8,3.5,14.99,68,2.0,3,11,83,53.4
+19,3582,Pain reliever bottle,Doses today vs daily max,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,8,8,7,8,6,8,5,6,83.3,4.0,16.99,68,2.5,4,11,77,47.1
+24,3578,Children's medicine cup,Last dose time and next safe dose,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,8,8,7,8,6,8,4,6,82.2,4.0,16.99,68,2.5,4,11,77,47.1
+33,30,Vitamin bottle,Taken-today check and streak,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,8,8,7,7,7,5,82.0,3.5,14.99,68,2.0,3,11,83,46.7
+43,37,Tampon box,Hours since inserted for toxic shock safety,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,6,7,7,8,7,7,80.7,4.5,18.99,68,3.1,6,11,83,36.9
+63,50,Cough syrup cup,Dose given and next dose time,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,7,8,6,7,6,8,7,6,79.3,6.5,26.99,67,2.5,6,18,77,25.9
+66,53,Walking cane,"Steps, gait and fall alert",Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,7,8,6,7,6,8,7,6,79.3,6.5,26.99,67,2.5,6,18,77,25.9
+72,59,Peak flow meter,Reading log and asthma zone,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,7,8,6,6,6,8,7,7,78.7,6.5,26.99,67,2.5,6,18,77,25.9
+80,3667,Pill reminder box (monthly),Day of month taken check,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,7,8,7,6,5,6,78.4,4.0,16.99,68,2.5,4,11,83,41.2
+99,3580,Antibiotic bottle,Doses left and do-not-stop-early count,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,7,7,6,7,5,6,77.6,4.0,16.99,68,2.5,4,11,77,41.2
+119,3577,Liquid medicine syringe,Dose drawn by weight and last dose time,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,7,7,6,7,4,6,76.4,4.0,16.99,68,2.5,4,11,77,41.2
+128,3640,Test strip vial,Strips left and expiry after open,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,7,7,6,6,5,6,76.4,4.0,16.99,68,2.5,4,11,77,41.2
+138,96,Walker,Steps and fall alert,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,7,7,6,6,6,8,7,6,76.0,6.5,25.99,66,2.5,6,18,72,26.9
+146,99,Ostomy bag,Fill level and change time,Health and medical,Medicine cabinet,original,Many times a day,Handheld,Worn / skin,7,8,5,5,7,8,7,6,75.8,8.0,31.99,66,4.6,8,8,83,21.9
+157,3625,Hydration bottle (care),Sips today vs daily goal,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,7,7,6,6,5,5,75.1,4.0,16.99,68,2.5,4,11,77,41.2
+162,3633,Hospital bed rail cover,Turn schedule for pressure sores,Health and medical,Medicine cabinet,original,Daily,Large,Dry indoor,7,8,6,6,5,8,6,5,74.9,10.5,42.99,67,2.5,6,36,71,16.3
+197,3641,Insulin cooler pouch,Temp in safe range,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,7,8,6,6,5,7,5,6,74.0,4.5,18.99,68,3.1,6,11,71,36.9
+206,3634,Pressure cushion,Sit time and shift reminder,Health and medical,Medicine cabinet,original,Daily,Large,Dry indoor,7,8,6,6,5,7,6,5,73.8,10.5,42.99,67,2.5,6,36,71,16.3
+230,151,Medicine dropper,Dose drawn in mL,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,7,7,7,6,6,73.1,4.5,18.99,68,3.1,6,11,78,31.6
+231,152,Medicine spoon,Dose in mL and next dose,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,7,7,7,6,6,73.1,4.5,18.99,68,3.1,6,11,78,31.6
+239,157,Manual wheelchair,"Distance and push count, pressure sore reminder",Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,7,7,5,5,6,8,6,7,72.7,7.0,27.99,66,3.0,7,18,72,25.0
+246,163,Menstrual cup,Hours in and empty reminder,Health and medical,Medicine cabinet,original,Daily,Pocket,Worn / skin,6,7,6,6,7,7,6,7,72.4,5.5,21.99,66,4.7,7,10,78,27.3
+263,176,Ice pack,Cold therapy timer and skin safety,Health and medical,Medicine cabinet,original,Daily,Handheld,Cold / fridge,6,7,6,7,6,7,5,6,72.0,7.5,30.99,67,4.1,7,13,72,19.4
+316,197,Nasal spray bottle,Sprays today and rebound-risk warning,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,6,6,7,6,6,71.1,4.5,17.99,66,3.1,6,11,72,33.4
+366,227,Eye patch,Wear hours for amblyopia therapy,Health and medical,Medicine cabinet,original,Daily,Pocket,Worn / skin,6,7,5,5,6,8,6,7,70.0,6.0,23.99,66,5.2,8,10,72,25.0
+386,237,Crutches,Weight bearing load and steps,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,6,7,5,6,6,7,6,6,69.6,7.0,27.99,66,3.0,7,18,72,21.4
+418,252,First aid kit,Expired items and missing items,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,6,7,6,6,6,7,6,6,69.1,6.5,25.99,66,2.5,6,36,72,23.1
+421,254,Manual blood pressure cuff,Digital readout and trend from a manual cuff,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,6,7,6,6,6,7,6,6,69.1,6.5,25.99,66,2.5,6,36,72,23.1
+434,260,Hearing aid case,Battery state and dry time,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,6,7,6,5,6,68.9,4.5,17.99,66,3.1,6,11,78,33.4
+462,267,Hand sanitizer bottle,Uses today and hand hygiene streak,Health and medical,Medicine cabinet,original,Many times a day,Pocket,Dry indoor,5,6,6,7,7,5,6,6,68.9,4.5,17.99,66,3.1,6,5,73,27.8
+496,3721,Quit-smoking tin,Days smoke-free and money saved,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,7,5,6,4,5,68.4,4.5,18.99,68,3.1,6,11,66,31.6
+547,3638,Blood glucose log book,Readings and trend,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+563,3643,Glucose tab tube,Tabs left and low-sugar plan,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+575,3679,Rollator brake,Engaged check before sitting,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,6,7,6,6,5,7,4,5,67.6,6.5,25.99,66,2.5,6,18,66,23.1
+584,3601,Wound care kit,Dressing change schedule,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,6,7,6,6,5,7,4,5,67.6,6.5,25.99,66,2.5,6,18,66,23.1
+591,3611,Arm cast,Days in cast and removal countdown,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,6,7,6,7,5,5,4,5,67.3,6.5,26.99,67,2.5,6,18,66,22.2
+609,3624,Two-handle cup,Fluid intake for the day,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,7,5,5,4,5,67.3,4.5,18.99,68,3.1,6,11,66,31.6
+620,3628,Catheter bag strap,Volume and empty-by time,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
+623,3627,Feeding tube clamp,Feeds today and flush reminder,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
+629,3614,Shower grab handle (suction),Suction hold check,Health and medical,Medicine cabinet,original,Daily,Pocket,Wet / splash,6,7,5,6,5,7,5,5,67.1,6.5,25.99,66,6.8,9,10,66,23.1
+676,3651,Breast pump bottle (manual),Ounces pumped and time,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
+706,3720,Recovery chip,Days sober count,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
+716,3612,Walking boot,Days in boot and weight-bearing stage,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,6,7,6,6,5,6,4,5,66.4,6.5,25.99,66,2.5,6,18,66,23.1
+738,3626,Thickened liquid cup,Thickness level for swallowing safety,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,4,5,66.0,5.0,19.99,66,3.6,7,11,66,30.0
+763,349,Inhaler spacer,Breath count and technique check,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,5,6,5,6,6,6,6,7,65.8,7.0,26.99,65,3.0,7,18,67,18.5
+794,3668,Medication list card,Current meds and changes,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+1071,7265,Pill reminder chart (paper),Doses checked,Health and medical,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1100,3724,Water intake bottle (marked),Hourly sip targets,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1153,3584,Cold medicine box,Doses today and drowsy warning,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1161,3635,Heel protector boot,Hours on and skin check,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,5,6,6,6,5,6,4,5,62.4,6.5,24.99,65,2.5,6,18,61,20.0
+1166,3629,Incontinence pad pack,Pads left and changes today,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,5,5,62.4,6.5,24.99,65,2.5,6,18,61,20.0
+1170,3639,Lancet box,Lancets left and change-lancet nudge,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1179,3588,Neti pot,Rinse count and distilled-water reminder,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1188,3650,Prenatal vitamin bottle,Days taken streak,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1321,3581,Allergy pill box,Days on allergy meds and pollen season,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1339,3591,Cold compress gel,Cold minutes left and 20-min limit,Health and medical,Medicine cabinet,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,8,61,23.8
+1343,3636,Compression stocking,Hours worn and size check,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,2.5,6,18,61,20.0
+1348,3579,Ear drop bottle,Drops given and days of course left,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1362,3592,Ice bag (medical),Ice time and skin-break reminder,Health and medical,Medicine cabinet,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,8,61,23.8
+1370,3613,Knee scooter,Distance and days left on it,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,2.5,6,18,61,20.0
+1385,3722,Nicotine gum pack,Pieces today and taper plan,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1389,3649,Ovulation strip cup,Cycle day and strip result log,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1400,3702,Physio band,Exercise reps and plan day,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,2.5,6,18,61,20.0
+1406,3648,Pregnancy test box,Tests left and wait timer,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,6,7,5,5,4,5,61.3,4.5,17.99,66,3.1,6,22,61,27.8
+1432,484,Wrist brace,Wear hours and wrist angle,Health and medical,Medicine cabinet,original,Daily,Pocket,Worn / skin,5,6,5,5,6,6,5,6,61.3,6.0,22.99,65,5.2,8,10,67,21.7
+1505,3631,Transfer belt,Transfers today,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,5,6,5,6,5,6,4,5,60.9,7.0,26.99,65,3.0,7,18,61,18.5
+1569,3642,Sharps bottle,Fill level and drop-off,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,6,4,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
+1573,504,Syringe sharps container,Fill level and pickup date,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,5,6,5,5,6,7,5,6,60.4,7.0,26.99,65,3.0,7,36,67,18.5
+1576,3647,Vaccine card holder,Next booster due,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1582,507,Analog fever thermometer,Last readings logged with time,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,6,6,6,6,5,4,60.2,4.5,17.99,66,3.1,6,22,67,27.8
+1618,3699,CPR face shield,Expiry and class reminder,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1642,3698,Tourniquet,Expiry and training reminder,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1678,528,Urine collection jug,Volume and color log,Health and medical,Medicine cabinet,original,Daily,Handheld,Wet / splash,5,6,4,5,6,6,5,6,59.8,9.0,33.99,64,6.8,10,16,67,14.7
+1722,3669,Doctor visit folder,Next appointment countdown,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1732,3670,Lab order slip holder,Fasting start time for blood work,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1742,3575,Pill pouch (travel),Doses packed vs trip days,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1743,3671,Prescription bag,Pickup days waiting,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1765,539,Hot compress,Temp and timer,Health and medical,Medicine cabinet,original,Daily,Handheld,High heat,4,5,5,6,6,6,5,6,59.3,10.5,38.99,64,8.6,10,11,62,10.3
+1812,3645,Medical alert card,Conditions and meds summary,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1825,3693,Tick removal tool,Ticks removed and date for follow-up,Health and medical,Medicine cabinet,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,7.5,28.99,65,6.8,9,17,61,17.2
+1930,3660,Hand sanitizer clip,Squirts left,Health and medical,Medicine cabinet,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+1944,563,Nasal aspirator,Use log and clean reminder,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,5,6,6,5,5,6,58.2,5.0,18.99,64,3.6,7,11,62,21.1
+2132,588,Compression socks,Wear hours vs prescribed,Health and medical,Medicine cabinet,original,Daily,Pocket,Worn / skin,4,5,5,5,6,6,5,6,57.3,6.0,21.99,63,5.2,8,10,62,18.2
+2143,590,Pill splitter,Split count and dose half,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,5,6,6,57.3,5.0,18.99,64,3.6,7,22,68,21.1
+2150,594,Splint,Wear compliance,Health and medical,Medicine cabinet,original,Daily,Pocket,Worn / skin,4,5,5,5,6,6,5,6,57.3,6.0,21.99,63,5.2,8,10,62,18.2
+2196,3703,Therapy putty,Squeezes and hand rehab streak,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,7,5,4,4,5,56.7,7.0,26.99,65,3.0,7,18,56,14.8
+2276,3594,Adhesive bandage tin,Bandages left by size,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2279,3583,Antacid roll,Tablets taken this week,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2305,3717,Breathing exercise card,"Breaths in, hold, out guide",Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2341,3723,Diet journal,Meals logged,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2420,3712,Mood journal,Days logged and streak,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2445,3653,Pumping log card,Sessions today,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2474,3711,Sleep diary,Nights logged,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2498,3585,Throat lozenge tin,Lozenges left and daily limit,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2628,3678,Cane tip (quad),Steps and slip wear,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2631,3610,Cast cover,Showers with cover and leak check,Health and medical,Medicine cabinet,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2634,3608,Cervical collar,Hours worn,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2637,3630,Commode chair,Uses logged,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2650,3593,Elastic bandage roll,Wrap time and too-tight check,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2660,3590,Heating pad cover (microwavable),Heat time left and burn warning,Health and medical,Medicine cabinet,original,Daily,Pocket,High heat,4,5,5,6,5,5,4,5,55.8,8.5,31.99,64,9.2,10,6,56,12.5
+2665,3673,Hospital ID bracelet,Admission day count,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2669,3657,Infant gas drops bottle,Doses today,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2680,3637,Lymphedema sleeve,Hours worn,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2681,3710,Migraine cap,Minutes worn and headache log,Health and medical,Medicine cabinet,original,Daily,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,55.8,6.0,22.99,65,5.2,8,8,56,17.4
+2701,3681,Raised toilet seat,Uses and secure check,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2708,3680,Shower stool,Uses and slip check,Health and medical,Medicine cabinet,original,Daily,Handheld,Wet / splash,4,5,5,6,5,5,4,5,55.8,8.5,31.99,64,6.2,9,16,56,12.5
+2710,7270,Sleep aid bottle,Doses this week,Health and medical,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2716,3654,Teething gel tube,Doses today,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2732,3675,Wheelchair cushion,Sit hours,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2866,3687,Denture case,Nights out and soak timer,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2888,3607,Night splint (plantar),Nights worn and pain log,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,3.0,7,18,56,15.4
+2890,3605,Orthotic insole,Hours worn and fit check,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,3.0,7,18,56,15.4
+2915,3621,Weighted utensil,Meals and tremor-steady tip,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3091,3683,Hearing aid cell card,Cells left,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3173,7266,Vitamin organizer (weekly),Days filled,Health and medical,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3209,3646,Allergy card,Allergens listed and chef card,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3244,3695,First aid pouch (hiking),Items used,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3311,3672,Specimen cup,Collection time,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3318,3719,Therapy appointment card,Sessions and next date,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3404,3715,Fidget cube,Fidgets today,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,6,7,5,3,4,5,53.1,4.5,16.99,64,3.1,6,11,51,17.7
+3658,3615,Bed cane,Uses,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,6,5,5,4,5,51.8,5.0,17.99,62,3.6,7,11,51,16.7
+3720,3713,Gratitude jar,Notes added,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3766,3714,Stress ball,Squeezes today,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3931,7406,Breathing trainer,Breaths per session,Health and medical,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3959,3665,Eye drop dispenser aid,Drops given,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3961,3704,Finger splint,Hours worn,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,4,4,5,50.7,7.0,24.99,62,3.0,7,18,51,12.0
+3986,3663,Mouth guard (sleep),Nights worn,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3999,3616,Reacher grabber,Grabs per day,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,4,4,5,50.7,7.0,24.99,62,3.0,7,18,51,12.0
+4000,3609,Rib belt,Hours worn,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,4,4,5,50.7,7.0,24.99,62,3.0,7,18,51,12.0
+4009,3632,Slide board,Transfers,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,4,4,5,50.7,7.0,24.99,62,3.0,7,18,51,12.0
+4011,3617,Sock aid,Uses,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4084,3599,Antiseptic bottle,Applications and expiry,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,5,4,5,49.8,7.0,24.99,62,3.0,7,36,51,12.0
+4088,3598,Burn gel tube,Applications,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,5,4,5,49.8,7.0,24.99,62,3.0,7,36,51,12.0
+4102,3664,Eye wash cup,Rinses,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4139,7271,Allergy spray bottle,Sprays left,Health and medical,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4147,815,Arm sling,Wear hours,Health and medical,Medicine cabinet,original,Daily,Pocket,Worn / skin,3,4,4,5,6,5,4,6,49.6,6.5,22.99,62,5.8,9,10,57,13.0
+4151,7402,Back stretcher,Stretch minutes,Health and medical,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4198,3606,Bunion splint,Hours worn,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4207,3706,Calf stretch wedge,Calf stretch holds,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4254,3655,Diaper rash cream tube,Applications,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4273,7272,Eye drop (allergy),Drops left,Health and medical,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4311,3705,Hand exerciser ball,Squeezes,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4312,7407,Hand grip (rehab),Squeezes,Health and medical,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4343,7262,Knee ice wrap,Ice minutes,Health and medical,Home,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4364,3708,Lumbar roll,Hours sat,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4380,3718,Meditation beads,Counts per session,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4428,3707,Posture pillow,Hours sat,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4504,7267,Supplement jar,Doses left,Health and medical,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4538,3674,Visitor badge (hospital),Visit time left,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4556,7261,Wrist splint (night),Nights worn,Health and medical,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4666,3682,Bath lift seat,Uses,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4709,3700,Emergency blanket,Packed check,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4715,3661,Face mask box,Masks left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4734,3595,Gauze pad box,Pads left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4737,3662,Glove box (exam),Gloves left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4756,3644,Ketone strip vial,Strips left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4777,3576,Pill cutter blade,Halves cut and blade dull warning,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4964,7259,Cold pack (instant),Packs left,Health and medical,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4971,3685,Contact lens solution travel bottle,Days open,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5069,3600,Hydrogen peroxide bottle,Fizz potency by age,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5298,872,Bandage box,Bandages left and expiry,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,3,4,4,6,6,3,4,6,47.3,5.5,19.99,63,4.1,8,22,57,15.0
+5845,7408,Pill crusher (crazy),Crushes,Health and medical,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5853,7405,Posture strap (crazy),Slouch corrections,Health and medical,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6578,913,Lip balm,Applications and UV index,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,4,4,6,7,2,4,5,44.2,5.5,19.99,63,4.1,8,11,63,10.0
+6623,3676,Walker tennis balls,Glide wear,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,2,3,5,7,4,2,3,4,44.0,7.0,24.99,62,3.0,7,18,39,8.0
+6624,3716,Worry stone,Rubs and calm minutes,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
+7993,3659,Cough drop bag,Drops left,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8015,3690,Lip balm (medicated),Applications,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8025,3652,Nipple cream tube,Applications,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8033,3587,Saline spray bottle,Sprays left,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8040,3589,Steam bowl,Steam minutes,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8046,3586,Vapor rub jar,Applications,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8143,7404,Acupressure mat,Lie minutes,Health and medical,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8219,3692,Bug bite stick,Bites treated,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8284,3709,Cool gel eye mask,Minutes used,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8337,7269,Electrolyte packet box,Packets left,Health and medical,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8348,7268,Fiber powder tub,Scoops left,Health and medical,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8367,7403,Foot roller,Roll minutes,Health and medical,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8414,7263,Heel cup,Steps,Health and medical,Home,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8431,7258,Hot pack (gel),Heat minutes,Health and medical,Home,original,Daily,Pocket,High heat,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,9.8,11,6,39,6.5
+8451,7400,Ice roller (face),Chill minutes,Health and medical,Home,original,Daily,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,8,39,8.7
+8459,3620,Jar opener grip,Uses,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8484,3686,Lens cleaning cloth,Uses,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8500,3618,Long shoe horn,Uses,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8511,7409,Medicine cup tray,Cups,Health and medical,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8527,7401,Neck pillow (rice),Use minutes,Health and medical,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8573,3619,Pill bottle opener,Uses,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8580,3623,Plate guard,Meals,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8621,3666,Reading magnifier,Pages read,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8632,3622,Rocker knife,Meals,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8639,3658,Saline drops (baby),Drops given,Health and medical,Medicine cabinet,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8682,3696,Splinter tweezers,Splinters out,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8734,7264,Toe straightener,Hours worn,Health and medical,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8757,3677,Walker tray,Items carried,Health and medical,Medicine cabinet,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8802,3602,Blister pad pack,Pads left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
+8837,3596,Medical tape roll,Tape left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
+8924,1011,Pill crusher,Crush count,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,3,5,6,2,4,6,38.7,6.0,20.99,61,4.7,9,22,52,9.5
+8927,7260,Ace bandage clip,Clips,Health and medical,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+8946,3656,Baby nail file,Nails filed,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9037,3597,Butterfly closure pack,Closures left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9111,3689,Cold sore patch box,Patches left,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9131,3604,Corn cushion pack,Pads left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9308,3684,Glasses repair kit,Screws left,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9468,3603,Moleskin sheet,Pieces left,Health and medical,Medicine cabinet,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9474,3688,Mouth ulcer gel,Applications,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9694,3697,Smelling salts,Uses,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9697,3694,Snake bite kit,Expiry,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9730,3701,Stretcher handle,Uses,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9737,3691,Sunburn spray,Applications,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9993,1046,Tongue depressor,Throat light status,Health and medical,Medicine cabinet,original,Weekly,Pocket,Dry indoor,1,3,3,5,6,2,3,5,33.6,6.0,20.99,61,4.7,9,22,52,4.8

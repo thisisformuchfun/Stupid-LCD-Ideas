@@ -1,0 +1,70 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+572,6372,Pill pocket organizer (braille),Doses taken,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+603,6378,Picture schedule (autism),Next activity,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
+610,6379,Visual timer card,Minutes left of activity,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
+875,6342,Guide dog harness handle,Work hours and rest break due,Accessibility aids,Home,original,Daily,Handheld,Dry indoor,6,7,5,6,5,6,4,5,64.9,7.0,27.99,66,3.0,7,18,66,21.4
+1340,6377,Communication board,Phrases used,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1466,6404,Catheter kit bag,Supplies left,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1492,6398,Prosthetic liner,Wear hours and wash,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1495,6358,Ramp (portable),Uses and load,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1508,6340,White cane tip,Miles walked and tip wear,Accessibility aids,Home,original,Daily,Handheld,Dry indoor,5,6,5,6,5,6,4,5,60.9,7.0,26.99,65,3.0,7,18,61,18.5
+1522,6406,Accessible parking placard sleeve,Expiry date,Accessibility aids,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1660,6339,Braille label tag,Item name and expiry read aloud by touch code,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
+1661,6364,Built-up utensil,Meals eaten independently,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
+1671,6382,Noise-reducing earmuffs (sensory),Loud event minutes,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
+2194,6380,Sensory fidget board,Uses and calm minutes,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,7,5,4,4,5,56.7,5.0,18.99,64,3.6,7,11,56,21.1
+2620,6393,Bath transfer bench,Transfers,Accessibility aids,Home,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2626,6400,Brace strap (AFO),Wear hours,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2629,6357,Car door handle assist,Uses and grip check,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2685,6403,Ostomy pouch clip,Changes,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2698,6399,Prosthetic sock,Ply count today,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2711,6392,Stair rail extension,Climbs,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2717,6359,Threshold ramp,Crossings,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2722,6355,Transfer disc,Transfers,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2731,6388,Wheelchair anti-tip bar,Tips prevented,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2733,6389,Wheelchair seat belt,Buckled check,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2734,6341,White cane grip,Route steps and crossing count,Accessibility aids,Home,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2914,6381,Weighted lap pad,Minutes used,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3275,6405,Mobility map card,Accessible routes,Accessibility aids,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3669,6369,Kettle tipper,Pours,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,5,4,5,51.8,5.0,17.99,62,3.6,7,11,51,16.7
+3759,6376,Sign language card,Signs learned,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3917,6395,Bed cane (accessible),Stand-ups,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3933,6351,Button hook,Buttons done,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3936,6383,Chewable necklace,Chew minutes,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3953,6360,Door lever converter,Doors opened,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3956,6353,Elastic shoelaces,Shoes on without tying,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3967,6373,Hearing loop sign,Loop available here,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3974,6345,Large grip pen,Pages written,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3976,6354,Leg lifter strap,Uses,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3977,6397,Leg rest (wheelchair),Elevation hours,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3979,6350,Long-handled sponge,Uses,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3980,6343,Magnifying ruler,Lines read,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3988,6366,Nosey cup,Sips,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3991,6368,One-handed cutting board,Uses,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3992,6396,Overbed ladder,Sit-ups,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3996,6371,Pill bottle magnifier,Labels read,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4005,6365,Scoop dish,Meals,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4014,6401,Splint case,Wear hours,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4016,6402,Stump shrinker,Wear hours,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4017,6356,Swivel seat cushion,Car entries,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4022,6375,Visual doorbell flag,Visitor flag raised,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4446,6391,Rollator seat,Rests taken,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4796,6407,Service animal ID holder,Vaccines and ID,Accessibility aids,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4811,6348,Tactile dot pack,Dots placed on appliances,Accessibility aids,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+8179,6374,Bed wake pad,Wake time set,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8336,6367,Dycem mat,Plates held,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8407,6394,Handheld shower holder (accessible),Uses,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8458,6370,Jar key,Jars opened,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8463,6361,Key turner,Uses,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8582,6363,Plug pull handle,Uses,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8711,6344,Tactile band strap,Strap wear,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8713,6362,Tap turner,Uses,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8756,6390,Walker ski glides,Wear,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8771,6384,Wheelchair cup holder,Drink left,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8773,6387,Wheelchair push glove,Pushes,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8774,6385,Wheelchair tray,Meals,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8784,6346,Writing guide card,Lines written,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8787,6352,Zipper pull ring,Zips done,Accessibility aids,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+9032,6349,Bump-on dial marker,Settings marked,Accessibility aids,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9685,6347,Signature guide,Checks signed,Accessibility aids,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9812,6386,Wheelchair rain cover,Rain trips,Accessibility aids,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

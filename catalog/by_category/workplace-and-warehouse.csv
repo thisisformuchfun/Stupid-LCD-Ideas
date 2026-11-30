@@ -1,0 +1,174 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+81,5102,Production board (whiteboard),Units done vs target this hour,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Dry indoor,7,8,7,7,6,6,5,6,78.4,4.0,16.99,68,2.5,4,5,77,41.2
+93,69,Warehouse shelf bin,Count and reorder point,Workplace and warehouse,Work,original,Many times a day,Handheld,Dry indoor,6,7,7,7,6,6,7,7,78.0,6.0,24.99,68,1.9,4,9,72,24.0
+114,5065,Bin location label,"SKU, count and min level",Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,7,8,7,7,6,6,5,6,76.4,6.0,24.99,68,1.9,4,18,77,28.0
+147,100,Safety harness,Inspection date and fall-arrest event log,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,7,8,5,6,7,8,7,6,75.8,7.0,28.99,67,3.0,7,18,83,24.1
+196,130,Gas cylinder,"Pressure, contents and empty warning",Workplace and warehouse,Work,original,Weekly,Large,Dry indoor,7,8,6,6,6,8,7,5,74.0,10.5,42.99,67,2.5,6,72,77,16.3
+209,5074,Wheel chock (dock),Chocked check before loading,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,7,8,6,6,5,7,6,5,73.8,6.5,26.99,67,2.5,6,18,71,25.9
+274,5155,Delivery van shelf,Packages left on route,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,5,6,71.8,4.5,18.99,68,3.1,6,5,72,31.6
+278,183,Scaffold tag,Inspection status green/yellow/red,Workplace and warehouse,Work,original,Daily,Handheld,Outdoor / UV,6,7,5,6,6,8,7,6,71.8,9.5,37.99,66,6.2,9,14,72,15.8
+289,5094,Lockout padlock,Locked and key holder,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,7,8,5,6,5,8,6,5,71.3,7.0,28.99,67,3.0,7,36,71,24.1
+290,5093,Lockout tag,Who locked out and why,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,7,8,5,6,5,8,6,5,71.3,7.0,28.99,67,3.0,7,36,71,24.1
+321,5071,Dock door,Truck at door and load progress,Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,6,7,6,7,6,6,5,6,70.9,10.5,42.99,67,2.5,6,36,72,14.0
+323,5066,Kanban card,Reorder trigger and lead time,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,6,7,6,7,6,6,5,6,70.9,6.5,26.99,67,2.5,6,18,72,22.2
+326,5059,Pallet,"Load weight, ship date and destination",Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,6,7,6,7,6,6,5,6,70.9,10.5,42.99,67,2.5,6,36,72,14.0
+329,206,Hospital IV pole,Bag level and drip rate,Workplace and warehouse,Work,original,Many times a day,Handheld,Dry indoor,6,7,5,5,6,8,6,6,70.7,7.0,27.99,66,3.0,7,9,72,21.4
+339,5079,Order picker basket,Items picked vs list,Workplace and warehouse,Warehouse,original,Many times a day,Handheld,Dry indoor,6,7,6,7,6,5,5,5,70.4,6.5,26.99,67,2.5,6,9,72,22.2
+376,232,Lockout tagout tag,Who locked it and since when,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,6,7,5,5,6,8,7,6,69.8,7.0,27.99,66,3.0,7,18,72,21.4
+384,5151,Cold storage door,Door open time and cold exposure,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,69.6,5.5,21.99,66,4.7,7,4,66,27.3
+388,239,Lab sample rack,Sample age and temp,Workplace and warehouse,Work,original,Many times a day,Handheld,Cold / fridge,6,7,5,5,6,7,6,6,69.6,8.0,30.99,65,4.6,8,6,72,19.4
+420,253,Livestock water trough,Water level and freeze alert,Workplace and warehouse,Work,original,Daily,Large,Outdoor / UV,6,7,4,6,6,7,7,6,69.1,14.0,55.99,66,6.8,10,29,72,10.7
+489,5104,Job traveler pouch,Operation step and next station,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+491,5135,Kitting tray,Parts present for this kit,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+499,5101,Shift handoff board,Open issues from last shift,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+505,5108,Tool crib checkout card,Tools out and who has them,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+506,5067,Tote bin (warehouse),"Contents, count and pick route",Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,6,7,6,7,6,5,5,5,68.4,6.5,26.99,67,2.5,6,18,72,22.2
+508,5126,Truck yard trailer tag,Trailer contents and dwell time,Workplace and warehouse,Warehouse,original,Daily,Large,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,13.0,52.99,67,5.7,8,29,72,11.3
+511,5103,Work order clip,Job status and due,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+527,5176,Fire extinguisher tag (work),Monthly check initials,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,7,5,6,68.0,4.5,17.99,66,3.1,6,22,66,33.4
+541,290,Hospital clipboard,Patient vitals glance,Workplace and warehouse,Work,original,Many times a day,Handheld,Dry indoor,5,6,5,6,6,6,6,7,67.8,7.0,26.99,65,3.0,7,9,67,18.5
+565,5150,Heat stress card,Heat index and break schedule,Workplace and warehouse,Warehouse,original,Daily,Pocket,High heat,6,7,6,6,5,7,4,5,67.6,8.0,31.99,66,8.7,9,6,66,18.8
+570,5060,Pallet jack handle,Load and over-capacity warning,Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,6,7,6,6,5,6,5,5,67.6,10.5,41.99,66,2.5,6,36,66,14.3
+574,5105,Quality hold tag,Hold reason and owner,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+615,306,Plastic tote crate,Contents and destination,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,5,6,6,6,7,5,7,7,67.3,6.5,24.99,65,2.5,6,18,73,20.0
+624,5174,Fire door,Propped-open warning,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
+633,5063,Warehouse shelf beam,Load vs rated capacity,Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,6,7,5,6,5,7,5,5,67.1,11.0,43.99,66,3.0,7,36,66,13.6
+660,317,Chemical drum,"Contents, hazard class and fill level",Workplace and warehouse,Work,original,Weekly,Large,Dry indoor,6,7,5,5,6,8,6,6,66.7,11.0,42.99,65,3.0,7,72,72,14.0
+684,5086,Eye wash station bottle,Expiry and last checked,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,5,6,66.4,7.0,27.99,66,3.0,7,36,66,21.4
+687,5114,Gas cylinder cap,Cylinder pressure and contents,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,5,6,66.4,7.0,27.99,66,3.0,7,36,66,21.4
+749,338,Manual pallet jack,Load weight,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,5,6,6,6,6,6,6,6,66.0,6.5,24.99,65,2.5,6,18,67,20.0
+769,355,Wooden pallet,"Contents, weight and destination",Workplace and warehouse,Work,original,Daily,Large,Dry indoor,5,6,5,6,7,5,7,7,65.8,11.0,41.99,65,3.0,7,36,73,11.9
+775,5107,Calibration sticker,Tool calibration due date,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+807,5181,Safety board (days without incident),Days without injury,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,5,6,6,7,5,6,5,5,65.6,4.5,17.99,66,3.1,6,11,61,27.8
+843,5168,Restroom check log,Cleaned time and initials,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Dry indoor,5,6,6,7,6,5,4,5,65.3,4.5,17.99,66,3.1,6,5,67,27.8
+844,5156,Route sheet clip,Stops left,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Dry indoor,5,6,6,7,6,5,4,5,65.3,4.5,17.99,66,3.1,6,5,67,27.8
+851,5092,Fall protection lanyard,Inspection date,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,5,5,65.1,7.0,27.99,66,3.0,7,36,66,21.4
+855,369,Grain bin,Grain level and temp,Workplace and warehouse,Work,original,Weekly,Large,Outdoor / UV,6,7,4,5,6,7,7,6,65.1,14.0,54.99,66,6.8,10,58,72,10.9
+897,382,Time card,Hours worked this week,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,5,6,6,6,7,5,6,6,64.9,6.5,24.99,65,2.5,6,18,73,20.0
+926,389,Box cutter,Blade exposed time and safety,Workplace and warehouse,Work,original,Daily,Pocket,Dry indoor,5,6,5,6,7,7,5,6,64.4,5.0,19.99,66,3.6,7,11,73,25.0
+932,391,Hand truck,Load weight and tip warning,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,5,6,5,6,6,6,6,6,64.4,7.0,26.99,65,3.0,7,18,67,18.5
+997,5075,Trailer seal,Seal number and intact check,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,5,6,6,6,5,6,5,5,63.6,6.5,24.99,65,2.5,6,18,61,20.0
+1039,5164,Janitor cart,Supplies low and rooms done,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,2.5,6,18,61,19.2
+1058,5159,Package locker door,Package waiting and pickup code,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1061,5160,Parcel shelf (lobby),Packages waiting per unit,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1069,5080,Pick list clipboard,Lines picked,Workplace and warehouse,Warehouse,original,Many times a day,Handheld,Dry indoor,5,6,6,6,5,5,4,5,63.3,6.5,24.99,65,2.5,6,9,61,20.0
+1102,5132,Work bench (assembly),Units built today,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1111,5064,Rack upright protector,Forklift hits this month,Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,5,6,5,6,5,7,5,5,63.1,11.0,41.99,65,3.0,7,36,61,11.9
+1134,431,Eyewash station bottle,Expiry and last-flush date,Workplace and warehouse,Work,original,Weekly,Handheld,Dry indoor,5,6,5,5,6,8,6,6,62.7,7.0,26.99,65,3.0,7,36,67,18.5
+1160,5173,Guard tour checkpoint plate,Last checked time,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1165,5149,Hydration station jug,Water left in heat,Workplace and warehouse,Warehouse,original,Daily,Pocket,High heat,5,6,6,6,5,6,4,5,62.4,8.0,30.99,65,8.7,9,6,61,16.1
+1180,5070,Packing slip pouch,Order number and ship-by,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,5,5,62.4,6.5,24.99,65,2.5,6,18,61,20.0
+1182,5111,Parts bin (small),Count and reorder,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,5,5,62.4,6.5,24.99,65,2.5,6,18,61,20.0
+1189,5184,Punch time card,Hours this week and overtime,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1194,5068,Shipping box (warehouse),"Box size, weight and carrier",Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,5,5,62.4,6.5,24.99,65,2.5,6,18,61,20.0
+1256,5072,Dock plate,Load limit and in-place check,Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,5,6,5,6,5,6,5,5,62.0,11.0,41.99,65,3.0,7,36,61,11.9
+1258,454,Ear tag (livestock),Animal ID and health notes,Workplace and warehouse,Work,original,Daily,Pocket,Outdoor / UV,5,6,4,5,6,6,7,6,62.0,8.0,29.99,64,7.3,10,9,67,16.7
+1262,5062,Rolling ladder,Lock engaged check,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,5,6,5,6,5,7,4,5,62.0,7.0,26.99,65,3.0,7,18,61,18.5
+1271,461,Fence gate (farm),Left-open alert,Workplace and warehouse,Work,original,Daily,Large,Outdoor / UV,5,6,4,6,6,6,5,6,61.8,14.0,53.99,65,6.8,10,29,67,9.3
+1312,5109,Torque wrench case,Calibration due and clicks,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
+1440,5095,Confined space sign,Entry log count,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,5,5,61.1,7.0,26.99,65,3.0,7,36,61,18.5
+1476,5152,Freezer suit hook,Time in freezer,Workplace and warehouse,Warehouse,original,Daily,Pocket,Cold / fridge,5,6,5,6,5,6,4,5,60.9,6.0,22.99,65,5.2,8,8,61,21.7
+1550,5083,Inventory count tag,Counted check and variance,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,5,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
+1620,5113,Chemical cabinet,Items and expiry,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,6,5,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1623,5115,Cylinder chain,Chained check,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1627,5087,First aid cabinet (work),Items used and restock,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,6,5,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1630,517,Hay bale,Moisture and fire risk,Workplace and warehouse,Work,original,Weekly,Large,Outdoor / UV,5,6,4,5,6,7,6,6,60.0,14.0,52.99,64,6.8,10,58,67,9.4
+1637,518,Shipping container door,Contents and temp history,Workplace and warehouse,Work,original,Weekly,Large,Outdoor / UV,5,6,4,5,6,6,7,6,60.0,14.0,52.99,64,6.8,10,58,67,9.4
+1659,5145,Box cutter (safety),Cuts and blade swap,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
+1800,5178,Emergency shower pull,Tested date,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1813,5179,Muster point sign,Headcount during drill,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1822,5177,Sprinkler head cage,Blocked by storage warning,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1912,5158,Courier bag,Signatures needed,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+2078,5130,Office-to-floor door,Hearing protection zone reminder,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Dry indoor,4,5,5,6,5,5,4,5,57.8,5.0,18.99,64,3.6,7,5,56,21.1
+2152,595,Tool crib tag,Who checked out the tool,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,4,5,5,5,6,5,6,6,57.3,7.0,25.99,64,3.0,7,18,62,15.4
+2291,5138,Barcode tag (plastic),Item ID and last scan time,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2304,5100,Break room time card rack,Clocked in count,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2309,5078,Cage cart,Load and destination,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2316,7426,Carrier pickup sign,Pickup time,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2337,5084,Cycle count clipboard,Locations left today,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2351,5131,Ergonomic mat,Standing hours on mat,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2355,5112,Fastener drawer,Count by size,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2363,5127,Gate guard clipboard,Trucks in today,Workplace and warehouse,Warehouse,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2390,5106,Inspection stamp,Parts inspected today,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2426,5069,Packing station tape,Tape left and boxes packed today,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2454,5081,Returns bin,Returns waiting to process,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2468,5172,Security guard clipboard,Rounds done,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2478,5077,Sorting bin,Items sorted to route,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,2.5,6,18,56,16.7
+2537,624,Packing tape gun,Tape left and boxes sealed,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,4,5,5,6,7,3,5,6,56.0,7.0,25.99,64,3.0,7,18,68,15.4
+2612,5133,Assembly fixture,Cycles and wear,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2616,5147,Back support belt,Lift hours,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2639,632,Construction hard barricade,Hazard info and dates,Workplace and warehouse,Work,original,Daily,Large,Outdoor / UV,4,5,4,5,6,6,5,6,55.8,14.0,50.99,63,6.8,10,29,62,7.8
+2658,5090,Hard hat rack,Hats present and age,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2686,5097,Overhead clearance bar,Clearance height and hits,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,3.0,7,18,56,15.4
+2691,5136,Part tray (anti-static),Parts and lot,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2694,5154,Picking cart (cold),Items and temp hold,Workplace and warehouse,Warehouse,original,Daily,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,55.8,6.0,22.99,65,5.2,8,8,56,17.4
+2700,7420,Rack load sign,Max load per level,Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,4,5,5,6,5,5,4,5,55.8,11.0,40.99,64,3.0,7,36,56,9.8
+2703,633,Safety cone (warehouse),Hazard note and time placed,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,4,5,4,5,6,6,5,6,55.8,7.5,27.99,64,3.5,8,18,62,14.3
+2728,5128,Visitor badge (plant),Escort required and expiry,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2775,5124,Roll-off container,Tons and haul date,Workplace and warehouse,Warehouse,original,Weekly,Large,Outdoor / UV,4,5,6,6,5,5,4,5,55.3,13.0,47.99,63,5.7,8,58,56,8.3
+2792,645,Cleaning cart,Supplies low and route progress,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,4,5,5,5,6,4,5,6,55.1,7.0,25.99,64,3.0,7,18,62,15.4
+2797,649,Hotel housekeeping cart,Rooms done and supplies left,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,4,5,5,5,6,4,5,6,55.1,7.0,25.99,64,3.0,7,18,62,15.4
+2803,653,Whiteboard planner (shift),Shift timer and headcount,Workplace and warehouse,Work,original,Daily,Large,Dry indoor,4,5,5,5,6,4,5,6,55.1,11.0,39.99,63,3.0,7,36,62,10.0
+2830,5085,Spill kit bin,Absorbent left and last used,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,6,4,5,54.9,7.0,25.99,64,3.0,7,36,56,15.4
+2870,668,Feed scoop,Feed weight,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,4,5,4,5,6,5,5,6,54.7,7.5,27.99,64,3.5,8,18,62,14.3
+2878,5061,Hand cart (warehouse),Load and route,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,3.0,7,18,56,15.4
+2885,669,Milk pail,Volume and temp,Workplace and warehouse,Work,original,Daily,Handheld,Food contact,4,5,4,5,6,5,5,6,54.7,9.5,34.99,63,6.8,10,16,62,11.4
+3069,5123,Dumpster lid,Fill and pickup day,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3115,5162,Office move crate,Contents and destination desk,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3233,5116,Drum lid (55 gal),Contents and fill level,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
+3237,5180,Evacuation map frame,You are here and route,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3238,5175,Exit sign frame,Inspection date,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3241,695,Fire hose cabinet,Inspection date,Workplace and warehouse,Work,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,6,5,6,53.8,7.5,27.99,64,3.5,8,36,62,14.3
+3246,5096,Floor load sign,Max load here,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
+3329,5119,Waste oil drum,Fill level and pickup,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
+3660,5153,Cold room glove,Exposure minutes,Workplace and warehouse,Warehouse,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,5,4,5,51.8,6.0,21.99,63,5.2,8,8,51,13.6
+3663,5089,Earplug dispenser,Plugs left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,5,4,5,51.8,7.0,24.99,62,3.0,7,18,51,12.0
+3665,5146,Glove bin (cut-resistant),Pairs left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,5,4,5,51.8,7.0,24.99,62,3.0,7,18,51,12.0
+3676,5088,Safety glasses dispenser,Pairs left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,5,4,5,51.8,7.0,24.99,62,3.0,7,18,51,12.0
+3736,5157,Mail sack,Pieces left,Workplace and warehouse,Warehouse,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
+3901,771,Mail bin,Pieces count and route,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,3,5,4,5,6,4,5,6,50.9,7.5,27.99,64,3.5,8,18,62,10.7
+3945,5082,Damaged goods bin,Items and claim status,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,4,4,5,50.7,7.0,24.99,62,3.0,7,18,51,12.0
+3950,5073,Dock bumper,Truck impacts,Workplace and warehouse,Warehouse,original,Daily,Large,Dry indoor,3,4,5,6,5,4,4,5,50.7,11.0,38.99,62,3.0,7,36,51,7.7
+3972,5165,Janitor key ring,Keys present,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3973,5134,Jig plate,Uses,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4002,5091,Safety vest hook,Vests present,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,4,4,5,50.7,7.0,24.99,62,3.0,7,18,51,12.0
+4072,792,Pallet wrap roll,Wrap left,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,3,4,5,5,7,3,5,6,50.0,7.0,24.99,62,3.0,7,18,63,12.0
+4138,5099,Aisle end sign,Aisle contents,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4193,7425,Box size guide,Box for this order,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4308,5076,Gravity roller rail,Boxes rolled,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4358,818,Loading dock bumper,Truck docked time,Workplace and warehouse,Work,original,Daily,Large,Outdoor / UV,3,4,4,5,6,4,5,6,49.6,14.0,48.99,61,6.8,10,29,57,6.1
+4370,5161,Mailroom sorter,Pieces per box,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4389,5166,Mop bucket wringer (janitor),Water changes,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4390,819,Mop sink,Chemical dilution,Workplace and warehouse,Work,original,Daily,Handheld,Wet / splash,3,4,4,5,6,4,5,6,49.6,9.0,31.99,62,6.8,10,16,57,9.4
+4402,5170,Paper towel case,Rolls left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4484,5169,Soap refill jug,Dispensers refilled,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4498,5142,Strapping coil,Feet left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4500,5144,Stretch film handle,Wraps per pallet,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4502,5182,Suggestion box,Ideas submitted this month,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4529,5171,Trash liner case,Liners left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,3.0,7,18,51,12.0
+4702,5117,Drum pump,Gallons pumped,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4721,5098,Floor marking tape,Lane wear level,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4733,5110,Gauge block box,Calibration date,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4793,5120,Scrap metal bin,Weight and value,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4837,5125,Yard ramp,Load limit,Workplace and warehouse,Warehouse,original,Weekly,Large,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,13.5,47.99,62,6.2,9,58,51,6.3
+4841,845,Library book cart,Items to reshelve count,Workplace and warehouse,Work,original,Daily,Handheld,Dry indoor,3,4,4,5,6,3,5,6,48.4,7.5,26.99,62,3.5,8,18,57,11.1
+4862,851,Bedpan,Volume log,Workplace and warehouse,Work,original,Daily,Handheld,Wet / splash,3,5,3,5,6,5,4,5,48.0,9.5,34.99,63,7.3,11,16,62,8.6
+5005,5183,Employee bulletin board,Notices posted,Workplace and warehouse,Warehouse,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5168,5122,Recycling cage,Fill level,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5777,7428,Inventory clipboard (crazy),Counts off,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+8192,7421,Bin divider (warehouse),SKUs per bin,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8286,5141,Corner board stack,Boards left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8360,5167,Floor scrubber pad,Square feet done,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8475,5148,Knee pad (warehouse),Kneel hours,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8479,5137,Label sheet,Labels left,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8547,5139,Packaging foam roll,Feet left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8553,7424,Parcel weight card,Weight estimate,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8571,7422,Picking glove,Picks,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8579,5129,Plant tour rope,Tour group count,Workplace and warehouse,Warehouse,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8627,7427,Return label stack,Labels left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8695,5143,Strap buckle,Straps applied,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8738,7423,Tote lid (warehouse),Sealed check,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+8755,5140,Void fill bag,Fill left,Workplace and warehouse,Warehouse,original,Daily,Handheld,Dry indoor,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,3.5,8,18,39,7.7
+9068,5121,Cardboard bale tie,Bales today,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9273,5118,Funnel (drum),Contents type,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9475,5163,Moving dolly (office),Loads,Workplace and warehouse,Warehouse,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7

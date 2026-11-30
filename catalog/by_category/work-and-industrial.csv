@@ -1,0 +1,138 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+642,1750,Traffic stop/slow paddle,Shows which side and wait time,Work and industrial,Work,crazy,Daily,Handheld,Outdoor / UV,5,6,5,6,6,6,6,8,67.1,9.5,36.99,65,6.2,9,14,67,13.5
+722,1777,Moving box,Room destination and fragile level,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,8,66.4,6.5,25.99,66,2.5,6,36,85,19.2
+880,1760,Chain hoist,Load weight,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,5,6,5,6,6,7,6,7,64.9,7.0,26.99,65,3.0,7,36,67,18.5
+953,1785,Deli number ticket,Wait time,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,4,6,5,7,8,4,6,8,64.2,5.0,19.99,66,3.6,7,11,79,20.0
+1110,1762,Crane hook,Load weight,Work and industrial,Work,crazy,Daily,Large,Dry indoor,5,6,4,5,6,7,7,6,63.1,11.5,42.99,64,3.5,8,36,67,11.6
+1686,1779,Storage unit lock,Last visit and temp,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,5,6,8,59.8,7.5,28.99,65,3.5,8,36,79,13.8
+2038,9063,Punch card (late arrivals),Minutes late this month,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,6,8,5,2,4,9,58.0,6.5,24.99,65,2.5,6,18,56,8.0
+2042,9059,Safety vest (crazy),Times mistaken for staff at the store,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,6,8,5,2,4,9,58.0,6.5,24.99,65,2.5,6,18,56,8.0
+2131,1761,Come-along winch,Pull tension,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,4,6,4,5,6,7,6,6,57.3,7.5,27.99,64,3.5,8,36,67,14.3
+2241,9058,Hard hat (crazy),Things that fell on it,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,3.0,7,18,56,7.4
+2242,9076,Hook (crane),Lifts and max load,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,3.0,7,18,56,7.4
+2258,9107,Production tally board,Units today,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,3.0,7,18,56,7.4
+2259,9108,Quality reject bin,Parts rejected,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,3.0,7,18,56,7.4
+2265,9065,Shift whistle,Shift end countdown,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,3.0,7,18,56,7.4
+2267,9060,Steel toe (crazy),Toes saved,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,3.0,7,18,56,7.4
+2559,9126,Construction sign (crazy),Days of no work happening,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,2,5,6,8,5,2,4,9,56.0,10.5,40.99,65,2.5,6,72,56,4.9
+2581,9145,Office cubicle (crazy),Years in the same cube,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,2,5,6,8,5,2,4,9,56.0,10.5,40.99,65,2.5,6,72,56,4.9
+2836,1752,Sandbag,Water level against it,Work and industrial,Work,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,7,7,5,8,54.9,10.0,36.99,64,6.8,10,29,68,8.1
+2942,1764,Lunch pail,Lunch temp and break countdown,Work and industrial,Work,crazy,Daily,Handheld,Food contact,3,5,4,6,8,4,4,8,54.4,9.5,34.99,63,6.8,10,16,74,8.6
+3206,1782,Shelf talker card,Price and stock,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,3,5,4,6,7,4,6,6,54.0,5.5,20.99,65,4.1,8,11,68,14.3
+3287,1756,Plumb bob,Off-plumb readout in mm,Work and industrial,Work,crazy,Weekly,Pocket,Dry indoor,4,6,5,6,6,4,5,4,53.8,5.0,19.99,66,3.6,7,22,67,20.0
+3406,1766,Hard hat sticker,Certification expiry,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,3,5,4,5,7,6,5,6,53.1,5.5,19.99,63,4.1,8,11,68,15.0
+3414,1768,Tool tag,Tool checked out to,Work and industrial,Work,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,5,6,6,53.1,7.5,27.99,64,3.5,8,18,74,10.7
+3415,1780,Warehouse floor tape,Forklift crossings,Work and industrial,Work,crazy,Daily,Large,Dry indoor,3,5,4,5,7,6,5,6,53.1,11.5,41.99,63,3.5,8,36,68,7.1
+3425,1765,Mechanical punch clock,Hours this week readout,Work and industrial,Work,crazy,Daily,Handheld,Dry indoor,3,5,4,6,6,4,5,6,52.9,7.5,27.99,64,3.5,8,18,62,10.7
+3644,1786,Barber comb jar,Disinfectant age,Work and industrial,Work,crazy,Daily,Handheld,Wet / splash,3,5,4,5,7,5,5,6,52.0,9.0,32.99,63,6.8,10,16,68,9.1
+3648,1781,Pallet label holder,Pick count,Work and industrial,Work,crazy,Daily,Handheld,Dry indoor,3,5,4,5,7,4,6,6,52.0,7.5,27.99,64,3.5,8,18,68,10.7
+3649,1767,Safety vest pocket,Steps and site zone,Work and industrial,Work,crazy,Daily,Handheld,Dry indoor,3,5,4,5,7,5,5,6,52.0,7.5,27.99,64,3.5,8,18,68,10.7
+3672,1783,Price gun,Labels applied,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,3,5,4,6,7,3,5,6,51.8,5.5,20.99,65,4.1,8,11,68,14.3
+3768,1754,Survey stake,Grade and elevation,Work and industrial,Work,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,7,4,5,8,51.6,10.0,36.99,64,6.8,10,29,68,8.1
+3863,1774,Loading ramp,Load and slope,Work and industrial,Work,crazy,Weekly,Large,Outdoor / UV,3,5,4,5,7,6,5,6,51.1,14.0,50.99,63,6.8,10,58,68,5.9
+3890,1759,Welding helmet (passive),Arc time today,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,6,5,6,51.1,7.5,27.99,64,3.5,8,36,68,10.7
+4040,1757,Mason's trowel,Mortar set timer,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,4,4,8,50.4,7.5,27.99,64,3.5,8,36,68,10.7
+4069,1775,Dolly strap,Strap tension,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,5,5,6,50.0,7.5,27.99,64,3.5,8,36,68,10.7
+4874,1773,Concrete float,Cure time,Work and industrial,Work,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,7,4,4,6,47.8,10.0,36.99,64,6.8,10,29,68,8.1
+4884,1771,Putty bucket lid,Mix age and set time,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,4,4,6,47.8,7.5,27.99,64,3.5,8,36,68,10.7
+5323,9093,Anvil,Hammer strikes,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,4.1,9,18,51,3.3
+5374,9066,Factory floor mat,Steps per shift,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,4.1,9,18,51,3.3
+5379,9110,Forklift seat cushion,Hours driven,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,4.1,9,18,51,3.3
+5386,9088,Gold pan,Flakes found,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,4.1,9,18,51,3.3
+5416,9103,Micrometer case,Measurements,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,4.1,9,18,51,3.3
+5443,9109,Scrap bin (crazy),Mistakes made,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,4.1,9,18,51,3.3
+5469,9062,Thermos (giant),Coffee left in the shift,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,4.1,9,18,51,3.3
+5519,1784,Sample cup tray,Samples taken,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,2,4,4,6,8,3,4,6,46.7,5.5,19.99,63,4.1,8,11,69,10.0
+5625,1791,Exam table paper roll,Patients today,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,2,4,4,5,7,3,5,6,45.8,5.5,19.99,63,4.1,8,11,63,10.0
+5636,9068,Assembly line part,Hands it touched,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5645,9094,Blacksmith tongs,Pieces held,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5648,9082,Boiler rivet,Years holding,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5649,9069,Bolt (giant),Turns to tighten,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5653,9064,Break room chair (crazy),Naps,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5659,9087,Canary cage,Canary is fine (mood),Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5672,9112,Cardboard bale,Weight,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5678,9075,Chain (big),Links and load,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5685,9106,Clipboard (factory),Signatures,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5687,9084,Coal shovel,Shovels,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5692,9067,Conveyor box,Boxes passed,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5739,9104,Feeler blade,Gaps measured,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5746,9096,Forge bellows,Pumps,Work and industrial,Factory,crazy,Daily,Handheld,High heat,1,3,3,8,5,1,3,9,45.8,11.5,40.99,62,9.7,12,11,46,2.4
+5751,9090,Gas can (crazy),Mowers fueled,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5753,9072,Gear (decor),Teeth,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5761,9091,Grease rag,Grease absorbed,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5762,9099,Grinder spark guard,Sparks,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5767,9061,Hi-vis lanyard,Badge swipes,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5770,9095,Horseshoe (forged),Shoes made,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5793,9100,Lathe chuck key,Turns,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5798,9078,Lever (crazy),Pulls,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5802,9102,Machinist square,Squares checked,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5811,9101,Milling vise,Parts held,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5812,9085,Mine cart,Loads,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5813,9086,Mining helmet shell,Shifts underground,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5823,9070,Nut (giant),Threads,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5824,9089,Oil drum (crazy),Barrels filled,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5831,9111,Pallet (crazy),Times reused,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5846,9080,Pipe elbow,Flow guess,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5858,9077,Pulley (crazy),Pulls,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5859,9097,Quench bucket,Sizzles,Work and industrial,Factory,crazy,Daily,Handheld,High heat,1,3,3,8,5,1,3,9,45.8,11.5,40.99,62,9.7,12,11,46,2.4
+5876,9105,Shop apron (crazy),Burn holes,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5877,9092,Shop vise (crazy),Things crushed,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5885,9083,Smokestack ladder,Climbs,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5892,9074,Spring (big),Compressions,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5893,9073,Sprocket,Rotations,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+5900,9081,Steam pipe insulation,Heat lost,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+6011,9079,Valve wheel,Turns open,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+6013,9071,Washer (giant),Uses,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+6018,9098,Welding rod (crazy),Beads laid,Work and industrial,Factory,crazy,Daily,Handheld,Dry indoor,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,4.1,9,18,46,3.4
+6038,1753,Rebar cap,Impalement guard check,Work and industrial,Work,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,6,7,4,6,45.6,8.5,29.99,62,7.9,11,17,57,6.7
+6282,9129,Jackhammer handle grip,Minutes of rattling,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,4,3,8,5,1,3,9,45.1,12.0,44.99,64,4.1,9,72,51,2.2
+6364,9137,Pencil behind ear,Pencils lost,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,4,3,8,5,1,3,9,45.1,12.0,44.99,64,4.1,9,72,51,2.2
+6478,9135,Tape measure (crazy),Snaps back at fingers,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,4,3,8,5,1,3,9,45.1,12.0,44.99,64,4.1,9,72,51,2.2
+6491,9134,Tool belt (crazy),Tools dropped,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,4,3,8,5,1,3,9,45.1,12.0,44.99,64,4.1,9,72,51,2.2
+6539,1790,Dentist bib clip,Appointment time left,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,2,4,4,5,7,3,4,6,44.7,5.5,19.99,63,4.1,8,11,63,10.0
+6547,1789,Massage table face cradle,Session time left,Work and industrial,Work,crazy,Daily,Handheld,Dry indoor,2,4,4,5,7,3,4,6,44.7,7.5,26.99,62,3.5,8,18,63,7.4
+6550,1787,Salon cape,Haircut timer,Work and industrial,Work,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,3,4,6,44.7,7.5,26.99,62,3.5,8,18,69,7.4
+6554,1769,Work glove cuff,Grip hours,Work and industrial,Work,crazy,Daily,Pocket,Dry indoor,2,4,4,5,7,3,4,6,44.7,5.5,19.99,63,4.1,8,11,63,10.0
+6666,9152,Archive box (crazy),Boxes in storage,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6688,9128,Barrel (orange),Bumps by cars,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6733,9142,Board (warped),Warp angle,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6759,9148,Break room cookbook,Recipes,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6760,9147,Break room snack shelf,Snacks left,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6777,9151,Cable tie (crazy),Cables tamed,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6778,9119,Caboose step,Rides,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6813,9138,Chalk line (crazy),Snaps,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6866,9113,Container seal (crazy),Seals broken,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6885,9115,Crane cab chair,Lifts,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6903,9127,Detour sign (crazy),Drivers who ignored it,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+6918,9114,Dock rope (crazy),Ships tied,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7084,9133,Hard hat sticker (crazy),Stickers collected,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7098,9124,Highway cone (crazy),Days on the road,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7166,9149,Lab beaker (crazy),Experiments,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7167,9150,Lab rat cage tag,Maze runs,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7189,9136,Level bubble (crazy),Level checks,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7243,9130,Mixing tub (crazy),Batches,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7270,9140,Nail (bent),Hits it took,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7431,9116,Rail spike,Trains over it,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7432,9117,Railroad tie,Years in track,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7454,9125,Road paint stripe,Cars over it,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7479,9139,Saw horse (crazy),Boards cut on it,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7480,9143,Sawdust pile,Height,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7486,9141,Screw (stripped),Turns before strip,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7492,9120,Semi truck mud flap (crazy),Miles,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7502,9144,Shop broom (crazy),Sweeps,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7503,9131,Shovel (crazy),Holes dug,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7634,9123,Toll booth coin basket,Coins tossed,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7648,9118,Train coupler,Couplings,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7663,9121,Truck stop shower token,Showers,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7664,9122,Trucker handle card,Handles used,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7700,9146,Water cooler jug (crazy),Glug sounds,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7712,9132,Wheelbarrow (crazy),Loads,Work and industrial,Factory,crazy,Weekly,Large,Dry indoor,1,3,3,8,5,1,3,9,43.8,12.0,42.99,62,4.1,9,72,46,2.3
+7804,1751,Caution tape roll,Feet deployed and tape-up time,Work and industrial,Work,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
+7805,1755,Chalk line reel,Line length snapped,Work and industrial,Work,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
+7807,1770,Drywall T-square,Cut length,Work and industrial,Work,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
+7817,1758,Hand riveter,Rivets set,Work and industrial,Work,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
+7826,1772,Mixing paddle,Mix time,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,7,3,4,6,42.7,7.5,26.99,62,3.5,8,36,63,7.4
+7839,1788,Tattoo stencil,Session time,Work and industrial,Work,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
+9939,1763,Pickaxe,Swing count,Work and industrial,Work,crazy,Weekly,Handheld,Outdoor / UV,1,3,3,5,8,2,3,6,34.9,10.5,35.99,61,7.3,11,29,64,2.8
+9968,1776,Moving blanket,Items wrapped count,Work and industrial,Work,crazy,Weekly,Handheld,Dry indoor,1,3,3,5,8,1,3,6,33.8,8.0,26.99,60,4.1,9,36,64,3.7
+9969,1778,Packing peanut bag,Peanuts left lol,Work and industrial,Work,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,6,33.8,6.0,20.99,61,4.7,9,22,70,4.8

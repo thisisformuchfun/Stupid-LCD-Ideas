@@ -1,0 +1,156 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+155,2997,Disinfectant spray can,Contact time countdown to actually kill germs,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,7,8,7,7,6,6,4,6,75.3,5.5,22.99,68,5.7,6,10,77,30.4
+176,118,Kitchen trash can,Fill level and pickup-day countdown,Cleaning and laundry,Utility room,original,Many times a day,Handheld,Dry indoor,6,7,7,7,7,4,6,7,74.7,6.0,24.99,68,1.9,4,9,78,24.0
+285,2964,Lint trap screen insert,Lint fill level and fire-risk warning,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,6,7,7,6,5,7,5,6,71.6,5.5,21.99,66,5.7,6,10,66,27.3
+322,201,Dryer lint screen,Lint buildup and fire-risk reminder,Cleaning and laundry,Utility room,original,Weekly,Handheld,High heat,6,7,7,6,7,7,5,7,70.9,9.5,37.99,66,7.5,7,22,78,15.8
+371,3046,Trash can lid,Pickup day and fill level,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,6,7,7,7,6,5,5,5,70.0,7.5,30.99,67,5.1,6,16,72,19.4
+410,246,Laundry detergent jug,Loads left and exact dose for this load,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,6,7,7,7,6,4,6,6,69.3,7.5,30.99,67,5.1,6,32,72,19.4
+419,2951,Laundry pod tub,Pods left and child-lock status,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,6,7,7,7,6,6,5,5,69.1,7.5,30.99,67,5.1,6,32,72,19.4
+579,297,Step ladder,Rung load and overreach tilt warning,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,6,7,5,6,6,8,5,6,67.6,7.0,27.99,66,3.0,7,36,72,21.4
+644,3015,Chore wheel,Whose turn for each chore this week,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,6,7,7,7,6,5,4,5,66.9,7.5,30.99,67,5.1,6,32,72,19.4
+648,3047,Recycling crate,Pickup week (it alternates) and fill,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,6,7,7,7,6,5,4,5,66.9,7.5,30.99,67,5.1,6,32,72,19.4
+650,3061,Washer drip pan,Leak detected,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,6,7,6,6,5,6,5,6,66.9,8.0,31.99,66,5.7,8,32,66,18.8
+662,319,Compost bin,"Pile temp, moisture and turn reminder",Cleaning and laundry,Utility room,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,6,5,6,7,66.7,9.5,37.99,66,6.2,9,29,72,15.8
+683,2965,Dryer vent hose,Lint clog level and inspection date,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,6,7,5,6,5,7,5,6,66.4,8.5,33.99,66,6.2,9,32,66,17.7
+780,3004,Drain cleaner bottle,Dwell time and do-not-mix warning,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,6,7,6,6,5,7,4,5,65.6,8.0,31.99,66,5.7,8,32,66,18.8
+882,2996,Disinfectant wipe canister,Wipes left and dry-out warning,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,5,6,7,7,6,5,4,5,64.9,5.5,21.99,66,5.7,6,10,67,22.7
+939,394,Step stool,Tilt warning and weight check,Cleaning and laundry,Utility room,original,Daily,Handheld,Dry indoor,5,6,5,6,6,7,5,6,64.4,7.0,26.99,65,3.0,7,18,67,18.5
+995,417,Recycling bin,Contamination check and pickup day,Cleaning and laundry,Utility room,original,Weekly,Handheld,Outdoor / UV,5,6,7,6,7,4,5,7,63.6,8.5,32.99,65,5.1,6,29,73,15.2
+1012,3016,Cleaning schedule board,Rooms due today,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,5,6,6,7,6,5,4,5,63.3,8.0,30.99,65,5.7,8,16,67,16.1
+1045,2959,Laundry sorter,"Lights, darks, towels fill levels",Cleaning and laundry,Utility room,original,Daily,Large,Wet / splash,5,6,6,7,6,5,4,5,63.3,12.0,46.99,66,5.7,8,32,67,10.6
+1142,3032,Baking soda box,Days in fridge and swap at 90,Cleaning and laundry,Utility room,original,Weekly,Pocket,Cold / fridge,5,6,6,7,6,5,5,5,62.4,5.5,21.99,66,4.7,7,15,67,22.7
+1148,437,Bleach bottle,Dilution ratio and do-not-mix warning,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,5,6,5,6,7,7,5,6,62.4,8.5,32.99,65,6.2,9,32,73,15.2
+1241,451,Spray bottle,Mix ratio and solution age,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,5,6,5,7,7,4,6,6,62.2,6.5,25.99,66,6.8,9,19,73,19.2
+1306,470,Mop,Water dirtiness and rinse-now alert,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,5,6,5,6,7,5,5,7,61.6,8.5,32.99,65,6.2,9,32,73,15.2
+1307,471,Mop bucket,"Water dirtiness, change-water alert and dilution ratio",Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,5,6,5,6,6,5,5,7,61.6,8.5,32.99,65,6.2,9,32,67,15.2
+1341,3048,Compost pail lid,Days since emptied and fruit fly risk,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,5,6,6,6,5,5,4,5,61.3,8.0,30.99,65,5.7,8,16,61,16.1
+1380,2987,Microfiber cloth,Uses since wash and replace,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,5,6,6,6,5,4,5,5,61.3,6.0,22.99,65,6.2,8,10,61,21.7
+1416,3007,Sink sponge holder,Sponge days and microwave-sanitize reminder,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,5,6,6,6,5,5,4,5,61.3,6.0,22.99,65,6.2,8,10,61,21.7
+1514,494,Laundry basket,Load weight and detergent dose,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,4,5,6,60.7,6.5,24.99,65,2.5,6,36,73,20.0
+1529,2998,Bleach dilution bottle,Mix date and potency loss after 24 hours,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,6,4,5,60.4,6.0,22.99,65,6.2,8,19,61,21.7
+1733,3059,Laundry room shelf,"Detergent, softener, bleach levels",Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,5,6,6,6,5,4,5,5,59.3,8.0,30.99,65,5.7,8,32,61,16.1
+1736,2985,Mop head,Mops since washed and replace date,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,5,6,6,6,5,4,5,5,59.3,8.0,30.99,65,5.7,8,32,61,16.1
+1877,2953,Detergent cap,Dose line by load size and soil level,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,4,4,5,58.2,6.0,22.99,65,6.2,8,19,61,21.7
+1883,2952,Laundry scoop,Dose for this load size and water hardness,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,5,6,6,6,5,4,4,5,58.2,6.0,22.99,65,6.2,8,19,61,21.7
+1888,2986,Spin mop bucket,Water dirtiness level and change water nudge,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,5,6,6,6,5,4,4,5,58.2,8.0,30.99,65,5.7,8,32,61,16.1
+1988,566,Clothes drying rack,Dryness percentage per garment,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,5,6,5,6,7,3,5,6,58.0,8.5,32.99,65,6.2,9,32,73,15.2
+1989,567,Fabric tape measure,Live measurement and saved body sizes,Cleaning and laundry,Utility room,original,Weekly,Pocket,Dry indoor,5,6,5,6,7,3,5,6,58.0,5.0,19.99,66,3.6,7,22,73,25.0
+2145,591,Rubber gloves,Chemical exposure time and tear warning,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,4,5,5,6,6,6,5,6,57.3,6.5,23.99,63,6.8,9,19,62,16.7
+2325,2968,Clothes drying line clip,Hang time and dry estimate from weather,Cleaning and laundry,Utility room,original,Weekly,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,56.2,7.0,26.99,65,6.2,8,17,56,14.8
+2343,3008,Dish scrubber wand,Soap left in handle,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,4,5,6,6,5,4,4,5,56.2,6.0,22.99,65,6.2,8,10,56,17.4
+2346,3052,Donation box,Items in the box and drop-off reminder,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,7,5,4,4,5,56.2,8.0,29.99,64,5.7,8,32,56,13.3
+2477,2958,Sock net,Pairs in and pairs out,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,4,5,6,7,5,4,4,5,56.2,6.0,22.99,65,6.2,8,19,56,17.4
+2545,629,Stain remover pen,Stain type guide and time since spill,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,4,5,5,6,8,3,5,6,56.0,6.5,23.99,63,6.8,9,10,74,16.7
+2766,3034,Closet dehumidifier bucket,Water collected and replace,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,5,5,55.3,8.0,29.99,64,5.7,8,32,56,13.3
+2772,3035,Moisture absorber tub,Fill level and replace,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,5,5,55.3,8.0,29.99,64,5.7,8,32,56,13.3
+2778,3012,Scrub sponge pack,Sponges left and swap schedule,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,5,5,55.3,8.0,29.99,64,5.7,8,32,56,13.3
+2783,3045,Trash can liner box,Bags left,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,5,5,55.3,8.0,29.99,64,5.7,8,32,56,13.3
+2816,3049,Hazardous waste bin,Items waiting and drop-off date,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,6,4,5,54.9,8.5,31.99,64,6.2,9,32,56,12.5
+3061,3043,Cleaning caddy tote,Products low and caddy restock,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,4,5,54.2,8.0,29.99,64,5.7,8,32,56,13.3
+3068,2970,Drying rack hook,Items hung and dry estimate,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,4,5,54.2,8.0,29.99,64,5.7,8,32,56,13.3
+3112,2984,Mop handle,Square feet mopped and pad dirty level,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,4,4,5,54.2,8.0,29.99,64,5.7,8,32,56,13.3
+3156,2954,Stain treatment brush,Pre-treat soak time remaining,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,4,5,6,6,5,4,4,5,54.2,6.0,22.99,65,6.2,8,19,56,17.4
+3226,3001,Degreaser spray can,Dwell time countdown,Cleaning and laundry,Utility room,original,Weekly,Handheld,High heat,4,5,5,6,5,5,4,5,53.8,10.5,38.99,64,8.6,10,22,56,10.3
+3236,3005,Enzyme drain treatment,Monthly treatment reminder,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,6.2,9,32,56,12.5
+3262,2962,Iron holder,Cool-down time before storing,Cleaning and laundry,Utility room,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
+3393,709,Ironing board,Iron temp by fabric type and pressing timer,Cleaning and laundry,Utility room,original,Weekly,Large,High heat,4,5,5,5,6,4,5,6,53.1,14.5,52.99,63,8.6,10,43,62,7.5
+3498,3063,Laundromat bag,Loads in progress and pickup time,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,4,4,5,52.7,6.5,23.99,63,6.8,9,19,56,16.7
+3499,2955,Laundry soak bucket,Soak timer and water temp,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,6.2,9,32,56,12.5
+3511,3058,Name labels for clothes,Labeled items returned from camp,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,4,4,5,52.7,6.5,23.99,63,6.8,9,19,56,16.7
+3655,746,Drain snake,Depth reached and clog hit,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,4,5,5,6,8,2,4,6,51.8,8.5,31.99,64,6.2,9,32,74,12.5
+3975,2973,Laundry basket handle,Basket weight and stairs warning,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,3,4,5,6,5,4,4,5,50.7,8.5,30.99,63,6.2,9,16,51,9.7
+4062,2956,Wool dryer balls,"Loads used and replace at 1,000",Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,4,4,5,50.2,6.0,21.99,63,6.2,8,19,51,13.6
+4079,796,Utility bucket,Fill level and mix ratio,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,5,6,7,3,5,6,50.0,8.5,30.99,63,6.2,9,32,63,9.7
+4098,3050,Dead cell drop jar,Dead batteries to drop off,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,5,4,5,49.8,8.5,30.99,63,6.2,9,32,51,9.7
+4118,3036,Mold spray bottle,Dwell time,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,5,4,5,49.8,8.5,30.99,63,6.2,9,32,51,9.7
+4219,3017,Carpet sweeper,Sweeps and bin fill,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,3,4,5,6,5,3,4,5,49.6,8.5,30.99,63,6.2,9,16,51,9.7
+4349,3064,Laundry quarter jar,Quarters left for laundry,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,7,4,3,4,5,49.6,6.5,23.99,63,6.8,9,19,44,12.5
+4360,3022,Lobby dustpan,Pans per shift,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,3,4,5,6,5,3,4,5,49.6,8.5,30.99,63,6.2,9,16,51,9.7
+4578,2995,All-purpose cleaner bottle,Sprays left and dilution check,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,3,4,5,49.1,6.0,21.99,63,6.2,8,19,51,13.6
+4591,3060,Dryer sheet dispenser,Sheets left,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,6,6,5,3,4,5,49.1,8.0,28.99,63,5.7,8,32,51,10.3
+4596,2994,Glass cleaner bottle,Sprays left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,3,4,5,49.1,6.0,21.99,63,6.2,8,19,51,13.6
+4602,2980,Lint roller refill,Sheets left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,3,4,5,49.1,6.0,21.99,63,6.2,8,19,51,13.6
+4621,2999,Toilet cleaner squeeze bottle,Doses left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,6,6,5,3,4,5,49.1,6.0,21.99,63,6.2,8,19,51,13.6
+4675,839,Broom,Sweep coverage and bristle wear,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,3,5,4,6,7,3,4,6,48.7,7.5,27.99,64,3.5,8,36,68,10.7
+4685,840,Clothespin,Dry or still damp on the line,Cleaning and laundry,Utility room,original,Weekly,Pocket,Outdoor / UV,3,5,4,6,8,2,5,6,48.7,8.0,29.99,64,7.3,10,17,74,10.0
+4759,2966,Laundry room sink stopper,Soak time and overflow warning,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4790,3013,Rubber glove pair,Uses and pinhole check,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,4,4,5,48.7,6.5,23.99,63,6.8,9,19,51,12.5
+4863,852,Fabric softener bottle,Loads left,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,4,7,6,2,5,5,48.0,9.0,32.99,63,6.8,10,32,57,9.1
+4943,3026,Carpet stain spray,Dwell time,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+4947,3033,Charcoal odor bag,Days since sunned and recharge reminder,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+4960,3044,Cleaning bucket lid,Mix ratio and mixed time,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+4961,2988,Cleaning rag bin,Clean rags left,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5011,2978,Fabric dye pack,Dye bath timer,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5052,2967,Hand-wash basin,Delicates soak timer,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5078,3062,Laundromat token cup,Tokens left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5080,2957,Laundry net bag,Delicates loads and zipper closed check,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5102,3030,Mattress stain spray,Dwell time and dry estimate,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5114,3031,Odor eliminator bottle,Sprays left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5119,2976,Oxygen bleach tub,Scoops left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5173,2969,Retractable clothesline,Line tension and dry minutes,Cleaning and laundry,Utility room,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5230,3053,Spring cleaning list board,Tasks done this season,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5233,3011,Steel wool soap pad,Pads left and rust warning,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5245,2971,Sweater drying screen,Dry time remaining,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,5,6,5,3,4,5,47.6,6.5,23.99,63,6.8,9,19,51,12.5
+5282,2993,Window cleaning wand,Windows done and streak-free tip,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5550,892,Scrub brush,Scrub pressure and time,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,3,4,4,6,7,2,4,6,46.2,7.0,24.99,62,7.3,10,19,63,12.0
+6525,906,Hand-crank washer,Agitation count and wash time,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,3,4,3,5,6,3,5,6,44.9,9.5,32.99,61,7.3,11,32,57,9.1
+6563,910,Garment bag,Days since cleaned and moth-risk humidity,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,3,4,4,5,6,2,4,6,44.2,7.5,26.99,62,3.5,8,36,57,11.1
+7974,3009,Bottle brush,Bottles cleaned,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,2,3,5,6,4,2,3,4,42.0,6.5,22.99,62,6.8,9,10,39,8.7
+7984,3014,Cleaning apron,Chores done today,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,2,3,5,6,4,2,3,4,42.0,8.5,28.99,60,6.2,9,16,39,6.9
+7985,2960,Clothes folding tray,Loads folded this week,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,7,4,2,3,4,42.0,6.5,22.99,62,6.8,9,19,39,8.7
+7987,2991,Cobweb brush,Corners cleared,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,5,7,4,2,3,4,42.0,8.5,29.99,62,6.2,9,32,39,6.7
+8012,2974,Laundry chute hatch,Loads dropped this week,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,2,3,5,6,4,2,3,4,42.0,8.5,28.99,60,6.2,9,16,39,6.9
+8017,3021,Long-handled dustpan,Pans emptied,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,2,3,5,6,4,2,3,4,42.0,8.5,28.99,60,6.2,9,16,39,6.9
+8028,3028,Pet hair broom,Hair collected,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,5,7,4,2,3,4,42.0,8.5,29.99,62,6.2,9,32,39,6.7
+8106,958,Sewing kit,Needle and thread inventory,Cleaning and laundry,Utility room,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,2,4,6,41.6,5.5,19.99,63,4.1,8,22,57,10.0
+8108,960,Shoe polish kit,Days since polished per pair,Cleaning and laundry,Utility room,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,2,4,6,41.6,5.5,19.99,63,4.1,8,22,57,10.0
+8131,972,Dryer sheet box,Sheets left,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,2,3,4,6,7,2,4,5,40.9,7.5,25.99,61,3.5,8,36,58,7.7
+8135,976,Trash bag roll,Bags left,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,2,3,4,6,8,2,4,5,40.9,7.5,25.99,61,3.5,8,36,64,7.7
+8345,979,Feather duster,Dust picked up and room coverage,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,2,4,4,5,8,1,4,6,40.4,7.5,26.99,62,3.5,8,36,69,7.4
+8366,3066,Folding table edge,Shirts folded,Cleaning and laundry,Utility room,original,Daily,Handheld,Wet / splash,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,6.8,10,16,39,6.5
+8493,3055,Lint brush (clothing),Uses,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8599,3010,Pot scraper,Scrapes,Cleaning and laundry,Utility room,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8796,2992,Baseboard cleaner tool,Rooms done,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
+8801,2975,Bleach pen,Uses left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,6,4,2,3,4,40.0,6.5,22.99,62,6.8,9,19,39,8.7
+8813,2989,Dusting mitt,Rooms dusted this week,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
+8817,2979,Fabric spray bottle,Sprays left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,6,4,2,3,4,40.0,6.5,22.99,62,6.8,9,19,39,8.7
+8821,3006,Garbage disposal brush,Cleans and smell days,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
+8828,3038,High duster,Blades dusted date,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
+8830,2961,Ironing spray bottle,Sprays left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,6,4,2,3,4,40.0,6.5,22.99,62,6.8,9,19,39,8.7
+8833,2977,Laundry booster box,Scoops left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,6,4,2,3,4,40.0,6.5,22.99,62,6.8,9,19,39,8.7
+8853,2981,Shoe cleaning kit,Pairs cleaned,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,6,4,2,3,4,40.0,6.5,22.99,62,6.8,9,19,39,8.7
+8854,2982,Sneaker brush,Pairs scrubbed,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,6,4,2,3,4,40.0,6.5,22.99,62,6.8,9,19,39,8.7
+8863,3000,Tub and tile scrubber,Scrub minutes,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,5,6,4,2,3,4,40.0,6.5,22.99,62,6.8,9,19,39,8.7
+8893,995,Dustpan,Weight of dirt collected,Cleaning and laundry,Utility room,original,Weekly,Handheld,Dry indoor,2,4,4,5,9,1,3,6,39.3,7.5,26.99,62,3.5,8,36,75,7.4
+8905,1001,Grout brush,Mold zone timer,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,5,7,2,4,5,38.9,7.0,23.99,61,7.3,10,19,58,8.3
+8911,1005,Steam mop pad,Uses left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,5,6,2,4,5,38.9,7.0,23.99,61,7.3,10,19,52,8.3
+8913,1007,Thread spool,Meters left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Dry indoor,2,3,4,5,7,2,4,5,38.9,5.5,18.99,61,4.1,8,22,58,10.5
+8923,1010,Magic eraser,Wear level,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,8,1,3,5,38.7,7.0,23.99,61,7.3,10,19,64,8.3
+8930,3037,Air vent brush,Vents cleaned,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+8995,3039,Blind cleaning tool,Slats done,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9069,3027,Carpet brush,Strokes per stain,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9112,3056,Collar stain brush,Collars done,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9129,3019,Corn broom,Sweeps,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9146,3041,Crevice brush,Gaps cleaned,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9192,3065,Dry cleaning hanger return bin,Hangers to return,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9200,2990,Duster extension pole,Reach and dust days,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9256,3024,Floor scraper,Square feet scraped,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9302,2963,Garment steamer hanger,Steam passes per shirt,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9331,3003,Grill grate cleaner,Grill cleans,Cleaning and laundry,Utility room,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9335,3025,Grout pen,Lines refreshed,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9346,2972,Hanger bar,Shirts waiting to be ironed,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9412,3040,Lampshade brush,Shades dusted,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9417,3057,Laundry marker pen,Labels written,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9426,2983,Leather cleaner tin,Uses left,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9598,3018,Push broom,Sweeps and bristle wear,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9717,3023,Squeegee mop,Floors dried,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9729,3002,Stovetop scraper,Scrapes,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9768,3042,Toothbrush for grout,Lines scrubbed,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9794,3029,Upholstery brush,Cushions cleaned,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9796,3051,Used light globe bin,Bulbs to drop off,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9798,3054,Utility sink faucet,Paint brushes soaking timer,Cleaning and laundry,Utility room,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9813,3020,Whisk broom,Sweeps,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9862,1023,Window squeegee,Streak-free pass counter,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,2,3,4,5,8,2,3,5,37.8,7.0,23.99,61,7.3,10,19,64,8.3
+9891,1026,Lint brush,Pet hair collected,Cleaning and laundry,Utility room,original,Weekly,Pocket,Dry indoor,2,3,4,5,8,1,3,5,36.7,5.5,18.99,61,4.1,8,22,64,10.5
+9896,1027,Carpet rake,Coverage map,Cleaning and laundry,Utility room,original,Weekly,Pocket,Dry indoor,2,3,3,5,8,1,3,6,36.4,6.0,20.99,61,4.7,9,22,64,9.5
+9999,1051,Washboard,Strokes per garment,Cleaning and laundry,Utility room,original,Weekly,Pocket,Wet / splash,1,3,2,5,9,1,3,6,32.2,8.0,26.99,60,8.5,12,19,70,3.7

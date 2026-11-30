@@ -1,0 +1,221 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+97,1275,Fridge magnet,Grocery list and what's expiring inside,Kitchen oddities,Kitchen,crazy,Many times a day,Pocket,Dry indoor,6,7,7,8,8,4,7,7,77.8,4.0,16.99,68,2.5,4,5,84,35.3
+654,7762,Grocery list magnet pad,Items written and who wrote them,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,4,6,6,8,5,3,5,9,66.9,8.5,33.99,66,5.7,8,16,61,11.8
+720,1313,Fridge crisper drawer,Veggie wilt countdown,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Cold / fridge,5,7,6,6,9,4,6,7,66.4,7.5,29.99,66,4.1,7,13,90,16.7
+890,1315,Leftover pizza box,"Days in the fridge, eat or toss",Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Cold / fridge,5,6,5,7,9,4,6,8,64.9,8.0,30.99,65,4.6,8,25,85,16.1
+1107,7726,Spoon drawer,Spoons left (they vanish),Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,3,5,7,8,5,3,4,9,63.3,6.0,22.99,65,5.7,6,10,56,13.0
+1115,7780,Coffee mug (office),Rinse days and mold risk,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,3,6,6,8,5,3,4,9,63.1,6.5,25.99,66,6.2,8,10,61,11.5
+1116,7722,Cookie jar lid sentry,Lid lifts after 9pm,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,3,6,6,8,5,3,4,9,63.1,6.5,25.99,66,6.2,8,10,61,11.5
+1118,7795,Paper towel roll,Sheets left,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,3,6,6,8,5,3,4,9,63.1,8.5,33.99,66,5.7,8,16,61,8.8
+1119,7723,Snack drawer lock,Snack raids this week,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,3,6,6,8,5,3,4,9,63.1,6.5,25.99,66,6.2,8,10,61,11.5
+1277,1283,Coffee scoop,Scoops per cup and caffeine tally,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Dry indoor,4,6,5,7,8,4,5,7,61.8,5.0,19.99,66,3.6,7,11,79,20.0
+1283,1298,Shot glass,Shots tonight and pace warning,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,4,7,9,6,5,8,61.8,7.5,29.99,66,7.3,10,19,85,13.3
+1510,1250,Spoon rest,Stirring idle timer: get back to the pot,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,4,6,4,6,9,4,5,9,60.9,7.5,28.99,65,7.3,10,10,85,13.8
+1513,7787,Kitchen drawer of chaos,Items count and rubber bands,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,2,6,7,8,5,2,4,9,60.9,8.0,31.99,66,5.1,6,16,61,6.3
+1609,7763,Magnetic meal calendar,Days until next grocery run,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,3,5,5,8,5,3,4,9,60.2,9.0,34.99,65,6.2,9,16,56,8.6
+1613,7761,Recipe card holder clip,Step you are on,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,3,5,5,8,5,3,4,9,60.2,7.0,26.99,65,6.8,9,10,56,11.1
+1696,7725,Tupperware lid library,Lids without bottoms count,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,6,8,5,3,4,9,59.8,8.5,32.99,65,5.7,8,32,56,9.1
+1711,7753,Boil-over guard,Boil-overs prevented,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,High heat,3,6,5,8,5,3,4,9,59.6,8.5,33.99,66,9.2,10,13,61,8.8
+1712,7782,Cookie cooling rack,Cool-enough-to-eat countdown,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,High heat,3,6,5,8,5,3,4,9,59.6,8.5,33.99,66,9.2,10,13,61,8.8
+1770,1260,Cake tester,Crumb result: done or not,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,High heat,5,6,4,6,8,3,5,8,59.1,11.0,41.99,65,9.2,11,22,79,11.9
+1778,1310,Freezer bag clip,Freezer date and burn risk,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,4,6,5,6,9,4,5,8,59.1,6.0,22.99,65,5.2,8,15,85,17.4
+1780,1314,Fridge egg tray,Egg age per slot,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Cold / fridge,4,6,5,6,8,4,5,8,59.1,8.0,30.99,65,4.6,8,25,79,12.9
+1861,1281,Cereal dispenser,Bowls left and crunch freshness,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Dry indoor,4,6,4,6,8,3,5,8,58.4,7.5,28.99,65,3.5,8,18,79,13.8
+1863,1244,Egg cup,Yolk runniness estimate from boil time,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,4,6,4,6,9,3,5,8,58.4,7.5,28.99,65,7.3,10,10,85,13.8
+2088,1284,Sugar shaker,Sugar added today,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Dry indoor,3,5,5,7,8,4,5,7,57.8,5.0,18.99,64,3.6,7,11,74,15.8
+2093,1246,Avocado saver,Brown-out countdown on the cut half,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,4,6,4,6,9,4,5,8,57.6,7.5,28.99,65,7.3,10,19,85,13.8
+2101,1301,Herb keeper,Herb freshness days left,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Cold / fridge,4,6,4,6,9,4,5,8,57.6,8.5,32.99,65,5.2,9,25,85,12.1
+2107,1251,Oven rack,Rack position and heat zone,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,High heat,4,6,4,6,8,4,5,8,57.6,11.0,41.99,65,9.2,11,22,79,9.5
+2213,1296,Decanter,Decant time and peak flavor window,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,4,6,4,6,8,3,5,8,56.4,9.5,36.99,65,6.8,10,32,79,10.8
+2218,1265,Popsicle mold,Freeze status per pop,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Cold / fridge,4,6,4,6,8,3,5,8,56.4,8.5,32.99,65,5.2,9,25,79,12.1
+2219,1305,Ripening bowl,Ripen speed with ethylene meter,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,3,5,8,56.4,7.5,28.99,65,3.5,8,36,79,13.8
+2230,7768,Chopstick training clip,Successful grabs,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,6.8,9,10,56,7.4
+2235,7729,Egg timer chicken,Egg minutes,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,6.8,9,10,56,7.4
+2247,7791,Kitchen sink plug,Dishes soaking days,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,6.8,9,10,56,7.4
+2253,7779,Mug rack,Mugs dirty count,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,2,5,5,8,5,2,4,9,56.4,9.0,34.99,65,6.2,9,16,56,5.7
+2274,7721,Wooden spoon of discipline,Stirs and sauce tastings,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,2,5,5,8,5,2,4,9,56.4,7.0,26.99,65,6.8,9,10,56,7.4
+2931,1286,Bottle drying stand,Dry status per bottle,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,3,5,4,6,8,4,4,8,54.4,9.5,34.99,63,6.8,10,16,74,8.6
+2960,7758,Ant bait station,Ants visiting,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,5,8,5,2,4,9,54.4,9.0,34.99,65,6.2,9,32,56,5.7
+2961,7745,Bagel guillotine,Fingers saved,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+2968,7778,Can koozie,Can temp and minutes warm,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,2,5,5,8,5,2,4,9,54.4,6.0,22.99,65,5.2,8,15,56,8.7
+2989,7757,Fruit fly bait jar,Flies caught today,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,5,8,5,2,4,9,54.4,9.0,34.99,65,6.2,9,32,56,5.7
+3015,7755,Pan lid organizer,Lids found on first try,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,5,8,5,2,4,9,54.4,9.0,34.99,65,6.2,9,32,56,5.7
+3035,7798,Takeout menu folder,Menus and last ordered,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,5,8,5,2,4,9,54.4,9.0,34.99,65,6.2,9,32,56,5.7
+3043,7776,Wine glass charm,Whose glass and refills,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,6.8,9,19,56,7.4
+3367,1291,Drinking straw,Sip count and liquid temp,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,3,5,4,6,9,3,4,8,53.3,7.5,27.99,64,7.3,10,10,80,10.7
+3387,1273,Twist tie,Bag opened date,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3388,1299,Water carafe,Water left and hours on the table,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,3,5,4,6,8,3,4,8,53.3,9.5,34.99,63,6.8,10,16,74,8.6
+3431,7773,Butter bell,Water change day,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,4,8,4,2,4,9,52.9,9.5,36.99,65,6.8,10,32,49,5.4
+3457,7767,Proofing bowl,Rise percent,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,4,8,5,2,4,9,52.9,7.5,28.99,65,7.3,10,19,56,6.9
+3562,1300,Fruit fly trap,Flies caught,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,4,9,52.7,5.5,20.99,65,4.1,8,22,80,14.3
+3584,1280,Can crusher,Cans crushed and recycling cash,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,9,3,5,8,52.4,7.5,27.99,64,3.5,8,36,80,10.7
+3608,1304,Potato bin,Sprout warning and spuds left,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,5,8,52.4,7.5,27.99,64,3.5,8,36,74,10.7
+3616,1285,Tea tin,Leaf freshness and steeps left,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,5,8,52.4,7.5,27.99,64,3.5,8,36,74,10.7
+3622,1308,Whipped cream dispenser,Charge pressure and servings left,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Cold / fridge,3,5,4,6,8,4,4,8,52.4,8.5,31.99,64,5.2,9,25,74,9.4
+3628,1249,Butter knife,Butter spreadability temp,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,3,5,4,6,9,2,4,8,52.2,7.5,27.99,64,7.3,10,10,80,10.7
+3639,1277,Utensil drawer tray,Missing forks report,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,2,4,8,52.2,7.5,27.99,64,3.5,8,18,74,10.7
+3729,1276,Junk drawer,Inventory of chaos and last time cleaned,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,9,2,4,9,51.6,7.5,27.99,64,3.5,8,36,80,10.7
+3782,1294,Bar spoon,Stirring time and dilution,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,6,8,3,4,8,51.3,7.5,27.99,64,7.3,10,19,74,10.7
+3786,1248,Cheese slicer,Slice thickness readout,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,6,8,3,4,8,51.3,7.5,27.99,64,7.3,10,19,74,10.7
+3800,1279,Lid organizer,Which lid fits which pot,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,9,3,4,8,51.3,7.5,27.99,64,3.5,8,36,80,10.7
+3802,1302,Onion keeper,Days since cut,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,3,5,4,6,9,3,4,8,51.3,6.5,23.99,63,5.8,9,15,80,12.5
+3815,1295,Wine aerator,Air exposure and flavor bloom,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,6,8,3,4,8,51.3,7.5,27.99,64,7.3,10,19,74,10.7
+4032,1252,Bundt pan,Release-ready countdown,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,High heat,3,5,4,5,8,3,5,8,50.4,11.0,39.99,63,9.2,11,22,74,7.5
+4046,1264,Soup tureen,Soup temp and ladles left,Kitchen oddities,Kitchen,crazy,Weekly,Large,High heat,3,5,4,5,8,4,4,8,50.4,15.0,54.99,63,9.2,11,43,74,5.5
+4059,1282,Pasta jar,Portions left,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,2,4,8,50.2,7.5,27.99,64,3.5,8,36,74,10.7
+4108,1263,Gravy separator,Fat layer percentage,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,3,6,8,3,4,8,49.8,10.0,36.99,64,7.3,11,32,74,8.1
+4121,1288,Paper plate,Food weight and calories,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,3,6,9,3,4,8,49.8,8.0,29.99,64,7.9,11,19,80,10.0
+4565,1297,Beer stein lid,Beer temp and froth level,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,3,5,4,5,8,3,4,8,49.3,9.5,34.99,63,6.8,10,32,74,8.6
+4569,1254,Piping bag,Frosting left and pressure,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,3,5,4,5,8,3,4,8,49.3,7.5,27.99,64,7.3,10,19,74,10.7
+4868,1309,Ice pop sleeve,Melt timer,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Cold / fridge,2,5,3,6,9,2,4,8,48.0,7.0,25.99,64,6.3,10,8,80,7.7
+5337,7802,Bread twist clip,Bread ages,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,4,1,3,9,47.1,8.0,29.99,64,7.9,11,10,44,3.3
+5363,7794,Dish rack drip tray,Water level,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,1,4,3,8,4,1,3,9,47.1,10.0,36.99,64,7.3,11,16,44,2.7
+5382,7786,Fruit hammock,Fruit ripening count,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,1,4,3,8,5,1,3,9,47.1,10.0,36.99,64,7.3,11,16,51,2.7
+5401,7764,Kid art magnet clip,Days the art has been up,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,1,4,3,8,5,1,3,9,47.1,10.0,36.99,64,7.3,11,16,51,2.7
+5402,7788,Kitchen magnet strip,Knives present,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,1,4,3,8,4,1,3,9,47.1,10.0,36.99,64,7.3,11,16,44,2.7
+5403,7759,Kitchen timer pig,Oink countdown,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,7.9,11,10,51,3.3
+5405,7769,Lazy Susan,Spins per dinner,Kitchen oddities,Kitchen,crazy,Daily,Handheld,Food contact,1,4,3,8,5,1,3,9,47.1,10.0,36.99,64,7.3,11,16,51,2.7
+5411,9666,Lunchbox note (crazy),Notes read,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,7.9,11,10,51,3.3
+5421,7775,Olive oil bottle pourer,Glugs,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,4,1,3,9,47.1,8.0,29.99,64,7.9,11,10,44,3.3
+5441,7774,Salt pig,Pinches,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,4,1,3,9,47.1,8.0,29.99,64,7.9,11,10,44,3.3
+5460,7793,Sponge holder frog,Sponge days,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,4,3,8,5,1,3,9,47.1,8.0,29.99,64,7.9,11,10,51,3.3
+5509,1255,Pie bird,Steam vent status for the crust,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,High heat,3,5,3,5,9,2,4,8,46.7,9.5,34.99,63,10,12,13,80,8.6
+5617,1247,Lemon squeezer,Juice yield and seeds caught,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,6,8,2,4,8,46.0,8.0,29.99,64,7.9,11,19,74,6.7
+5711,7792,Dish soap bottle (giant),Squeezes,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,3,3,8,4,1,3,9,45.8,8.0,28.99,63,7.9,11,10,39,3.4
+5735,9653,Egg beater (hand crank),Cranks,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,7.9,11,10,46,3.4
+5747,7727,Fork tine,Bent tine count,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,3,3,8,4,1,3,9,45.8,8.0,28.99,63,7.9,11,10,39,3.4
+5889,9651,Spatula (crazy),Flips,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,7.9,11,10,46,3.4
+5891,9650,Spoon rest (crazy),Spoons rested,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,7.9,11,10,46,3.4
+6019,9652,Whisk (crazy),Whisks,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Food contact,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,7.9,11,10,46,3.4
+6050,1312,Freezer door pocket,Ice pack readiness,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Cold / fridge,2,4,4,5,8,3,4,8,45.3,8.5,29.99,62,5.2,9,25,69,6.7
+6082,9654,Apple peeler (crank),Apples peeled in one strip,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6086,7733,Avocado tool,Pits removed,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6092,7760,Bake peek card,Peeks this bake,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6095,9664,Banana guard,Bananas saved,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6096,7740,Banana slicer,Bananas sliced (it is a real product),Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6114,7777,Beer bottle cap catcher,Caps caught,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6129,7785,Bread keeper,Days fresh,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6135,7744,Butter spreader,Spread evenness score,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6138,7783,Cake dome,Cake slices left,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6154,9688,Cereal bowl (separate milk),Soggy prevented minutes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6157,7746,Cheese plane,Slices,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6160,7737,Cherry pitter,Pits popped,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6183,7738,Corn stripper,Kernels cut,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6206,7739,Egg slicer,Slices,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6231,9707,Fruit fly trap (crazy),Flies,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6240,7741,Garlic rocker,Cloves crushed,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6255,7749,Grapefruit spoon,Segments,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6271,7742,Herb scissors,Snips,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6277,7765,Ice cube tray (shapes),Ice pieces frozen,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,15,51,3.8
+6290,7801,Ketchup packet hoard,Packets,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,4,3,8,5,1,3,9,45.1,10.0,36.99,64,7.3,11,32,51,2.7
+6291,9708,Kitchen junk drawer (crazy),Mystery items,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6292,7804,Kitchen towel (decorative),Wipes forbidden counter,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6297,7724,Leftovers tetris box,Containers stacked score,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,4,3,8,5,1,3,9,45.1,10.0,36.99,64,7.3,11,32,51,2.7
+6314,7734,Mango slicer,Mangoes sliced,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6317,7728,Measuring cup (1/3),Times used vs never,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,4,3,8,5,1,3,9,45.1,10.0,36.99,64,7.3,11,32,51,2.7
+6318,7748,Melon knife,Melons,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6326,7790,Mitt puppet,Hot pans grabbed,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,5,1,3,9,45.1,9.5,34.99,63,10,12,13,51,2.9
+6336,9705,Mystery spice jar,Guess the spice,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6346,9661,Onion goggles,Tears saved,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6353,9706,Pantry moth trap,Moths caught,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6363,7730,Pasta claw,Strands grabbed,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6369,7743,Pickle fork,Pickles rescued,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6372,7784,Pie keeper,Days old,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6378,7735,Pineapple corer,Rings made,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6382,9675,Pizza peel (crazy),Launch fails,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6384,7732,Pizza scissors,Slices cut,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6385,7766,Pizza stone (cracked),Cracks and still-works score,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,High heat,1,4,3,8,5,1,3,9,45.1,11.5,42.99,64,9.7,12,22,51,2.3
+6386,7747,Pizza wheel (giant),Pies cut,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6395,7752,Pot clip strainer,Pots drained,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6451,7800,Soy sauce packet hoard,Packets in the drawer,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,4,3,8,5,1,3,9,45.1,10.0,36.99,64,7.3,11,32,51,2.7
+6452,7731,Spaghetti fork,Twirl count,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6454,7720,Spatula with opinions,Pancake flip ratings,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6455,7756,Spice carousel,Spins and favorite spice,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,4,3,8,5,1,3,9,45.1,10.0,36.99,64,7.3,11,32,51,2.7
+6456,9704,Spice jar (unopened),Years unopened,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,7.9,11,19,51,3.3
+6458,7754,Splatter screen,Splatters blocked,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,High heat,1,4,3,8,4,1,3,9,45.1,9.5,34.99,63,10,12,13,44,2.9
+6469,7736,Strawberry huller,Berries hulled,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6480,7781,Teapot cozy,Tea warm minutes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,7.9,11,19,44,3.3
+6544,1278,Hanging pot rack,Pan in use and weight on the rack,Kitchen oddities,Kitchen,crazy,Daily,Large,Dry indoor,2,4,3,5,8,2,4,8,44.7,12.0,41.99,61,4.1,9,36,69,4.8
+6572,1303,Garlic keeper,Cloves left and sprout warning,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
+6599,1270,Bread knife,Slice evenness and crumb count,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,2,5,3,5,8,2,4,8,44.0,10.0,36.99,64,7.3,11,32,74,5.4
+6601,1271,Candy mold,Set status per cavity,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Cold / fridge,2,5,3,5,8,2,4,8,44.0,9.0,32.99,63,5.7,10,25,74,6.1
+6605,1253,Cookie cutter,Cookies cut and dough left,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,5,8,2,4,8,44.0,8.0,28.99,63,7.9,11,19,74,6.9
+6614,1256,Nutcracker,Shell crack force and nut count,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Dry indoor,2,5,3,5,9,2,4,8,44.0,6.0,21.99,63,4.7,9,22,80,9.1
+6621,1269,Sushi rolling mat,Roll tightness gauge,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,5,3,5,8,2,4,8,44.0,8.0,28.99,63,7.9,11,19,74,6.9
+6664,7789,Apron hook,Apron days since wash,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,4,1,3,9,43.8,8.0,28.99,63,7.9,11,19,39,3.4
+6674,9663,Avocado keeper (crazy),Brown spots,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6678,9670,Bacon press,Strips,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6710,9679,Beer chiller stick,Cold minutes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6715,9667,Bento cutter,Shapes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6770,9671,Burger press,Patties,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6772,9701,Butter boat,Melts,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6782,9698,Cake stand (crazy),Cakes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6821,9655,Cherry pitter (crazy),Pits,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6827,9690,Chip clip (giant),Bags,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6834,9695,Chopstick helper (crazy),Grabs,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6835,7799,Chopsticks (spare),Sets left,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,3,3,8,4,1,3,9,43.8,10.0,35.99,62,7.3,11,32,39,2.8
+6850,9681,Cocktail smoker lid,Smokes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6853,9682,Coffee stencil,Lattes decorated,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6872,9656,Corn holder (crazy),Cobs,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6882,9658,Crab mallet,Whacks,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6929,9687,Dunk mug (cookie shelf),Dunks,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6940,9669,Egg ring,Eggs,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6987,9696,Fork (spork),Uses,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+6991,9685,Fortune mug,Fortunes at the bottom,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7034,9660,Garlic peeler tube,Cloves peeled,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7063,9700,Gravy boat (crazy),Pours,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7096,9662,Herb keeper (crazy),Days fresh,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7118,9677,Ice ball mold,Balls,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7120,9676,Ice pop maker,Pops,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7156,9710,Kitchen apron (crazy),Stains,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7157,9709,Kitchen timer (egg),Eggs timed,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7169,7751,Ladle rest,Drips caught,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,4,1,3,9,43.8,8.0,28.99,63,7.9,11,19,39,3.4
+7183,9697,Lazy Susan (crazy),Spins,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7202,9657,Lobster bib,Bibs worn,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7261,9684,Mug cozy (crazy),Warm minutes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7266,9686,Mustache mug,Mustaches saved,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7272,7770,Napkin ring,Dinners attended,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7277,9659,Nut cracker (squirrel),Nuts,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7288,9711,Oven mitt (crazy),Burns saved,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7299,9668,Pancake mold,Shapes,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7342,9703,Pepper grinder (crazy),Grinds,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7356,9699,Pie bird (crazy),Pies,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7369,9693,Pizza box (crazy),Slices,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7370,9674,Pizza pan (deep),Pizzas,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7371,7772,Place card holder,Seat claimed,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7401,9692,Popcorn bowl (crazy),Kernels unpopped,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7406,7803,Pot holder (crochet),Hot grabs,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,4,1,3,9,43.8,8.0,28.99,63,7.9,11,19,39,3.4
+7467,7797,Rubber band drawer,Bands collected,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,3,3,8,5,1,3,9,43.8,10.0,35.99,62,7.3,11,32,46,2.8
+7472,9702,Salt dish (crazy),Pinches,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7476,9665,Sandwich box (crazy),Sandwiches saved from squish,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7522,9691,Snack bowl (crazy),Refills,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7548,9689,Soup bowl (bread holder),Dunks,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7549,7750,Soup spoon (giant),Slurps,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7590,7771,Tablecloth clip,Wind gusts survived,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,4,1,3,9,43.8,8.0,28.99,63,7.9,11,19,39,3.4
+7591,9673,Taco holder (crazy),Tacos upright,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7592,9694,Takeout chopsticks (crazy),Pairs saved,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7599,9683,Tea timer duck,Steeps,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7600,7805,Tea towel (souvenir),Countries remembered,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7642,9672,Tortilla bowl maker,Bowls,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7674,7796,Twist tie collection,Ties hoarded,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,1,3,3,8,5,1,3,9,43.8,10.0,35.99,62,7.3,11,32,46,2.8
+7714,9678,Whiskey stones,Uses,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7723,9680,Wine chiller sleeve,Minutes chilled,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7769,1262,Salad tongs,Toss count and dressing coat level,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Food contact,2,4,3,6,9,2,3,8,43.6,10.0,35.99,62,7.3,11,32,75,5.6
+7803,1287,Cast iron scraper,Seasoning damage warning,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,8,2,4,8,42.7,8.0,27.99,61,7.9,11,19,69,7.1
+7808,1245,Egg separator,Yolk break warning,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,9,2,4,8,42.7,8.0,27.99,61,7.9,11,19,75,7.1
+7822,1257,Lobster cracker,Claw crack force,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,9,2,4,8,42.7,8.0,27.99,61,7.9,11,19,75,7.1
+7835,1258,Shrimp deveiner,Shrimp cleaned count,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,8,2,4,8,42.7,8.0,27.99,61,7.9,11,19,69,7.1
+8055,1311,Ice cream sandwich wrapper,Melt timer,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Cold / fridge,1,4,3,6,9,1,3,8,41.8,7.0,24.99,62,6.3,10,8,75,4.0
+8066,1293,Cocktail muddler,Muddle strength,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,8,2,3,8,41.6,8.0,27.99,61,7.9,11,19,69,7.1
+8069,1266,Cookie press,Cookies pressed and dough left,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,9,2,3,8,41.6,8.0,27.99,61,7.9,11,19,75,7.1
+8082,1261,Honey dipper,Drizzle amount,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,2,4,3,5,9,2,3,8,41.6,8.0,27.99,61,7.9,11,19,75,7.1
+8918,1289,Plastic cutlery set,Uses before landfill lol,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,5,9,2,3,8,38.9,8.0,27.99,61,7.9,11,19,75,3.6
+9879,1274,Rubber band ball,Bands in the ball and size record,Kitchen oddities,Kitchen,crazy,Weekly,Handheld,Dry indoor,1,4,3,5,9,1,3,8,37.8,8.0,27.99,61,4.1,9,36,75,3.6
+9894,1259,Melon baller,Balls scooped,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,4,3,5,9,1,2,8,36.7,8.0,27.99,61,7.9,11,19,75,3.6
+9907,1307,Ice crusher (manual),Crushed ice volume,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,5,8,1,3,8,36.4,7.0,23.99,61,6.3,10,15,64,4.2
+9926,1292,Ice tongs,Cubes served,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Cold / fridge,1,3,3,5,8,1,2,8,35.3,7.0,23.99,61,6.3,10,15,64,4.2
+9927,1272,Kitchen twine spool,Feet left,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,2,8,35.3,6.0,20.99,61,4.7,9,22,64,4.8
+9928,1267,Pastry brush,Egg wash coverage,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,5,8,1,2,8,35.3,8.0,26.99,60,7.9,11,19,64,3.7
+9929,1306,Pickle jar lifter,Pickles left,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Food contact,1,3,3,5,9,1,2,8,35.3,8.0,26.99,60,7.9,11,19,70,3.7
+9930,1268,Toothpick dispenser,Picks left,Kitchen oddities,Kitchen,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,2,8,35.3,6.0,20.99,61,4.7,9,22,64,4.8
+9941,1290,Napkin,Spill count,Kitchen oddities,Kitchen,crazy,Daily,Pocket,Dry indoor,1,3,3,5,9,1,3,5,34.4,6.0,20.99,61,4.7,9,11,70,4.8

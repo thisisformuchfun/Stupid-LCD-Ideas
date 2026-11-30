@@ -1,0 +1,185 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+22,20,Food pan lid,Date and time label automatic,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,Food contact,7,8,7,8,7,7,6,6,82.7,8.0,33.99,68,5.1,6,8,83,20.6
+65,52,Walk-in cooler door,"Temp, door-open time and log",Restaurant and hospitality,Restaurant/bar,original,Many times a day,Large,Cold / fridge,7,8,6,6,6,8,7,6,79.3,11.5,46.99,67,4.1,7,13,77,14.9
+76,4908,Kitchen order rail clip,Ticket age in minutes,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,High heat,7,8,7,7,6,6,5,6,78.4,7.5,30.99,67,8.1,7,3,77,22.6
+90,66,Sanitizer bucket,Sanitizer ppm and change timer,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,Wet / splash,7,7,6,6,6,8,7,6,78.0,8.0,31.99,66,5.7,8,8,72,21.9
+100,74,Buffet chafing dish,Food temp and time out for food safety,Restaurant and hospitality,Restaurant/bar,original,Daily,Large,High heat,7,8,6,6,7,8,6,7,77.6,14.0,56.99,67,8.1,9,22,83,12.3
+102,4915,Prep container (cambro),Prepped date and discard date,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Cold / fridge,7,8,7,7,6,7,5,6,77.6,5.0,20.99,68,4.1,5,8,77,33.3
+137,95,Steam table pan,Food temp and hold time,Restaurant and hospitality,Restaurant/bar,original,Daily,Large,High heat,7,8,5,6,7,8,6,7,76.0,14.5,58.99,67,8.6,10,22,83,11.9
+194,128,Coffee carafe (thermal),Brewed-at time and temp,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,High heat,6,7,7,7,6,6,6,5,74.2,9.5,38.99,67,7.5,7,5,72,15.4
+200,133,Bar jigger (pro),Pour accuracy and cost per pour,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Pocket,Food contact,6,7,6,7,7,5,7,6,74.0,6.5,26.99,67,6.2,8,5,78,22.2
+229,150,Bar tap handle,"Pour count, keg level and beer info",Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,Food contact,6,7,6,6,6,6,7,6,73.1,8.5,33.99,66,5.7,8,8,72,17.7
+252,168,Check presenter,"Bill total, tip math and split",Restaurant and hospitality,Restaurant/bar,original,Daily,Pocket,Dry indoor,6,7,6,7,7,5,6,7,72.2,4.5,18.99,68,3.1,6,11,78,31.6
+254,170,Cutting board color set,Allergen-safe status per board,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Food contact,6,7,6,6,6,8,6,6,72.2,8.5,33.99,66,5.7,8,16,72,17.7
+273,4951,Delivery bag (insulated),Food temp and time out,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,6,7,6,7,6,6,4,6,71.8,6.5,26.99,67,6.2,8,5,72,22.2
+275,4952,Pizza delivery bag,Minutes since out of the oven,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,High heat,6,7,6,7,6,6,4,6,71.8,8.0,32.99,67,8.7,9,3,72,18.2
+309,194,Open/closed sign (non-neon),"Hours, closes-in countdown and wait time",Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,6,7,7,7,7,4,6,6,71.3,6.0,24.99,68,1.9,4,18,78,24.0
+324,202,Kitchen ticket rail,Ticket times and late-order alert,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Large,High heat,6,7,6,6,6,5,6,6,70.9,14.0,55.99,66,8.1,9,11,72,10.7
+336,4892,Host stand,Wait list and table turn estimate,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,6,7,6,7,6,5,5,5,70.4,6.5,26.99,67,6.2,8,5,72,22.2
+352,220,Paper menu holder,"Live specials, 86'd items and allergen filter",Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,6,7,6,6,7,5,6,7,70.2,6.5,25.99,66,2.5,6,18,78,23.1
+356,223,Table number stand,Order status and food ETA,Restaurant and hospitality,Restaurant/bar,original,Daily,Pocket,Dry indoor,6,7,6,6,7,5,6,7,70.2,4.5,17.99,66,3.1,6,11,78,33.4
+363,226,Delivery bag,Food temp and delivery timer,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,High heat,6,7,6,6,7,6,6,6,70.0,10.0,39.99,66,8.1,9,11,78,15.0
+404,4909,Expo window,Plates waiting and pickup time,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,High heat,6,7,6,7,6,5,4,5,69.3,8.0,32.99,67,8.7,9,3,72,18.2
+405,4914,Fryer basket,Fry timer,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,High heat,6,7,6,7,6,5,4,5,69.3,8.0,32.99,67,8.7,9,3,72,18.2
+460,266,Take-a-number dispenser,Now serving and your wait,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,6,7,6,6,6,5,6,6,68.9,6.5,25.99,66,2.5,6,18,72,23.1
+481,6938,Cleaning checklist clipboard,Rooms done for turnover,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+485,6933,Guest welcome binder,"Wifi code, rules and checkout time",Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+486,6993,Hotel room door card sleeve,Room number and checkout time,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+509,4917,Walk-in cooler shelf,Items expiring today,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Cold / fridge,6,7,6,7,6,6,4,5,68.4,5.5,22.99,68,4.7,7,8,72,26.1
+543,4932,Allergen chart card,Allergens per dish,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,6,7,6,6,5,6,5,5,67.6,6.5,25.99,66,6.2,8,10,66,23.1
+576,296,Salad bar sneeze guard,Item temps and refill status,Restaurant and hospitality,Restaurant/bar,original,Daily,Large,Cold / fridge,6,7,5,5,6,7,6,6,67.6,12.0,46.99,66,4.6,8,25,72,12.8
+601,6935,Lockbox (rental),Code and check-in time,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
+611,304,Bar coaster,Drink count for the tab and refill flag,Restaurant and hospitality,Restaurant/bar,original,Daily,Pocket,Food contact,5,6,6,6,7,5,7,7,67.3,6.5,24.99,65,6.2,8,10,73,20.0
+653,316,Wet floor sign,Time placed and dry-by countdown,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Wet / splash,5,6,6,7,7,6,5,6,66.9,8.0,30.99,65,5.7,8,16,73,16.1
+681,4990,Catering cooler,Food temp hold,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Cold / fridge,6,7,6,6,5,6,4,5,66.4,5.5,21.99,66,4.7,7,8,66,27.3
+694,4931,Kitchen thermometer log,Temps logged today,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,6,7,6,6,5,6,4,5,66.4,6.5,25.99,66,6.2,8,10,66,23.1
+724,326,Speed rail bottle,Pour count and bottle level,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,Food contact,5,6,5,6,7,5,7,6,66.4,9.0,34.99,65,6.2,9,8,73,14.3
+805,363,Hand-wash sink sign,Washes logged per employee,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,Wet / splash,5,6,5,5,6,7,6,6,65.6,8.5,31.99,64,6.2,9,8,67,15.6
+832,4956,Coffee shop pickup counter,Order ready names,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,5,6,6,7,5,5,4,5,65.3,6.5,25.99,66,6.2,8,5,61,19.2
+834,4962,Deli number tag,Now serving,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,5,6,6,7,6,5,4,5,65.3,6.5,25.99,66,6.2,8,5,67,19.2
+835,4954,Drive-thru window,Orders ahead,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,5,6,6,7,5,5,4,5,65.3,6.5,25.99,66,6.2,8,5,61,19.2
+838,4976,Housekeeping cart,Rooms done and supplies low,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,5,6,6,7,5,5,4,5,65.3,6.5,25.99,66,6.2,8,5,61,19.2
+841,4910,Pass shelf,Plate sitting time,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,5,6,6,7,5,5,4,5,65.3,6.5,25.99,66,6.2,8,5,61,19.2
+931,4930,Hand sink (kitchen),Washes this shift,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,5,6,6,6,5,6,4,5,64.4,6.5,24.99,65,6.2,8,5,61,20.0
+978,409,Hotel key tag,Room number and checkout countdown,Restaurant and hospitality,Restaurant/bar,original,Daily,Pocket,Dry indoor,5,6,6,6,7,4,6,6,63.8,4.5,17.99,66,3.1,6,11,73,27.8
+986,414,Sandwich board sign,Rotating specials and wait time,Restaurant and hospitality,Restaurant/bar,original,Daily,Large,Outdoor / UV,5,6,6,6,6,4,6,6,63.8,13.0,49.99,65,5.7,8,29,67,10.0
+1004,4957,Barista milk pitcher,Steam temp,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,High heat,5,6,6,6,5,5,4,5,63.3,8.0,30.99,65,8.7,9,3,61,16.1
+1010,6934,Checkout instruction card,Steps done before leaving,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1035,4964,Hotel room key sleeve,Room number and checkout time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,5,6,6,7,6,5,4,5,63.3,6.5,25.99,66,6.2,8,10,67,19.2
+1036,6995,Hotel safe lock card,Valuables inside reminder before checkout,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1046,6937,Linen closet (rental),Sets clean for the next guest,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1053,4893,Menu board,Specials and sold-out items,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,5,6,6,7,6,5,4,5,63.3,6.5,25.99,66,6.2,8,10,67,19.2
+1076,4904,Pour spout (bar),Pours and over-pour warning,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,5,6,6,6,5,5,4,5,63.3,6.5,24.99,65,6.2,8,5,61,20.0
+1091,4899,Tab clip,Tab running total,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,5,6,6,7,6,5,4,5,63.3,6.5,25.99,66,6.2,8,10,67,19.2
+1095,6943,Trash day card (rental),Bins out reminder for guests,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1164,4921,Hotel pan,Hold time and temp,Restaurant and hospitality,Restaurant,original,Daily,Pocket,High heat,5,6,6,6,5,6,4,5,62.4,8.0,30.99,65,8.7,9,6,61,16.1
+1192,4926,Sanitizer test strip,Concentration check time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,5,6,6,6,5,6,4,5,62.4,6.5,24.99,65,6.2,8,10,61,20.0
+1330,4987,Buffet sneeze guard tag,Pan refill time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,6.2,8,10,61,20.0
+1366,4905,Keg coupler,Keg level,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,8,61,23.8
+1500,4912,Sizzle platter,Too hot to touch warning,Restaurant and hospitality,Restaurant,original,Daily,Pocket,High heat,5,6,5,6,5,6,4,5,60.9,8.5,32.99,65,9.2,10,6,61,15.2
+1590,510,Pizza peel,Oven floor temp at the paddle,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,High heat,5,6,5,5,6,5,5,6,60.2,10.5,39.99,65,8.6,10,11,67,12.5
+1662,4989,Catering chafing fuel can,Burn time left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,High heat,5,6,5,6,5,5,4,5,59.8,8.5,32.99,65,9.2,10,6,61,15.2
+1669,4928,Kitchen towel bucket,Sanitizer change time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,5,6,5,6,5,5,4,5,59.8,7.0,26.99,65,6.8,9,10,61,18.5
+1903,4894,Chalkboard specials sign,Specials left today,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,6.2,8,10,56,16.0
+1915,4953,Delivery receipt clip,Address and time,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,4,5,6,6,5,4,4,5,58.2,6.5,23.99,63,6.2,8,5,56,16.7
+1957,4935,Server book,Tables and tabs,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,4,5,6,6,5,4,4,5,58.2,6.5,23.99,63,6.2,8,5,56,16.7
+1968,4978,Valet key board,Cars parked and ready,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,4,5,6,6,5,4,4,5,58.2,6.5,23.99,63,6.2,8,5,56,16.7
+1998,574,Server notepad,Tables assigned and order times,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Pocket,Dry indoor,4,5,5,6,6,3,5,6,58.0,5.0,18.99,64,3.6,7,5,62,21.1
+2053,4906,Beer line tag,Line cleaned date,Restaurant and hospitality,Restaurant,original,Weekly,Pocket,Food contact,5,6,5,6,5,5,4,5,57.8,7.0,26.99,65,6.8,9,19,61,18.5
+2158,597,Condiment caddy,Bottle levels for staff,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Food contact,4,5,5,6,6,4,5,6,57.1,9.0,33.99,64,6.2,9,16,62,11.8
+2160,599,Ice bin scoop,Ice level and bin cleaning date,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,Cold / fridge,4,5,5,5,6,4,5,6,57.1,8.0,28.99,63,4.6,8,6,62,13.8
+2182,4896,Bar rail,Drinks waiting pickup,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,4,5,5,6,5,4,4,5,56.7,7.0,25.99,64,6.8,9,5,56,15.4
+2190,4901,Ice well,Ice level,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Cold / fridge,4,5,5,6,5,4,4,5,56.7,6.0,22.99,65,5.2,8,4,56,17.4
+2335,4985,Cruise cabin door,Dinner seating time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2362,4902,Garnish tray,Garnish freshness clock,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,8,56,19.1
+2383,7010,Hotel checkout envelope,Folio and checkout time,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2384,4965,Hotel door hanger (service),Breakfast order time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2385,4966,Hotel luggage tag,Room and bags count,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2386,7009,Hotel wake-up call card,Wake time set,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2394,6948,Key hook (rental),Keys returned,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2430,4958,Pastry case tag,Baked time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2451,4938,Reserved sign,Reservation time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2452,4983,Resort wristband,Days left on the package,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2462,4924,Sauce bottle (squeeze),Made date,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2490,6939,Supply closet (rental),Supplies low,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2492,4937,Table number tent,Table seated time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2516,4891,Wait list table tent,Party name and wait,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2528,4955,Coffee shop cup sleeve,Name and drink,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,3,4,6,7,5,4,4,5,56.2,6.5,23.99,63,6.2,8,5,51,12.5
+2640,4927,Cutting board rack (restaurant),Boards sanitized,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,6.8,9,10,56,15.4
+2662,4940,High chair strap (restaurant),Sanitized check,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,6.8,9,10,56,15.4
+2666,7007,Hotel balcony door,Locked check,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2769,4918,Freezer bin (restaurant),Frozen date,Restaurant and hospitality,Restaurant,original,Weekly,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,55.3,5.5,20.99,65,4.7,7,15,56,19.1
+3064,6947,Damage report card,Issues found after stay,Restaurant and hospitality,Rental,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3067,4919,Dry storage bin,Contents and FIFO date,Restaurant and hospitality,Restaurant,original,Weekly,Pocket,Food contact,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,6.2,8,19,56,16.7
+3202,687,Reservation book,Tonight's covers and next seating,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,4,5,5,5,6,3,5,6,54.0,7.0,25.99,64,3.0,7,18,62,15.4
+3365,706,Cocktail menu card,Live specials and drink prices,Restaurant and hospitality,Restaurant/bar,original,Daily,Pocket,Dry indoor,3,5,5,6,7,3,5,6,53.3,5.0,18.99,64,3.6,7,11,68,15.8
+3550,4895,Wine bottle tag (cellar),Vintage and drink window,Restaurant and hospitality,Restaurant,original,Weekly,Pocket,Food contact,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,6.8,9,19,56,15.4
+3563,4934,Server tray,Load balance,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,3,4,5,6,5,4,4,5,52.7,7.0,24.99,62,6.8,9,5,51,12.0
+3632,4929,Glove box (kitchen),Gloves left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,6,6,5,4,4,5,52.2,6.5,23.99,63,6.2,8,10,51,12.5
+3667,6944,Hot tub rules sign,Soak time limit,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,3,4,5,6,5,5,4,5,51.8,5.0,17.99,62,3.6,7,11,51,16.7
+3668,7001,Hotel iron cradle,Iron left hot warning,Restaurant and hospitality,Hotel,original,Daily,Pocket,High heat,3,4,5,6,5,5,4,5,51.8,8.5,30.99,63,9.2,10,6,51,9.7
+3691,4979,Bellhop cart,Bags loaded,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,3,4,5,6,5,3,4,5,51.6,7.0,24.99,62,6.8,9,5,51,12.0
+3708,4925,Dish pit rack,Racks waiting,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,3,4,5,6,5,3,4,5,51.6,7.0,24.99,62,6.8,9,5,51,12.0
+3721,6942,Guest book (rental),Reviews written,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3723,4969,Hotel snack basket,Items taken,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
+3724,7011,Hotel tip envelope,Housekeeping tip left,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3725,4967,Hotel towel hook,Reuse or replace signal,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
+3726,6998,Hotel water bottle,Free or charged,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3755,4977,Room service tray,Hours outside the door,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
+3772,4900,Tip jar (bar),Tips tonight,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
+3930,4941,Booster seat (restaurant),Sanitized,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,4,4,5,50.7,7.0,24.99,62,6.8,9,10,51,12.0
+3970,7006,Hotel window latch,Locked check,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3987,778,Napkin dispenser,Napkins left for staff,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,3,4,5,6,6,3,5,5,50.7,7.0,24.99,62,3.0,7,18,57,12.0
+4116,809,Luggage cart,Room number and guest name,Restaurant and hospitality,Restaurant/bar,original,Daily,Large,Dry indoor,3,5,4,5,6,3,5,6,49.8,11.5,41.99,63,3.5,8,36,62,7.1
+4153,4959,Bakery bread rack,Loaves left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4156,4986,Banquet table number,Guests seated,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4160,6945,Beach gear closet,Items present after stay,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4206,4960,Cake box (bakery),Pickup time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4225,4936,Check presenter (leather),Tab paid status,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4231,6940,Coffee station (rental),Pods left,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4270,4992,Event coat check,Coats checked and ticket,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4304,4907,Glass rack,Clean glasses left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4325,7003,Hotel laundry bag (room),Items sent and return time,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4326,7015,Hotel parking stub,Days parked,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4327,4981,Hotel pool towel stand,Towels left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4328,7004,Hotel room service menu,Kitchen hours left,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4329,6999,Hotel towel rack,Towel reuse choice,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4330,6936,House rules sign,Rules,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4333,4943,Ketchup caddy (table),Bottles low,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4404,6949,Parking pass (rental),Pass returned,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4425,4911,Plate cover,Hold time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4427,4923,Portion scoop,Portions,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4430,4916,Prep sticker roll,Labels left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4457,820,Salt and pepper set,Refill level for staff,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,3,4,5,6,7,3,4,5,49.6,7.0,24.99,62,3.0,7,18,63,12.0
+4458,4942,Salt and pepper shaker set (table),Refill needed,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4487,4984,Spa locker key,Locker number and time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4520,4949,To-go box,Packed time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4545,4946,Water pitcher (table),Refill needed,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4843,846,Restaurant high chair,Sanitized time,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,3,4,4,5,6,4,4,6,48.4,7.5,26.99,62,3.5,8,18,57,11.1
+4887,865,Wine list,Bottles left by vintage,Restaurant and hospitality,Restaurant/bar,original,Weekly,Pocket,Dry indoor,3,5,4,5,6,3,5,6,47.8,5.5,19.99,63,4.1,8,22,62,15.0
+5771,7005,Hotel do-not-disturb sign (crazy),Hours hung,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5772,7002,Hotel luggage stand (crazy),Bags,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6611,4971,Hotel bathrobe,Robe taken warning,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,5,7,4,2,3,4,44.0,7.0,24.99,62,6.8,9,10,39,8.0
+7857,6946,Board game shelf (rental),Games complete,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7878,4950,Doggy bag,Leftovers age,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
+7879,4961,Donut box (shop),Dozen count,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
+7890,6941,Guest snack basket,Items left,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7900,4939,Kids menu crayon box,Crayons left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
+7914,4897,Pint glass,Pour level,Restaurant and hospitality,Restaurant,original,Many times a day,Pocket,Food contact,2,3,4,6,4,2,3,4,42.4,7.5,25.99,61,7.3,10,5,39,7.7
+7975,943,Bread basket,Refill flag,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,2,3,4,5,7,3,4,5,42.0,7.5,25.99,61,3.5,8,18,58,7.7
+8052,946,Bar mat,Spill count,Restaurant and hospitality,Restaurant/bar,original,Many times a day,Handheld,Wet / splash,2,3,4,5,8,2,3,5,41.8,9.0,30.99,61,6.8,10,8,64,6.5
+8130,971,Cup lid stack,Lids left by size,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,2,3,4,5,7,2,4,5,40.9,7.5,25.99,61,3.5,8,18,58,7.7
+8134,975,Straw dispenser,Straws left,Restaurant and hospitality,Restaurant/bar,original,Daily,Handheld,Dry indoor,2,3,4,5,7,2,4,5,40.9,7.5,25.99,61,3.5,8,18,58,7.7
+8166,4898,Bar stool,Seat taken minutes,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8212,4947,Bread basket liner,Refills,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8218,4988,Buffet serving spoon,Servings,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8221,4963,Butcher paper roll,Feet left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8224,4948,Butter ramekin,Refills,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8273,4903,Cocktail shaker tin,Shakes and dilution,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8282,4980,Concierge desk,Recommendations given,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8353,6950,Firewood box (rental),Logs left,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8391,6951,Grill tool kit (rental),Tools present,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8432,4968,Hotel amenity tray,Items used,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8433,7000,Hotel bathroom amenity basket,Items used,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8434,6994,Hotel closet hanger,Clothes hung vs packed,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8435,6997,Hotel coffee pod tray,Pods left,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8436,6996,Hotel desk notepad,Notes,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8437,4982,Hotel gym towel,Towels left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8438,4970,Hotel ice bucket lid,Melt time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8439,7013,Hotel ice bucket liner,Ice runs,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8440,4973,Hotel iron board,Used check,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8441,7014,Hotel key (old style),Room number,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8442,4975,Hotel luggage rack,Bags,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8443,7008,Hotel pillow menu card,Pillows ordered,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8444,4974,Hotel safe card,Code instructions,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8445,7012,Hotel shoe shine bag,Shoes shined,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8446,4972,Hotel slippers,Pairs,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8447,7016,Hotel spa robe hook,Robe used,Restaurant and hospitality,Hotel,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8481,4922,Ladle (kitchen),Portions served,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8526,4945,Napkin holder (table),Napkins left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8592,6952,Pool towel stack (rental),Towels left,Restaurant and hospitality,Rental,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8687,4913,Steak weight,Press time,Restaurant and hospitality,Restaurant,original,Daily,Pocket,High heat,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,9.8,11,6,39,6.5
+8700,4944,Sugar caddy (table),Packets left,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8729,4933,Ticket spike (kitchen),Tickets done,Restaurant and hospitality,Restaurant,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8762,4991,Wedding cake stand (venue),Cake cut time,Restaurant and hospitality,Restaurant,original,Weekly,Pocket,Food contact,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,7.3,10,19,39,7.4
+9031,4920,Bulk spice tub,Refill date,Restaurant and hospitality,Restaurant,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7

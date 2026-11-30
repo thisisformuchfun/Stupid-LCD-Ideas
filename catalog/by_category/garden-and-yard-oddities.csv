@@ -1,0 +1,125 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+886,2004,Greenhouse door,Inside temp and humidity,Garden and yard oddities,Yard,crazy,Daily,Handheld,Outdoor / UV,5,6,5,6,7,4,6,8,64.9,9.5,36.99,65,6.2,9,14,73,13.5
+1703,2003,Herb planter,Herb harvest ready,Garden and yard oddities,Yard,crazy,Daily,Handheld,Outdoor / UV,4,6,4,6,8,4,5,8,59.6,10.0,38.99,65,6.8,10,14,79,10.3
+1776,1982,Cold frame lid,Inside temp and vent alert,Garden and yard oddities,Yard,crazy,Daily,Handheld,Outdoor / UV,4,6,4,6,7,6,5,6,59.1,10.0,38.99,65,6.8,10,14,73,10.3
+1839,1970,Plant label stake,Plant name and days to harvest,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,4,6,5,6,8,4,6,7,58.9,7.5,28.99,65,6.8,9,17,79,13.8
+2097,2005,Chicken coop ramp,Hens in for the night,Garden and yard oddities,Yard,crazy,Daily,Handheld,Outdoor / UV,4,6,4,5,8,4,5,8,57.6,10.0,37.99,64,6.8,10,14,79,10.5
+2099,1971,Compost thermometer cap,Pile temp and turn due,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,4,6,5,6,7,5,5,6,57.6,9.5,36.99,65,6.2,9,29,73,10.8
+2609,8899,Zucchini overflow sign,Zucchini given away,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,56.0,7.0,26.99,65,6.2,8,17,56,7.4
+2795,2007,Gutter guard,Clog alert,Garden and yard oddities,Yard,crazy,Weekly,Large,Outdoor / UV,4,6,4,5,6,6,5,6,55.1,14.0,52.99,64,6.8,10,58,67,7.5
+2992,8897,Giant pumpkin,Weight guess and fair entry,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3354,1981,Seed tray,Germination count,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,5,8,53.6,10.0,36.99,64,6.8,10,29,74,8.1
+3593,1973,Garden hose reel,Hose length out and kinks,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,4,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
+3610,1996,Push reel mower,Grass cut area and blade dull,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,4,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
+3617,2000,Tomato stake,Tomato count and ripeness,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,3,5,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
+3621,1969,Watering wand,Water per plant,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Wet / splash,3,5,4,6,8,3,5,8,52.4,9.0,33.99,64,6.8,10,32,74,8.8
+4037,1997,Grass seed spreader,Seed rate and area,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,4,4,8,50.4,10.0,36.99,64,6.8,10,29,74,8.1
+4048,1975,Sprinkler stake,Water depth delivered,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,8,4,4,8,50.4,9.0,32.99,63,6.8,10,32,74,9.1
+4077,1983,Row cover hoop,Frost protection status,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,7,5,5,6,50.0,10.0,36.99,64,6.8,10,29,68,8.1
+4875,2006,Firewood cover,Wood dryness,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,7,4,4,6,47.8,10.0,36.99,64,6.8,10,29,68,8.1
+5302,1989,Birdhouse peg,Bird visits,Garden and yard oddities,Yard,crazy,Daily,Handheld,Outdoor / UV,2,4,4,5,8,3,4,8,47.3,10.0,34.99,61,6.8,10,14,69,5.7
+5539,1990,Bat house,Bats roosting,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,7,3,5,8,46.4,10.0,34.99,61,6.8,10,29,63,5.7
+5620,1984,Scarecrow,Birds scared off,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,5,3,6,9,2,4,8,46.0,10.5,38.99,64,7.3,11,29,80,5.1
+6047,1991,Bug hotel,Bugs checked in,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,3,4,8,45.3,10.0,34.99,61,6.8,10,29,75,5.7
+6060,1994,Slug trap,Slugs caught,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,3,4,8,45.3,10.0,34.99,61,6.8,10,29,75,5.7
+6119,8869,Bird feeder (squirrel-proof),Squirrel attempts,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6180,8843,Concrete goose,Outfits worn this year,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6237,8884,Garden hose (tangled),Kinks,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6258,8919,Grill (crazy),Burgers burned,Garden and yard oddities,Yard,crazy,Weekly,Pocket,High heat,1,4,3,8,5,1,3,9,45.1,9.5,34.99,63,10,12,13,51,2.9
+6270,8909,Hammock (crazy),Naps,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6295,8916,Leaf pile (crazy),Kid jumps,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6444,8914,Snowman nose carrot,Days before melt,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,15,51,3.8
+6460,8886,Sprinkler (kid run-through),Runs through,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Wet / splash,1,4,3,8,5,1,3,9,45.1,7.5,27.99,64,7.9,11,19,51,3.6
+6462,8870,Squirrel feeder (chair),Squirrels in the chair,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6463,8871,Squirrel picnic table,Nuts eaten,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6549,1972,Rain chain,Rain rate,Garden and yard oddities,Yard,crazy,Daily,Handheld,Wet / splash,2,4,4,5,8,3,4,6,44.7,9.0,31.99,62,6.8,10,16,69,6.3
+6571,1968,Garden glove,Weeds pulled count,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
+6583,2001,Pumpkin vine marker,Pumpkin weight estimate,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
+6590,1995,Weed puller,Weeds removed,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
+6655,8906,Anchor (yard),Ships docked,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6677,8913,Backyard rink board,Skaters,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6690,8874,Bat box (crazy),Bats counted,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6703,8908,Bathtub planter,Plants,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6709,8873,Bee hotel (crazy),Bees checked in,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6717,8852,Bicycle planter,Flowers,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6724,8868,Bird bath (crazy),Birds bathing,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6740,8917,Bonfire pit (crazy),Marshmallows,Garden and yard oddities,Yard,crazy,Weekly,Pocket,High heat,1,3,3,8,5,1,3,9,43.8,9.5,33.99,62,10,12,13,46,2.9
+6745,8851,Boot planter,Plants,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6788,8907,Canoe planter,Flowers,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6927,8863,Dry creek bed stone,Rain flow,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6952,8846,Fairy door (tree),Fairy visits (claimed),Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6966,8901,Fence picket (loose),Wobbles,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7013,8859,Garden arch (crazy),Weddings under it,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7015,8844,Garden frog statue,Rain days,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7016,8878,Garden ghost (Halloween),Neighbors spooked,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7017,8839,Garden gnome (fishing),Fish caught (still zero),Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7018,8900,Garden gnome (vacation),Countries traveled,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7020,8922,Garden hose shower,Showers,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7021,8895,Garden journal stone,Notes carved,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7022,8860,Garden labyrinth stone,Walks completed,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7023,8856,Garden mirror,Illusion depth,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7024,8858,Garden obelisk,Vines climbing,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7025,8894,Garden rain gauge (frog),Rain inches,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7026,8903,Garden shed door (crazy),Spiders inside,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7027,8857,Garden sphere,Reflections,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7028,8887,Garden statue (cherub),Bird droppings,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7029,8892,Garden sundial (crazy),Time accuracy,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7030,8893,Garden thermometer (giant),Temp,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7031,8841,Garden troll,Bridges guarded,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7032,8867,Garden waterfall rock,Water flow,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7036,8902,Gate (squeaky),Squeaks,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7050,8847,Gnome door,Gnome sightings,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7094,8872,Hedgehog house,Hedgehogs,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7110,8885,Hose reel (crazy),Rewinds,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7151,8921,Kiddie pool (crazy),Leaves floating,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7164,8865,Koi pond bridge,Koi fed,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7176,8920,Lawn chair (webbed),Webbing snaps,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7179,8842,Lawn jockey,Years on duty,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7180,8882,Lawn letters,Message,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7181,8881,Lawn sign (birthday),Neighbors honked,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7182,8880,Lawn sign (election),Days since election,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7196,8866,Lily pond float,Frogs,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7264,8848,Mushroom stool,Sitters,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7282,8905,Old wheel (decor),Spins,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7289,8875,Owl decoy,Birds scared,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7365,8888,Pinwheel (crazy),Spins,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7376,8840,Plastic flamingo (pair),Days together,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7391,8864,Pond fish rock,Fish counted,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7408,8904,Potting shed window,Seedlings watching,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7414,8898,Prize tomato,Weight,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7458,8862,Rock garden stone,Weeds between rocks,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7463,8911,Rope swing (crazy),Jumps into the creek,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7482,8877,Scarecrow (crazy),Crows that laughed,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7526,8876,Snake decoy,Gardeners scared,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7531,8915,Snow fort flag,Defenders,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7601,8853,Teapot planter,Plants,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7613,8918,Tiki torch,Hours lit,Garden and yard oddities,Yard,crazy,Weekly,Pocket,High heat,1,3,3,8,5,1,3,9,43.8,9.5,33.99,62,10,12,13,46,2.9
+7619,8855,Tire planter,Flowers,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7620,8912,Tire swing (crazy),Spins,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7623,8845,Toad house,Toads moved in,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7628,8854,Toilet planter,Laughs from neighbors,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7655,8910,Tree house sign,Club members,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7683,8896,Vegetable scarecrow hat,Veggies stolen by deer,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7707,8889,Weather vane (rooster),Wind direction,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7713,8850,Wheelbarrow planter,Flowers blooming,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7719,8890,Wind sock (crazy),Wind speed guess,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7720,8891,Wind spinner (giant),Spins,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7729,8849,Wishing well (garden),Wishes,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7741,8883,Yard card stake,Cards up,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7742,8879,Yard inflatable stake,Days deflated,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7744,8861,Zen garden rock (yard),Raked patterns,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7798,2002,Berry bush net,Birds blocked,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,6,42.7,10.0,34.99,61,6.8,10,29,69,5.7
+7812,1977,Garden bench,Sit time and sun,Garden and yard oddities,Yard,crazy,Weekly,Large,Outdoor / UV,2,4,4,5,8,3,4,6,42.7,14.0,48.99,61,6.8,10,58,69,4.1
+7813,1998,Garden cart,Load weight,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,6,42.7,10.0,34.99,61,6.8,10,29,69,5.7
+7818,1974,Hose splitter,Flow per zone,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Wet / splash,2,4,4,5,8,3,4,6,42.7,9.0,31.99,62,6.8,10,32,69,6.3
+7830,1980,Potting bench,Pots planted today,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,6,42.7,10.0,34.99,61,6.8,10,29,69,5.7
+7840,1978,Trellis,Vine height growth,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,6,42.7,10.0,34.99,61,6.8,10,29,69,5.7
+8057,1985,Pinwheel,Wind speed,Garden and yard oddities,Yard,crazy,Daily,Pocket,Outdoor / UV,1,4,3,6,9,1,3,8,41.8,8.5,30.99,63,7.9,11,9,75,3.2
+8123,1993,Gopher stake,Tunnel activity,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,3,5,8,3,4,6,41.1,10.5,36.99,62,7.3,11,29,69,5.4
+8124,1992,Mole trap marker,Mole activity,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,2,4,3,5,8,3,4,6,41.1,10.5,36.99,62,7.3,11,29,69,5.4
+9870,1988,Fairy garden house,Fairy visits lol,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,1,4,3,5,9,1,3,8,37.8,10.5,36.99,62,7.3,11,29,75,2.7
+9889,1976,Stepping stone,Footsteps and frost heave,Garden and yard oddities,Yard,crazy,Daily,Large,Outdoor / UV,1,3,3,5,8,1,4,6,36.9,14.5,48.99,60,7.3,11,29,64,2.0
+9950,1979,Bean pole,Beans climbing height,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,10.5,35.99,61,7.3,11,29,64,2.8
+9958,1987,Garden statue,Days since moss cleaned,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,10.5,35.99,61,7.3,11,29,64,2.8
+9959,1986,Gazing ball,Sun hours in the garden,Garden and yard oddities,Yard,crazy,Weekly,Handheld,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,10.5,35.99,61,7.3,11,29,64,2.8
+9964,1999,Hose nozzle holster,Nozzle here or lost,Garden and yard oddities,Yard,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,8.5,28.99,60,7.9,11,17,64,3.4

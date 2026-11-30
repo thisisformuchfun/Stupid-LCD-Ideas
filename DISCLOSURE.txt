@@ -1,0 +1,87 @@
+LCDS ON EVERYTHING: TECHNICAL DISCLOSURE
+
+Disclosed by Stephen Shaffer (Meatbag Labs).
+
+
+PURPOSE
+
+  This document and the catalog in this repository are published so that they are available to the
+  public as prior art. The intent is that the concepts described here cannot be claimed in a patent by
+  anyone who files after publication.
+
+  The catalog is also public at https://claude.ai/artifact/BkK3w54krNnDZHcdJpv7uJ
+  The commit history and releases of this repository record what was published and when.
+
+
+WHAT IS DISCLOSED
+
+  catalog/lcd_ideas_10000.csv lists 10,000 items. Each row is to be read as this statement:
+
+    A <name>, which today is an object with no power source and no electronics, with a display built
+    into it that shows <concept>, constructed as described under GENERAL CONSTRUCTION below.
+
+  The row also gives the item's category, where it is used, how often it is handled, its size class
+  and its operating environment. catalog/ALL_IDEAS.txt is the same list in plain text.
+
+
+GENERAL CONSTRUCTION (applies to every item)
+
+  Display
+    A pixel display built into the body of the object: in the handle, lid, cap, spine, frame, base,
+    face or another surface the user already looks at. The preferred display is a full-color RGB LCD
+    (TFT or IPS). OLED, micro-LED, reflective or memory LCD, electrophoretic and segment displays are
+    alternatives covered by this disclosure. The display may be flat, curved or flexible, and may be
+    a touch screen.
+
+  Controller
+    A low-power microcontroller or system-on-chip that drives the display, reads the sensors, keeps
+    time, stores a history and runs the logic that produces what the display shows.
+
+  Power
+    Any of: a primary coin or cylindrical cell; a rechargeable lithium cell charged over USB-C, pogo
+    pins or wireless charging; energy harvested from light, motion, heat or the object's normal use;
+    mains or low-voltage wiring where the object is fixed in place. The controller sleeps between
+    uses and wakes on motion, touch, a switch or a timer.
+
+  Sensors
+    Chosen to measure what the concept says is shown. Examples: load cell or strain gauge (weight,
+    fill level, doses or pieces remaining); temperature and humidity; pressure; accelerometer,
+    gyroscope or tilt switch (use counting, angle, motion, drops); hall, reed or contact switch
+    (open and close events); capacitive, ultrasonic, optical or time-of-flight sensing (level,
+    distance, presence); real-time clock (elapsed time, due dates, countdowns, schedules); light;
+    gas, smoke or air quality; flow; current and voltage; moisture; pH; force; microphone; camera;
+    NFC or RFID reader; satellite positioning.
+
+  Connectivity (optional)
+    Bluetooth Low Energy, Wi-Fi, NFC, Thread, LoRa or cellular, linking the object to a phone app,
+    a hub or a cloud service for setup, logs, alerts, schedules, content and software updates.
+    The object works without a connection.
+
+  What the display does
+    Shows the information named in the concept as numbers, text, icons, charts, progress rings, bars,
+    countdowns or animations. Raises alerts by changing color, flashing, sound or vibration. Keeps a
+    log and shows history and streaks. Shows instructions, reminders, warnings and status. May show
+    content delivered over the network, including themes, seasonal content and paid content packs.
+
+  Mechanical integration
+    The display sits behind a window or lens that is flush with the surface of the object. The
+    electronics are sealed for the item's environment: dry indoor, worn on the body, cold or
+    refrigerated, wet or splashed, food contact, outdoor with UV exposure, or high heat. Sealing is by
+    gasket, overmolding, potting, conformal coating or a welded enclosure. Food-contact and skin-contact
+    surfaces use materials rated for that use. Where the object is washed, sterilized or heated, the
+    electronics are either rated for it or sit in a module that comes off first.
+
+  Built in or added on
+    The display and electronics may be built into the object when it is made, or supplied as an add-on
+    that attaches to an existing object: a clip, sleeve, sticker, band, insert, or a replacement cap,
+    lid, handle or cover.
+
+  Combinations
+    Any item may use any combination of the display, power, sensor, connectivity and mounting options
+    above. Any concept listed for one item may be applied to any other item of a similar kind.
+
+
+ESTIMATES IN THE CATALOG
+
+  The scores and the BOM, retail, margin, battery and prototype numbers are rough ranking aids from a
+  simple formula. They are not quotes or test results.

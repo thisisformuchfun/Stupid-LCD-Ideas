@@ -1,0 +1,180 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+612,1157,Campfire ring stone,Fire temp and safe-to-leave alert,Nature and found objects,Outdoors,crazy,Weekly,Handheld,High heat,5,7,4,6,8,7,6,9,67.3,11.0,43.99,66,9.2,11,22,84,11.4
+643,1149,Beehive lid,"Hive weight, honey ready and bee mood",Nature and found objects,Outdoors,crazy,Weekly,Large,Outdoor / UV,6,7,4,5,8,6,6,9,66.9,14.0,54.99,66,6.8,10,58,84,10.9
+971,1189,Water filter straw,Liters filtered and life left,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,6,7,4,6,7,6,5,6,63.8,8.0,31.99,66,7.3,10,17,78,18.8
+1106,1177,Ski lift ticket,Runs today and vertical feet,Nature and found objects,Outdoors,crazy,Daily,Pocket,Cold / fridge,4,6,5,6,8,5,6,8,63.3,6.0,22.99,65,5.2,8,8,79,17.4
+1127,8435,Ice skating pond edge,Ice thickness,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,4,6,4,8,5,5,4,9,62.9,6.5,25.99,66,5.8,9,15,61,15.4
+1203,1156,Trail blaze marker,You are here and miles to the trailhead,Nature and found objects,Outdoors,crazy,Daily,Pocket,Outdoor / UV,5,7,4,5,8,5,6,7,62.4,8.0,30.99,65,7.3,10,9,84,16.1
+1248,1188,Bear canister,Opened attempts by bears,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,6,6,9,62.2,10.0,38.99,65,6.8,10,29,79,10.3
+1387,1168,Ocean buoy (marker),Wave height and water temp,Nature and found objects,Outdoors,crazy,Daily,Handheld,Outdoor / UV,5,6,4,5,8,5,5,8,61.3,10.0,37.99,64,6.8,10,14,79,13.2
+1437,1178,Avalanche pole,Snowpack stability color,Nature and found objects,Outdoors,crazy,Daily,Large,Cold / fridge,5,6,3,4,6,8,5,8,61.1,13.0,47.99,63,5.7,10,25,67,10.4
+1518,1143,Tree trunk tag,"Tree age, height and water stress",Nature and found objects,Outdoors,crazy,Weekly,Large,Outdoor / UV,5,7,4,5,8,4,6,8,60.7,14.0,54.99,66,6.8,10,58,84,9.1
+1848,1183,Geocache box,Visitors logged and last find,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,4,6,4,6,8,4,6,8,58.7,8.0,30.99,65,7.3,10,17,79,12.9
+1849,1172,Mountain summit marker,"Elevation, who summited today and wind",Nature and found objects,Outdoors,crazy,Daily,Handheld,Outdoor / UV,4,6,4,5,8,4,6,8,58.7,10.0,37.99,64,6.8,10,14,79,10.5
+1850,1145,Mushroom marker,Edible or not warning with a skull icon,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,4,6,3,5,9,7,5,9,58.7,8.5,31.99,64,7.9,11,17,85,12.5
+2083,1140,Snowman,Melt countdown and carrot nose temp,Nature and found objects,Outdoors,crazy,Weekly,Large,Cold / fridge,4,6,4,6,9,4,4,9,57.8,12.5,47.99,65,5.2,9,50,85,8.3
+2102,1141,Icicle,Fall hazard warning by weight,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,4,6,3,5,9,7,4,9,57.6,7.0,26.99,65,6.3,10,15,85,14.8
+2106,1169,Lake dock post,Water level and temp,Nature and found objects,Outdoors,crazy,Daily,Handheld,Outdoor / UV,4,6,4,5,8,4,5,8,57.6,10.0,37.99,64,6.8,10,14,79,10.5
+2110,1184,Park trail map board,You are here dot that moves with time of day,Nature and found objects,Outdoors,crazy,Daily,Large,Outdoor / UV,4,6,4,5,8,4,5,8,57.6,14.0,52.99,64,6.8,10,29,79,7.5
+2114,1176,Ski lift bar,Lift time left and wind,Nature and found objects,Outdoors,crazy,Daily,Handheld,Cold / fridge,4,6,4,5,8,4,5,8,57.6,8.5,31.99,64,5.2,9,13,79,12.5
+2115,1174,Snow stake,Snow depth readout,Nature and found objects,Outdoors,crazy,Daily,Large,Cold / fridge,4,6,4,5,8,4,5,8,57.6,12.5,46.99,64,5.2,9,25,79,8.5
+2118,1134,Walking stick,"Steps, elevation and trail name",Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,4,5,8,57.6,10.0,38.99,65,6.8,10,29,79,10.3
+2170,1164,Fishing lure,Depth and water temp at the hook,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,4,6,4,5,8,4,5,9,56.9,8.0,29.99,64,7.3,10,17,79,13.3
+2173,1142,Puddle marker,Depth readout before you step in,Nature and found objects,Outdoors,crazy,Daily,Pocket,Outdoor / UV,4,6,3,6,9,4,4,8,56.9,8.5,32.99,65,7.9,11,9,85,12.1
+2388,1179,Ice fishing hole cover,Ice thickness and fish activity,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,4,6,3,5,8,6,5,8,56.2,7.0,26.99,65,6.3,10,15,79,14.8
+2594,8431,Seagull,Fries stolen,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,56.0,7.0,26.99,65,6.2,8,17,56,7.4
+2745,1151,Worm bin,Worm happiness: moisture and temp,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,8,4,5,8,55.6,10.0,37.99,64,6.8,10,29,79,10.5
+2761,1148,Bird nest,"Eggs, hatch countdown and parent visits",Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,4,6,3,5,8,4,5,9,55.3,8.5,31.99,64,7.9,11,17,79,12.5
+2801,1155,Trail cairn,"Trail name, distance to summit and weather",Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,4,6,3,5,8,5,5,8,55.1,8.5,31.99,64,7.9,11,17,79,12.5
+2923,1175,Sled hill sign,Slope speed today and ice level,Nature and found objects,Outdoors,crazy,Daily,Large,Cold / fridge,3,5,4,5,8,5,5,8,54.7,12.5,45.99,63,5.2,9,25,74,6.5
+2991,8414,Geyser viewing rail,Next eruption estimate,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3023,8361,Raccoon trash raid,Raids on the bins,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3028,8363,Skunk,Spray warning,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3440,8413,Hot spring rock,Water temp,Nature and found objects,Outdoors,crazy,Weekly,Pocket,High heat,2,5,4,8,5,2,4,9,52.9,9.0,34.99,65,9.8,11,13,56,5.7
+3441,8426,Jellyfish (beached),Sting warning,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,4,8,5,2,4,9,52.9,8.0,30.99,65,7.3,10,17,56,6.5
+3458,8411,River bank marker,Water height after rain,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,4,8,5,2,4,9,52.9,8.0,30.99,65,7.3,10,17,56,6.5
+3463,8422,Tide pool rock,Tide minutes left,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,4,8,5,2,4,9,52.9,8.0,30.99,65,7.3,10,17,56,6.5
+3465,8405,Wild berry bush,Berries ripe and safe-ID disclaimer,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,4,8,5,2,4,9,52.9,8.0,30.99,65,7.3,10,17,56,6.5
+3579,1166,Beach towel,Sand content and sun time,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,3,5,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
+3620,1171,Waterfall viewpoint rail,Flow rate today and mist level,Nature and found objects,Outdoors,crazy,Daily,Large,Outdoor / UV,3,5,4,5,8,3,5,8,52.4,14.0,50.99,63,6.8,10,29,74,5.9
+3722,1193,Hammock strap,Load and tree stress,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,5,4,8,51.6,10.0,36.99,64,6.8,10,29,74,8.1
+3903,1187,Mosquito net,Bug impact count,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,3,6,9,4,4,8,50.9,10.5,38.99,64,7.3,11,29,80,7.7
+4033,1170,Canoe paddle grip,Strokes and distance,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,3,5,8,50.4,10.0,36.99,64,6.8,10,29,74,8.1
+4043,1163,Rose bush tag,Bloom countdown and aphid alert,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,3,5,8,50.4,10.0,36.99,64,6.8,10,29,74,8.1
+4054,1146,Cactus,Days since last watered (probably fine),Nature and found objects,Outdoors,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,9,2,4,8,50.2,7.5,27.99,64,3.5,8,36,80,10.7
+4058,1173,Glacier stake,Melt per day,Nature and found objects,Outdoors,crazy,Weekly,Large,Cold / fridge,3,5,3,5,8,2,6,9,50.2,13.0,46.99,63,5.7,10,50,74,6.4
+4068,1181,Deer stand rail,Deer passes and wind direction,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,3,5,8,4,5,8,50.0,10.5,37.99,63,7.3,11,29,74,7.9
+4095,1191,Compass lid,Sunset countdown,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,6,8,3,4,8,49.8,8.5,31.99,64,7.9,11,17,74,9.4
+4123,1167,Sand castle flag,Tide arrival countdown,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,6,9,3,4,8,49.8,8.5,31.99,64,7.9,11,17,80,9.4
+4641,1153,Butterfly net,Catch log and species ID,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,3,5,8,3,5,8,48.9,10.5,37.99,63,7.3,11,29,74,7.9
+4644,1182,Hunting blind window,Sunrise countdown and wind,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,3,5,8,3,5,8,48.9,10.5,37.99,63,7.3,11,29,74,7.9
+4650,1195,Rain fly,Rain amount collected,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,3,5,3,5,8,3,5,8,48.9,10.5,37.99,63,7.3,11,29,74,7.9
+4653,1194,Tent stake,Wind pull and loose alert,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,5,8,4,4,8,48.9,8.5,30.99,63,7.9,11,17,74,9.7
+4655,1165,Tide pool marker,Tide clock and creature count,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,5,8,3,5,8,48.9,8.5,30.99,63,7.9,11,17,74,9.7
+4717,1152,Firefly jar,Glow count tonight and release reminder,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,6,9,2,4,8,48.7,8.5,31.99,64,7.9,11,17,80,9.4
+4778,1133,Pinecone,Humidity tells you if it is about to rain,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,6,9,2,4,8,48.7,8.5,31.99,64,7.9,11,17,80,9.4
+4795,1137,Seashell,Ocean temp where it was found and tide clock,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,6,9,2,4,8,48.7,8.5,31.99,64,7.9,11,17,80,9.4
+4867,1186,Hiking boot lace,Miles laced up,Nature and found objects,Outdoors,crazy,Daily,Pocket,Outdoor / UV,2,5,3,6,9,2,4,8,48.0,8.5,31.99,64,7.9,11,9,80,6.3
+5177,1132,River rock,Water temp and the river level at that spot,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,3,5,3,5,8,3,5,7,47.6,8.5,30.99,63,7.9,11,17,74,9.7
+5308,1185,Picnic blanket,Ant incursion counter,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,2,5,3,6,9,2,4,9,47.3,10.5,38.99,64,7.3,11,29,80,5.1
+5621,1154,Snowball,Pack density and throw readiness,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,2,4,3,6,9,2,4,9,46.0,7.0,24.99,62,6.3,10,15,75,8.0
+6074,1190,Fire starter rod,Strikes left,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,5,3,5,7,3,4,8,45.1,8.5,30.99,63,7.9,11,17,68,6.5
+6085,8399,Autumn leaf pile,Jumps in the pile,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6150,8344,Caterpillar,Days to cocoon,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6159,8398,Cherry blossom petal,Peak bloom countdown,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6175,8345,Cocoon,Days to hatch,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6190,8349,Cricket,Chirps and temperature guess,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6219,8348,Firefly,Blinks per minute,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6221,8381,Fog bank,Visibility in feet,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6264,8384,Hail stone,Size,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6278,8376,Icicle (giant),Length and drip rate,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,15,51,3.8
+6301,8337,Lichen patch,Air quality guess,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6331,8338,Moss ball,Water day,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,4,1,3,9,45.1,8.5,31.99,64,7.9,11,17,44,3.1
+6399,8371,Puddle,Days until dry,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6419,8430,Sand castle moat,Tide arrival countdown,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6440,8374,Snow drift,Height,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,4,3,8,5,1,3,9,45.1,7.0,25.99,64,6.3,10,15,51,3.8
+6457,8352,Spider web,Bugs caught,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6461,8356,Squirrel,Nuts buried and forgotten,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6464,8389,Star-gazing rock,Planets visible tonight,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6473,8387,Sunrise bench,Sunrise time tomorrow,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6474,8386,Sunset spot rock,Sunset time tonight,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6476,8366,Tadpole,Days to frog,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6567,1192,Camp chair,Butt time and campfire distance,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
+6606,1180,Duck decoy,Real duck visits counted,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Wet / splash,2,5,3,5,8,2,4,8,44.0,9.5,34.99,63,7.3,11,32,74,5.7
+6620,1162,Sunflower head,Seeds ready count and sun angle,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,2,5,3,5,8,2,4,8,44.0,10.5,37.99,63,7.3,11,29,74,5.3
+6644,8333,Acorn cap,Squirrel interest level,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6654,8438,Alpine wildflower,Bloom days,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6659,8351,Ant hill,Ants counted (approximately),Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6705,8429,Beach glass shard,Smoothness and years tumbling,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6706,8421,Beach rock,Waves hit today,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6707,8433,Beach sand bucket,Castles built,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6708,8350,Bee,Flowers visited,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6725,8353,Bird egg (fallen),Species guess,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6726,8354,Bird nest (abandoned),Season built,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6732,8397,Blossom branch,Days in bloom,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6774,8346,Butterfly wing (fallen),Species,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6790,8416,Canyon overlook rail,Echo seconds,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6805,8407,Cattail,Fluff release countdown,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6807,8415,Cave entrance marker,Bats out tonight,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6823,8334,Chestnut,Polish shine,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,4,1,3,9,43.8,8.5,30.99,63,7.9,11,17,39,3.2
+6828,8357,Chipmunk,Cheek capacity,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6843,8394,Climbing tree branch,Climbers today,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6847,8380,Cloud,Shape of the day,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6874,8401,Corn maze stalk,Wrong turns,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6883,8424,Crab shell,Molts,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6887,8410,Creek stone,Water depth,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6896,8403,Dandelion puffball,Puffs left,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6900,8359,Deer track,Deer count this week,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6901,8418,Desert cactus spine,Spines counted,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6905,8382,Dew drop,Evaporation countdown,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6922,8347,Dragonfly,Wing beats per second,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6932,8342,Earthworm,Wiggles,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6959,8392,Fallen log,Rot years,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6964,8330,Feather (found),Bird species guess,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6998,8404,Four-leaf finder card,Clovers checked,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7000,8360,Fox den,Kits spotted,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7003,8364,Frog,Croaks per night,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7005,8377,Frost pattern,Minutes until melt,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7006,8436,Frozen lake crack,Booms per night,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7035,8369,Garter snake,Sightings,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7045,8440,Glacier rock,Years carried,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7121,8378,Ice puddle,Crack count,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7145,8425,Kelp strand,Length,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7170,8343,Ladybug,Spots counted,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7194,8385,Lightning-struck tree,Strikes survived,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7195,8408,Lily pad,Frogs on it,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7199,8368,Lizard,Push-ups,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7221,8332,Maple seed (helicopter),Spin time,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7235,8428,Message in a bottle,Days at sea (claimed),Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7238,8390,Meteor shower blanket,Meteors seen tonight,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7253,8388,Moon rock (garden),Moon phase tonight,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7258,8437,Mountain stream rock,Snowmelt flow,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7260,8372,Mud pie,Bake days in the sun,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7263,8339,Mushroom ring,Fairy visits (claimed),Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7285,8362,Opossum,Possum playing dead minutes,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7333,8329,Pebble,Days since you picked it up and where,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7336,8432,Pelican,Dives,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7363,8331,Pine needle bundle,Needles counted,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,4,1,3,9,43.8,8.5,30.99,63,7.9,11,17,39,3.2
+7392,8409,Pond reed,Wind sway,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7420,8400,Pumpkin patch vine,Pumpkins left,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7428,8358,Rabbit,Hops,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7436,8379,Rainbow,Minutes visible,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7437,8383,Raindrop,Drops on the window,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7456,8355,Robin,Worms pulled,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7475,8420,Sand dune,Height shift this week,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7489,8423,Sea star,Arms count,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7521,8341,Slug trail,Slime length,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7523,8340,Snail,Distance traveled today,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7530,8375,Snow angel,Wingspan,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7533,8434,Snow fort wall,Snowballs blocked,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7538,8373,Snowflake,Arm count (always six),Nature and found objects,Outdoors,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7577,8393,Stump (old),Tree age at cut,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7579,8439,Summit rock,Climbers today,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7582,8402,Sunflower (giant),Height and seeds,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7621,8395,Tire swing tree,Swings,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7622,8365,Toad,Toads in the garden,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7654,8336,Tree bark sample,Tree age guess,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7656,8391,Tree ring slice,Year rings counted,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7667,8419,Tumbleweed,Miles rolled,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7671,8367,Turtle (box),Age guess from shell rings,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7691,8417,Volcano rock,Eruption year,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7694,8335,Walnut shell,Cracks,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,4,1,3,9,43.8,8.5,30.99,63,7.9,11,17,39,3.2
+7702,8412,Waterfall pool,Swimmers today,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7711,8427,Whale bone,Whale size guess,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7718,8406,Wild flower patch,Species blooming,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7728,8396,Wishing tree,Wishes tied,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7737,8370,Worm hole,Worms per square foot,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7832,1138,Sand dollar,Beach UV and tide,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,9,2,4,8,42.7,8.5,29.99,62,7.9,11,17,75,6.7
+8094,1147,Moss patch,Moisture and growth rate,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,8,2,3,8,41.6,8.5,29.99,62,7.9,11,17,69,6.7
+8114,1144,Tree stump,Rings counted and rot level,Nature and found objects,Outdoors,crazy,Weekly,Large,Outdoor / UV,2,4,3,5,8,2,3,8,41.6,14.5,50.99,62,7.3,11,58,69,3.9
+8897,1136,Acorn,Squirrel visits counted,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,5,3,5,9,1,3,8,39.1,8.5,30.99,63,7.9,11,17,80,3.2
+8898,1150,Anthill marker,Ant traffic counter,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,9,1,3,9,39.1,8.5,29.99,62,7.9,11,17,75,3.3
+8899,1160,Dandelion,Seeds left and wind speed for wishes,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,9,1,3,9,39.1,8.5,29.99,62,7.9,11,17,75,3.3
+8901,1161,Garden snail shell,Distance traveled today,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,9,1,3,9,39.1,8.5,29.99,62,7.9,11,17,75,3.3
+8925,1159,Four-leaf clover,"Luck percentage, obviously",Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,2,5,9,1,4,9,38.7,9.0,31.99,62,8.5,12,17,75,3.1
+9863,1197,Bird feather,Bird species ID,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,8,1,3,8,37.8,8.5,29.99,62,7.9,11,17,69,3.3
+9868,1139,Driftwood,Years at sea estimate,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,8,1,3,8,37.8,8.5,29.99,62,7.9,11,17,69,3.3
+9871,1135,Fallen leaf,Days since it fell and tree species,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,9,1,3,8,37.8,8.5,29.99,62,7.9,11,17,75,3.3
+9874,1196,Lantern hook,Bugs attracted count,Nature and found objects,Outdoors,crazy,Weekly,Handheld,Outdoor / UV,1,4,3,5,9,1,3,8,37.8,10.5,36.99,62,7.3,11,29,75,2.7
+9882,1158,Wishbone,Pull force fairness meter,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,9,1,3,8,37.8,8.5,29.99,62,7.9,11,17,75,3.3
+9883,1198,Owl pellet,Contents analysis,Nature and found objects,Outdoors,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,8,1,4,8,37.6,8.5,28.99,60,7.9,11,17,64,3.4

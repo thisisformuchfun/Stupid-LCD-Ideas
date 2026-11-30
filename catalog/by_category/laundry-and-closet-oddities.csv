@@ -1,0 +1,118 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+874,1424,Wardrobe door,Outfit of the day by weather and calendar,Laundry and closet oddities,Closet,crazy,Daily,Large,Dry indoor,5,6,6,6,9,4,6,7,65.1,10.5,39.99,65,2.5,6,36,85,12.5
+899,7952,Cost-per-wear hanger,Price divided by wears,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,4,6,6,8,5,3,5,9,64.9,6.5,25.99,66,2.5,6,36,61,15.4
+909,7971,Dirty clothes chair (the chair),Items on chair and avalanche risk,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,3,6,7,8,5,3,4,9,64.7,6.0,23.99,66,1.9,4,18,61,12.5
+933,1430,Laundry day sign,Machine status for shared laundry rooms,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,5,6,6,6,8,4,6,8,64.4,6.5,24.99,65,2.5,6,36,79,20.0
+1128,1416,Iron rest,Iron temp and unplug reminder,Laundry and closet oddities,Closet,crazy,Daily,Handheld,High heat,4,6,4,6,8,7,5,8,62.9,11.0,41.99,65,9.2,11,11,79,9.5
+1452,1405,Underwear drawer,Clean pairs left,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,4,6,5,6,9,4,5,8,61.1,7.0,26.99,65,3.0,7,18,85,14.8
+1690,7939,Mismatched sock basket,Orphans waiting for partners,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,3,5,6,8,5,3,4,9,59.8,6.5,24.99,65,2.5,6,36,56,12.0
+1693,7951,Shoe-wear diary,Wears per pair and cost per wear,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,3,5,6,8,5,3,4,9,59.8,6.5,24.99,65,2.5,6,36,56,12.0
+1783,1431,Laundromat basket,Wash and dry timers for your loads,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,4,6,5,6,8,4,5,8,59.1,7.0,26.99,65,3.0,7,36,79,14.8
+1980,7953,Capsule wardrobe tag,Items in capsule and outfits possible,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,3,5,5,8,5,3,4,9,58.2,7.0,26.99,65,3.0,7,36,56,11.1
+2010,7950,Closet monster sign,Monsters repelled per night,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2019,7972,Floordrobe marker,Clothes on floor count,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,2,5,6,8,5,2,4,9,58.0,6.5,24.99,65,2.5,6,18,56,8.0
+2020,7970,Hamper basketball hoop,Shots made,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2031,7954,Outfit repeat counter,Times worn this month at work,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,2,5,6,8,5,2,4,9,58.0,6.5,24.99,65,2.5,6,18,56,8.0
+2568,7959,Hat for bad hair days,Bad hair days covered,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2571,8006,Kondo box,Items that sparked joy,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2572,7966,Laundry mountain flag,Height of the pile,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2575,7943,Lucky shirt hanger,Games won wearing it,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2596,7990,Sneaker showcase box,Pairs owned and resale value,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2597,7940,Sock monster bin,Socks eaten this month,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2598,7958,Stretchy pants hanger,Thanksgiving uses,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2602,7946,Ugly sweater box,Parties won,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2603,7976,Umbrella of shame,Umbrellas lost this year,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2607,7945,Wedding guest outfit hanger,Weddings attended in the same dress,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2922,1413,Lint trap brush,Lint pulled out,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,5,5,8,54.7,5.5,20.99,65,4.1,8,22,74,14.3
+2926,1427,Backpack zipper pull,Zipper open alert,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,4,4,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
+2937,1411,Garment rack,Outfits planned this week,Laundry and closet oddities,Closet,crazy,Daily,Large,Dry indoor,3,5,4,6,8,3,5,8,54.4,11.5,42.99,64,3.5,8,36,74,7.0
+2946,1428,Purse clasp,Open or closed and phone inside,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,4,4,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
+2973,8005,Clothes donation bag,Items given away,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+2985,7968,Fitted sheet folding guide,Successful folds (rare),Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3000,7944,Interview outfit bag,Interviews and offers,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3001,8009,Laundry symbol decoder card,Symbol of the day,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3010,7980,Moth trap,Moths caught,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3040,7985,Tux rental hanger,Due back countdown,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3364,1426,Coat pocket,Items in pocket inventory,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3585,1395,Cedar block,Scent strength and replace date,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,5,8,52.4,7.5,27.99,64,3.5,8,36,74,10.7
+3591,1389,Dry cleaning bag,Pickup date and ready status,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,5,8,52.4,7.5,27.99,64,3.5,8,36,74,10.7
+3603,1394,Moth ball box,Protection days left,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,4,4,8,52.4,7.5,27.99,64,3.5,8,36,74,10.7
+3614,1417,Stain stick,Stain type and success odds,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3799,1388,Laundry bag,Weight and days since filled,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,4,8,51.3,7.5,27.99,64,3.5,8,36,74,10.7
+3808,1403,Shoe deodorizer ball,Odor level,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,4,8,51.3,5.5,20.99,65,4.1,8,22,80,14.3
+3809,1387,Sock pairing clip,Pair status after the wash,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,4,8,51.3,5.5,20.99,65,4.1,8,22,80,14.3
+4039,1390,Ironing board cover,Scorch marks and iron temp,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,High heat,3,5,4,5,8,4,4,8,50.4,11.0,39.99,63,9.2,11,22,74,7.5
+4765,1422,Measuring tape clip,Body measurements saved,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,4,6,48.7,5.5,20.99,65,4.1,8,22,74,14.3
+5301,1397,Belt hanger,Belt sizes over time,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,3,4,8,47.3,7.5,26.99,62,3.5,8,18,75,7.4
+5311,1404,Sock drawer divider,Unmatched sock count,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,3,4,8,47.3,7.5,26.99,62,3.5,8,18,75,7.4
+5335,7987,Boot jack,Boots pulled off,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,4,3,8,4,1,3,9,47.1,6.0,22.99,65,4.7,9,11,44,4.3
+5409,8000,Lint roller (giant),Pet hair removed per roll,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5435,7993,Purse hook (table),Purse hung check,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5446,7975,Shoe closet bench,Pairs tried before leaving,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5456,7989,Sneaker crease guard,Creases prevented,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5466,7960,Sweatpants (lucky),Couch days,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5472,7956,Tie of the day rack,Tie chosen,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5564,1406,Jewelry tray,Pieces out of the tray,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,8,46.2,5.5,19.99,63,4.1,8,11,69,10.0
+5569,1408,Sunglasses organizer,Pairs and UV today,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,8,46.2,7.5,26.99,62,3.5,8,18,69,7.4
+5572,1398,Tie rack,Ties worn this month,Laundry and closet oddities,Closet,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,8,46.2,7.5,26.99,62,3.5,8,18,69,7.4
+5615,1429,Gym bag tag,Smell level,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,2,4,8,46.0,6.0,22.99,65,4.7,9,22,80,8.7
+5686,7973,Closet door full-length sticker,Outfit approvals,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5689,8003,Collar stay magnet,Collars stayed,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5887,8001,Sock garter (crazy),Sock fall-downs prevented,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6117,7957,Belt hole punch,Holes added,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6152,7981,Cedar ball,Scent left,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,4.1,9,36,44,3.3
+6172,8007,Clothing swap tag,Swaps made,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6185,7947,Costume trunk,Costumes and best one,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6200,7949,Dress-up bin,Outfits tried by kids,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6203,7996,Earring backs jar,Backs lost,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6222,7965,Fold-it-yourself sign,Times ignored,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6241,7984,Garment bag (prom),Days to prom,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6272,7974,Hidden closet safe-book,Valuables inside,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6284,7995,Jewelry tangle board,Knots untangled,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6294,7982,Lavender bag (closet),Scent left,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,4.1,9,36,44,3.3
+6307,7941,Lost button jar,Buttons recovered,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6352,7961,Pajama day calendar,Days in pajamas,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6428,7986,Shoe shine stand,Shines and tips,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6429,7988,Shoe stretcher,Stretch days,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,4,1,3,9,45.1,6.0,22.99,65,4.7,9,22,44,4.3
+6449,7969,Sock pairing game board,Matches made,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6585,1399,Scarf hanger,Weather match for each scarf,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,8,44.2,7.5,26.99,62,3.5,8,36,69,7.4
+6586,1400,Shoe tree,Shoe moisture and shape,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,8,44.2,7.5,26.99,62,3.5,8,36,69,7.4
+6752,8002,Bow tie that ties itself card,Tie attempts,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6891,7999,Cufflink tray,Pairs,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6963,7955,Fashion week hanger,Trend expiry date,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6984,7967,Folded towel swan,Swans made,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7077,7948,Halloween wig head,Wigs worn,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7081,7994,Handbag pillow,Shape kept days,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7089,7991,Hat rack (cowboy),Hats,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7124,7962,Iron (decorative antique),Heats it never does,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7125,8004,Iron-on patch,Patches applied,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7173,7964,Laundry fairy figurine,Loads folded by magic,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7198,7942,Lint sculpture,Lint collected for art,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7205,7977,Lost glove tree,Gloves found on the street,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7242,7978,Mitten line,Pairs drying,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7273,7997,Necklace detangler,Knots,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7511,8008,Size tag remover,Tags removed,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7586,7979,Sweater shaver ball,Pills removed,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7611,7992,Tie organizer drawer,Ties,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7616,7998,Timepiece box,Watches stored,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7681,7983,Vacuum bag (clothes),Shrink level,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,4,1,3,9,43.8,8.0,28.99,63,4.1,9,36,39,3.4
+7695,7963,Wash day bell,Rings on laundry day,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7755,1425,Closet door mirror,Outfit timer,Laundry and closet oddities,Closet,crazy,Daily,Large,Dry indoor,2,4,4,5,8,2,4,6,43.6,11.5,39.99,61,3.5,8,36,69,5.0
+7756,1396,Closet hook,Bag on hook and what is in it,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
+7778,1407,Watch stand,Watch drift,Laundry and closet oddities,Closet,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
+8080,1415,Hanging drying net,Dry status,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,3.5,8,36,69,7.4
+8085,1412,Laundry folding board,Folds completed,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,2,3,8,41.6,6.0,20.99,61,4.7,9,22,75,9.5
+8090,1423,Mending basket,Items waiting for repair,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,3.5,8,36,69,7.4
+8101,1419,Pin cushion,Pins in and needle count,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+8109,1402,Shoe polish tin,Polish left and last polished,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+8116,1410,Vacuum storage bag,Air left and compression,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,3.5,8,36,69,7.4
+9909,1386,Lint ball,Lint collected this week,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,8,36.4,6.0,20.99,61,4.7,9,22,70,4.8
+9951,1401,Boot shaper,Days since worn,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,5,7,1,3,6,33.8,8.0,26.99,60,4.1,9,36,58,3.7
+9952,1418,Button tin,Buttons by size,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9954,1414,Clothespin bag,Pins left,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,8.5,28.99,60,7.9,11,17,64,3.4
+9956,1392,Fabric shaver (manual),Pills removed,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9962,1409,Hat box,Hat inside and last worn,Laundry and closet oddities,Closet,crazy,Weekly,Handheld,Dry indoor,1,3,3,5,7,1,3,6,33.8,8.0,26.99,60,4.1,9,36,58,3.7
+9976,1421,Seam ripper,Stitches ripped,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9982,1391,Spray starch can,Crispness level,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9985,1393,Sweater comb,Pill count,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9987,1420,Thimble,Needle pokes prevented,Laundry and closet oddities,Closet,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,6,33.8,6.0,20.99,61,4.7,9,22,70,4.8

@@ -1,0 +1,95 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+64,51,Curbside trash bin,Pickup day countdown and lid-open alert,Weekly rituals and seasonal,Weekly,original,Weekly,Large,Outdoor / UV,7,8,8,8,7,5,6,7,79.3,12.0,50.99,68,4.5,5,58,83,13.7
+71,58,Meal prep container set,Meal plan day and reheat time,Weekly rituals and seasonal,Weekly,original,Daily,Handheld,Food contact,7,8,7,7,7,7,6,6,78.7,8.0,33.99,68,5.1,6,16,83,20.6
+115,85,Christmas tree stand,Water level and fire-risk dryness,Weekly rituals and seasonal,Weekly,original,Daily,Large,Wet / splash,7,8,6,6,6,7,6,7,76.4,12.0,48.99,67,5.7,8,32,77,14.3
+123,4994,Recycling calendar magnet,Which bin goes out this week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,7,8,7,8,7,6,5,6,76.4,6.0,25.99,69,1.9,4,36,83,26.9
+129,4993,Trash day tote,Days to trash day and recycling week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,7,8,7,8,7,6,5,6,76.4,6.0,25.99,69,1.9,4,36,83,26.9
+184,5025,Weekly pill box (Sunday fill),Fill day and boxes filled,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,7,8,7,7,6,6,5,6,74.4,6.0,24.99,68,1.9,4,36,77,28.0
+220,142,Curbside recycling cart,Pickup day and what goes in this week,Weekly rituals and seasonal,Weekly,original,Weekly,Large,Outdoor / UV,6,7,8,7,7,5,6,7,73.3,12.0,48.99,67,4.5,5,58,78,12.2
+277,182,Reusable grocery bag,Grocery list on the strap and weight,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Dry indoor,6,7,7,7,7,5,6,7,71.8,6.0,24.99,68,1.9,4,36,78,24.0
+399,243,Beach bag,"UV index, sunscreen timer, tide time",Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,7,6,6,7,69.3,9.0,35.99,66,5.7,8,29,78,16.7
+417,251,Camping cooler,Ice life and food temp,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Cold / fridge,6,7,6,6,6,7,6,6,69.1,7.5,29.99,66,4.1,7,25,72,20.0
+539,5055,Rent check envelope,Days to rent due,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,6,7,6,7,6,5,5,6,67.8,6.5,26.99,67,2.5,6,36,72,22.2
+638,312,Grocery list pad,Items left to buy,Weekly rituals and seasonal,Weekly,original,Daily,Pocket,Dry indoor,5,6,6,7,7,4,6,7,67.1,4.5,17.99,66,3.1,6,11,73,27.8
+698,5053,Monthly budget envelope,Spent vs plan this month,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,6,7,6,7,6,5,5,5,66.4,6.5,26.99,67,2.5,6,36,72,22.2
+710,5040,Tax season folder,Days to deadline and docs missing,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
+740,333,Advent calendar,Days until and daily reveal,Weekly rituals and seasonal,Weekly,original,Daily,Handheld,Dry indoor,5,6,6,7,8,3,6,7,66.0,6.5,25.99,66,2.5,6,18,79,19.2
+779,5027,Detector test reminder card,Twice-yearly test date,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+817,5000,Grocery day list,Items and budget,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,6,7,6,7,6,5,4,5,65.3,6.5,26.99,67,2.5,6,36,72,22.2
+916,5029,Furnace filter calendar,Months since swap,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,22,66,33.4
+1113,426,Weekly allowance jar,Balance and goal,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,4,6,7,63.1,6.5,24.99,65,2.5,6,36,73,20.0
+1325,5020,Bed linen swap day card,Sheets due,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,7,6,5,4,5,61.3,6.5,25.99,66,2.5,6,36,67,19.2
+1327,5038,Birthday reminder card,Upcoming birthdays this month,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1378,5002,Meal prep Sunday container,Meals prepped for the week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,7,6,5,4,5,61.3,6.5,25.99,66,2.5,6,36,67,19.2
+1394,478,Party cooler,Drinks left and ice life,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Cold / fridge,5,6,5,6,6,6,5,6,61.3,8.0,30.99,65,4.6,8,25,67,16.1
+1401,5011,Piano lesson book,Lesson day and practice minutes,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,7,6,5,4,5,61.3,6.5,25.99,66,2.5,6,36,67,19.2
+1402,479,Picnic basket,Food out time and food safety,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,7,6,5,6,61.3,9.5,36.99,65,6.2,9,29,73,13.5
+1411,5049,School calendar magnet,Days off this month,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,7,6,5,4,5,61.3,6.5,25.99,66,2.5,6,36,67,19.2
+1418,5050,Sports season schedule,Next game,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,7,6,5,4,5,61.3,6.5,25.99,66,2.5,6,36,67,19.2
+1527,4999,Bill pay day envelope,Bills paid this week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,5,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
+1572,5054,Subscription list card,Renewals this month,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,5,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
+1579,5033,Winter tire tag,Swap date by season,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Cold / fridge,5,6,6,6,5,5,5,5,60.4,5.5,20.99,65,4.7,7,15,61,23.8
+1591,5016,Plant watering can (weekly),Plants due today,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,5,6,6,7,5,4,4,5,60.2,6.5,25.99,66,2.5,6,36,61,19.2
+1597,5031,Spring planting calendar,Last frost countdown,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,5,6,6,7,5,4,4,5,60.2,4.5,17.99,66,3.1,6,22,61,27.8
+1648,523,Lottery ticket,Instant check: did you win,Weekly rituals and seasonal,Weekly,original,Weekly,Pocket,Dry indoor,4,6,5,6,9,5,6,7,60.0,5.0,19.99,66,3.6,7,22,85,20.0
+1717,534,Beach umbrella,UV and wind warning,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Outdoor / UV,5,6,5,5,6,6,5,6,59.3,9.5,35.99,64,6.2,9,29,67,13.9
+2200,608,Yard waste bin,Pickup week and fill,Weekly rituals and seasonal,Weekly,original,Weekly,Large,Outdoor / UV,4,5,6,6,6,4,5,6,56.7,13.0,47.99,63,5.7,8,58,62,8.3
+2210,609,Bingo card,Auto-dab numbers called,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Dry indoor,4,5,5,6,8,3,6,7,56.4,7.0,25.99,64,3.0,7,36,74,15.4
+2278,5039,Anniversary card box,Next anniversary,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2286,5041,Back-to-school list,Items bought,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2339,5013,Date night jar,Weeks since last date night,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2353,5015,Family dinner table runner,Dinners together this week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2398,5022,Leftover purge bin,Items to toss,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,25,56,13.8
+2480,5012,Sports practice bag,Practice days this week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2487,5042,Summer camp packing list,Items packed,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2488,5058,Sunday reset checklist,Tasks done,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2764,5056,Car payment card,Payments left,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,5,5,55.3,6.5,23.99,63,2.5,6,36,56,16.7
+2785,4995,Yard waste cart,Pickup week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,5,4,5,55.3,6.5,23.99,63,2.5,6,36,56,16.7
+3049,5024,Bathroom deep-clean caddy,Days since deep clean,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3077,5017,Fish tank weekly bucket,Water change day,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3087,5009,Gym class punch card,Classes left,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3088,5007,Haircut appointment card,Weeks since haircut,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3102,4998,Laundry day basket,Loads done vs left,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3103,4997,Lawn mowing schedule card,Days since mow,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3171,5043,Vacation hold card,Mail and paper hold dates,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3174,5052,Volunteer schedule card,Next shift,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3198,683,Farmers market basket,Shopping list and spend,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,3,5,6,54.0,7.0,25.99,64,3.0,7,36,68,15.4
+3254,5030,Gutter cleaning ladder tag,Seasons since cleaned,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3542,5028,Time change reminder card,Daylight saving change date,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3706,5044,Daylight sunrise card,Sunrise and sunset today,Weekly rituals and seasonal,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+4125,811,Scratch-off card,Odds and payout readout,Weekly rituals and seasonal,Weekly,original,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,6,49.8,5.5,20.99,65,4.1,8,22,74,14.3
+4140,5010,Allowance day jar,Days to allowance,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4180,5051,Book club calendar,Meeting and pages left,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4279,5001,Farmers market tote,Market day and list,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4299,5014,Game night box,Next game night,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4301,5046,Garden season planner,Next sowing,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4321,5037,Holiday decor bin,Up and down dates,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4676,4996,Bulk pickup sign,Items allowed and date,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4718,5048,Fishing season card,Season and limits,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4750,5047,Hunting season tag,Season open dates,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4806,5035,Snowblower season card,Season start prep,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
+4832,5057,Weekly weigh-in card,Trend,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4940,5006,Car wash punch card,Washes left,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5087,5019,Litter change scoop (weekly),Full change day,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5111,5008,Nail appointment card,Days to fill,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5131,5018,Pet grooming brush (weekly),Brush day,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5190,5026,Seasonal clothes bin,Swap season countdown,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5242,5034,Summer pool opening kit,Opening countdown,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5266,5021,Towel swap day hook,Towels due,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5272,5023,Vacuum day caddy,Rooms due,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5528,884,Birthday candle,Age and wish timer,Weekly rituals and seasonal,Weekly,original,Weekly,Pocket,High heat,3,5,4,6,9,1,4,6,46.4,9.0,33.99,64,9.8,11,13,80,8.8
+5536,889,Pool towel,Sun time and UV,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Outdoor / UV,3,4,4,5,7,3,5,6,46.4,10.0,34.99,61,6.8,10,29,63,8.6
+7908,5045,Moon phase card,Phase tonight,Weekly rituals and seasonal,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8086,950,Lawn mower bag,Clippings weight,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Outdoor / UV,2,4,4,5,6,2,4,6,41.6,10.0,34.99,61,6.8,10,29,57,5.7
+8263,5003,Church bulletin,Services and events this week,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8342,5032,Fall leaf rake tag,Weekends raked,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8611,980,Pumpkin,Days until rot and carving timer,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,1,4,6,40.4,10.0,34.99,61,6.8,10,29,75,5.7
+8702,5004,Sunday paper,Sections read,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8764,5005,Weekend brunch board,Guests and dishes,Weekly rituals and seasonal,Home,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8791,984,Holiday stocking,Name and countdown,Weekly rituals and seasonal,Weekly,original,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,5,40.2,5.5,19.99,63,4.1,8,22,69,10.0
+8794,987,Wreath,Days until holiday and needle drop,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Outdoor / UV,2,4,4,5,7,2,4,5,40.2,10.0,34.99,61,6.8,10,29,63,5.7
+8806,989,Collection envelope,Giving total,Weekly rituals and seasonal,Weekly,original,Weekly,Pocket,Dry indoor,2,3,4,5,6,3,4,5,40.0,5.5,18.99,61,4.1,8,22,52,10.5
+8903,999,Car wash bucket,Soap ratio and wash time,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Wet / splash,2,3,4,5,7,2,4,5,38.9,9.0,30.99,61,6.8,10,32,58,6.5
+8910,1004,Shoe shine box,Days since polished,Weekly rituals and seasonal,Weekly,original,Weekly,Pocket,Dry indoor,2,3,4,5,6,2,4,5,38.9,5.5,18.99,61,4.1,8,22,52,10.5
+8912,1006,Sunday newspaper rack,Delivery status,Weekly rituals and seasonal,Weekly,original,Weekly,Handheld,Dry indoor,2,3,4,5,6,2,4,5,38.9,7.5,25.99,61,3.5,8,36,52,7.7
+9822,5036,Window screen season card,Season swap,Weekly rituals and seasonal,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

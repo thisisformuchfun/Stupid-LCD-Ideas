@@ -1,0 +1,119 @@
+rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
+382,5192,Camp cooler (trip),Ice hours left and food safe,Camping and outdoors,Campsite,original,Daily,Pocket,Cold / fridge,6,7,6,7,6,6,5,5,69.6,5.5,22.99,68,4.7,7,8,72,26.1
+394,5300,RV holding tank valve handle,Black and gray tank levels,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,6,5,5,69.6,7.0,28.99,67,6.2,8,9,72,20.7
+558,5259,Fire danger sign,Fire danger level today,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,6,5,5,67.6,7.0,27.99,66,6.2,8,9,66,21.4
+582,5194,Water filter (pump),Liters filtered and cartridge life,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,6,5,5,67.6,7.0,27.99,66,6.2,8,9,66,21.4
+599,5227,Hiking daypack,"Water, layers, map checklist",Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,6,7,6,7,6,5,4,5,67.3,9.0,36.99,67,5.7,8,14,72,16.2
+600,5228,Hydration bladder,Liters left on the hike,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,6,7,6,7,6,5,4,5,67.3,9.0,36.99,67,5.7,8,14,72,16.2
+618,5242,Bear spray holster,Expiry and safety clip on,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,7.5,29.99,66,6.8,9,9,66,20.0
+712,5289,Tick check card,Check done after hike,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,7.0,27.99,66,6.2,8,9,66,21.4
+811,5185,Camp stove fuel canister,Grams left and boil minutes left,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,6,7,6,7,6,5,4,5,65.3,7.0,28.99,67,6.2,8,17,72,20.7
+816,5253,Gear checklist tag,Items packed vs list,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,6,7,6,7,6,5,4,5,65.3,7.0,28.99,67,6.2,8,17,72,20.7
+1008,5240,Bug spray bottle,Hours of protection left,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,7.0,27.99,66,6.2,8,9,61,17.9
+1060,5231,Paper trail map,Distance and elevation left,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,9.0,34.99,65,5.7,8,14,61,14.3
+1085,5208,Sleeping bag stuff sack,Temp rating vs tonight,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,7.0,27.99,66,6.2,8,9,61,17.9
+1090,5241,Sunscreen (trail),Reapply countdown,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,7.0,27.99,66,6.2,8,9,61,17.9
+1093,5247,Trail running shoes,Miles and replace,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,5,6,6,7,6,5,4,5,63.3,9.0,34.99,65,5.7,8,14,67,14.3
+1207,5193,Water jug (camp),Gallons left and days at current use,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
+1430,5195,Water purification tabs,Tabs left and wait time,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,7.0,26.99,65,6.2,8,9,61,18.5
+1458,5190,Bear bag rope,Hang height and distance from trunk,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1459,5263,Bear box (campground),Latched check,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1465,5214,Campfire grate,Fire hours and out check,Camping and outdoors,Campsite,original,Daily,Pocket,High heat,5,6,5,6,5,6,4,5,60.9,8.5,32.99,65,9.2,10,6,61,15.2
+1473,5215,Fire bucket,Filled and nearby check,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1475,5191,Food storage bin (camp),Latched check,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1493,5302,RV awning strap,Wind warning to retract,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1564,5299,RV propane tank cover,Propane left,Camping and outdoors,Campsite,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,9.0,34.99,65,5.7,8,29,61,14.3
+1663,5232,Compass (baseplate),Bearing held,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,9.5,36.99,65,6.2,9,14,61,13.5
+1674,5301,RV step,Step retracted check,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,7.5,28.99,65,6.8,9,9,61,17.2
+1677,5260,Trail register box,Hikers signed in,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,7.5,28.99,65,6.8,9,9,61,17.2
+1805,5238,First aid kit (trail),Items used and restock,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,7.5,28.99,65,6.8,9,17,61,17.2
+1817,5298,RV wheel chock,Chocked check,Camping and outdoors,Campsite,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1901,5198,Camp shower bag,Water temp from the sun,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
+2128,5199,Camp toilet,Uses and empty-me,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,5,4,5,57.3,7.0,25.99,64,6.2,8,9,56,15.4
+2183,5211,Camp hammock,Swing hours and strap check,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,5,7,5,4,4,5,56.7,7.5,28.99,65,6.8,9,9,56,13.8
+2287,5249,Backpacking pack hip belt,Pack weight on hips,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2311,5256,Campground post,Site occupied until,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2375,5279,Hand warmer packet,Heat hours left,Camping and outdoors,Campsite,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,8,56,19.1
+2508,5229,Trail snack bag,Calories left on trail,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2627,5258,Camp host sign,Quiet hours and fire rules today,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2657,5206,Guy line tensioner,Tension check in wind,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2725,5200,Trowel (cathole),Depth check 6 inches,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2805,5273,Avalanche probe,Packed check,Camping and outdoors,Campsite,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,6,4,5,54.9,6.0,22.99,65,5.2,8,15,56,17.4
+2819,5274,Ice axe,Self-arrest practice,Camping and outdoors,Campsite,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,6,4,5,54.9,6.0,22.99,65,5.2,8,15,56,17.4
+2829,5272,Snow shovel (avalanche),Packed check,Camping and outdoors,Campsite,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,6,4,5,54.9,6.0,22.99,65,5.2,8,15,56,17.4
+2867,5251,Dry bag,Contents and seal check,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
+2904,5207,Sleeping pad valve,Air loss overnight,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
+3056,5255,Campsite reservation tag,Site number and checkout,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,7.0,25.99,64,6.2,8,17,56,15.4
+3130,5294,Propane camp canister,Hours of light left,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,7.0,25.99,64,6.2,8,17,56,15.4
+3131,5296,RV water hose,Fresh tank fill and hose age,Camping and outdoors,Campsite,original,Weekly,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,9.0,33.99,64,5.7,8,29,56,11.8
+3284,5254,Permit holder (backcountry),Permit dates,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3294,5269,River map (waterproof),Rapids ahead,Camping and outdoors,Campsite,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,5,4,5,53.8,6.5,23.99,63,6.8,9,19,56,16.7
+3315,5236,Survival blanket,Packed check,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3316,5237,Survival kit tin,Items present,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3664,5234,Emergency whistle,Blasts,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,51.8,9.5,33.99,62,6.2,9,14,51,8.8
+3675,5224,Reflective guyline,Trips avoided at night,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,5,4,5,51.8,7.5,26.99,62,6.8,9,9,51,11.1
+3764,5281,Star gazing chart (camp),Constellations tonight,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,51.6,7.5,27.99,64,6.8,9,9,51,10.7
+3770,5205,Tent door zipper,Bug-proof closed check,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,51.6,7.5,27.99,64,6.8,9,9,51,10.7
+3966,5221,Hatchet,Chops and edge,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+3982,5230,Map case,Map present,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+3997,5262,Ranger station sign,Hours and alerts,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+4096,5275,Crampons,Points sharpness,Camping and outdoors,Campsite,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,5,4,5,49.8,6.0,21.99,63,5.2,8,15,51,13.6
+4208,5186,Camp kettle,Boil time,Camping and outdoors,Campsite,original,Daily,Pocket,High heat,3,4,5,6,5,3,4,5,49.6,8.5,30.99,63,9.2,10,6,51,9.7
+4209,5188,Camp mug,Drink temp,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4283,5217,Fire starter kit,Strikes left,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4319,5246,Hiking socks,Miles since wash and blister risk,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4355,5219,Lighter (camp),Fuel left,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4378,5218,Matches (waterproof),Matches left,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4391,5292,Mosquito head net,Bug hours,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4422,5264,Pit toilet door,Last serviced,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4510,5213,Tarp shelter,Rain hours under it,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4532,5226,Trekking pole tip,Miles and tip wear,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4767,5276,Microspikes,Icy miles,Camping and outdoors,Campsite,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
+4785,5297,RV leveling block,Level achieved,Camping and outdoors,Campsite,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4789,5271,Rope bag (climbing),Rope uses,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4812,5203,Tent fly,Seam seal date,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4813,5202,Tent pole,Setups and crack check,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4918,5239,Blister kit,Patches left,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+4999,5285,Dutch oven (camp),Coals on top and below,Camping and outdoors,Campsite,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+5017,5265,Firewood bundle,Logs and local-wood rule,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5150,5290,Poison ivy wipe pack,Wipes left,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5163,5245,Rain shell (hiking),Rain hours,Camping and outdoors,Campsite,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5259,5201,Tent stake bag,Stakes present,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+7852,5243,Bear bell,Rings on the trail,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7860,5280,Camp game deck,Games around the fire,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7861,5282,Camp journal,Days on trail,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7870,5284,Coffee filter cone (camp),Brews,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7891,5212,Hammock bug net,Bites prevented,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7931,5295,Solar shower hook,Water warm check,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7934,5189,Spork,Meals eaten,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7936,5261,Summit register,Summits logged,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+7940,5283,Trail mix jar,Handfuls left,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,42.4,8.0,27.99,61,7.3,10,9,39,7.1
+8019,5287,Marshmallow skewer (camp),Toast level,Camping and outdoors,Campsite,original,Weekly,Pocket,High heat,2,3,5,7,4,2,3,4,42.0,8.5,29.99,62,9.2,10,13,39,6.7
+8233,5223,Camp axe sheath,Sharpness,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8234,5209,Camp pillow,Nights used,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8235,5187,Camp pot set,Meals cooked,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8236,5197,Camp sink,Dishes washed,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8237,5210,Camp table,Meals served,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8266,5270,Climbing guidebook,Routes done,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8277,5196,Collapsible bucket,Loads hauled,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8338,5233,Elevation card,Elevation of landmarks,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8351,5216,Fire poker,Fire tended,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8365,5222,Folding saw,Cuts,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8417,5248,Hiking poles strap,Miles,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8430,5288,Hot dog fork,Dogs roasted,Camping and outdoors,Campsite,original,Weekly,Pocket,High heat,2,3,4,7,4,2,3,4,40.4,9.0,31.99,62,9.8,11,13,39,6.3
+8449,5266,Ice bag (camp store),Melt time,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8472,5220,Kindling bag,Fires left,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8482,5225,Lantern hook (camp),Lantern hours,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8546,5250,Pack rain cover,Rain hours,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8572,5257,Picnic table (campground),Site number,Camping and outdoors,Campsite,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8699,5252,Stuff sack,Contents,Camping and outdoors,Campsite,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+9048,5293,Camp lantern mantle box,Mantles left,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9055,5267,Canoe portage yoke,Carry time,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9077,5286,Cast iron (camp),Meals cooked,Camping and outdoors,Campsite,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9506,5268,Paddle leash,Paddle secured,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9684,5235,Signal mirror,Uses,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9698,5291,Snake chaps,Miles walked,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9755,5204,Tent footprint,Setups,Camping and outdoors,Campsite,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9756,5277,Tent snow skirt,Snow load,Camping and outdoors,Campsite,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
+9773,5244,Trail gaiters,Miles,Camping and outdoors,Campsite,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9826,5278,Winter sleeping bag liner,Temp boost,Camping and outdoors,Campsite,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
