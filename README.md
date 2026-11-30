@@ -70,7 +70,7 @@ render. Renders are concept art.
 
 ## License
 
-Designs and content: CC BY-NC-SA 4.0. Software: PolyForm Noncommercial 1.0.0. Commercial licenses:
-Meatbag Labs. Full terms in [LICENSE](LICENSE).
+CC BY-NC-SA 4.0: free to use, change and share for noncommercial purposes, with credit. Commercial
+licenses: Meatbag Labs. Full terms in [LICENSE](LICENSE).
 
 Copyright (c) 2026 Stephen Shaffer (Meatbag Labs)
