@@ -1,0 +1,11 @@
+Third-party material in this folder. Each keeps its own license; the repository license covers the rest.
+
+  forge/vendor/cadreasoner/     CADReasoner's renderer, Apache-2.0. License text is in that folder.
+  data/fonts/Archivo_*.ttf      Archivo, SIL Open Font License 1.1 (Omnibus-Type).
+  data/fonts/VT323_.ttf         VT323, SIL Open Font License 1.1 (Peter Hull).
+  workflows/trellis2_api.json   ComfyUI's built-in "Pixal3D & TRELLIS.2: Image to Model" template, converted to API
+                                format by ComfyUI's own frontend. It stays under ComfyUI's terms.
+
+Not included, downloaded by the setup scripts on first run, each under its own license: Z-Image-Turbo, the
+TRELLIS.2 / Pixal3D models, CAD-Coder, CADReasoner, the Ollama models (qwen3.8, qwen3-vl), Kokoro (kokoro-onnx),
+ComfyUI, model-viewer and meshoptimizer (loaded from a CDN by the live view).

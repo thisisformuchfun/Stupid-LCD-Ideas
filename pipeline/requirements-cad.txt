@@ -1,0 +1,16 @@
+# CAD stage venv (.venv-cad). torch is installed first from the cu128 index.
+transformers==4.50.3
+accelerate>=0.34.2
+huggingface_hub[hf_xet]>=0.34.0,<1.0
+qwen-vl-utils==0.0.10
+cadquery>=2.5.2
+trimesh>=4.5.3
+scipy>=1.14
+pyvista>=0.44
+numpy>=1.26,<2.3
+pillow>=10.4
+tqdm
+pyyaml
+bitsandbytes>=0.46
+sentencepiece
+protobuf
