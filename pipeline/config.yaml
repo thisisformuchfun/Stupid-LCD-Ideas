@@ -1,0 +1,141 @@
+# lcd-forge config. Every stage is resumable: stop any time, run again, it picks up where it left off.
+
+out_dir: out                    # all outputs land here (ideas, images, qa, clips, glb, site)
+
+ideas:
+  target_total: 10000           # final number of ideas (all 10,000 are hand-written in data/seed_items.json)
+  llm_fill: false               # true = let the local LLM write more ideas if the seed has fewer than target_total
+  batch_size: 25                # ideas requested per LLM call
+  temperature: 0.9
+  calibrate_scores: true        # map new scores onto the distribution of the original 2,052 so rankings stay fair
+  fuzzy_dupe_ratio: 0.9         # names this similar to an existing name in the same category are dropped
+
+ollama:
+  url: http://127.0.0.1:11434
+  idea_model: qwen3.8:27b       # writes ideas and render specs (about 16.5 GB at Q4)
+  vlm_model: qwen3-vl:8b-instruct   # the QA judge: looks at each image and rejects bad ones (6.2 GB); answers directly, about 1 s a check
+  vlm_fallback: qwen3-vl:8b     # the thinking build (3-8 s a check); used only while the judge above is still downloading
+  timeout_s: 300
+
+images:
+  backend: zimage               # zimage | flux2klein | sdturbo (CPU test only) | mock (no GPU, placeholder images)
+  zimage_repo: Tongyi-MAI/Z-Image-Turbo
+  flux2klein_repo: black-forest-labs/FLUX.2-klein-4B
+  size: 768                     # square, pixels; 1024 is sharper but about 1.8x slower
+  batch: 2                      # prompts per GPU call; 2 leaves room for a browser on the same GPU (4 is ~10% faster when nothing else runs)
+  split_text_encoder: true      # Z-Image: text encoder waits in RAM between prompt batches so the transformer has the whole GPU
+  interleave: true              # draw a batch, judge it, draw the next (live all the time; about 20 s of model swapping per cycle)
+  interleave_gen: 128           # renders per cycle (about 5 min)
+  keep_top_n: 200               # start ids 1-200 from the hand-prompted SDXL set (data/keep_images); QA checks them like any render and redraws the ones that fail; 0 = redraw all
+  lcd_styles:                   # every screen is a full-color RGB pixel display (Steve, Nov 29: no segment / character / mono / e-paper screens);
+                                # rotated per item and per attempt so they do not all look the same
+    - "full-color RGB LCD screen, like a miniature smartphone display, with a dark interface, colorful icons and large white text"
+    - "bright full-color IPS touchscreen with a light interface, colored icons and bold dark text"
+    - "vivid full-color TFT display with a gradient background, a colored progress ring and large white numbers"
+    - "glossy edge-to-edge full-color screen, like a tiny TV, showing a saturated color graphic and bold text"
+    - "full-color RGB display with a black background, bright colored graphics and crisp white text"
+    - "high-resolution full-color LCD panel with a colorful dashboard layout, small icons and a big readout"
+
+qa:
+  enabled: true
+  max_attempts: 3               # first try plus up to 2 regenerations; the best-scoring attempt is kept
+  min_score: 3                  # 1-5 from the vision model
+  require_rgb: true             # fail any screen that is not a full-color RGB pixel display (segment, character, dot-matrix, one-color backlit, e-paper)
+  interleave_qa: 256            # verdicts per cycle (about 3 min with the instruct judge): the fresh batch first, then the backlog by rank
+  jpeg_side: 512                # image size sent to the vision model
+
+clips:
+  enabled: true
+  top_n: 10000                  # motion clips for every item
+  seconds: 6
+  size: 480
+  workers: 0                    # 0 = number of CPU cores minus 2
+
+rotation:                       # the all stage takes turns instead of finishing every render first: minutes per turn
+  enabled: true
+  images: 18                    # renders + judging
+  3d: 18                        # TRELLIS.2 meshes (ComfyUI)
+  cad: 18                       # CAD-Coder from renders, then CADReasoner + CAD-Coder from meshes
+  extras: 6                     # motion clips, site refresh
+
+model3d:
+  enabled: true                 # needs ComfyUI running with the TRELLIS.2 / Pixal3D template exported in API format
+  top_n: 10000                  # all of them, best ranks first; runs last and takes about a week of nights
+  chunk: 100                    # meshes per pass; CAD and the site catch up after each pass
+  comfy_url: http://127.0.0.1:8188
+  workflow_api: workflows/trellis2_api.json   # ComfyUI's "Pixal3D & TRELLIS.2: Image to Model" template, converted to API format
+  use_trellis2: false           # the template's "Switch to Trellis2" toggle; false = Pixal3D (template default, same TRELLIS.2 VAEs)
+  comfy_dir: ComfyUI            # where setup installed ComfyUI; models are downloaded into ComfyUI/models automatically
+  auto_models: true
+  set:                          # speed overrides: the web copy is 256 px anyway (node title or class . input)
+    Texture Resolution.value: 1024
+    BakeTextureFromVoxel.texture_size: 1024
+    BakeNormalMapFromMesh.resolution: 1024
+    BakeAmbientOcclusion.resolution: 512
+    UnwrapMesh.resolution: 1024
+    DecimateMesh.target_face_count: 150000
+  timeout_s: 900
+  texture_px: 256               # web copy texture size (the raw full-quality GLB stays in out/glb/raw)
+  simplify_ratio: 0.35          # web copy keeps about this share of triangles
+  max_glb_mb: 0.8               # web copies bigger than this are left out of the site (10,000 x ~250 KB is already ~2.5 GB)
+
+cad:
+  enabled: true                 # parametric CAD from each 3D mesh, CADReasoner in .venv-cad
+  model: kulibinai/cadreasoner  # Apache-2.0, Qwen2-VL 2B fine-tuned for CadQuery; reads multi-view renders, refines with feedback
+  iters: 3                      # refinement rounds
+  samples: 3                    # attempts per round (first greedy, rest sampled)
+  top: 2                        # best attempts carried into the next round
+  batch: 16                     # generations per GPU call
+  exec_timeout_s: 30            # a CadQuery program that runs longer is killed
+  chunk: 200                    # meshes per worker run
+  rotation_chunk: 16            # meshes per worker run inside a rotation turn (a CADReasoner run cannot stop midway)
+  coder: true                   # also CAD-Coder 13B (image -> CadQuery): every item's render, then a gray render of its mesh
+  coder_model: CADCODER/CAD-Coder   # LLaVA-1.5 13B fine-tuned on 163k CAD image/code pairs (MIT DeCoDE); converted once to
+  coder_dir: models/cad-coder-hf    # the transformers layout here (27 GB); the original download is then deleted
+  coder_quant: nf4              # nf4 (about 8 GB VRAM) | 8bit (about 14 GB, slower) | none (does not fit 24 GB)
+  coder_batch: 1                # pictures per GPU call; 1 uses the fast 4-bit kernel (2+ dequantizes every layer per token)
+  coder_max_new: 1792           # tokens per program; longer ones are almost always the model repeating layers (kept up to the cut)
+  coder_retries: 2              # sampled retries when the greedy program does not run
+  coder_chunk: 400              # renders per worker run in the image pass
+  mock: false                   # dry runs only
+
+schedule:                       # used by the scheduled task (run_all.bat --unattended)
+  night_start: 18               # runs freely from 6 PM ...
+  night_end: 9                  # ... to 9 AM
+  idle_minutes: 15              # outside that window: only after 15 minutes without mouse or keyboard, and it backs off within ~30 s of input
+  run_while_streaming: true     # while OBS is open (the YouTube stream is up) it runs at any hour, PC in use or not; the dashboard starts it
+  not_before: "2026-11-28 03:05"  # local time; scheduled runs before this exit at once (first run: 3:05 AM)
+
+site:
+  bundle_size: 100              # items per image sheet (10 x 10 tiles)
+  clip_bundle: 100              # clips per video file
+  tile: 320                     # tile size in the image sheets (cards show about 230 px)
+  hires_top_n: 100              # full-size renders for the detail view of the top N (others use their sheet tile)
+  pack_mb: 30                   # 3D and CAD models are appended to pack files of about this size
+  refresh_min: 30               # rebuild out/site this often during long stages, so it shows work in progress
+  title: Add an LCD
+
+dashboard:
+  enabled: true                 # live view at http://127.0.0.1:8765 (watch.bat); started by every run
+  port: 8765
+  lan: true                     # also reachable from phones and laptops on the home network (allow_phone.bat opens the firewall once)
+  judges_art: true              # draw the QA judges and arenas with AI Horde (free, slow, in the background)
+  share: true                   # true = a public https link for friends (Cloudflare quick tunnel; downloads tools\cloudflared.exe once)
+  fine_print:                   # the small print along the bottom of the broadcast view (one or two lines)
+    - "All designs shown are being published openly: free to download for noncommercial use, commercial licenses from Meatbag Labs. Published as prior art."
+    - "The top-ranked items will be built and launched on Kickstarter by the Meatbag Labs and North Street Labs teams. Files: github.com/thisisformuchfun/Stupid-LCD-Ideas"
+
+thermal:
+  enabled: true                 # keep the GPU cool in a small case: pauses between batches, no admin needed
+  max_c: 75                     # never reach this: at max_c - 1 (74 C) the run stops until the card is back under target - 3
+  target_c: 69                  # renders: a software power limiter holds this; QA and others: short pauses above it
+  power_cap_w: 320              # GPU power cap while a run is working (needs set_power_cap.bat once); reset on pause, restart or crash; 0 = off
+
+voice:                          # the show's voice booth: Kokoro text-to-speech on the CPU (forge/voice.py). First start sets itself up:
+  enabled: true                 # makes .venv-voice, installs kokoro-onnx there, downloads the model (340 MB) into models\kokoro
+  threads: 4                    # CPU threads Kokoro may use (it runs at below-normal priority)
+  cache_mb: 400                 # spoken lines kept in out\voice; the oldest go first
+
+show:                           # the show on the broadcast view (forge/show.py): the two booth voices' names on the captions
+  announcer: Vic Voltage        # play-by-play
+  analyst: Penny Pixel          # the numbers

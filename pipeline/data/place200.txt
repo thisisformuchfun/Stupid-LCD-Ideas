@@ -1,0 +1,100 @@
+101|a wooden cooking spoon|in the wooden handle|a temperature number
+102|a black kettle charcoal grill|on the lid next to the handle|a grill temperature
+103|a white baby safety gate in a hallway|on the top bar of the gate|a lock icon
+104|a black hinged knee brace|on the side hinge|a bend angle number
+105|a metal pencil tire pressure gauge|on the barrel of the gauge|a PSI number
+106|a stainless steel sauce pot on a stove|in the pot handle|a temperature number
+107|a supermarket foam meat tray with plastic wrap and steaks|as a thin strip label on the wrap|a countdown
+108|a glass sourdough starter jar with bubbly starter|in the lid|a rise percentage
+109|a plastic bag clip on a coffee bag|on the clip|days since opened
+110|a steel U-lock bicycle lock|on the lock body|a lock icon
+111|a combination padlock|on the front of the padlock|a time number
+112|a wooden kids chore chart on a wall|at the top of the chart|stars and coins
+113|a wine glass with red wine|in the glass base|ounces poured
+114|a hard shell suitcase|beside the top handle|a weight number in pounds
+115|a leather bookmark in an open paper book|on the bookmark tab|a page number
+116|a chrome shower valve handle on a tiled wall|in the center of the handle|a water temperature
+117|a stainless steel thermos|in the lid|a temperature number
+118|a stainless steel kitchen trash can|on the lid|a fill percentage and a truck icon
+119|a chrome combination wrench|in the wrench handle|a torque number
+120|a pair of shoe insoles|on the heel of an insole|a pressure map
+121|a glass candle holder with a lit candle|on the base|a timer
+122|a metal dog tag on a collar|on the tag face|a phone number
+123|a red rubber hot water bottle|on the stopper|a temperature number
+124|a modern house number plaque by a front door|in the plaque|the number 1428
+125|an insulated lunch bag|on the front pocket|a food temperature
+126|a ceramic sugar bowl with a spoon|in the lid|teaspoons counted
+127|a set of steel measuring cups|in the handle|grams
+128|a thermal coffee carafe|on the carafe neck|brew time and temperature
+129|a glass French press coffee maker|in the lid|a countdown timer
+130|a tall gas cylinder tank|on the valve collar|a pressure gauge number
+131|a white mixing bowl|on the rim|a weight in grams
+132|a yellow rubber duck in bath water|on the duck's belly|a water temperature
+133|a stainless bar jigger|on the side|ounces poured
+134|a small eye drop bottle|in the cap|a dose timer
+135|a floating pool thermometer in a pool|on top of the float|a water temperature
+136|a brass water meter in a ground box|on the meter face|gallons today
+137|a baby stroller|on the handlebar|distance and a sun icon
+138|a round sump pit lid on a basement floor|on the lid|a water level
+139|a twist clip on a bread bag|on the clip|days since opened
+140|a manual soap pump bottle by a sink|on the pump head|a 20 second countdown
+141|a yellow tape measure|on the case|a length in inches
+142|a blue curbside recycling cart|on the lid|a pickup day
+143|a pet door in a back door|above the flap|a cat icon and a time
+144|sunglasses|on the temple arm|a UV index number
+145|a glass dog treat jar|on the lid|treats given today
+146|a carry-on rolling bag|beside the handle|a weight number
+147|a plastic playground slide|on the top railing|a surface temperature warning
+148|a closed umbrella|in the handle|a rain percentage
+149|a wine bottle stopper in a bottle|on the top of the stopper|days since opened
+150|a bar beer tap handle|on the tap handle|pints poured
+151|a glass medicine dropper|on the rubber bulb|milliliters
+152|a plastic medicine dosing spoon|in the handle|milliliters and a clock
+153|a click torque wrench|in the handle|a torque number
+154|a cardboard shipping box|as a label on the box|temperature and shock icons
+155|a chrome bathtub stopper in a tub|on the stopper cap|water temperature
+156|a deli meat package|as a strip label on the package|days left
+157|a manual wheelchair|on the armrest|distance and push count
+158|a wall coat hook with a jacket|on the hook base|weather and temperature
+159|a dinner fork|in the fork handle|a bite counter
+160|a manual razor|in the razor handle|shave count
+161|a pair of red jack stands under a car|on the jack stand|a load number
+162|a wooden garden gate|on the gate post|an open or closed icon
+163|a silicone menstrual cup in a case|on the case lid|hours
+164|a glass pot lid on a pot|in the lid knob|a temperature and timer
+165|a toddler sippy cup|on the side of the cup|ounces drunk
+166|a window latch on a window frame|on the latch|a lock icon
+167|a bus pass holder card sleeve|on the sleeve|a balance and next bus time
+168|a restaurant check presenter folder|on the cover|a bill total
+169|a crochet hook with yarn|in the handle|a stitch count
+170|a set of colored cutting boards|on each board corner|an allergen icon
+171|a cast iron kettlebell|on the handle|a rep count
+172|a doorway pull-up bar|in the center of the bar|a rep count
+173|a school lunch bag with a tag|on the tag|an allergen warning icon
+174|a car windshield sunshade|on the sunshade center|a cabin temperature warning
+175|an air vent register on a floor|on the vent grille|an air temperature
+176|a blue gel ice pack|on the pack corner|a timer
+177|a medical ID pendant necklace|on the pendant face|a red cross icon
+178|a chrome sink faucet handle|on top of the handle|a water temperature
+179|a stainless coffee canister|in the lid|days since roast
+180|an aluminum extension ladder against a house|on a side rail|an angle number
+181|a cardboard coffee cup sleeve on a coffee cup|on the sleeve|a temperature
+182|a reusable grocery tote bag|on the strap|a weight number
+183|a scaffold inspection tag on scaffolding|on the tag|a green check icon
+184|a shipping label on a package|on the label|a tracking status
+185|a heating oil tank|on the tank top gauge|gallons left
+186|a white toilet tank lid|on the lid|gallons per flush
+187|a jump rope|in the handle|a jump count
+188|a white shower chair|on the seat edge|a timer
+189|a blue 5 gallon water jug|on the jug|gallons left
+190|a baseball cap|under the brim|a UV index
+191|a paper bill envelope|as a strip on the envelope|days until due
+192|a cardboard package on a front porch doorstep|as a label on the box|a delivered time
+193|a license plate frame on a car|in the frame bottom|registration days left
+194|an open closed sign hanging in a shop door|in the sign|open hours
+195|a public trash can on a city sidewalk|on the lid|a fill percentage
+196|a wire dog crate|on the crate door|a timer and temperature
+197|a nasal spray bottle|on the bottle|sprays today
+198|a hardcover paper book|on the book spine|a progress bar
+199|a paper planner notebook|on the cover|today's date
+200|a patio umbrella over a table|on the umbrella pole|a UV index and wind speed

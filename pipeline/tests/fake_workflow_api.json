@@ -1,0 +1,6 @@
+{
+ "11": {"class_type": "LoadImage", "inputs": {"image": "example.png"}, "_meta": {"title": "Load Image"}},
+ "14": {"class_type": "PrimitiveBoolean", "inputs": {"value": false}, "_meta": {"title": "Switch to Trellis2"}},
+ "17": {"class_type": "Trellis2Sampler", "inputs": {"image": ["11", 0], "seed": 0, "steps": 12}, "_meta": {"title": "Sampler"}},
+ "21": {"class_type": "SaveGLB", "inputs": {"mesh": ["17", 0], "filename_prefix": "mesh/ComfyUI"}, "_meta": {"title": "Save GLB"}}
+}

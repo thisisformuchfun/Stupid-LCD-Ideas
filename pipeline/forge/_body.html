@@ -1,0 +1,426 @@
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <h1 id="h1">Dumb objects that need a screen</h1>
+      <p class="lede">Things people touch every day or every week with no power and no electronics, each scored for what a cheap LCD would do to it. The smart plunger is the benchmark: it ranks <b id="plungeRank">#</b> overall. <span id="mediaTxt"></span></p>
+      <div class="figs" id="figs"></div>
+      <div id="movies" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px"></div>
+    </div>
+    <div>
+      <div class="module" aria-label="LCD module showing the top ideas">
+        <div class="pins" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="bezel"><div class="screen" id="lcd"></div></div>
+        <div class="mod-cap"><span>20x4 character LCD</span><span id="lcdIdx"></span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="sorts" id="sorts" role="toolbar" aria-label="Sort by"></div>
+    <div class="ctl">
+      <div class="seg" role="group" aria-label="Scope" id="scopes"></div>
+      <div class="seg" role="group" aria-label="View"><button id="vCards" aria-pressed="true">Cards</button><button id="vTable" aria-pressed="false">Table</button></div>
+      <select id="fCat" aria-label="Category"><option value="">All categories</option></select>
+      <select id="fFreq" aria-label="How often"><option value="">Any frequency</option><option value="H">Many times a day</option><option value="D">Daily</option><option value="W">Weekly</option></select>
+      <select id="fEnv" aria-label="Environment"><option value="">Any environment</option></select>
+      <select id="fHas" aria-label="What it has"><option value="">Has anything</option></select>
+      <input id="q" type="search" placeholder="Search" aria-label="Search">
+      <button class="rev" id="dir" aria-label="Reverse order">Reverse</button>
+      <span class="fbtools" id="fbTools"><button id="fbSel" aria-pressed="false" title="Pick cards to tag or comment on">Select</button><button id="fbGen" title="A note about the whole site">Note</button></span>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+</div>
+
+<main class="band">
+  <div class="wrap" id="out"></div>
+</main>
+
+<dialog id="dlg"></dialog>
+<div id="fbPanel" role="region" aria-label="Feedback for Claude"><div class="in">
+  <div class="top"><b id="fbCount">0 selected</b><button class="fbbtn" id="fbPage">Select page</button><button class="fbbtn" id="fbClear">Clear</button><button class="fbbtn" id="fbDone">Done</button></div>
+  <div class="fbchips" id="fbChips"></div>
+  <div class="fbrow"><textarea id="fbNote" placeholder="Note for Claude (optional): what to change, what to go deeper on. Goes to Claude as one comment thread." aria-label="Note for Claude"></textarea><button class="fbbtn go" id="fbSave" disabled>Save</button></div>
+</div></div>
+<div id="fbToast" role="status" aria-live="polite"></div>
+
+<footer class="band">
+  <div class="wrap cols">
+    <div><h4>How the scores work</h4><p>Eight scores per object, 1 to 9: usefulness, wow, feasibility, market size, smart-plunger factor, safety impact, recurring revenue or data, and novelty. Overall = 24% useful, 18% market, 14% feasible, 12% wow, 12% novelty, 10% safety, 10% recurring, plus a bump for things touched many times a day.</p></div>
+    <div><h4>Where the ideas came from</h4><p id="ftIdeas"></p></div>
+    <div><h4>Derived numbers are rough</h4><p>BOM assumes a segment or small dot-matrix LCD, MCU and coin cell, plus adders for size and environment (wet, food contact, heat, outdoor UV). Retail, margin, prototype weeks and battery life follow from those. Treat them as ranking aids, not quotes.</p></div>
+    <div><h4>Images and 3D</h4><p id="ftMedia"></p></div>
+    <div><h4>License</h4><p>Free to use, change and share for noncommercial purposes, with credit (CC BY-NC-SA 4.0). Selling these needs a commercial license from Meatbag Labs. Published as prior art. The top-ranked items will be built and launched on Kickstarter by the Meatbag Labs and North Street Labs teams. <a href="https://github.com/thisisformuchfun/Stupid-LCD-Ideas" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Files and full terms on GitHub</a>.</p></div>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const FREQ={H:["Many times a day",21],D:["Daily",7],W:["Weekly",1]},SIZE={S:"Pocket",M:"Handheld",L:"Large"};
+const ENV={dry:"Dry indoor",body:"Worn / skin",cold:"Cold / fridge",wet:"Wet / splash",food:"Food contact",out:"Outdoor / UV",hot:"High heat"};
+const SORTS=[
+ {k:"score",l:"Overall score",d:-1,f:v=>v.toFixed(1),u:"score"},
+ {k:"name",l:"A to Z",d:1,s:1},
+ {k:"cat",l:"Category",d:1,s:1},
+ {k:"room",l:"Where you see it",d:1,s:1},
+ {k:"upw",l:"Most touched",d:-1,f:v=>v+"/wk",u:"uses"},
+ {k:"U",l:"Most useful",d:-1,u:"useful /9"},
+ {k:"W",l:"Wow factor",d:-1,u:"wow /9"},
+ {k:"F",l:"Easiest to build",d:-1,u:"feasible /9"},
+ {k:"M",l:"Biggest market",d:-1,u:"market /9"},
+ {k:"A",l:"Smart-plunger factor",d:-1,u:"plunger /9"},
+ {k:"S",l:"Safety impact",d:-1,u:"safety /9"},
+ {k:"R",l:"Recurring revenue",d:-1,u:"recurring /9"},
+ {k:"N",l:"Least done before",d:-1,u:"novelty /9"},
+ {k:"bom",l:"Cheapest BOM",d:1,f:v=>"$"+v.toFixed(2),u:"est. BOM"},
+ {k:"retail",l:"Highest price",d:-1,f:v=>"$"+v.toFixed(2),u:"est. retail"},
+ {k:"margin",l:"Best margin",d:-1,f:v=>v+"%",u:"gross margin"},
+ {k:"proto",l:"Fastest prototype",d:1,f:v=>v+" wk",u:"to prototype"},
+ {k:"diff",l:"Hardest environment",d:-1,f:v=>v.toFixed(1),u:"difficulty /10"},
+ {k:"viral",l:"Viral potential",d:-1,u:"viral /100"},
+ {k:"battery",l:"Longest battery",d:-1,f:v=>v+" mo",u:"coin cell"},
+ {k:"value",l:"Useful per dollar",d:-1,f:v=>v.toFixed(1),u:"useful per $100"},
+ {k:"rnd",l:"Shuffle",d:1,f:()=>"",u:""}
+];
+const COLS=[["rank","#"],["name","Object",1],["cat","Category",1],["freqLabel","How often",1],["score","Score"],["U","Use"],["W","Wow"],["F","Build"],["M","Mkt"],["A","Plunger"],["S","Safety"],["R","Recur"],["N","Novel"],["bom","BOM"],["retail","Retail"],["margin","Margin"],["proto","Proto wk"],["diff","Env diff"],["viral","Viral"],["battery","Batt mo"]];
+const st={sort:"score",dir:-1,scope:"top",view:"cards",cat:"",freq:"",env:"",has:"",q:"",page:0};
+/* what an item has so far: a render, a motion clip, a 3D model, CAD */
+const HAS={img:it=>it.b>=0,clip:it=>!!it.c,"3d":it=>!!it.g,cad:it=>!!it.k,all:it=>it.b>=0&&!!it.c&&!!it.g&&!!it.k,none:it=>!(it.b>=0)};
+try{Object.assign(st,JSON.parse(localStorage.getItem("lcdst2")||"{}"),{page:0})}catch(e){}
+let DATA=[],BY={},META={},PG=300,SCOPES=[];
+const save=()=>{try{localStorage.setItem("lcdst2",JSON.stringify({sort:st.sort,dir:st.dir,scope:st.scope,view:st.view}))}catch(e){}};
+const sortDef=()=>SORTS.find(s=>s.k===st.sort)||SORTS[0];
+const val=(it,s)=>{const v=it[s.k];return s.f?s.f(v):v};
+const pad3=n=>String(n).padStart(3,"0");
+
+function pad(s){s=(s||"").toUpperCase();return (s+" ".repeat(20)).slice(0,20)}
+function wrap20(t,n){const w=t.toUpperCase().split(/\s+/),out=[];let cur="";for(const x of w){if((cur+" "+x).trim().length>20){out.push(cur);cur=x.slice(0,20)}else cur=(cur+" "+x).trim()}out.push(cur);return out.slice(0,n)}
+function lcdRows(it){const c=wrap20(it.concept.replace(/[^A-Za-z0-9 %/.+-]/g," "),2);return [pad("#"+pad3(it.rank)+" "+it.name),pad(c[0]),pad(c[1]||""),pad("SCORE "+it.score.toFixed(1)+" U"+it.U+" W"+it.W+" F"+it.F)]}
+function drawLCD(rows){$("#lcd").innerHTML=rows.map(r=>'<div class="row">'+[...r].map(ch=>"<i>"+(ch===" "?"&nbsp;":esc(ch))+"</i>").join("")+"</div>").join("")}
+
+function inScope(it){const N=DATA.length;switch(st.scope){case "all":return true;case "crazy":return it.batch==="crazy";case "m3d":return !!it.g;case "cad":return !!it.k;case "top200":return it.rank<=200;case "bot100":return it.rank>N-100;case "bot200":return it.rank>N-200;case "fb":return !!FB.map[it.id];default:return it.rank<=100}}
+function list(){
+  const s=sortDef(),q=st.q.trim().toLowerCase();
+  const a=DATA.filter(it=>inScope(it)&&(!st.cat||it.cat===st.cat)&&(!st.freq||it.freq===st.freq)&&(!st.env||it.env===st.env)&&(!st.has||HAS[st.has](it))&&(!q||it._q.includes(q)));
+  const d=st.dir;
+  a.sort((x,y)=>{const A=x[s.k],B=y[s.k];const c=s.s?String(A).localeCompare(String(B)):(A-B);if(c===0)return s.k==="score"?(x.rank-y.rank)*-d:(x.rank-y.rank);return c*d});
+  return a;
+}
+/* image sheets: META.cols x META.rows tiles each, named atlas/aNNN.webp */
+function tileStyle(it){const C=META.cols,R=META.rows,c=it.t%C,r=Math.floor(it.t/C);return "background-size:"+C*100+"% "+R*100+"%;background-position:"+(c*100/(C-1)).toFixed(4)+"% "+(r*100/(R-1)).toFixed(4)+"%"}
+const atlas=it=>"atlas/a"+pad3(it.b)+".webp";
+const IMC={};function loadImg(src){return IMC[src]||(IMC[src]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>{delete IMC[src];no()};im.src=src}))}
+function tileCanvas(it){return loadImg(atlas(it)).then(im=>{const T=im.naturalWidth/META.cols,cv=document.createElement("canvas");cv.width=cv.height=T;cv.getContext("2d").drawImage(im,(it.t%META.cols)*T,Math.floor(it.t/META.cols)*T,T,T,0,0,T,T);return cv})}
+/* only fetch a sheet when a card using it comes near the screen: sorted by anything but score, a page can touch many sheets */
+const IO="IntersectionObserver" in window?new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const el=e.target;el.style.backgroundImage="url("+el.dataset.bg+")";IO.unobserve(el)}},{rootMargin:"600px 0px"}):null;
+function pic(it,big){
+  const r='<span class="rank'+(it.top?" top":"")+'">#'+it.rank+"</span>";
+  const mini='<div class="mini"><div class="bezel"><div class="screen">'+esc(it.concept)+"</div></div></div>";
+  const has=[it.c?"clip":"",it.g?"3D":"",it.k?"CAD":""].filter(Boolean);   /* every extra the item has, not just the best one */
+  const tag=big?"":has.length?'<span class="tag">'+has.join(" + ")+"</span>":it.batch==="crazy"?'<span class="tag">crazy</span>':"";
+  if(it.b>=0)return '<div class="pic">'+mini+'<div class="atl" role="img" aria-label="Concept render: '+esc(it.name)+'" data-bg="'+atlas(it)+'" style="'+tileStyle(it)+(IO?"":";background-image:url("+atlas(it)+")")+'"></div>'+r+tag+"</div>";
+  return '<div class="pic">'+mini+r+tag+"</div>";
+}
+function card(it,s){
+  const showV=!["name","cat","room","rnd"].includes(s.k);
+  const right=showV?'<span class="read">'+esc(val(it,s))+"<em>"+esc(s.u)+"</em></span>":'<span class="read">'+it.score.toFixed(1)+"<em>score</em></span>";
+  return '<button class="card'+(FB.sel.has(it.id)?" sel":"")+'" data-id="'+it.id+'"'+(FB.on&&FB.selmode?' aria-pressed="'+FB.sel.has(it.id)+'"':"")+'>'+pic(it).replace(/<\/div>$/,'<span class="chk" aria-hidden="true"></span>'+fbMark(it)+"</div>")+'<div class="body"><h3>'+esc(it.name)+"</h3><p>"+esc(it.concept)+'</p><div class="meta"><small>'+esc(it.cat)+"<br>"+esc(it.freqLabel)+"</small>"+right+"</div></div></button>";
+}
+function pager(np,n,p0,len){
+  if(np<2)return "";
+  const cur=st.page,keep=new Set([0,np-1]);for(let i=cur-3;i<=cur+3;i++)if(i>=0&&i<np)keep.add(i);
+  let b="",last=-1;[...keep].sort((x,y)=>x-y).forEach(i=>{if(i-last>1)b+='<span aria-hidden="true">...</span>';b+='<button data-pg="'+i+'"'+(i===cur?' aria-current="true"':"")+">"+(i+1)+"</button>";last=i});
+  return '<nav class="pager" aria-label="Pages"><button data-pg="'+Math.max(0,cur-1)+'"'+(cur?"":" disabled")+">Prev</button>"+b+'<button data-pg="'+Math.min(np-1,cur+1)+'"'+(cur<np-1?"":" disabled")+">Next</button><span>"+(p0+1).toLocaleString()+" to "+(p0+len).toLocaleString()+" of "+n.toLocaleString()+"</span></nav>";
+}
+function render(){
+  const a=list(),s=sortDef(),o=$("#out");
+  $("#count").textContent=a.length.toLocaleString()+" shown";
+  const np=Math.max(1,Math.ceil(a.length/PG));st.page=Math.min(Math.max(0,st.page|0),np-1);const p0=st.page*PG,pa=a.slice(p0,p0+PG),pg=pager(np,a.length,p0,pa.length);
+  document.querySelectorAll("#sorts button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===st.sort));
+  document.querySelectorAll("#scopes button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.sc===st.scope));
+  $("#vCards").setAttribute("aria-pressed",st.view==="cards");$("#vTable").setAttribute("aria-pressed",st.view==="table");
+  if(!a.length){o.innerHTML='<p class="empty">Nothing matches. Clear the search or filters.</p>';return}
+  if(st.view==="cards"){
+    o.innerHTML=pg+'<div class="grid">'+pa.map(it=>card(it,s)).join("")+"</div>"+pg;
+    if(IO)o.querySelectorAll(".atl[data-bg]").forEach(el=>IO.observe(el));
+  }else{
+    o.innerHTML=pg+'<div class="scroll"><table><thead><tr>'+COLS.map(([k,l,t])=>'<th class="'+(t?"l":"")+'" data-k="'+k+'"'+(k===st.sort?' aria-sort="'+(st.dir<0?"descending":"ascending")+'"':"")+">"+l+"</th>").join("")+"</tr></thead><tbody>"+
+    pa.map(it=>'<tr data-id="'+it.id+'"'+(FB.sel.has(it.id)?' class="sel"':"")+'>'+COLS.map(([k,,t])=>{let v=it[k];if(k==="bom"||k==="retail")v="$"+v.toFixed(2);else if(k==="score")v=v.toFixed(1);else if(k==="margin")v+="%";return '<td class="'+(k==="name"?"l n":t?"l":"")+'">'+esc(v)+"</td>"}).join("")+"</tr>").join("")+"</tbody></table></div>"+pg;
+  }
+  save();
+}
+/* ---- 3D: GLBs are packed several per file; fetch one byte range, parse in memory ---- */
+let V3=null;
+function stop3d(){if(V3){V3.alive=false;try{V3.ro.disconnect();V3.ctl.dispose();V3.r.dispose();V3.scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)[].concat(o.material).forEach(m=>{for(const k in m)if(m[k]&&m[k].isTexture)m[k].dispose();m.dispose()})})}catch(e){}V3=null}}
+let LIB=null;
+function lib(){return LIB||(LIB=Promise.all([import("three"),import("three/addons/loaders/GLTFLoader.js"),import("three/addons/controls/OrbitControls.js"),import("three/addons/libs/meshopt_decoder.module.js")]).then(([T,G,O,M])=>({T,GLTFLoader:G.GLTFLoader,OrbitControls:O.OrbitControls,Meshopt:M.MeshoptDecoder})).catch(e=>{LIB=null;throw e}))}
+function rangeBytes(url,off,len){return fetch(url,{headers:{Range:"bytes="+off+"-"+(off+len-1)}}).then(r=>{if(!r.ok)throw new Error("http "+r.status);return r.arrayBuffer().then(b=>r.status===206?b:b.slice(off,off+len))})}
+const pk=n=>String(n).padStart(2,"0");
+function glbBytes(it,cad){return cad?rangeBytes("cad/c"+pk(it.k[0])+".bin",it.k[1],it.k[2]):rangeBytes("glb/m"+pk(it.g[0])+".bin",it.g[1],it.g[2])}
+function cadCode(it){return rangeBytes("cad/c"+pk(it.k[0])+".bin",it.k[3],it.k[4]).then(b=>new TextDecoder().decode(b))}
+function show3d(stage,it,cad){
+  stage.innerHTML='<span class="hint">Loading '+(cad?"CAD":"3D")+' model</span>';
+  Promise.all([lib(),glbBytes(it,cad)]).then(([L,buf])=>{
+    if(!stage.isConnected)return;
+    const {T}=L,W=stage.clientWidth,H=stage.clientHeight;
+    const r=new T.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(W,H);r.outputColorSpace=T.SRGBColorSpace;r.toneMapping=T.ACESFilmicToneMapping;
+    const scene=new T.Scene(),cam=new T.PerspectiveCamera(35,W/H,.01,100);
+    scene.add(new T.HemisphereLight(0xffffff,0x445533,2.2));const dl=new T.DirectionalLight(0xffffff,2.4);dl.position.set(2,3,2);scene.add(dl);const dl2=new T.DirectionalLight(0xffffff,.8);dl2.position.set(-2,1,-2);scene.add(dl2);
+    const ld=new L.GLTFLoader();ld.setMeshoptDecoder(L.Meshopt);
+    /* textures must load from blob: images, not fetch(): hide createImageBitmap while the parser is built */
+    const cib=window.createImageBitmap;try{window.createImageBitmap=undefined}catch(e){}
+    ld.parse(buf,"",g=>{
+      const o=g.scene;
+      if(cad)o.traverse(n=>{if(n.isMesh){n.material=new T.MeshStandardMaterial({color:0xb4bec8,metalness:.15,roughness:.55,flatShading:true});const e=new T.LineSegments(new T.EdgesGeometry(n.geometry,25),new T.LineBasicMaterial({color:0x26323c}));n.add(e)}});
+      const box=new T.Box3().setFromObject(o),sz=box.getSize(new T.Vector3()),c=box.getCenter(new T.Vector3()),R=Math.max(sz.x,sz.y,sz.z)||1;
+      o.position.sub(c);scene.add(o);cam.position.set(R*1.45,R*.95,R*2.5);cam.lookAt(0,0,0);
+      const ctl=new L.OrbitControls(cam,r.domElement);ctl.enableDamping=true;ctl.autoRotate=!matchMedia("(prefers-reduced-motion: reduce)").matches;ctl.autoRotateSpeed=1.6;ctl.minDistance=R*.4;ctl.maxDistance=R*6;
+      stage.innerHTML="";stage.appendChild(r.domElement);stage.insertAdjacentHTML("beforeend",'<span class="hint">Drag to turn, scroll or pinch to zoom</span>');
+      const ro=new ResizeObserver(()=>{const w=stage.clientWidth,h=stage.clientHeight;if(w&&h){r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()}});ro.observe(stage);
+      const s3={alive:true,r,scene,ctl,ro};V3=s3;
+      const loop=()=>{if(!s3.alive||!stage.isConnected)return;ctl.update();r.render(scene,cam);requestAnimationFrame(loop)};loop();
+    },e=>{stage.innerHTML='<span class="hint">3D model could not load</span>'});
+    try{window.createImageBitmap=cib}catch(e){}
+  }).catch(()=>{stage.innerHTML='<span class="hint">3D model could not load</span>'});
+}
+function codePanel(it,on){
+  const info=document.querySelector("#dlg .info");if(!info)return;const old=info.querySelector(".code");if(old)old.remove();
+  if(!on)return;
+  info.insertAdjacentHTML("beforeend",'<details class="code" open><summary>CadQuery code</summary><pre>Loading</pre><button type="button" disabled>Copy code</button></details>');
+  const box=info.querySelector(".code"),pre=box.querySelector("pre"),btn=box.querySelector("button");
+  cadCode(it).then(t=>{pre.textContent=t;btn.disabled=false;btn.onclick=()=>{try{navigator.clipboard.writeText(t).then(()=>{btn.textContent="Copied"},()=>{btn.textContent="Select the text to copy"})}catch(e){btn.textContent="Select the text to copy"}}}).catch(()=>{pre.textContent="Could not load the code."});
+}
+function show(stage,it,mode){
+  stop3d();codePanel(it,mode==="cad");
+  if(mode==="3d")return show3d(stage,it,false);
+  if(mode==="cad")return show3d(stage,it,true);
+  if(mode==="clip"&&it.c){
+    const [cb,ci]=it.c,S=META.clipSecs||6,a=ci*S,b=a+S-.08;
+    stage.innerHTML='<video src="clips/v'+String(cb).padStart(2,"0")+'.mp4#t='+a+'" autoplay muted playsinline preload="auto" aria-label="Motion clip: '+esc(it.name)+'"></video>';
+    const v=stage.querySelector("video");
+    v.addEventListener("loadedmetadata",()=>{v.currentTime=a;v.play().catch(()=>{})});
+    v.addEventListener("timeupdate",()=>{if(v.currentTime>=b||v.currentTime<a-.5)v.currentTime=a});
+    v.addEventListener("ended",()=>{v.currentTime=a;v.play().catch(()=>{})});
+    return}
+  if(it.hi){stage.innerHTML='<img src="img/'+it.id+'.webp" alt="Concept render: '+esc(it.name)+'">';return}
+  stage.innerHTML="";tileCanvas(it).then(cv=>{if(stage.isConnected){cv.setAttribute("role","img");cv.setAttribute("aria-label","Concept render: "+it.name);stage.appendChild(cv)}}).catch(()=>{});
+}
+function open(id){
+  const it=BY[id];if(!it)return;
+  stop3d();
+  const m=[["Overall score",it.score.toFixed(1)],["Overall rank","#"+it.rank],["Usefulness",it.U+"/9"],["Wow factor",it.W+"/9"],["Feasibility",it.F+"/9"],["Market size",it.M+"/9"],["Smart-plunger factor",it.A+"/9"],["Safety impact",it.S+"/9"],["Recurring revenue",it.R+"/9"],["Novelty",it.N+"/9"],["Uses per week",it.upw],["Est. BOM","$"+it.bom.toFixed(2)],["Est. retail","$"+it.retail.toFixed(2)],["Gross margin",it.margin+"%"],["Prototype",it.proto+" weeks"],["Env difficulty",it.diff+"/10"],["Viral potential",it.viral+"/100"],["Battery (coin cell)",it.battery+" months"],["Useful per $100",it.value],["Size",it.sizeLabel]];
+  const modes=it.b>=0?[...(it.c?[["clip","Clip"]]:[]),["render","Render"],...(it.g?[["3d","3D model"]]:[]),...(it.k?[["cad","CAD"]]:[])]:[];
+  const d=$("#dlg");
+  const media=modes.length?'<div class="stage" id="stage"></div>':pic(it,1);
+  const tabs=modes.length>1?'<div class="tabs" role="group" aria-label="View">'+modes.map(([k,l],n)=>'<button data-m="'+k+'" aria-pressed="'+(n===0)+'">'+l+"</button>").join("")+"</div>":"";
+  d.className="";
+  d.innerHTML='<div class="dlg">'+media+'<div class="info">'+tabs+"<h2>"+esc(it.name)+'</h2><p style="margin:0;font-size:17px"><b>The screen shows:</b> '+esc(it.concept)+'</p><p style="margin:0;color:var(--muted);font-size:14px">'+esc(it.cat)+", "+esc(it.room)+", "+esc(it.freqLabel.toLowerCase())+", "+esc(it.envLabel.toLowerCase())+(it.gen==="llm"?", idea #"+it.id+" from the local model":"")+'</p><div class="meter" title="Overall score"><i style="width:'+it.score+'%"></i></div><div class="mets">'+m.map(([k,v])=>"<div><span>"+k+"</span><b>"+esc(v)+"</b></div>").join("")+'</div></div></div><button class="x" aria-label="Close">&times;</button>';
+  d.querySelector(".x").onclick=()=>d.close();
+  if(FB.on)fbBox(d.querySelector(".info"),it);
+  d.showModal();
+  if(modes.length){
+    const stage=d.querySelector("#stage");show(stage,it,modes[0][0]);
+    const tb=d.querySelector(".tabs");if(tb)tb.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));show(stage,it,b.dataset.m)});
+  }
+}
+function playMovie(name,cap){
+  stop3d();const d=$("#dlg");d.className="movie";
+  d.innerHTML='<video src="movie/'+name+'.mp4" controls autoplay muted playsinline aria-label="Countdown movie"></video><div class="cap"><span>'+esc(cap)+'</span><button class="x" aria-label="Close" style="position:static;flex:none">&times;</button></div>';
+  d.querySelector(".x").onclick=()=>d.close();d.showModal();
+}
+function setScope(sc){st.scope=sc;st.page=0;if(sc==="bot100"||sc==="bot200"){st.sort="score";st.dir=1}render()}
+function boot(J){
+  META=J.meta||{};PG=META.page||300;
+  const f=J.f;
+  DATA=J.rows.map(r=>{const it={};f.forEach((k,n)=>it[k]=r[n]);it.cat=J.cats[it.cat];it.freqLabel=FREQ[it.freq][0];it.upw=FREQ[it.freq][1];it.sizeLabel=SIZE[it.size];it.envLabel=ENV[it.env];it.top=it.rank<=100;it.rnd=0;it._q=(it.name+" "+it.concept+" "+it.cat+" "+it.room).toLowerCase();return it});
+  DATA.forEach(it=>BY[it.id]=it);
+  const N=DATA.length,cats=J.cats.slice().sort(),cz=DATA.filter(i=>i.batch==="crazy").length,n3=DATA.filter(i=>i.g).length,nImg=DATA.filter(i=>i.b>=0).length,nClip=DATA.filter(i=>i.c).length,nCad=DATA.filter(i=>i.k).length;
+  SCOPES=[["top","Top 100"],["top200","Top 200"],["all","All "+N.toLocaleString()],["crazy","Crazy "+cz.toLocaleString()],...(n3?[["m3d","3D "+n3.toLocaleString()]]:[]),...(nCad?[["cad","CAD "+nCad.toLocaleString()]]:[]),["bot100","Bottom 100"],["bot200","Bottom 200"]];
+  if(!SCOPES.some(s=>s[0]===st.scope)&&st.scope!=="fb")st.scope="top";
+  drawScopes();
+  $("#fCat").insertAdjacentHTML("beforeend",cats.map(c=>"<option>"+esc(c)+"</option>").join(""));
+  $("#fEnv").insertAdjacentHTML("beforeend",Object.entries(ENV).map(([k,l])=>'<option value="'+k+'">'+esc(l)+"</option>").join(""));
+  {const cnt=k=>DATA.filter(HAS[k]).length,o=(k,l)=>'<option value="'+k+'">'+l+" ("+cnt(k).toLocaleString()+")</option>";
+   $("#fHas").insertAdjacentHTML("beforeend",o("img","Has a render")+o("clip","Has a clip")+o("3d","Has a 3D model")+o("cad","Has CAD")+(cnt("all")?o("all","Has all four"):"")+(cnt("none")?o("none","No render yet"):""))}
+  $("#h1").textContent=N.toLocaleString()+" dumb objects that need a screen";
+  $("#mediaTxt").textContent=(nImg>=N?"Every object has a render":"Renders for "+nImg.toLocaleString())+(nClip?", the top "+nClip.toLocaleString()+" have motion clips":"")+(n3?", "+n3.toLocaleString()+" have 3D models":"")+(nCad?" and "+nCad.toLocaleString()+" have parametric CAD":"")+".";
+  const pl=DATA.find(i=>i.name==="Toilet plunger");$("#plungeRank").textContent="#"+(pl?pl.rank:"?");
+  $("#figs").innerHTML=[[N.toLocaleString(),"objects"],[cats.length,"categories"],[nImg.toLocaleString(),"with renders"],nCad?[nCad.toLocaleString(),"CAD models"]:n3?[n3.toLocaleString(),"3D models"]:["20","ways to sort"]].map(([b,s])=>"<div><b>"+esc(b)+"</b><span>"+s+"</span></div>").join("");
+  $("#movies").innerHTML=(META.movies||[]).map((m,n)=>'<button class="play" data-mv="'+n+'"'+(n?' style="background:var(--ink);color:var(--bg)"':"")+">"+esc(m.label)+' <span style="font-weight:500;opacity:.85">'+esc(m.len)+"</span></button>").join("");
+  $("#movies").onclick=e=>{const b=e.target.closest("[data-mv]");if(b){const m=META.movies[+b.dataset.mv];playMovie(m.file,m.cap)}};
+  $("#ftIdeas").textContent=META.ideasText||"";$("#ftMedia").textContent=META.mediaText||"";
+  $("#sorts").innerHTML=SORTS.map(s=>'<button data-k="'+s.k+'">'+s.l+"</button>").join("");
+  const top=DATA.filter(i=>i.top).sort((a,b)=>a.rank-b.rank).slice(0,12);let li=0;
+  const tick=()=>{drawLCD(lcdRows(top[li]));$("#lcdIdx").textContent=(li+1)+" of "+top.length;li=(li+1)%top.length};
+  tick();if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(tick,3200);
+  render();
+  openFromHash();
+}
+/* links straight to one item: #item-<id> opens its card (the README gallery on GitHub links this way) */
+function openFromHash(){const m=/^#item-(\d+)$/.exec(location.hash||"");if(m&&BY[+m[1]])open(+m[1])}
+addEventListener("hashchange",openFromHash);
+$("#sorts").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=SORTS.find(x=>x.k===b.dataset.k);if(s.k==="rnd"){DATA.forEach(i=>i.rnd=Math.random());st.scope="all";st.cat="";st.freq="";st.env="";st.has="";st.q="";$("#fHas").value="";$("#fCat").value="";$("#fFreq").value="";$("#fEnv").value="";$("#q").value=""}st.dir=(st.sort===s.k&&s.k!=="rnd")?-st.dir:s.d;st.sort=s.k;st.page=0;render()});
+$("#dir").onclick=()=>{st.dir=-st.dir;render()};
+$("#scopes").addEventListener("click",e=>{const b=e.target.closest("[data-sc]");if(b)setScope(b.dataset.sc)});
+$("#vCards").onclick=()=>{st.view="cards";render()};
+$("#vTable").onclick=()=>{st.view="table";render()};
+$("#fCat").onchange=e=>{st.cat=e.target.value;st.page=0;render()};
+$("#fFreq").onchange=e=>{st.freq=e.target.value;st.page=0;render()};
+$("#fEnv").onchange=e=>{st.env=e.target.value;st.page=0;render()};
+$("#fHas").onchange=e=>{st.has=e.target.value;if(st.has&&(st.scope==="top"||st.scope==="top200"))st.scope="all";st.page=0;render()};   /* an asset filter looks across the whole catalog */
+let qt;$("#q").oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{st.q=e.target.value;st.page=0;render()},150)};
+$("#out").addEventListener("click",e=>{
+  const pgb=e.target.closest("[data-pg]");if(pgb){if(pgb.disabled)return;st.page=+pgb.dataset.pg;render();$("#out").scrollIntoView({block:"start"});return}
+  const th=e.target.closest("th");if(th){const k=th.dataset.k==="rank"?"score":th.dataset.k;const str=typeof DATA[0][k]==="string";let s=SORTS.find(x=>x.k===k);if(!s){s={k,l:th.textContent,d:str?1:-1,s:str?1:0,u:""};SORTS.push(s)}st.dir=st.sort===k?-st.dir:s.d;st.sort=k;render();return}
+  const c=e.target.closest("[data-id]");if(!c)return;
+  if(FB.on&&FB.selmode){fbToggle(+c.dataset.id,e.shiftKey);return}
+  open(+c.dataset.id);
+});
+$("#dlg").addEventListener("click",e=>{if(e.target.id==="dlg")e.target.close()});
+$("#dlg").addEventListener("close",()=>{stop3d();$("#dlg").innerHTML=""});
+/* ---- Feedback for Claude (owner and editors only; public visitors never get the controls) ----
+   Each Save posts one comment thread on this artifact and sends it to Claude, who reads it later, acts, and replies in the thread.
+   Marks on cards are kept in this browser only. */
+const FB={on:false,cm:null,map:{},sel:new Set(),selmode:false,last:null,tags:new Set(),plain:false};
+const FBTAGS=["Go deeper","Love it","Re-render","Wrong object","Screen looks fake","Better screen text","Rescore","Fix 3D","Fix CAD","Cut it"];
+const FBKEY="lcdfb1";
+function fbLoad(){try{FB.map=JSON.parse(localStorage.getItem(FBKEY)||"{}")||{}}catch(e){FB.map={}}}
+function fbStore(){try{localStorage.setItem(FBKEY,JSON.stringify(FB.map))}catch(e){}}
+function drawScopes(){
+  const n=Object.keys(FB.map).length,sc=SCOPES.concat(FB.on?[["fb","Noted "+n]]:[]);
+  $("#scopes").innerHTML=sc.map(([k,l])=>'<button data-sc="'+k+'" aria-pressed="'+(st.scope===k)+'">'+esc(l)+"</button>").join("");
+}
+function fbMark(it){
+  const f=FB.on&&FB.map[it.id];if(!f)return "";
+  return '<span class="fbmark'+(f.sent?"":" done")+'">'+esc(f.tags&&f.tags.length?f.tags.join(", "):"Note")+"</span>";
+}
+function toast(t,ms){const e=$("#fbToast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),ms||3200)}
+function fbSync(){
+  $("#fbCount").textContent=FB.sel.size.toLocaleString()+" selected"+(FB.sel.size?"":" (click cards; shift-click for a range)");
+  $("#fbSave").disabled=!FB.sel.size||(!FB.tags.size&&!$("#fbNote").value.trim());
+  $("#fbSave").textContent=FB.plain?"Post as comment":FB.sel.size?"Send "+FB.sel.size.toLocaleString()+" to Claude":"Send to Claude";
+}
+function fbMode(on){
+  FB.selmode=on;$("#fbSel").setAttribute("aria-pressed",on);document.body.classList.toggle("selmode",on);
+  $("#fbPanel").classList.toggle("on",on);document.body.classList.toggle("panelon",on);
+  if(!on){FB.sel.clear();FB.tags.clear();$("#fbNote").value="";FB.plain=false;drawChips()}
+  fbSync();render();
+}
+function drawChips(){$("#fbChips").innerHTML=FBTAGS.map(t=>'<button data-t="'+esc(t)+'" aria-pressed="'+FB.tags.has(t)+'">'+esc(t)+"</button>").join("")}
+function fbMarkEl(id){
+  const on=FB.sel.has(id);
+  document.querySelectorAll('#out [data-id="'+id+'"]').forEach(el=>{el.classList.toggle("sel",on);if(el.classList.contains("card"))el.setAttribute("aria-pressed",on)});
+}
+function fbToggle(id,range){
+  if(range&&FB.last!=null){
+    const ids=list().map(i=>i.id),a=ids.indexOf(FB.last),b=ids.indexOf(id);
+    if(a>=0&&b>=0){const [x,y]=a<b?[a,b]:[b,a];ids.slice(x,y+1).forEach(k=>{FB.sel.add(k);fbMarkEl(k)});FB.last=id;fbSync();return}
+  }
+  FB.sel.has(id)?FB.sel.delete(id):FB.sel.add(id);FB.last=id;fbMarkEl(id);fbSync();
+}
+const enc=new TextEncoder(),bytes=t=>enc.encode(t).length,MAXB=3900;
+const clean=t=>String(t).replace(/[\u0000-\u0008\u000b-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g," ");
+function viewLine(){return "View: scope "+st.scope+", sort "+st.sort+(st.dir<0?" high first":" low first")+(st.q?', search "'+st.q+'"':"")+(st.cat?", category "+st.cat:"")+", page "+(st.page+1)}
+/* One message per Save. Very large selections split into parts so each stays under the 4 KiB comment limit. */
+function fbMessages(ids,tags,note){
+  const head=n=>"[LCD feedback] "+n.toLocaleString()+(n===1?" item":" items")+(tags.length?". Tags: "+tags.join(", "):"")+"\n"+(note?"Note: "+note+"\n":"");
+  const out=[];let i=0;
+  while(i<ids.length){
+    let body="",rest=[];const h=head(ids.length);
+    for(;i<ids.length;i++){
+      const it=BY[ids[i]],line="#"+it.id+" "+it.name+" (rank "+it.rank+")\n";
+      if(out.length||rest.length||bytes(h+body+line)>MAXB-400||body.split("\n").length>40){const tok=String(it.id);if(bytes(h+body+"Also: "+rest.concat(tok).join(", ")+"\n"+viewLine())>MAXB)break;rest.push(tok)}
+      else body+=line;
+    }
+    out.push(clean(h+body+(rest.length?"Also: "+rest.join(", ")+"\n":"")+viewLine()));
+  }
+  return out.length>1?out.map((m,k)=>m.replace("[LCD feedback]","[LCD feedback, part "+(k+1)+"/"+out.length+"]")):out;
+}
+/* Send text to Claude as a comment thread; fall back to a plain comment when Claude cannot take it. Returns "sent", "posted" or null. */
+async function fbPost(text){
+  const cm=FB.cm,anchor=await cm.anchorFor($("#fbTools"));
+  if(!FB.plain){
+    let can="off";try{can=await cm.canSendToClaude()}catch(e){}
+    if(can==="available"){
+      try{await cm.sendToClaude({anchor,text});return "sent"}
+      catch(e){if(e&&e.code==="claude_unavailable"){FB.plain=true;fbSync();toast("Claude could not take it right now. Nothing was posted. Press Post as comment to keep it as a plain comment.",6000);return null}throw e}
+    }
+  }
+  await cm.create({anchor,text});return "posted";
+}
+function fbErr(e){
+  const c=e&&e.code;
+  if(c==="consent_required")toast("Not posted: allow this page to comment as you, then try again.",6000);
+  else if(c==="forbidden"||c==="not_granted"||c==="capability_disabled"||c==="capability_removed"){toast("This view cannot post comments.",6000);document.body.classList.remove("fbon");FB.on=false}
+  else if(c==="rate_limited")toast("Too fast. Wait a bit and try again.");
+  else if(c==="invalid"||c==="transform_error")toast("That note has characters the comment box will not take.");
+  else toast("Could not post. Try again in a moment.");
+}
+function fbRemember(ids,tags,note,how){
+  const at=new Date().toISOString();
+  ids.forEach(id=>{const o=FB.map[id]||{};FB.map[id]={tags:[...new Set([...(o.tags||[]),...tags])],note:note?(o.note?o.note+"\n":"")+note:(o.note||""),at,sent:how==="sent"}});
+  fbStore();
+}
+const DONE={sent:"Sent to Claude. The reply shows up in the comment thread.",posted:"Posted as a plain comment because Claude was not reachable. Reply in that thread with Send to Claude when you want it reviewed."};
+async function fbSaveMany(){
+  const tags=[...FB.tags],note=$("#fbNote").value.trim(),ids=[...FB.sel];if(!ids.length||(!tags.length&&!note))return;
+  $("#fbSave").disabled=true;let how=null;
+  try{for(const m of fbMessages(ids,tags,note)){how=await fbPost(m);if(!how)break}}
+  catch(e){fbErr(e);fbSync();return}
+  if(!how){fbSync();return}
+  fbRemember(ids,tags,note,how);FB.plain=false;toast(DONE[how],5000);
+  FB.sel.clear();FB.tags.clear();$("#fbNote").value="";drawChips();drawScopes();fbSync();render();
+}
+function fbBox(info,it){
+  const f=FB.map[it.id]||{},box=document.createElement("div");box.className="fbbox";
+  const tags=new Set();
+  box.innerHTML='<h3>Feedback for Claude</h3><div class="fbchips">'+FBTAGS.map(t=>'<button data-t="'+esc(t)+'" aria-pressed="false">'+esc(t)+"</button>").join("")+'</div><textarea aria-label="Note for Claude" placeholder="What should change, or what to go deeper on"></textarea><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="fbbtn go" data-a="save">Send to Claude</button>'+(f.at?'<button class="fbbtn" data-a="del">Clear mark</button><span class="when"></span>':"")+"</div>";
+  if(f.at)box.querySelector(".when").textContent=(f.sent?"Sent ":"Posted ")+new Date(f.at).toLocaleString()+(f.tags&&f.tags.length?": "+f.tags.join(", "):"");
+  box.querySelector(".fbchips").onclick=e=>{const b=e.target.closest("[data-t]");if(!b)return;const t=b.dataset.t;tags.has(t)?tags.delete(t):tags.add(t);b.setAttribute("aria-pressed",tags.has(t))};
+  box.addEventListener("click",async e=>{
+    const b=e.target.closest("[data-a]");if(!b)return;
+    if(b.dataset.a==="del"){delete FB.map[it.id];fbStore();drawScopes();render();$("#dlg").close();toast("Mark cleared. The comment itself stays in the thread list.");return}
+    const note=box.querySelector("textarea").value.trim();if(!tags.size&&!note){toast("Pick a tag or write a note");return}
+    b.disabled=true;
+    try{const how=await fbPost(fbMessages([it.id],[...tags],note)[0]);
+      if(!how){b.disabled=false;b.textContent="Post as comment";return}
+      fbRemember([it.id],[...tags],note,how);FB.plain=false;drawScopes();render();toast(DONE[how],5000);$("#dlg").close()}
+    catch(err){fbErr(err);b.disabled=false}
+  });
+  info.appendChild(box);
+}
+async function fbGeneral(){
+  const d=$("#dlg");stop3d();d.className="";
+  d.innerHTML='<div class="dlg" style="grid-template-columns:1fr"><div class="info"><h2>Note about the whole site</h2><p style="margin:0;color:var(--muted)">Goes to Claude as a comment thread, with your current view (scope, sort, search) attached.</p><div class="fbbox" style="border:0;padding:0"><textarea aria-label="Note for Claude" style="min-height:140px"></textarea><div><button class="fbbtn go">Send to Claude</button></div></div></div></div><button class="x" aria-label="Close">&times;</button>';
+  d.querySelector(".x").onclick=()=>d.close();
+  d.querySelector(".go").onclick=async e=>{const note=d.querySelector("textarea").value.trim();if(!note)return;e.target.disabled=true;
+    try{const how=await fbPost(clean("[LCD site note]\n"+note.slice(0,3400)+"\n"+viewLine()));
+      if(!how){e.target.disabled=false;e.target.textContent="Post as comment";return}
+      FB.plain=false;toast(DONE[how],5000);d.close()}
+    catch(err){fbErr(err);e.target.disabled=false}};
+  d.showModal();d.querySelector("textarea").focus();
+}
+async function fbInit(){
+  try{
+    const cm=await claude.use("comments");if(!cm)return;
+    FB.cm=cm;FB.on=true;fbLoad();
+    document.body.classList.add("fbon");drawChips();
+    $("#fbSel").onclick=()=>fbMode(!FB.selmode);$("#fbDone").onclick=()=>fbMode(false);
+    $("#fbGen").onclick=fbGeneral;
+    $("#fbClear").onclick=()=>{FB.sel.clear();render();fbSync()};
+    $("#fbPage").onclick=()=>{document.querySelectorAll("#out [data-id]").forEach(el=>FB.sel.add(+el.dataset.id));render();fbSync()};
+    $("#fbChips").onclick=e=>{const b=e.target.closest("[data-t]");if(!b)return;const t=b.dataset.t;FB.tags.has(t)?FB.tags.delete(t):FB.tags.add(t);b.setAttribute("aria-pressed",FB.tags.has(t));fbSync()};
+    $("#fbNote").oninput=fbSync;$("#fbSave").onclick=fbSaveMany;
+    if(DATA.length){drawScopes();render()}
+  }catch(e){}
+}
+fbInit();
+fetch("items.json").then(r=>r.json()).then(boot).catch(()=>{$("#out").innerHTML='<p class="empty">Could not load the list.</p>'});
+}
+</script>
+</body>
+</html>

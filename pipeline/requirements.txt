@@ -1,0 +1,14 @@
+# torch is installed first by the setup script from the CUDA wheel index (cu128)
+diffusers>=0.43.0
+transformers>=4.57.0
+accelerate>=1.2.0
+safetensors>=0.4.5
+huggingface_hub[hf_xet]>=0.34.0
+sentencepiece
+protobuf
+pillow>=10.4
+numpy>=1.26
+pyyaml>=6.0
+imageio-ffmpeg>=0.5.1
+trimesh>=4.4
+nvidia-ml-py>=12.535           # fast GPU temperature reads for the thermal guard
