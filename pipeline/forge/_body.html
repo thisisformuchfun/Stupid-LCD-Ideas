@@ -10,22 +10,16 @@
     </div>
     <div class="hero">
       <div>
-        <h1 id="h1">Dumb objects that need a screen</h1>
-        <p class="lede">Things people touch every day or every week with no power and no electronics, each scored for what a cheap LCD would do to it. The smart plunger is the benchmark: it ranks <b id="plungeRank">#</b> overall. <span id="mediaTxt"></span></p>
+        <h1 id="h1">Everyday objects that need a screen</h1>
+        <p class="lede">Things people touch every day or every week with no power and no electronics, each with a full-color screen built in and a specific job for it. The smart plunger is the benchmark: it ranks <b id="plungeRank">#</b> overall. <span id="mediaTxt"></span></p>
         <div class="figs" id="figs"></div>
         <div id="movies" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px"></div>
       </div>
       <div>
-        <div class="module" aria-label="LCD module showing the top ideas">
-          <span class="screw s1" aria-hidden="true"></span><span class="screw s2" aria-hidden="true"></span>
-          <span class="screw s3" aria-hidden="true"></span><span class="screw s4" aria-hidden="true"></span>
-          <div class="pcb-top">
-            <div class="pins" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-            <span class="silk">HD44780 // REV 2.4</span>
-          </div>
+        <div class="module" aria-label="Display showing the top products">
           <div class="bezel" id="lcdBezel" title="Click to inspect this item"><div class="screen" id="lcd"></div></div>
           <div class="mod-cap">
-            <span>20x4 LCD &middot; <span id="lcdIdx"></span></span>
+            <span>FEATURED &middot; <span id="lcdIdx"></span></span>
             <div class="mod-btns">
               <button type="button" id="lcdPrev" aria-label="Previous featured item">&lsaquo;</button>
               <button type="button" id="lcdNext" aria-label="Next featured item">&rsaquo;</button>
@@ -135,8 +129,7 @@ $("#themeBtn").onclick=()=>{themeI=(themeI+1)%THEMES.length;applyTheme()};
 
 function pad(s){s=(s||"").toUpperCase();return (s+" ".repeat(20)).slice(0,20)}
 function wrap20(t,n){const w=t.toUpperCase().split(/\s+/),out=[];let cur="";for(const x of w){if((cur+" "+x).trim().length>20){out.push(cur);cur=x.slice(0,20)}else cur=(cur+" "+x).trim()}out.push(cur);return out.slice(0,n)}
-function lcdRows(it){const c=wrap20(it.concept.replace(/[^A-Za-z0-9 %/.+-]/g," "),2);return [pad("#"+pad3(it.rank)+" "+it.name),pad(c[0]),pad(c[1]||""),pad("SCORE "+it.score.toFixed(1)+" U"+it.U+" W"+it.W+" F"+it.F)]}
-function drawLCD(rows){$("#lcd").innerHTML=rows.map(r=>'<div class="row">'+[...r].map(ch=>"<i>"+(ch===" "?"&nbsp;":esc(ch))+"</i>").join("")+"</div>").join("")}
+function drawLCD(it){$("#lcd").innerHTML=(it.hi?'<img src="img/'+it.id+'.webp" alt="">':"")+'<div class="ov"><span class="rk">#'+it.rank+'</span><b>'+esc(it.name)+'</b><p>'+esc(it.concept)+'</p><div class="chips"><span class="c1">Score '+it.score.toFixed(1)+'</span><span class="c2">Useful '+it.U+'</span><span class="c3">Wow '+it.W+'</span><span class="c4">Buildable '+it.F+'</span></div></div>'}
 
 function inScope(it){const N=DATA.length;switch(st.scope){case "all":return true;case "crazy":return it.batch==="crazy";case "m3d":return !!it.g;case "cad":return !!it.k;case "top200":return it.rank<=200;case "bot100":return it.rank>N-100;case "bot200":return it.rank>N-200;case "fb":return !!FB.map[it.id];default:return it.rank<=100}}
 function list(){
@@ -249,7 +242,7 @@ function show3d(stage,it,cad){
 function codePanel(it,on){
   const info=document.querySelector("#dlg .info");if(!info)return;const old=info.querySelector(".code");if(old)old.remove();
   if(!on)return;
-  info.insertAdjacentHTML("beforeend",'<details class="code" open><summary>CadQuery source (.py)</summary><pre>Loading...</pre><button type="button" disabled>Copy code</button></details>');
+  info.insertAdjacentHTML("beforeend",'<details class="code" open><summary>build123d source (.py)</summary><pre>Loading...</pre><button type="button" disabled>Copy code</button></details>');
   const box=info.querySelector(".code"),pre=box.querySelector("pre"),btn=box.querySelector("button");
   cadCode(it).then(t=>{pre.textContent=t;btn.disabled=false;btn.onclick=()=>{try{navigator.clipboard.writeText(t).then(()=>{btn.textContent="Copied!"},()=>{btn.textContent="Select text to copy"})}catch(e){btn.textContent="Select text to copy"}}}).catch(()=>{pre.textContent="Could not load the code."});
 }
@@ -298,7 +291,7 @@ function open(id){
   d.querySelector("#mPrev").onclick=()=>stepOpen(-1);
   d.querySelector("#mNext").onclick=()=>stepOpen(1);
   const b3=d.querySelector("#dl3d");if(b3)b3.onclick=()=>{b3.disabled=true;glbBytes(it,false).then(b=>{saveBlob(b,slug(it.name)+"_3d.glb","model/gltf-binary");toast("Downloaded 3D GLB")}).catch(()=>toast("Download failed")).finally(()=>{b3.disabled=false})};
-  const bc=d.querySelector("#dlCad");if(bc)bc.onclick=()=>{bc.disabled=true;cadCode(it).then(t=>{saveBlob(t,slug(it.name)+"_cad.py","text/x-python");toast("Downloaded CadQuery script")}).catch(()=>toast("Download failed")).finally(()=>{bc.disabled=false})};
+  const bc=d.querySelector("#dlCad");if(bc)bc.onclick=()=>{bc.disabled=true;cadCode(it).then(t=>{saveBlob(t,slug(it.name)+"_cad.py","text/x-python");toast("Downloaded build123d script")}).catch(()=>toast("Download failed")).finally(()=>{bc.disabled=false})};
   d.querySelector("#dlShare").onclick=()=>{const u=location.origin+location.pathname+"#item-"+it.id;try{navigator.clipboard.writeText(u).then(()=>toast("Link copied: #item-"+it.id),()=>toast(u))}catch(e){toast(u)}};
   if(FB.on)fbBox(d.querySelector(".info"),it);
   if(!d.open)d.showModal();
@@ -326,17 +319,17 @@ function boot(J){
   $("#fEnv").insertAdjacentHTML("beforeend",Object.entries(ENV).map(([k,l])=>'<option value="'+k+'">'+esc(l)+"</option>").join(""));
   {const cnt=k=>DATA.filter(HAS[k]).length,o=(k,l)=>'<option value="'+k+'">'+l+" ("+cnt(k).toLocaleString()+")</option>";
    $("#fHas").insertAdjacentHTML("beforeend",o("img","Has a render")+o("clip","Has a clip")+o("3d","Has a 3D model")+o("cad","Has CAD")+(cnt("all")?o("all","Has all four"):"")+(cnt("none")?o("none","No render yet"):""))}
-  $("#h1").textContent=N.toLocaleString()+" dumb objects that need a screen";
+  $("#h1").textContent=N.toLocaleString()+" everyday objects that need a screen";
   $("#mediaTxt").textContent=(nImg>=N?"Every object has a concept render":"Renders for "+nImg.toLocaleString())+(nClip?", "+nClip.toLocaleString()+" have motion clips":"")+(n3?", "+n3.toLocaleString()+" have 3D models":"")+(nCad?" and "+nCad.toLocaleString()+" have parametric CAD":"")+".";
   const pl=DATA.find(i=>i.name==="Toilet plunger");$("#plungeRank").textContent="#"+(pl?pl.rank:"?");
-  const figs=[[N.toLocaleString(),"objects scored",100],[nImg.toLocaleString(),"concept renders",100*nImg/N],[n3.toLocaleString(),"3D meshes (.glb)",100*n3/N],[nCad.toLocaleString(),"parametric CAD",100*nCad/N]];
+  const figs=[[N.toLocaleString(),"objects scored",100],[nImg.toLocaleString(),"concept renders",100*nImg/N],[nClip.toLocaleString(),"motion clips",100*nClip/N],[nCad.toLocaleString(),"parametric CAD",100*nCad/N]];
   $("#figs").innerHTML=figs.map(([b,s,p])=>"<div><b>"+esc(b)+"</b><span>"+s+'</span><div class="fbar"><i style="width:'+Math.max(p>0?3:0,Math.min(100,p)).toFixed(1)+'%"></i></div></div>').join("");
   $("#movies").innerHTML=(META.movies||[]).map((m,n)=>'<button class="play" data-mv="'+n+'"'+(n?' style="background:var(--ink);color:var(--bg);box-shadow:none"':"")+">"+esc(m.label)+' <span style="font-weight:500;opacity:.85">'+esc(m.len)+"</span></button>").join("");
   $("#movies").onclick=e=>{const b=e.target.closest("[data-mv]");if(b){const m=META.movies[+b.dataset.mv];playMovie(m.file,m.cap)}};
   $("#ftIdeas").textContent=META.ideasText||"";$("#ftMedia").textContent=META.mediaText||"";
   $("#sorts").innerHTML=SORTS.map(s=>'<button data-k="'+s.k+'">'+s.l+"</button>").join("");
-  const top=DATA.filter(i=>i.top).sort((a,b)=>a.rank-b.rank).slice(0,12);let li=0;
-  const showLcd=()=>{const cur=top[li];if(!cur)return;drawLCD(lcdRows(cur));$("#lcdIdx").textContent=(li+1)+"/"+top.length};
+  const top=(DATA.some(i=>i.hi)?DATA.filter(i=>i.hi):DATA.filter(i=>i.top)).sort((a,b)=>a.rank-b.rank).slice(0,12);let li=0;
+  const showLcd=()=>{const cur=top[li];if(!cur)return;drawLCD(cur);$("#lcdIdx").textContent=(li+1)+"/"+top.length};
   showLcd();
   let lcdIv=null;
   if(!matchMedia("(prefers-reduced-motion: reduce)").matches)lcdIv=setInterval(()=>{li=(li+1)%top.length;showLcd()},3600);

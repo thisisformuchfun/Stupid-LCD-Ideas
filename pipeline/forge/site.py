@@ -222,7 +222,7 @@ def run(cdn=None):
     kept = sum(1 for e in ist.values() if isinstance(e, dict) and e.get("final") and any(
         a.get("backend") == "sdxl-kept" and a["a"] == e.get("best") for a in e.get("att", [])))
     rej = sum(1 for e in ist.values() if isinstance(e, dict) for a in e.get("att", []) if a.get("retired") or (a.get("qa") and not a.get("pass")))
-    ideas_text = (f"The first {seed_n:,} were written and scored by hand ({seed_n - crazy_seed:,} everyday objects, {crazy_seed:,} crazy ones)."
+    ideas_text = (f"The first {seed_n:,} were written and scored by hand, and every one was rewritten in December 2026 into a specific job for its screen."
                   + (f" The other {new_n:,} came from {(cfg().get('ollama') or {}).get('idea_model', 'a local model')} running locally on one RTX 4090, scored with the same eight-part rubric, "
                      "then calibrated so their score spread matches the hand-scored set. Near-duplicate names were dropped." if new_n else ""))
     media_text = ((f"{kept:,} {'render is' if kept == 1 else 'renders are'} the hand-prompted SDXL images from the first version. " if kept else "")
@@ -251,7 +251,13 @@ def run(cdn=None):
         f.write(page(cdn or sc.get("three_cdn") or CDN))
     os.replace(os.path.join(S, "index.html.tmp"), os.path.join(S, "index.html"))
     jsave(out("site_state.json"), stt)
-    return manifest()
+    m = manifest()
+    try:
+        from . import github
+        github.maybe_push()                                # the catalog on GitHub Pages follows every build (github.push_pages)
+    except Exception as e:
+        log(f"github: push not started ({str(e)[:160]})")
+    return m
 
 
 _last = [0.0]

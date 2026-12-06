@@ -242,7 +242,8 @@ with a download button. A link ending in `#item-<id>` opens that product's card.
 </tr>
 </table>
 
-The site is the `gh-pages` branch of this repository: one commit, replaced when the catalog is rebuilt.
+The site is the `gh-pages` branch of this repository: one commit, replaced after every site build. The run
+pushes it by itself, about twice an hour (`pipeline/forge/github.py`).
 
 ## People as judges (planned)
 
