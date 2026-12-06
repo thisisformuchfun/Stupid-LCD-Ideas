@@ -7,17 +7,52 @@ usage: python cad_worker.py --jobs jobs.json --out DIR [--iters 3] [--samples 3]
 jobs.json: [{"id": 123, "stl": "C:/.../target.stl"}, ...]
 output per id: DIR/<id>/best.py best.stl best.step result.json
 """
-import argparse, json, multiprocessing as mp, os, queue, sys, time, traceback, uuid
+import argparse, ast, json, math, multiprocessing as mp, os, queue, shutil, sys, tempfile, time, traceback, uuid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "vendor", "cadreasoner"))
 sys.path.insert(0, HERE)
+import tokens                                           # token counter for the stream (stdlib only)
 import thermal_lite                                     # GPU temperature guard (stdlib only)
+
+_ALLOWED_IMPORTS = {"cadquery", "math"}
+_FORBIDDEN_ATTRS = {"exporters", "system", "popen", "remove", "unlink", "rmdir"}
+
+
+def _check_ast(code):
+    tree = ast.parse(code, "<cad>")
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for a in node.names:
+                if a.name.split(".")[0] not in _ALLOWED_IMPORTS:
+                    raise ValueError(f"blocked import: {a.name}")
+        elif isinstance(node, ast.ImportFrom):
+            if (node.module or "").split(".")[0] not in _ALLOWED_IMPORTS:
+                raise ValueError(f"blocked import: {node.module}")
+        elif isinstance(node, ast.Attribute):
+            if (node.attr.startswith("__") and node.attr.endswith("__")) or node.attr in _FORBIDDEN_ATTRS:
+                raise ValueError(f"blocked attribute: {node.attr}")
+    return tree
+
+
+def _safe_builtins():
+    src = __builtins__ if isinstance(__builtins__, dict) else __builtins__.__dict__
+    keep = ("abs", "all", "any", "bool", "dict", "divmod", "enumerate", "filter", "float",
+            "int", "isinstance", "len", "list", "map", "max", "min", "pow", "range",
+            "round", "set", "sorted", "str", "sum", "tuple", "zip", "True", "False", "None")
+    b = {k: src[k] for k in keep if k in src}
+    def _safe_import(name, globals=None, locals=None, fromlist=(), level=0):
+        if name.split(".")[0] not in _ALLOWED_IMPORTS:
+            raise ImportError(f"blocked import: {name}")
+        return __import__(name, globals, locals, fromlist, level)
+    b["__import__"] = _safe_import
+    return b
 
 
 # ---------------- code execution in worker processes (CadQuery can hang or crash) ----------------
 def _exec_worker(inq, outq):
-    import cadquery as cq  # noqa: F401  (import once per worker)
+    import cadquery as cq
+    sb = _safe_builtins()
     while True:
         task = inq.get()
         if task is None:
@@ -25,11 +60,20 @@ def _exec_worker(inq, outq):
         tid, code, stl_path, step_path = task
         ok, err = False, ""
         try:
-            ns = {}
-            exec(code, ns)
+            tree = _check_ast(code)
+            ns = {"__builtins__": sb, "cq": cq, "cadquery": cq, "math": math}
+            with tempfile.TemporaryDirectory() as tmpd:
+                old_cwd = os.getcwd()
+                try:
+                    os.chdir(tmpd)
+                    exec(compile(tree, "<cad>", "exec"), ns)
+                finally:
+                    os.chdir(old_cwd)
             r = ns["r"]
             shape = r.val() if hasattr(r, "val") else r
-            if len(shape.Faces()) <= 2:
+            if hasattr(r, "vals") and len(r.vals()) > 1:
+                shape = cq.Compound.makeCompound([v for v in r.vals() if hasattr(v, "wrapped")])
+            if not shape.Faces() or not (abs(shape.Volume()) > 1e-9):
                 raise ValueError("degenerate shape")
             if stl_path:
                 try:
@@ -37,7 +81,6 @@ def _exec_worker(inq, outq):
                 except Exception:
                     shape.exportStl(stl_path, tolerance=0.001, angularTolerance=0.1)
             if step_path:
-                import cadquery as cq
                 cq.exporters.export(r if hasattr(r, "val") else cq.Workplane().add(shape), step_path)
             ok = True
         except Exception as e:
@@ -81,6 +124,11 @@ class ExecPool:
                     res[w["task"]] = (False, "timeout" if w["p"].is_alive() else "crashed")
                     try:
                         w["p"].kill()
+                        w["p"].join(timeout=2)
+                    except Exception:
+                        pass
+                    try:
+                        w["inq"].close()
                     except Exception:
                         pass
                     self.workers[i] = self._spawn()
@@ -96,9 +144,17 @@ class ExecPool:
             w["p"].join(timeout=3)
             if w["p"].is_alive():
                 w["p"].kill()
+                w["p"].join(timeout=2)
+            try:
+                w["inq"].close()
+            except Exception:
+                pass
 
 
 # ---------------- scoring ----------------
+_GT_CACHE = {}
+
+
 def chamfer(gt_path, pred_path, n=8192):
     import numpy as np, trimesh
     from scipy.spatial import cKDTree
@@ -108,9 +164,16 @@ def chamfer(gt_path, pred_path, n=8192):
         e = float(max(m.extents)) or 1.0
         m.apply_scale(1.0 / e)
         return m
-    g = norm(trimesh.load_mesh(gt_path, force="mesh")); p = norm(trimesh.load_mesh(pred_path, force="mesh"))
-    gp, _ = trimesh.sample.sample_surface(g, n); pp, _ = trimesh.sample.sample_surface(p, n)
-    d1, _ = cKDTree(gp).query(pp, k=1); d2, _ = cKDTree(pp).query(gp, k=1)
+    cached = _GT_CACHE.get((gt_path, n))
+    if cached is None:
+        g = norm(trimesh.load_mesh(gt_path, force="mesh"))
+        gp, _ = trimesh.sample.sample_surface(g, n, seed=1)
+        cached = (gp, cKDTree(gp))
+        _GT_CACHE[(gt_path, n)] = cached
+    gp, tree_g = cached
+    p = norm(trimesh.load_mesh(pred_path, force="mesh"))
+    pp, _ = trimesh.sample.sample_surface(p, n, seed=2)
+    d1, _ = tree_g.query(pp, k=1); d2, _ = cKDTree(pp).query(gp, k=1)
     return float(np.mean(d1 ** 2) + np.mean(d2 ** 2))
 
 
@@ -163,12 +226,17 @@ def generate(model, proc, items, max_new, greedy, temperature):
     inp = proc(text=texts, images=vis, videos=vid, return_tensors="pt", padding=True).to(model.device)
     kw = dict(max_new_tokens=max_new)
     if greedy:
-        kw.update(do_sample=False)
+        kw.update(do_sample=False, temperature=None, top_p=None, top_k=None)
     else:
         kw.update(do_sample=True, temperature=temperature, top_p=0.95, top_k=1000)
     with torch.no_grad():
         out = model.generate(**inp, **kw)
     trimmed = [o[len(i):] for i, o in zip(inp["input_ids"], out)]
+    try:
+        pad = proc.tokenizer.pad_token_id
+        tokens.add("CADReasoner 2B", int(inp["attention_mask"].sum()), sum(int((t != pad).sum()) for t in trimmed), len(items))
+    except Exception:
+        pass
     return proc.batch_decode(trimmed, skip_special_tokens=True, clean_up_tokenization_spaces=False)
 
 
@@ -210,15 +278,28 @@ def main():
                         work += [(j, b, s == 0) for s in range(a.samples)]
             if not work:
                 break
-            # render inputs
+            # render inputs (cache per unique (gt, prev_stl) pair — cuts PyVista renders 3x)
             inputs = []
+            img_cache = {}
             for j, prev, g in work:
-                try:
-                    img = plot.get_img(j["stl"], prev["stl"] if prev else None)
-                except Exception as e:
-                    plot.reload()
-                    img = plot.get_img(j["stl"], None)
-                code = (open(prev["py"], encoding="utf-8").read()[:1500] if prev else "import cadquery as cq\n")
+                prev_stl = prev["stl"] if prev else None
+                key = (j["stl"], prev_stl)
+                fell_back = False
+                if key in img_cache:
+                    img, fell_back = img_cache[key]
+                else:
+                    try:
+                        img = plot.get_img(j["stl"], prev_stl)
+                    except Exception:
+                        plot.reload()
+                        img = plot.get_img(j["stl"], None)
+                        fell_back = prev is not None
+                    img_cache[key] = (img, fell_back)
+                if prev and not fell_back:
+                    with open(prev["py"], encoding="utf-8") as f:
+                        code = f.read()[:1500]
+                else:
+                    code = "import cadquery as cq\n"
                 inputs.append((img, code, g))
             # generate (greedy and sampled in separate batches)
             codes = [None] * len(work)
@@ -251,25 +332,43 @@ def main():
                 cands[j["id"]].append({"py": stem + ".py", "stl": stem + ".stl", "cd": cd, "iter": it})
             print(f"cad: iter {it}: {ok_n}/{len(tasks)} attempts produced valid solids ({time.time() - t0:.0f}s)", flush=True)
             last = (time.time() - ti) * (2.2 if it == 1 else 1.0)   # rounds after the first carry about twice the attempts
-        # finalize: best per id, re-export STEP
-        fin = []
+        # finalize: best per id, copy winning STL and export STEP before writing result.json
+        fin = []; fin_meta = []; results = {}
         for j in jobs:
             d = os.path.join(a.out, str(j["id"]))
+            os.makedirs(d, exist_ok=True)
             good = sorted([c for c in cands[j["id"]] if c["cd"] is not None], key=lambda c: c["cd"])
             r = {"id": j["id"], "ok": bool(good), "attempts": len(cands[j["id"]]), "valid": len(good)}
             if good:
                 b = good[0]
-                code = open(b["py"], encoding="utf-8").read()
-                open(os.path.join(d, "best.py"), "w", encoding="utf-8").write(code)
-                fin.append((code, os.path.join(d, "best.stl"), os.path.join(d, "best.step")))
+                with open(b["py"], encoding="utf-8") as f:
+                    code = f.read()
+                with open(os.path.join(d, "best.py"), "w", encoding="utf-8") as f:
+                    f.write(code)
+                if os.path.exists(b["stl"]):
+                    shutil.copyfile(b["stl"], os.path.join(d, "best.stl"))
+                    fin.append((code, None, os.path.join(d, "best.step")))
+                else:
+                    fin.append((code, os.path.join(d, "best.stl"), os.path.join(d, "best.step")))
+                fin_meta.append((j["id"], d))
                 r.update(cd=b["cd"], iter=b["iter"])
-            json.dump(r, open(os.path.join(d, "result.json"), "w"))
+            results[j["id"]] = (d, r)
         if fin:
-            pool.run(fin)
+            fres = pool.run(fin)
+            for (jid, d), (ok, err) in zip(fin_meta, fres):
+                if not os.path.exists(os.path.join(d, "best.stl")):
+                    results[jid][1]["ok"] = False
+                    results[jid][1]["err"] = err or "export failed"
+        for d, r in results.values():
+            with open(os.path.join(d, "result.json"), "w", encoding="utf-8") as f:
+                json.dump(r, f)
     finally:
         pool.close()
     print(f"cad: done {len(jobs)} jobs in {time.time() - t0:.0f}s", flush=True)
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        tokens.flush()                                 # the last few calls of the run

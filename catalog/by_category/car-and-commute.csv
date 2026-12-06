@@ -1,243 +1,243 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-7,7,Child car seat,"Install angle, harness tightness and child-left-in-car alarm",Car and commute,On the road,original,Daily,Handheld,Dry indoor,9,8,7,7,7,9,7,7,88.7,6.0,24.99,68,1.9,4,18,83,36.0
-20,18,Bus stop sign,Next bus arrival,Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,8,8,8,6,6,5,7,7,83.1,12.0,48.99,67,4.5,5,14,77,16.3
-36,2646,Oil change sticker,"Miles and days until next oil change, live",Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,7,8,8,8,7,7,5,8,81.8,6.0,25.99,69,5.1,5,17,83,26.9
-37,2648,Tire sidewall valve stem,Pressure and slow-leak trend,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,8,7,6,7,5,8,81.8,6.0,24.99,68,5.1,5,9,77,28.0
-42,2659,Rearview mirror,Kids in back counter and forgotten-child reminder,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,7,7,6,8,7,6,80.9,6.5,26.99,67,5.7,6,9,77,25.9
-45,2681,Bus stop shelter post,Next bus in minutes from schedule,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,7,8,7,8,6,6,5,6,80.4,6.5,27.99,69,5.7,6,4,77,25.0
-78,2675,Parking receipt clip,Time left on meter,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,7,8,6,6,5,6,78.4,6.5,27.99,69,5.7,6,9,77,25.0
-79,2674,Parking stub holder,Paid until time and minutes left,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,7,8,6,6,5,6,78.4,6.5,27.99,69,5.7,6,9,77,25.0
-96,72,Jumper cables,Battery voltage and correct polarity check,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,7,8,7,7,6,8,6,6,77.8,8.5,35.99,68,5.1,6,29,77,19.4
-103,76,Seat belt,Buckled time and child-unbuckle alert,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,6,7,6,7,7,8,6,7,77.6,4.5,18.99,68,3.1,6,5,78,31.6
-105,2663,Car seat chest clip,Armpit-level position check,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,6,7,5,8,5,6,77.1,7.0,28.99,67,6.2,8,9,71,24.1
-107,79,Parking permit hanger,Permit valid until and meter time left,Car and commute,On the road,original,Daily,Pocket,Dry indoor,7,7,6,7,7,6,7,7,77.1,4.5,18.99,68,3.1,6,11,78,36.9
-124,87,Spare tire,Pressure readout so it is not flat when needed,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,7,7,7,7,6,8,6,6,76.4,8.5,34.99,67,5.1,6,29,72,20.0
-126,2676,Street parking sign clip,Street cleaning day and move-car countdown,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,7,8,7,8,7,6,5,6,76.4,6.5,27.99,69,5.7,6,17,83,25.0
-142,2772,Dog car seat,Pet temp in parked car warning,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,7,8,6,7,6,8,5,5,75.8,9.0,37.99,68,5.7,8,14,77,18.4
-145,2654,Oil dipstick handle,Oil level and color grade,Car and commute,Car,original,Weekly,Pocket,High heat,7,8,7,7,6,6,5,7,75.8,7.5,30.99,67,8.1,7,13,77,22.6
-156,2662,Car seat base,Install angle and recline level,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,7,8,6,7,6,8,5,6,75.1,9.0,37.99,68,5.7,8,29,77,18.4
-168,110,Bike lock,"Locked status, location and tamper alert",Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,6,7,7,7,7,6,6,7,74.9,8.5,34.99,67,5.1,6,14,78,17.1
-178,2642,Car glove box,Registration and insurance expiry countdown,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,7,8,7,7,6,6,5,6,74.4,8.5,35.99,68,5.1,6,29,77,19.4
-201,2660,Seat belt buckle,Click streak and passenger unbuckled count,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,6,7,6,7,5,7,5,6,74.0,7.0,28.99,67,6.2,8,4,66,20.7
-214,2643,Car registration sleeve,Days until registration renewal,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,7,7,7,7,6,5,5,7,73.3,6.5,26.99,67,5.7,6,17,72,25.9
-219,2639,Car door handle,Locked or unlocked confirmation from the outside,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,6,7,7,7,6,5,5,6,73.3,6.5,26.99,67,5.7,6,4,72,22.2
-251,167,Bus pass holder,Balance left and next bus,Car and commute,On the road,original,Daily,Pocket,Dry indoor,6,7,6,7,7,5,6,7,72.2,4.5,18.99,68,3.1,6,11,78,31.6
-260,2711,Travel mug lid,Drink temp and sip-safe signal,Car and commute,Car,original,Many times a day,Pocket,High heat,6,7,7,7,6,5,4,6,72.2,7.5,30.99,67,8.1,7,3,72,19.4
-261,174,Windshield sunshade,Cabin temp and heatstroke warning,Car and commute,On the road,original,Daily,Handheld,High heat,6,7,6,6,6,8,6,6,72.2,10.0,39.99,66,8.1,9,11,72,15.0
-270,2685,Bike tire,Pressure and puncture warning,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,6,5,6,5,7,71.8,6.5,25.99,66,5.7,6,9,66,23.1
-280,2682,Train platform bench,Next train and platform changes,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,6,7,6,7,5,5,5,6,71.8,7.0,28.99,67,6.2,8,4,66,20.7
-299,2672,Car key ring,Car location note: level and spot number,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,5,6,71.3,6.5,26.99,67,5.7,6,9,72,22.2
-301,2679,Commuter train pass case,Rides left and expiry,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,5,5,5,6,71.3,6.5,26.99,67,5.7,6,9,66,22.2
-305,2743,Garage parking stop,Distance to wall while pulling in,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,7,7,6,5,5,6,71.3,8.5,34.99,67,5.1,6,14,72,17.1
-307,193,License plate frame,Registration expiry countdown and parking timer,Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,6,6,7,71.3,9.0,35.99,66,5.7,8,14,78,16.7
-308,2680,Metro card sleeve,Balance and rides left,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,5,5,5,6,71.3,6.5,26.99,67,5.7,6,9,66,22.2
-350,2684,Bike pump head,Pressure while you pump,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,4,6,70.2,6.5,26.99,67,5.7,6,9,72,22.2
-353,2747,School pickup tag,Kid name number and pickup line spot,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,4,6,70.2,6.5,26.99,67,5.7,6,9,72,22.2
-368,2716,Hand brake lever,Engaged-while-driving warning,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,7,5,6,70.0,7.0,27.99,66,6.2,8,9,66,21.4
-370,229,Parking space sign,Time limit countdown and free/occupied,Car and commute,On the road,original,Daily,Large,Outdoor / UV,6,7,6,6,6,6,6,6,70.0,13.0,51.99,66,5.7,8,29,72,11.5
-385,236,Crosswalk sign,Walk countdown on the pole for non-signal crossings,Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,6,7,5,5,6,8,5,6,69.6,13.5,52.99,66,6.2,9,14,72,11.3
-427,259,Car key fob cover,Where you parked and parking time,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,5,6,6,7,7,4,6,7,69.1,4.5,17.99,66,3.1,6,5,73,27.8
-448,2789,Parking garage level marker,Which level you parked on,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,4,5,68.9,6.5,26.99,67,5.7,6,9,72,22.2
-449,264,Parking garage pillar,"Floor, row and how long you have been parked",Car and commute,On the road,original,Daily,Large,Outdoor / UV,6,7,6,6,6,5,6,6,68.9,13.0,51.99,66,5.7,8,29,72,11.5
-465,268,Bicycle,"Speed, distance, tire pressure in the frame",Car and commute,On the road,original,Daily,Large,Outdoor / UV,6,7,7,7,6,5,5,4,68.7,12.5,50.99,67,5.1,6,29,72,11.8
-466,2661,Booster seat strap,Belt positioned right check and height outgrown,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,7,5,5,68.7,7.0,27.99,66,6.2,8,9,66,21.4
-497,2757,Rideshare door sticker,Ride code to match driver,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,7,5,6,4,5,68.4,7.0,28.99,67,6.2,8,9,66,20.7
-510,2652,Windshield washer cap,Fluid level and freeze rating,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,6,7,7,6,6,6,5,6,68.4,6.5,25.99,66,5.7,6,17,72,23.1
-517,2647,Tire tread insert,Tread depth and replace warning,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,6,7,6,6,5,6,5,7,68.2,7.0,27.99,66,6.2,8,17,66,21.4
-524,2653,Coolant reservoir cap,Coolant level and do-not-open-hot warning,Car and commute,Car,original,Weekly,Pocket,High heat,6,7,6,6,5,7,5,6,68.0,8.0,31.99,66,8.7,9,13,66,18.8
-580,298,Trailer hitch ball,Tongue weight readout,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,6,7,6,6,67.6,9.5,37.99,66,6.2,9,29,72,15.8
-583,2706,Wheelchair tire,Pressure and tread,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,5,5,67.6,9.0,35.99,66,5.7,8,14,66,16.7
-592,2687,Bike brake lever,Pad wear and cable stretch,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,5,6,5,6,5,6,67.3,7.5,29.99,66,6.8,9,9,66,20.0
-679,2776,Car fire extinguisher,Pressure and expiry,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,6,66.4,9.5,37.99,66,6.2,9,29,66,15.8
-680,7191,Car maintenance log book,Next service,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,6,7,6,5,5,5,66.4,9.0,36.99,67,5.7,8,29,72,16.2
-697,2785,Mileage log book,Business miles this month,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
-708,2748,Student driver magnet,Practice hours logged toward license,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
-713,2730,Truck tailgate latch,Latched check before driving,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
-718,2705,Wheelchair push rim,Pushes per day and distance,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
-719,2720,Dashboard cubby,Phone docked check before driving,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,7,5,6,4,5,66.4,7.0,27.99,66,6.2,8,4,61,17.9
-759,2683,Bike share dock arm,Bikes free and return deadline,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,6,5,5,5,6,65.8,7.0,26.99,65,6.2,8,4,61,18.5
-812,2787,Car rental key tag,Return time and fuel level due,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,5,4,5,65.3,7.0,27.99,66,6.2,8,9,66,21.4
-818,2749,Learner's permit holder,Supervised hours and night hours left,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,5,4,5,65.3,9.0,35.99,66,5.7,8,14,66,16.7
-836,2717,Gear knob,Shift count and gear coach for learners,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,7,6,5,4,5,65.3,7.0,27.99,66,6.2,8,4,67,17.9
-881,2709,Commuter backpack,"Laptop, charger, badge, lunch checklist",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,7,7,5,5,4,5,64.9,6.5,25.99,66,5.7,6,9,61,19.2
-885,378,Gas cap,Fuel economy for the last fill and cap-left-open alert,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,5,6,6,7,7,5,6,6,64.9,7.0,27.99,66,6.2,8,17,73,17.9
-925,388,Booster seat,Height and weight fit check,Car and commute,On the road,original,Daily,Handheld,Dry indoor,5,6,5,6,6,7,5,6,64.4,7.0,26.99,65,3.0,7,18,67,18.5
-927,2671,Car sunshade,Interior temp dropped and kid-seat hot warning,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,7,6,6,4,5,64.4,9.0,34.99,65,5.7,8,14,67,14.3
-960,2726,Roof rack strap,Tension check and miles since tightened,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,6,5,5,64.0,9.5,37.99,66,6.2,9,29,66,15.8
-964,2729,Trailer tire,Pressure and age warning,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,6,5,5,64.0,9.5,37.99,66,6.2,9,29,66,15.8
-966,403,Guardrail,Ice and crash warning ahead,Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,5,6,4,5,6,8,5,6,64.0,14.0,52.99,64,6.8,10,14,67,9.4
-973,2686,Bike chain guard,Miles since lube and stretch check,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,5,6,63.8,9.0,34.99,65,5.7,8,14,61,14.3
-977,2744,Garage tennis ball hanger,Stop-here line for the hood,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,7,7,5,4,4,5,63.8,8.5,32.99,65,5.1,6,14,61,15.2
-1000,2758,Airport shuttle stop sign,Next shuttle and terminal,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,63.3,7.0,26.99,65,6.2,8,4,61,18.5
-1006,2693,Bike lock key,Where you locked it and time parked,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,6,5,4,5,63.3,7.0,27.99,66,6.2,8,9,67,17.9
-1030,2760,Fuel cap tether,Cap-left-off warning,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,7.0,27.99,66,6.2,8,9,61,17.9
-1062,2759,Park and ride sign,Spots left,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,63.3,7.0,26.99,65,6.2,8,4,61,18.5
-1104,2668,Cup holder,Drink age warning: that coffee is from Tuesday,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,6,7,8,4,3,4,6,63.3,6.5,25.99,66,5.7,6,9,54,15.4
-1125,429,Skateboard,"Speed, distance and trick count",Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,5,7,5,7,7,4,6,4,62.9,9.5,38.99,67,6.2,9,14,78,12.8
-1145,2690,Bike frame tag,Odometer and service due,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
-1146,2694,Bike trailer hitch,Kid trailer passengers and speed warning,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
-1151,2783,Car seat mirror,Baby awake or asleep for the driver,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
-1152,2796,Cargo bike box,Kids aboard and weight,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
-1174,2710,Lunch tote,Hours since packed and food safety warning,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
-1201,2678,Toll tag holder,Toll balance low warning,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
-1204,2784,Trip odometer card,Trip miles for expense log,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
-1218,2753,Bus seat back,Stops until yours,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,4,4,5,62.2,7.0,27.99,66,6.2,8,9,61,17.9
-1236,2790,Parking lot light pole tag,Row and spot memory,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,6,4,4,5,62.2,7.0,27.99,66,6.2,8,9,67,17.9
-1261,456,Road reflector,Ice warning,Car and commute,On the road,original,Many times a day,Pocket,Outdoor / UV,5,6,4,4,6,8,5,6,62.0,8.0,29.99,64,7.3,10,4,67,16.7
-1350,2756,Ferry ticket holder,Departure countdown,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,7.0,26.99,65,6.2,8,9,61,18.5
-1359,476,Hitch-mount bike rack,Bike count and strap tension,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,6,6,5,6,61.3,9.5,36.99,65,6.2,9,29,67,13.5
-1369,477,Kick scooter,Speed and distance,Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,5,6,6,6,7,4,5,5,61.3,9.0,34.99,65,5.7,8,14,73,14.3
-1383,2697,Motorcycle tank pad,Fuel range estimate,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
-1438,2655,Brake fluid cap,Fluid level and moisture age,Car and commute,Car,original,Weekly,Pocket,High heat,5,6,5,6,5,7,5,5,61.1,8.5,32.99,65,9.2,10,13,61,15.2
-1531,7188,Car registration renewal card,Days left,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,7.0,26.99,65,6.2,8,17,61,18.5
-1536,2750,Driver's license sleeve,Renewal countdown,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,7.0,26.99,65,6.2,8,17,61,18.5
-1548,2644,Insurance card holder,Policy renewal date and claim hotline,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,7.0,26.99,65,6.2,8,17,61,18.5
-1553,499,Lug nut,Torque loss indicator,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,5,6,5,5,6,7,5,6,60.4,7.5,27.99,64,6.8,9,17,67,17.9
-1574,505,Tow strap,Tension and overload warning,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,5,6,5,5,6,7,5,6,60.4,7.5,27.99,64,6.8,9,17,67,17.9
-1581,2657,Air filter box latch,Filter age and miles since swap,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,5,5,6,60.2,7.5,28.99,65,6.8,9,17,61,17.2
-1583,2752,Commuter umbrella,Rain chance on today's walk,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,4,4,5,60.2,7.0,26.99,65,6.2,8,9,61,18.5
-1588,509,Hubcap,Tire pressure readout,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,7,5,5,6,60.2,9.5,36.99,65,6.2,9,29,73,13.5
-1619,2651,Car jack handle,Lift height and safe-to-crawl warning,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,7,4,5,60.0,7.5,28.99,65,6.8,9,17,61,17.2
-1625,2777,Emergency window hammer,Mounted and reachable check,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,7,4,5,60.0,9.5,36.99,65,6.2,9,29,61,13.5
-1639,2649,Spare tire cover,Spare pressure check and age,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,5,5,60.0,9.5,36.99,65,6.2,9,29,61,13.5
-1646,521,Cup holder insert,Drink temp and hydration on the road,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,4,5,5,7,7,3,5,6,60.0,5.0,18.99,64,3.6,7,5,68,21.1
-1665,2708,Crutch tip,Steps and tip wear,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,9.5,36.99,65,6.2,9,14,61,13.5
-1670,2698,Motorcycle chain,Miles since lube,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,9.5,36.99,65,6.2,9,14,61,13.5
-1676,527,Subway handle strap,Next stop,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,5,6,5,5,6,4,5,5,59.8,5.0,18.99,64,3.6,7,5,67,26.3
-1753,2656,Terminal post cover,Corrosion buildup and terminal tightness,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,5,5,5,6,5,6,59.3,7.5,27.99,64,6.8,9,17,61,17.9
-1755,2677,Ticket windshield envelope,Ticket due date and fine increase date,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,7.0,26.99,65,6.2,8,17,61,18.5
-1767,2713,Car seat gap filler,Things dropped and retrieved count,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,5,7,8,4,3,4,6,59.3,6.5,24.99,65,5.7,6,9,49,12.0
-1784,2701,Skateboard deck,Push count and ollie count,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,8,5,3,4,5,59.1,7.0,26.99,65,6.2,8,9,56,14.8
-1791,2774,Car first aid pouch,Items used and restock,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
-1818,2732,Ratchet tie-down hook,Strap tension,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
-1827,2733,Tow rope hook,Pull load and safe-limit warning,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
-1896,2688,Bike grip,Ride time today and calories,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
-1902,2669,Car trash can,Fill level and empty at gas stop,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,9.0,33.99,64,5.7,8,14,56,11.8
-1955,2700,Scooter deck,Trip distance and push count,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
-2054,2768,Bike rack strap,Bikes secured check,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
-2058,2725,Car roof box,Load weight and closed-lock check,Car and commute,Car,original,Weekly,Large,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,13.5,51.99,65,6.2,9,58,61,9.6
-2072,2727,Trailer tongue jack,Tongue weight and level,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
-2116,584,Steering wheel cover,Grip temp and hands-on time,Car and commute,On the road,original,Many times a day,Handheld,Dry indoor,4,5,4,6,7,4,5,6,57.6,7.5,27.99,64,3.5,8,9,68,14.3
-2162,601,Street name sign,Street name plus next cross street and direction,Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,4,5,5,5,6,4,5,6,57.1,13.5,48.99,63,6.2,9,14,62,8.2
-2168,2714,Car mat clip,Mat slip warning near pedals,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,6,4,5,56.9,7.5,27.99,64,6.8,9,9,56,14.3
-2184,7185,Car window sticker (baby),Baby aboard reminder,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,7,5,4,4,5,56.7,7.5,28.99,65,6.8,9,9,56,13.8
-2314,7187,Car parking permit sleeve,Permit expiry,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
-2315,2746,Carpool sign,Riders picked up and route next,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
-2630,2771,Car pet barrier,Pet in back check,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
-2659,2665,Headrest,Head height and whiplash-safe position,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
-2693,2773,Pet seat belt tether,Clipped check,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
-2706,2798,Scooter brake,Stops and wear,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
-2721,634,Traffic cone,Placement time and crew note,Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,4,5,4,5,6,6,5,6,55.8,10.0,36.99,64,6.8,10,14,62,10.8
-2726,2731,Truck bed cargo bar,Load secured check,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
-2790,644,Bike saddle,Ride time and pressure points,Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,4,5,5,5,7,4,5,6,55.1,9.5,34.99,63,6.2,9,14,68,11.4
-2791,2658,Cabin air filter door,Days since swap and allergy season nudge,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,4,5,6,55.1,7.5,27.99,64,6.8,9,17,56,14.3
-2811,656,Emergency triangle,Time out and flash pattern,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,4,5,4,5,6,7,5,6,54.9,8.0,28.99,63,7.3,10,17,62,13.8
-2826,2775,Road flare box,Flares left and expiry,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,6,4,5,54.9,9.5,34.99,63,6.2,9,29,56,11.4
-2828,660,Snow chains,Speed limit warning while chained,Car and commute,On the road,original,Weekly,Pocket,Cold / fridge,4,5,4,5,6,7,5,6,54.9,6.5,23.99,63,5.8,9,15,62,16.7
-2835,662,Windshield wiper blade,Wear and replace-by,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,6,5,5,5,54.9,9.5,34.99,63,6.2,9,29,62,11.4
-2853,2691,Bike seat post,Saddle height preset for each rider,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
-2858,2786,Car pool lane pass,Occupancy count check,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
-2886,2707,Mobility scooter basket,Errands done and load,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
-2906,2755,Subway map card,Next train and transfer,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
-2910,2754,Train seat headrest cover,Arrival time and connection,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
-3057,7189,Car emissions sticker,Test due,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,7.0,25.99,64,6.2,8,17,56,15.4
-3058,7190,Car insurance renewal card,Days left,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,7.0,25.99,64,6.2,8,17,56,15.4
-3137,672,Roof rack crossbar,Load and wind noise,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,4,5,5,5,6,5,5,6,54.2,9.5,34.99,63,6.2,9,29,62,11.4
-3170,674,Trunk organizer,Emergency kit check,Car and commute,On the road,original,Weekly,Handheld,Dry indoor,4,5,5,5,6,5,5,6,54.2,7.0,25.99,64,3.0,7,36,62,15.4
-3216,2645,Car owner's manual sleeve,Next service item by mileage,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,5,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3218,7418,Car window breaker keychain,Present check,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3227,2761,Diesel exhaust fluid cap,DEF level,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3232,2745,Driveway marker stake,Snow depth and plow line,Car and commute,Car,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
-3264,2770,Kayak cradle,Boat strapped check,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3270,2765,License plate bolt,Plate renewal sticker reminder,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3273,2650,Lug wrench,Torque pattern step and lug count,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3309,2751,Spare key magnet box,Last checked and key present,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3319,2737,Tire chain tensioner,Tension check and road-salt hours,Car and commute,Car,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
-3323,2728,Trailer light plug cap,Connected check,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3358,703,Bike bell,Ride time and speed,Car and commute,On the road,original,Daily,Pocket,Outdoor / UV,4,5,5,6,8,3,5,4,53.3,7.5,27.99,64,6.8,9,9,74,14.3
-3399,2763,Car antenna topper,Car-find flag in big lots,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,6,7,5,3,4,5,53.1,9.0,32.99,63,5.7,8,14,51,9.1
-3400,2779,Car snack bin,Snacks left for kids,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,6,7,5,3,4,5,53.1,9.0,32.99,63,5.7,8,14,51,9.1
-3678,752,Sun visor,Sun angle glare warning,Car and commute,On the road,original,Many times a day,Handheld,Dry indoor,3,5,4,5,7,3,5,6,51.8,7.5,27.99,64,3.5,8,9,68,10.7
-3818,764,Rollerblades,Speed and distance,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,4,5,4,6,7,3,5,5,51.1,10.0,36.99,64,6.8,10,29,68,10.8
-3832,2664,Car seat cover,Days since crumbs vacuumed,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,6,7,5,3,4,5,51.1,9.0,32.99,63,5.7,8,29,51,9.1
-3833,2723,Car vent clip,Freshener scent left,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,6,6,5,3,4,5,51.1,7.0,24.99,62,6.2,8,9,51,12.0
-3891,2736,Windshield cover (frost),Frost avoided mornings,Car and commute,Car,original,Daily,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,13,51,11.1
-3923,2794,Bike reflector,Reflector clean check,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
-3938,2791,Commuter bike helmet hook,Helmet age,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
-3984,2699,Moped seat lock,Locked and helmet stored,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
-3994,2715,Pedal cover,Brake press count on the trip,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
-4001,2704,Roller skate toe stop,Wear and stopping distance,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
-4023,2782,Window shade for kids,UV blocked minutes,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
-4169,2692,Bike panniers,Load per side balance,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4172,2797,Bike route card,Hill grade ahead,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4212,2666,Car armrest console,Items inside and coin count,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4213,2640,Car door edge guard,Door dings prevented and parking-lot bump count,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4214,7180,Car seat gap pocket,Items saved,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4215,2780,Car sick bag,Bags left,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
-4216,2721,Car visor organizer,Garage code card and toll receipts count,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4223,2667,Center console tray,Parking change on hand,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4361,2702,Longboard truck,Bushing wear and tightness,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4405,2673,Parking spot cone,Spot reserved minutes,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4476,2703,Skate wheel,Miles and wheel swap rotation,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4483,2734,Snow brush scraper,Ice thickness and scraping time,Car and commute,Car,original,Daily,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,13,51,10.3
-4536,2788,Valet key tag,Car ready status and tip,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4619,2695,Tandem bike stoker bar,Stoker cadence and stop-pedaling signal,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,7,4,3,3,4,49.1,9.5,34.99,63,6.2,9,14,44,8.6
-4680,2778,Car blanket,Winter kit present,Car and commute,Car,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
-4801,2769,Ski rack,Skis loaded and lock check,Car and commute,Car,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
-4818,2767,Tow hitch lock,Locked status,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
-4938,7175,Car trunk net,Groceries secured,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-4939,2738,Car wash mitt,Washes and grit warning,Car and commute,Car,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
-4941,2739,Car wax tin,Wax date and next due,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5316,873,Ride-share tote,Order count and timer,Car and commute,On the road,original,Daily,Handheld,Dry indoor,3,4,4,5,7,3,5,5,47.1,7.5,26.99,62,3.5,8,18,63,11.1
-5489,2641,Car door pocket,Trash items stuffed in the pocket,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,4,6,7,4,2,3,4,46.9,9.0,32.99,63,5.7,8,14,44,6.1
-5499,2722,Visor mirror,Makeup at red lights counter,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,4,6,7,4,2,3,4,46.9,7.0,25.99,64,6.2,8,9,44,7.7
-5664,7186,"Car magnet (student driver, crazy)",Honks endured,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-6593,914,Toll ticket,Fare due as you drive,Car and commute,On the road,original,Weekly,Pocket,Dry indoor,3,4,4,5,7,3,4,5,44.0,5.5,19.99,63,4.1,8,22,63,15.0
-6596,2793,Bike bell (crazy-loud),Rings per ride,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,7.5,26.99,62,6.8,9,9,39,7.4
-6597,2792,Bike seat cover,Rain-wet seat warning,Car and commute,Car,original,Daily,Handheld,Wet / splash,2,3,5,7,4,2,3,4,44.0,8.5,29.99,62,6.2,9,16,39,6.7
-6602,2764,Car emblem,Car age and model year trivia,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,9.5,33.99,62,6.2,9,14,39,5.9
-6619,2718,Steering wheel spinner,Turns and grip,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,7.5,26.99,62,6.8,9,9,39,7.4
-6622,2696,Unicycle seat,Ride streak and falls,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,9.5,33.99,62,6.2,9,14,39,5.9
-6798,7192,Car wash brush (crazy),Washes,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,10.5,37.99,63,7.3,11,29,46,2.6
-7753,920,Car floor mat,Mud and water level,Car and commute,On the road,original,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,6,43.6,7.5,26.99,62,3.5,8,18,69,7.4
-7791,928,Car air freshener,Scent strength left,Car and commute,On the road,original,Daily,Pocket,Dry indoor,2,3,4,6,8,2,4,5,42.9,5.5,18.99,61,4.1,8,11,64,10.5
-7972,2689,Bike fender,Mud miles,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
-7977,2742,Car crumb tray,Crumb fill level,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
-7978,2724,Car door sill,Muddy shoes count and vacuum reminder,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,7.5,25.99,61,6.8,9,9,39,7.7
-7979,2735,Car ice scraper mitt,Windows cleared count,Car and commute,Car,original,Daily,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,13,39,7.1
-7980,2670,Car tissue box,Tissues left,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
-7990,2800,Commuter shoe bag,Office shoes packed,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,7.5,25.99,61,6.8,9,9,39,7.7
-7996,2719,Dashboard cover,Sun hours absorbed,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
-8009,944,Kickstand,Tilt warning,Car and commute,On the road,original,Daily,Pocket,Outdoor / UV,2,3,4,5,8,3,4,5,42.0,8.0,26.99,60,7.3,10,9,64,7.4
-8010,2781,Kids car tray,Games and crayons present,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
-8129,970,Car seat organizer,Kid snack and tablet status,Car and commute,On the road,original,Daily,Handheld,Dry indoor,2,3,4,5,7,2,4,5,40.9,7.5,25.99,61,3.5,8,18,58,7.7
-8186,2801,Bike commute sock bag,Fresh socks for the office,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8189,2795,Bike kickstand plate,Parked time,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8238,7184,Car air vent shade,Kids cooled,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8239,2712,Car coat hook,Coat hung check,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8240,7182,Car coin holder,Coins,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8241,7412,Car console coin tray,Coins,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8242,7172,Car door bin,Water bottles stored,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8243,7414,Car hanging trash bag,Fill level,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8244,7174,Car headrest hook,Purse hung,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8245,7410,Car key cover,Clicks,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8246,7181,Car organizer (front seat),Items,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8247,7173,Car seat back hook,Bags hung,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8248,7416,Car seat cushion (lumbar),Drive hours,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8249,7411,Car spot keychain tag,Car spot memo,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8250,7417,Car steering wheel desk,Lunches in car,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
-8251,7183,Car sunglasses clip,Glasses present,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8252,7415,Car tissue holder (visor),Tissues left,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8470,7413,Kids seat back organizer,Toys and tablets-free snacks,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8519,2762,Mud flap bracket,Rock chip events,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
-8667,2799,Skate stopper,Stops,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8868,2741,Wheel cleaner brush,Wheels cleaned and brake dust level,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,40.0,9.5,32.99,61,6.2,9,29,39,6.1
-8874,991,Car trash bag,Fill level,Car and commute,On the road,original,Daily,Handheld,Dry indoor,2,3,4,5,8,2,3,5,39.8,7.5,25.99,61,3.5,8,18,64,7.7
-9057,7177,Car cargo divider,Items held,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9058,2740,Car drying towel,Washes,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9059,7178,Car floor liner,Mud level,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9060,7179,Car seat protector (dog),Fur level,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9061,7419,Car tow strap bag,Present check,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9062,7176,Car trunk mat,Spills,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9360,2766,Hitch cover,Hitch use count,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9992,1045,Mud flap,Rock strike count,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,1,3,3,5,8,2,3,5,33.6,10.5,35.99,61,7.3,11,29,64,2.8
+7,7,Child car seat,"Recline angle correct or not, harness tension and a child-still-buckled alarm",Car and commute,On the road,original,Daily,Handheld,Dry indoor,9,8,7,7,7,9,7,7,88.7,6.0,24.99,68,1.9,4,18,83,36.0
+20,18,Bus stop sign,"Minutes until the next two buses on each route, from the transit feed",Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,8,8,8,6,6,5,7,7,83.1,12.0,48.99,67,4.5,5,14,77,16.3
+36,2646,Oil change sticker,"Miles and days until the next oil change, counted from the odometer link",Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,7,8,8,8,7,7,5,8,81.8,6.0,25.99,69,5.1,5,17,83,26.9
+37,2648,Tire valve stem,Tire pressure and a slow-leak trend over the past week,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,8,7,6,7,5,8,81.8,6.0,24.99,68,5.1,5,9,77,28.0
+42,2659,Rearview mirror,Rear seats occupied indicator and a check-back-seat prompt at engine off,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,7,7,6,8,7,6,80.9,6.5,26.99,67,5.7,6,9,77,25.9
+45,2681,Bus stop shelter post,"Service alerts and detours affecting this stop, with the next scheduled time",Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,7,8,7,8,6,6,5,6,80.4,6.5,27.99,69,5.7,6,4,77,25.0
+78,2675,Parking receipt clip,Minutes left on the paid session and a ten-minute expiry warning,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,7,8,6,6,5,6,78.4,6.5,27.99,69,5.7,6,9,77,25.0
+79,2674,Parking stub holder,"Paid-until time, zone number and the rate that applies after expiry",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,7,8,6,6,5,6,78.4,6.5,27.99,69,5.7,6,9,77,25.0
+96,72,Jumper cables,Battery voltage on each clamp and a reverse-polarity warning before connecting,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,7,8,7,7,6,8,6,6,77.8,8.5,35.99,68,5.1,6,29,77,19.4
+103,76,Seat belt,Buckled status per seat and an alert if a child unbuckles while moving,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,6,7,6,7,7,8,6,7,77.6,4.5,18.99,68,3.1,6,5,78,31.6
+105,2663,Car seat chest clip,"Clip height correct at armpit level or too low, and buckled status",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,7,8,6,7,5,8,5,6,77.1,7.0,28.99,67,6.2,8,9,71,24.1
+107,79,Parking permit hanger,"Permit expiry date, zone and days left before renewal",Car and commute,On the road,original,Daily,Pocket,Dry indoor,7,7,6,7,7,6,7,7,77.1,4.5,18.99,68,3.1,6,11,78,36.9
+124,87,Spare tire,Spare tire pressure and months since it was last checked,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,7,7,7,7,6,8,6,6,76.4,8.5,34.99,67,5.1,6,29,72,20.0
+126,2676,Street parking sign clip,Next street-cleaning window for this side and hours until the car must move,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,7,8,7,8,7,6,5,6,76.4,6.5,27.99,69,5.7,6,17,83,25.0
+142,2772,Dog car seat,Cabin temperature at the pet seat and a too-hot warning for a parked car,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,7,8,6,7,6,8,5,5,75.8,9.0,37.99,68,5.7,8,14,77,18.4
+145,2654,Oil dipstick handle,"Oil level in millimeters against min and max, and oil temperature",Car and commute,Car,original,Weekly,Pocket,High heat,7,8,7,7,6,6,5,7,75.8,7.5,30.99,67,8.1,7,13,77,22.6
+156,2662,Car seat base,"Base level angle, latch engaged on both anchors and belt path tension",Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,7,8,6,7,6,8,5,6,75.1,9.0,37.99,68,5.7,8,29,77,18.4
+168,110,Bike lock,"Locked or open, tamper attempts since locking and battery level",Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,6,7,7,7,7,6,6,7,74.9,8.5,34.99,67,5.1,6,14,78,17.1
+178,2642,Car glove box,Registration and insurance expiry dates of the documents stored inside,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,7,8,7,7,6,6,5,6,74.4,8.5,35.99,68,5.1,6,29,77,19.4
+201,2660,Seat belt buckle,Latched confirmation for the buckle and belt-twist detection,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,6,7,6,7,5,7,5,6,74.0,7.0,28.99,67,6.2,8,4,66,20.7
+214,2643,Car registration sleeve,Days until registration renewal and the inspection due date,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,7,7,7,7,6,5,5,7,73.3,6.5,26.99,67,5.7,6,17,72,25.9
+219,2639,Car door handle,"Locked or unlocked state readable from outside, and last lock time",Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,6,7,7,7,6,5,5,6,73.3,6.5,26.99,67,5.7,6,4,72,22.2
+251,167,Bus pass holder,Fare balance on the card inside and minutes to the next departure on your saved route,Car and commute,On the road,original,Daily,Pocket,Dry indoor,6,7,6,7,7,5,6,7,72.2,4.5,18.99,68,3.1,6,11,78,31.6
+260,2711,Travel mug lid,Drink temperature at the lid and a safe-to-sip indicator,Car and commute,Car,original,Many times a day,Pocket,High heat,6,7,7,7,6,5,4,6,72.2,7.5,30.99,67,8.1,7,3,72,19.4
+261,174,Windshield sunshade,Cabin temperature behind the windshield and a child-or-pet heat warning,Car and commute,On the road,original,Daily,Handheld,High heat,6,7,6,6,6,8,6,6,72.2,10.0,39.99,66,8.1,9,11,72,15.0
+270,2685,Bike tire valve cap,Tire pressure in PSI and a low-pressure warning before the ride,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,6,5,6,5,7,71.8,6.5,25.99,66,5.7,6,9,66,23.1
+280,2682,Train platform bench,Minutes to the next train on this platform and any platform change,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,6,7,6,7,5,5,5,6,71.8,7.0,28.99,67,6.2,8,4,66,20.7
+299,2672,Car key ring,Garage level and space number saved when the car was parked,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,5,6,71.3,6.5,26.99,67,5.7,6,9,72,22.2
+301,2679,Commuter train pass case,"Rides left on the pass, expiry date and reload reminder",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,5,5,5,6,71.3,6.5,26.99,67,5.7,6,9,66,22.2
+305,2743,Garage parking stop,Distance from the bumper to the wall in centimeters while parking,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,7,7,6,5,5,6,71.3,8.5,34.99,67,5.1,6,14,72,17.1
+307,193,License plate frame,"Registration month and year with days left, readable from behind",Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,6,6,7,71.3,9.0,35.99,66,5.7,8,14,78,16.7
+308,2680,Metro card sleeve,Stored value in dollars and the cost of your usual trip,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,5,5,5,6,71.3,6.5,26.99,67,5.7,6,9,66,22.2
+350,2684,Bike pump head,Tire pressure in real time while pumping and the target for the tire size,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,4,6,70.2,6.5,26.99,67,5.7,6,9,72,22.2
+353,2747,School pickup tag,"Child name, grade and dismissal lane for the staff member loading cars",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,4,6,70.2,6.5,26.99,67,5.7,6,9,72,22.2
+368,2716,Hand brake lever,"Brake engaged or released, with a warning if the car moves while it is set",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,7,5,6,70.0,7.0,27.99,66,6.2,8,9,66,21.4
+370,229,Parking space sign,Time limit for this space and minutes since the current car arrived,Car and commute,On the road,original,Daily,Large,Outdoor / UV,6,7,6,6,6,6,6,6,70.0,13.0,51.99,66,5.7,8,29,72,11.5
+385,236,Crosswalk sign,"Seconds until it is safe to cross, counted from approaching-traffic detection",Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,6,7,5,5,6,8,5,6,69.6,13.5,52.99,66,6.2,9,14,72,11.3
+427,259,Car key fob cover,Street address where the car was parked and the time the meter runs out,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,5,6,6,7,7,4,6,7,69.1,4.5,17.99,66,3.1,6,5,73,27.8
+446,2789,Parking garage level marker,"Level and zone, with spaces free on this level right now",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,7,7,6,5,4,5,68.9,6.5,26.99,67,5.7,6,9,72,22.2
+447,264,Parking garage pillar,Row and space numbers served by this pillar and the nearest exit direction,Car and commute,On the road,original,Daily,Large,Outdoor / UV,6,7,6,6,6,5,6,6,68.9,13.0,51.99,66,5.7,8,29,72,11.5
+465,268,Bicycle,"Speed, trip distance and gear, on a display set into the top tube",Car and commute,On the road,original,Daily,Large,Outdoor / UV,6,7,7,7,6,5,5,4,68.7,12.5,50.99,67,5.1,6,29,72,11.8
+466,2661,Booster seat strap,Shoulder-belt height correct for the child and a too-tall-for-booster flag,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,7,5,5,68.7,7.0,27.99,66,6.2,8,9,66,21.4
+497,2757,Rideshare door sticker,"Driver first name, plate number and pickup code for the rider to verify",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,7,5,6,4,5,68.4,7.0,28.99,67,6.2,8,9,66,20.7
+510,2652,Windshield washer cap,Washer fluid level and the freeze point of the mix,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,6,7,7,6,6,6,5,6,68.4,6.5,25.99,66,5.7,6,17,72,23.1
+517,2647,Tire tread insert,Tread depth in millimeters and distance to the legal minimum,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,6,7,6,6,5,6,5,7,68.2,7.0,27.99,66,6.2,8,17,66,21.4
+524,2653,Coolant reservoir cap,Coolant level and a do-not-open warning while hot,Car and commute,Car,original,Weekly,Pocket,High heat,6,7,6,6,5,7,5,6,68.0,8.0,31.99,66,8.7,9,13,66,18.8
+580,298,Trailer hitch ball,Tongue weight on the ball against the hitch rating,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,6,7,6,6,67.6,9.5,37.99,66,6.2,9,29,72,15.8
+583,2706,Wheelchair tire,Tire pressure and tread wear for the chair's drive wheels,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,5,5,67.6,9.0,35.99,66,5.7,8,14,66,16.7
+592,2687,Bike brake lever,Brake pad thickness remaining and lever travel,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,5,6,5,6,5,6,67.3,7.5,29.99,66,6.8,9,9,66,20.0
+679,2776,Car fire extinguisher,Charge pressure in the green zone and expiry date,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,6,66.4,9.5,37.99,66,6.2,9,29,66,15.8
+680,7191,Car maintenance log book,Next service due by mileage and by date,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,6,7,6,5,5,5,66.4,9.0,36.99,67,5.7,8,29,72,16.2
+696,2785,Mileage log book,Business miles logged this month and year to date,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
+708,2748,Student driver magnet,"Supervised hours logged toward the license requirement, day and night",Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
+713,2730,Truck tailgate latch,Latch fully engaged on both sides before driving,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
+718,2705,Wheelchair push rim,"Pushes today, distance covered and left-right push balance",Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,6,4,5,66.4,9.0,35.99,66,5.7,8,14,66,16.7
+719,2720,Dashboard cubby,Phone stowed confirmation at the start of each trip,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,7,5,6,4,5,66.4,7.0,27.99,66,6.2,8,4,61,17.9
+759,2683,Bike share dock arm,Bike locked into the dock confirmation and trip end time,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,6,5,5,5,6,65.8,7.0,26.99,65,6.2,8,4,61,18.5
+812,2787,Car rental key tag,Return time and the fuel level required at drop-off,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,5,4,5,65.3,7.0,27.99,66,6.2,8,9,66,21.4
+818,2749,Learner's permit holder,Supervised hours logged and night hours still required,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,6,7,6,6,5,5,4,5,65.3,9.0,35.99,66,5.7,8,14,66,16.7
+837,2717,Gear knob,Current gear and a shift-now prompt for learners,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,7,6,5,4,5,65.3,7.0,27.99,66,6.2,8,4,67,17.9
+882,2709,Commuter backpack,"Present before leaving: laptop, charger, badge and lunch",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,7,7,5,5,4,5,64.9,6.5,25.99,66,5.7,6,9,61,19.2
+886,378,Gas cap,Fuel economy since the last fill and a cap-not-tightened warning,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,5,6,6,7,7,5,6,6,64.9,7.0,27.99,66,6.2,8,17,73,17.9
+925,388,Booster seat,Child height and weight against the seat's limits,Car and commute,On the road,original,Daily,Handheld,Dry indoor,5,6,5,6,6,7,5,6,64.4,7.0,26.99,65,3.0,7,18,67,18.5
+927,2671,Car sunshade,Cabin temperature and a child-seat-surface-hot warning,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,7,6,6,4,5,64.4,9.0,34.99,65,5.7,8,14,67,14.3
+960,2726,Roof rack strap,Strap tension and kilometers since it was last tightened,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,6,5,5,64.0,9.5,37.99,66,6.2,9,29,66,15.8
+964,2729,Trailer tire,Pressure and tire age from the date code,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,6,5,5,64.0,9.5,37.99,66,6.2,9,29,66,15.8
+966,403,Guardrail,Road surface ice warning for the curve ahead,Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,5,6,4,5,6,8,5,6,64.0,14.0,52.99,64,6.8,10,14,67,9.4
+973,2686,Bike chain guard,Kilometers since the chain was lubricated and chain stretch in percent,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,5,6,63.8,9.0,34.99,65,5.7,8,14,61,14.3
+977,2744,Garage parking stop marker,Distance from the bumper to the wall in centimeters and a stop mark,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,7,7,5,4,4,5,63.8,8.5,32.99,65,5.1,6,14,61,15.2
+1000,2758,Airport shuttle stop sign,Minutes until the next shuttle and the terminals it serves,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,63.3,7.0,26.99,65,6.2,8,4,61,18.5
+1009,2693,Bike lock key,Where the bike was locked and how long it has been parked,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,6,5,4,5,63.3,7.0,27.99,66,6.2,8,9,67,17.9
+1034,2760,Fuel cap tether,"Cap seated or left hanging, shown before the car moves",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,63.3,7.0,27.99,66,6.2,8,9,61,17.9
+1065,2759,Park and ride sign,Parking spaces free and minutes to the next departure,Car and commute,Car,original,Many times a day,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,63.3,7.0,26.99,65,6.2,8,4,61,18.5
+1103,2668,Cup holder,Drink temperature and hours since it was placed there,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,6,7,8,4,3,4,6,63.3,6.5,25.99,66,5.7,6,9,54,15.4
+1125,429,Skateboard,Speed and distance for the session,Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,5,7,5,7,7,4,6,4,62.9,9.5,38.99,67,6.2,9,14,78,12.8
+1145,2690,Bike frame tag,Total kilometers ridden and kilometers to the next service,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
+1146,2694,Bike trailer hitch,Hitch pin locked confirmation and current speed against the trailer limit,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
+1152,2783,Car seat mirror,"Baby awake or asleep, readable from the driver's seat",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
+1153,2796,Cargo bike box,Load weight against the limit and belts fastened,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
+1176,2710,Lunch tote,Hours since packing and the time to eat by,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,6,4,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
+1202,2678,Toll tag holder,Toll account balance and a low-balance warning,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
+1205,2784,Trip odometer card,Trip distance for the expense claim and its start address,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,9.0,34.99,65,5.7,8,14,61,14.3
+1218,2753,Bus seat back,Stops remaining until the rider's selected stop,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,5,4,4,5,62.2,7.0,27.99,66,6.2,8,9,61,17.9
+1236,2790,Parking lot light pole tag,Row and zone identifier and spaces free in this row,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,7,6,4,4,5,62.2,7.0,27.99,66,6.2,8,9,67,17.9
+1261,456,Road reflector,Surface temperature at the lane line and a black-ice warning,Car and commute,On the road,original,Many times a day,Pocket,Outdoor / UV,5,6,4,4,6,8,5,6,62.0,8.0,29.99,64,7.3,10,4,67,16.7
+1350,2756,Ferry ticket holder,Minutes until departure and the boarding lane,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,7.0,26.99,65,6.2,8,9,61,18.5
+1360,476,Hitch-mount bike rack,Bikes loaded and strap tension on each,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,6,6,5,6,61.3,9.5,36.99,65,6.2,9,29,67,13.5
+1369,477,Kick scooter,"Speed, trip distance and total kilometers on the deck",Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,5,6,6,6,7,4,5,5,61.3,9.0,34.99,65,5.7,8,14,73,14.3
+1381,2697,Motorcycle tank pad,Estimated range remaining from fuel used,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,9.0,34.99,65,5.7,8,14,61,14.3
+1439,2655,Brake fluid cap,Fluid level and moisture content in percent,Car and commute,Car,original,Weekly,Pocket,High heat,5,6,5,6,5,7,5,5,61.1,8.5,32.99,65,9.2,10,13,61,15.2
+1533,7188,Car registration renewal card,Days until the registration expires and the renewal fee,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,7.0,26.99,65,6.2,8,17,61,18.5
+1538,2750,Driver's license sleeve,Days until the license expires and whether it can be renewed online,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,7.0,26.99,65,6.2,8,17,61,18.5
+1549,2644,Insurance card holder,Policy renewal date and the claims phone number,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,7.0,26.99,65,6.2,8,17,61,18.5
+1554,499,Lug nut,Clamp load on the stud and a loosening indicator,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,5,6,5,5,6,7,5,6,60.4,7.5,27.99,64,6.8,9,17,67,17.9
+1573,505,Tow strap,Tension in the strap against its rated limit,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,5,6,5,5,6,7,5,6,60.4,7.5,27.99,64,6.8,9,17,67,17.9
+1581,2657,Air filter box latch,Months and kilometers since the air filter was changed,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,5,5,6,60.2,7.5,28.99,65,6.8,9,17,61,17.2
+1584,2752,Commuter umbrella,Chance of rain during the commute hours today,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,4,4,5,60.2,7.0,26.99,65,6.2,8,9,61,18.5
+1589,509,Hubcap,Wheel bearing temperature and tire pressure for this wheel,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,7,5,5,6,60.2,9.5,36.99,65,6.2,9,29,73,13.5
+1618,2651,Car jack handle,Lift height and a do-not-go-under-without-stands warning,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,5,7,4,5,60.0,7.5,28.99,65,6.8,9,17,61,17.2
+1624,2777,Emergency window hammer,"In its mount or missing, checked at ignition",Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,7,4,5,60.0,9.5,36.99,65,6.2,9,29,61,13.5
+1638,2649,Spare tire cover,Cover fitted or off and the spare's age from its date code,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,5,5,60.0,9.5,36.99,65,6.2,9,29,61,13.5
+1646,521,Cup holder insert,Drink temperature and milliliters drunk on this trip,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,4,5,5,7,7,3,5,6,60.0,5.0,18.99,64,3.6,7,5,68,21.1
+1663,2708,Crutch tip,Tip tread wear and steps taken on this tip,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,9.5,36.99,65,6.2,9,14,61,13.5
+1669,2698,Motorcycle chain,Kilometers since lubrication and chain slack in millimeters,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,9.5,36.99,65,6.2,9,14,61,13.5
+1676,527,Subway handle strap,Next station and which side the doors open,Car and commute,On the road,original,Many times a day,Pocket,Dry indoor,5,6,5,5,6,4,5,5,59.8,5.0,18.99,64,3.6,7,5,67,26.3
+1752,2656,Terminal post cover,Terminal voltage drop and corrosion detected,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,5,5,5,6,5,6,59.3,7.5,27.99,64,6.8,9,17,61,17.9
+1754,2677,Ticket windshield envelope,Payment due date and the date the fine increases,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,59.3,7.0,26.99,65,6.2,8,17,61,18.5
+1767,2713,Car seat gap filler,"Item detected in the gap, for retrieval when parked",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,5,7,8,4,3,4,6,59.3,6.5,24.99,65,5.7,6,9,49,12.0
+1784,2701,Skateboard deck,Pushes and jumps counted this session,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,8,5,3,4,5,59.1,7.0,26.99,65,6.2,8,9,56,14.8
+1791,2774,Car first aid pouch,Items missing from the pouch and the earliest expiry,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1818,2732,Ratchet tie-down hook,Strap tension in kilograms and a loosened-in-transit warning,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1826,2733,Tow rope hook,Pull load in kilograms against the rope's working limit,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1896,2688,Bike grip,"Ride time today and hand pressure, for numbness prevention",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
+1903,2669,Car trash can,Fill level and an empty-at-the-next-stop prompt,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,9.0,33.99,64,5.7,8,14,56,11.8
+1952,2700,Scooter deck,Deck load against the weight limit and trip distance,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,58.2,7.0,26.99,65,6.2,8,9,56,14.8
+2054,2768,Bike rack strap,"Each bike's strap fastened or loose, checked before driving",Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
+2058,2725,Car roof box,Load weight against the roof limit and lid locked or not,Car and commute,Car,original,Weekly,Large,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,13.5,51.99,65,6.2,9,58,61,9.6
+2072,2727,Trailer tongue jack,Tongue weight in kilograms and trailer level front to back,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
+2116,584,Steering wheel cover,Wheel rim temperature and continuous driving time since the last break,Car and commute,On the road,original,Many times a day,Handheld,Dry indoor,4,5,4,6,7,4,5,6,57.6,7.5,27.99,64,3.5,8,9,68,14.3
+2162,601,Street name sign,"Street name, next cross street and block numbers",Car and commute,On the road,original,Many times a day,Large,Outdoor / UV,4,5,5,5,6,4,5,6,57.1,13.5,48.99,63,6.2,9,14,62,8.2
+2167,2714,Car mat clip,Mat clipped in place or shifted toward the pedals,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,6,4,5,56.9,7.5,27.99,64,6.8,9,9,56,14.3
+2182,7185,Baby car window sticker,"Child seat occupied or empty, shown to rescuers",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,7,5,4,4,5,56.7,7.5,28.99,65,6.8,9,9,56,13.8
+2314,7187,Car parking permit sleeve,Permit expiry date and zone,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2315,2746,Carpool sign,Riders picked up out of the list and the next stop,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2627,2771,Car pet barrier,Barrier locked in place and pet in the cargo area or not,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2651,2665,Headrest,Head restraint height against the occupant's head position,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2687,2773,Pet seat belt tether,Tether clipped to the harness or unclipped while driving,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2701,2798,Scooter brake,Brake pad wear remaining and stops today,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2719,634,Traffic cone,Time the cone was placed and the crew's note,Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,4,5,4,5,6,6,5,6,55.8,10.0,36.99,64,6.8,10,14,62,10.8
+2725,2731,Truck bed cargo bar,Bar pressure against the bed walls and a load-shift alert,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2790,644,Bike saddle,Ride time and pressure distribution left to right,Car and commute,On the road,original,Daily,Handheld,Outdoor / UV,4,5,5,5,7,4,5,6,55.1,9.5,34.99,63,6.2,9,14,68,11.4
+2791,2658,Cabin air filter door,Days since the cabin filter was changed and pollen level today,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,4,5,6,55.1,7.5,27.99,64,6.8,9,17,56,14.3
+2812,656,Emergency triangle,Minutes since the triangle was set out and distance behind the vehicle,Car and commute,On the road,original,Weekly,Pocket,Outdoor / UV,4,5,4,5,6,7,5,6,54.9,8.0,28.99,63,7.3,10,17,62,13.8
+2827,2775,Road flare box,Flares remaining and expiry date,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,6,4,5,54.9,9.5,34.99,63,6.2,9,29,56,11.4
+2829,660,Snow chains,Speed against the chain limit and a tension check after the first kilometer,Car and commute,On the road,original,Weekly,Pocket,Cold / fridge,4,5,4,5,6,7,5,6,54.9,6.5,23.99,63,5.8,9,15,62,16.7
+2835,662,Windshield wiper blade,Months in service and streaking detected,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,6,5,5,5,54.9,9.5,34.99,63,6.2,9,29,62,11.4
+2853,2691,Bike seat post,Saddle height in millimeters and the mark for each rider,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
+2858,2786,Carpool lane pass,Occupants counted against the lane minimum,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
+2887,2707,Mobility scooter basket,Basket load in kilograms and battery range remaining,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,9.5,34.99,63,6.2,9,14,56,11.4
+2905,2755,Subway map card,Minutes to the next train and the transfer station for the trip,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
+2909,2754,Train seat headrest cover,Arrival time and platform of the connection,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
+3058,7189,Car emissions sticker,Emissions test due date and days remaining,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,7.0,25.99,64,6.2,8,17,56,15.4
+3059,7190,Car insurance renewal card,Days until renewal and the premium due,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,54.2,7.0,25.99,64,6.2,8,17,56,15.4
+3134,672,Roof rack crossbar,Load on the bars against the roof limit,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,4,5,5,5,6,5,5,6,54.2,9.5,34.99,63,6.2,9,29,62,11.4
+3168,674,Trunk organizer,"Emergency items present: jumper cables, triangle, first aid",Car and commute,On the road,original,Weekly,Handheld,Dry indoor,4,5,5,5,6,5,5,6,54.2,7.0,25.99,64,3.0,7,36,62,15.4
+3218,2645,Car owner's manual sleeve,Next service item and the mileage it is due at,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,5,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3220,7418,Car window breaker keychain,Tool on the keychain or missing,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3227,2761,Diesel exhaust fluid cap,Fluid level and kilometers of range it covers,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3233,2745,Driveway marker stake,Snow depth at the stake and the driveway edge position,Car and commute,Car,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
+3266,2770,Kayak cradle,Boat strapped at both cradles or not,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3272,2765,License plate bolt,Plate registration month and days until renewal,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3275,2650,Lug wrench,Nut being tightened in the star pattern and nuts done,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3310,2751,Spare key magnet box,Key present in the box and the date it was last checked,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3320,2737,Tire chain tensioner,Chain tension and kilometers driven on chains,Car and commute,Car,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
+3324,2728,Trailer light plug cap,Plug connected or capped and lights tested,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3358,703,Bike bell,Ride time and current speed,Car and commute,On the road,original,Daily,Pocket,Outdoor / UV,4,5,5,6,8,3,5,4,53.3,7.5,27.99,64,6.8,9,9,74,14.3
+3399,2763,Car antenna topper,Lot row where the car is parked and time parked,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,6,7,5,3,4,5,53.1,9.0,32.99,63,5.7,8,14,51,9.1
+3400,2779,Car snack bin,Snacks remaining by type for the trip,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,6,7,5,3,4,5,53.1,9.0,32.99,63,5.7,8,14,51,9.1
+3678,752,Sun visor,Sun elevation and a glare warning for the heading,Car and commute,On the road,original,Many times a day,Handheld,Dry indoor,3,5,4,5,7,3,5,6,51.8,7.5,27.99,64,3.5,8,9,68,10.7
+3818,764,Rollerblades,Wheel wear by position and distance skated,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,4,5,4,6,7,3,5,5,51.1,10.0,36.99,64,6.8,10,29,68,10.8
+3831,2664,Car seat cover,Days since the cover was washed and child seat anchors exposed or covered,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,6,7,5,3,4,5,51.1,9.0,32.99,63,5.7,8,29,51,9.1
+3832,2723,Car vent clip,Days of scent remaining,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,6,6,5,3,4,5,51.1,7.0,24.99,62,6.2,8,9,51,12.0
+3848,2736,Frost windshield cover,Cover fitted tonight or not and forecast low,Car and commute,Car,original,Daily,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,13,51,11.1
+3923,2794,Bike reflector,Reflector clean or dirty and present or missing,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+3935,2791,Commuter bike helmet hook,Helmet on the hook or out and helmet age in years,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+3980,2699,Moped seat lock,Seat locked or unlocked and helmet stored inside,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+3989,2715,Pedal cover,Cover seated on the pedal or slipping,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+3997,2704,Roller skate toe stop,Toe stop wear remaining in millimeters,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+4023,2782,Window shade for kids,Minutes of direct sun blocked and glass temperature,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,9.5,33.99,62,6.2,9,14,51,8.8
+4177,2692,Bike panniers,Load on each side and left-right balance,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4179,2797,Bike route card,Grade of the next climb and distance to it,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4218,2666,Car armrest console,Contents by compartment and coins held,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4219,2640,Car door edge guard,Impacts on the door edge and guard in place,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4220,7180,Car seat gap pocket,"Items caught in the pocket, by slot",Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4221,2780,Car sick bag,Bags remaining in the seat pocket,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4222,2721,Car visor organizer,Cards and receipts held and the garage door code card present,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4229,2667,Center console tray,Coins in the tray by value,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4368,2702,Longboard truck,Truck tightness setting and bushing wear,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4410,2673,Parking spot cone,Minutes the space has been held and for whom,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4479,2703,Skate wheel,Kilometers on the wheel and position in the rotation,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4484,2734,Snow brush scraper,Ice thickness on the glass and minutes scraping,Car and commute,Car,original,Daily,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,13,51,10.3
+4538,2788,Valet key tag,Car ready or being fetched and the ticket number,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4620,2695,Tandem bike stoker bar,Rear rider cadence and a stop-pedaling signal from the front,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,3,4,5,7,4,3,3,4,49.1,9.5,34.99,63,6.2,9,14,44,8.6
+4680,2778,Car blanket,"Blanket in the car or removed, as part of the winter kit",Car and commute,Car,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
+4799,2769,Ski rack,Skis loaded and rack locked or not,Car and commute,Car,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
+4816,2767,Tow hitch lock,Hitch lock engaged or open,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4939,7175,Car trunk net,Net hooked and groceries held or shifting,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4940,2738,Car wash mitt,Washes since the mitt was cleaned and grit detected,Car and commute,Car,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+4942,2739,Car wax tin,Date last waxed and the next due,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5316,873,Ride-share tote,Orders carried today and minutes on the current one,Car and commute,On the road,original,Daily,Handheld,Dry indoor,3,4,4,5,7,3,5,5,47.1,7.5,26.99,62,3.5,8,18,63,11.1
+5490,2641,Car door pocket,Items in the pocket and days since it was emptied,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,4,6,7,4,2,3,4,46.9,9.0,32.99,63,5.7,8,14,44,6.1
+5499,2722,Visor mirror,Mirror cover open or closed while driving,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,4,6,7,4,2,3,4,46.9,7.0,25.99,64,6.2,8,9,44,7.7
+5909,7186,Student driver sign,Supervised hours driven with the sign on,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+6593,914,Toll ticket,Entry point and fare due at the next exit,Car and commute,On the road,original,Weekly,Pocket,Dry indoor,3,4,4,5,7,3,4,5,44.0,5.5,19.99,63,4.1,8,22,63,15.0
+6596,2792,Bike seat cover,Seat cover on and seat wet or dry,Car and commute,Car,original,Daily,Handheld,Wet / splash,2,3,5,7,4,2,3,4,44.0,8.5,29.99,62,6.2,9,16,39,6.7
+6601,2764,Car emblem,Model year and vehicle age,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,9.5,33.99,62,6.2,9,14,39,5.9
+6610,2793,Loud bike bell,Rings this ride and sound level,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,7.5,26.99,62,6.8,9,9,39,7.4
+6618,2718,Steering wheel spinner,Spinner secure and turns this trip,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,7.5,26.99,62,6.8,9,9,39,7.4
+6622,2696,Unicycle seat,Minutes ridden and dismounts,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,44.0,9.5,33.99,62,6.2,9,14,39,5.9
+6788,7192,Car wash brush,Washes since rinsed clean and bristle grit detected,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,10.5,37.99,63,7.3,11,29,46,2.6
+7753,920,Car floor mat,Mud and water collected in the mat,Car and commute,On the road,original,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,6,43.6,7.5,26.99,62,3.5,8,18,69,7.4
+7791,928,Car air freshener,Scent strength remaining and days since fitted,Car and commute,On the road,original,Daily,Pocket,Dry indoor,2,3,4,6,8,2,4,5,42.9,5.5,18.99,61,4.1,8,11,64,10.5
+7973,2689,Bike fender,Wet kilometers ridden and spray clearance,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
+7978,2742,Car crumb tray,Fill level and date emptied,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
+7979,2724,Car door sill,Entries since vacuuming and mud detected,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,7.5,25.99,61,6.8,9,9,39,7.7
+7980,2735,Car ice scraper mitt,Windows cleared this winter and outside temperature,Car and commute,Car,original,Daily,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,13,39,7.1
+7981,2670,Car tissue box,Tissues remaining and cabin humidity,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
+7991,2800,Commuter shoe bag,Office shoes packed or missing,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,7.5,25.99,61,6.8,9,9,39,7.7
+7997,2719,Dashboard cover,Dash surface temperature and sun hours today,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
+8010,944,Kickstand,Lean angle and tip-over warning,Car and commute,On the road,original,Daily,Pocket,Outdoor / UV,2,3,4,5,8,3,4,5,42.0,8.0,26.99,60,7.3,10,9,64,7.4
+8011,2781,Kids car tray,Crayons and games present on the tray,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,42.0,9.5,32.99,61,6.2,9,14,39,6.1
+8129,970,Car seat organizer,Pocket contents and tablet charge level,Car and commute,On the road,original,Daily,Handheld,Dry indoor,2,3,4,5,7,2,4,5,40.9,7.5,25.99,61,3.5,8,18,58,7.7
+8186,2801,Bike commute sock bag,Fresh socks packed and pairs left at the office,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8189,2795,Bike kickstand plate,Time parked and ground firm or soft,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8238,7184,Car air vent shade,Vent air temperature and rear seat temperature,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8239,2712,Car coat hook,Coat hung or left behind,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8240,7182,Car coin holder,Coins in the holder and slots empty,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8241,7412,Car console coin tray,Coins in the tray and enough for the toll,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8242,7172,Car door bin,Bottles stored and age of the oldest,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8243,7414,Car hanging trash bag,Bag fill level and trips since emptied,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8244,7174,Car headrest hook,Bag weight on the hook and limit,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8245,7410,Car key cover,Button presses today and fob battery,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8246,7181,Car organizer (front seat),Items in each pocket,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8247,7173,Car seat back hook,Bags hung and total weight,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8248,7416,Car seat cushion (lumbar),Hours driven today and posture pressure,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8249,7411,Car spot keychain tag,Level and space number where the car is parked,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8250,7417,Car steering wheel desk,Desk stowed before driving and minutes used,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8251,7183,Car sunglasses clip,Glasses clipped or missing,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8252,7415,Car tissue holder (visor),Tissues left in the visor pack,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8468,7413,Kids seat back organizer,Toys and books present in the pockets,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8517,2762,Mud flap bracket,Stone strikes this trip and flap attached,Car and commute,Car,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8666,2799,Skate stopper,Brake pad wear and stops this ride,Car and commute,Car,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8868,2741,Wheel cleaner brush,Wheels cleaned this wash,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,5,6,4,2,3,4,40.0,9.5,32.99,61,6.2,9,29,39,6.1
+8874,991,Car trash bag,Bag fill percent and tie-off reminder,Car and commute,On the road,original,Daily,Handheld,Dry indoor,2,3,4,5,8,2,3,5,39.8,7.5,25.99,61,3.5,8,18,64,7.7
+9055,7177,Car cargo divider,Items held and divider locked,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9056,2740,Car drying towel,Washes used and damp or dry,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9057,7178,Car floor liner,Water or mud depth in the liner,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9058,7179,Car seat protector (dog),Fur level and date shaken out,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9059,7419,Car tow strap bag,Strap present and rated load,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9060,7176,Car trunk mat,Spill detected and date rinsed,Car and commute,Car,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9359,2766,Hitch cover,Cover on or off and tows this year,Car and commute,Car,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9992,1045,Mud flap,Stone strikes today and flap height,Car and commute,On the road,original,Weekly,Handheld,Outdoor / UV,1,3,3,5,8,2,3,5,33.6,10.5,35.99,61,7.3,11,29,64,2.8

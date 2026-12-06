@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LCDs On Everything - moving to Qwen 4</title>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+<style>
+/* The stream while the system is rebuilt (out/construction.json; forge/dash.py serves this instead of _dash.html).
+   A crane lowers Qwen 4 into place as the migration steps finish; the old models go in the dumpster one by one. */
+@font-face{font-family:Arch;src:url(/fonts/Archivo_wght_800_.ttf) format("truetype");font-weight:800}
+@font-face{font-family:Arch;src:url(/fonts/Archivo_wght_500_.ttf) format("truetype");font-weight:500}
+:root{--brand:Michroma,Arch,system-ui,sans-serif;--ink:#fff7ec;--muted:#ffd9c6;--dim:rgba(255,230,215,.62);--gold:#ffc857;--coral:#ff7a59;--pink:#ff4f8b;--aqua:#4fd1e8;--green:#57e389;--red:#ff4d5e;--glass:rgba(22,12,44,.5);--line:rgba(255,214,196,.22);--u:calc(100vw/1920)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#140a26;color:var(--ink);font:500 calc(var(--u)*20)/1.35 Arch,system-ui,sans-serif}
+body{background:radial-gradient(ellipse at 50% 120%,#ff8a5c 0,#c2416b 22%,#4a1f5e 48%,#160b2b 78%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,214,196,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,214,196,.05) 1px,transparent 1px);background-size:calc(var(--u)*64) calc(var(--u)*64)}
+header{position:absolute;left:calc(var(--u)*28);right:calc(var(--u)*28);top:calc(var(--u)*18);height:calc(var(--u)*86);display:flex;align-items:center;gap:calc(var(--u)*22);padding:0 calc(var(--u)*26);background:var(--glass);border:1px solid var(--line);border-radius:calc(var(--u)*18)}
+.maker{font:400 calc(var(--u)*13)/1 var(--brand);letter-spacing:.42em;color:var(--muted);margin-bottom:calc(var(--u)*8)}
+.logo{font:400 calc(var(--u)*30)/1 var(--brand);background:linear-gradient(90deg,#ffe08a,#ff9a62 45%,#ff4f8b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{font:800 calc(var(--u)*17)/1 Arch,sans-serif;letter-spacing:.14em;padding:calc(var(--u)*10) calc(var(--u)*16) calc(var(--u)*9);border-radius:999px;color:#1a0d2e;background:var(--gold)}
+.pill.red{background:var(--red);color:#fff;animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.45}}
+.htitle{font:400 calc(var(--u)*34)/1 var(--brand);letter-spacing:.02em;margin-left:calc(var(--u)*8)}
+.htitle b{color:var(--gold);font-weight:400}
+.gpu{margin-left:auto;text-align:right;font-size:calc(var(--u)*17);color:var(--dim)}.gpu b{color:var(--ink)}
+main{position:absolute;left:calc(var(--u)*28);top:calc(var(--u)*120);width:calc(var(--u)*1220);height:calc(var(--u)*700);background:rgba(10,5,24,.42);border:1px solid var(--line);border-radius:calc(var(--u)*22);overflow:hidden}
+main svg{position:absolute;inset:0;width:100%;height:100%}
+.big{position:absolute;left:calc(var(--u)*40);top:calc(var(--u)*30);font:400 calc(var(--u)*58)/1.02 var(--brand);text-shadow:0 calc(var(--u)*4) calc(var(--u)*24) rgba(255,90,90,.45)}
+.big small{display:block;font:500 calc(var(--u)*24)/1.3 Arch,sans-serif;color:var(--muted);margin-top:calc(var(--u)*14);text-shadow:none;max-width:calc(var(--u)*470)}
+aside{position:absolute;right:calc(var(--u)*28);top:calc(var(--u)*120);width:calc(var(--u)*612);height:calc(var(--u)*700);background:var(--glass);border:1px solid var(--line);border-radius:calc(var(--u)*22);padding:calc(var(--u)*28) calc(var(--u)*30)}
+aside h2{margin:0 0 calc(var(--u)*6);font:400 calc(var(--u)*30)/1.1 var(--brand);color:var(--gold)}
+aside p.sub{margin:0 0 calc(var(--u)*18);color:var(--muted);font-size:calc(var(--u)*19)}
+.step{display:flex;gap:calc(var(--u)*16);align-items:flex-start;padding:calc(var(--u)*11) 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.box{flex:none;width:calc(var(--u)*34);height:calc(var(--u)*34);border-radius:calc(var(--u)*9);border:calc(var(--u)*3) solid rgba(255,255,255,.35);display:grid;place-items:center;font:800 calc(var(--u)*22)/1 Arch,sans-serif;margin-top:calc(var(--u)*2)}
+.step.done .box{background:var(--green);border-color:var(--green);color:#0c2a17}
+.step.active .box{border-color:var(--gold);border-top-color:transparent;border-radius:50%;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.step .t{font:800 calc(var(--u)*23)/1.15 Arch,sans-serif}.step.todo .t{color:var(--dim)}
+.step .n{font-size:calc(var(--u)*17);color:var(--muted);margin-top:calc(var(--u)*3)}
+.nums{display:flex;gap:calc(var(--u)*14);margin-top:calc(var(--u)*18)}
+.num{flex:1;background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:calc(var(--u)*14);padding:calc(var(--u)*12) calc(var(--u)*14)}
+.num b{display:block;font:400 calc(var(--u)*34)/1.05 var(--brand);color:#fff;font-variant-numeric:tabular-nums}.num span{font:800 calc(var(--u)*13)/1 Arch,sans-serif;letter-spacing:.14em;color:var(--dim)}
+#cap{position:absolute;left:calc(var(--u)*28);right:calc(var(--u)*28);top:calc(var(--u)*838);height:calc(var(--u)*92);display:flex;align-items:center;gap:calc(var(--u)*20);padding:0 calc(var(--u)*26);background:var(--glass);border:1px solid var(--line);border-radius:calc(var(--u)*18)}
+#cap .who{flex:none;width:calc(var(--u)*62);height:calc(var(--u)*62);border-radius:50%;background:var(--gold);color:#1a0d2e;display:grid;place-items:center;font:800 calc(var(--u)*24)/1 Arch,sans-serif}
+#capTxt{font:800 calc(var(--u)*30)/1.2 Arch,sans-serif;transition:opacity .4s}
+.tape{position:absolute;left:-5%;right:-5%;height:calc(var(--u)*40);background:repeating-linear-gradient(-45deg,#ffc400 0 calc(var(--u)*40),#1a1206 calc(var(--u)*40) calc(var(--u)*80));display:flex;align-items:center;overflow:hidden;box-shadow:0 calc(var(--u)*4) calc(var(--u)*18) rgba(0,0,0,.4)}
+.tape span{white-space:nowrap;font:800 calc(var(--u)*18)/1 Arch,sans-serif;letter-spacing:.3em;color:#1a1206;background:#ffc400;padding:calc(var(--u)*6) calc(var(--u)*18);margin-right:calc(var(--u)*120)}
+.tape .run{display:flex;animation:slide 22s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+#tape1{top:calc(var(--u)*945);transform:rotate(-1deg)}
+#fine{position:absolute;left:calc(var(--u)*28);right:calc(var(--u)*28);bottom:calc(var(--u)*8);font-size:calc(var(--u)*15);color:var(--dim);line-height:1.35}
+/* the scene */
+.swing{transform-origin:0 0;animation:swing 4.6s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-2.2deg)}50%{transform:rotate(2.2deg)}}
+.glow{filter:drop-shadow(0 0 10px #ffc857) drop-shadow(0 0 26px #ff7a59)}
+.bob{animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.crate{transition:transform 1.4s cubic-bezier(.5,-0.6,.6,1),opacity .6s 1.2s}
+.crate.gone{opacity:0}
+.puff{opacity:0}.puff.go{animation:puff 1.2s ease-out}
+@keyframes puff{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
+.beacon{animation:beac 1s steps(2) infinite}@keyframes beac{50%{fill:#7a2a00}}
+.lcdtxt{font:800 13px/1 Arch,sans-serif;fill:#7dffb4}
+.cratetxt{font:800 15px/1 Arch,sans-serif;fill:#2a1a08}
+.signtxt{font:400 52px/1 Michroma,Arch,sans-serif;fill:#1a0d2e}
+.smalltxt{font:800 16px/1 Arch,sans-serif;fill:#ffd9c6;letter-spacing:.12em}
+</style>
+</head>
+<body>
+<div class="grid"></div>
+<header>
+  <div><div class="maker">MEATBAG LABS</div><div class="logo">LCDs On Everything</div></div>
+  <span class="pill red">UNDER CONSTRUCTION</span>
+  <div class="htitle">Moving to <b>Qwen 4</b></div>
+  <div class="gpu" id="gpu"></div>
+</header>
+
+<main>
+  <svg viewBox="0 0 1220 700" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <!-- ground -->
+    <rect x="0" y="610" width="1220" height="90" fill="#1d0f33"/>
+    <rect x="0" y="606" width="1220" height="6" fill="#ffc857" opacity=".55"/>
+    <!-- crane: mast, jib, counter-jib, cab -->
+    <g id="crane" transform="translate(0 40)">
+      <g fill="none" stroke="#ffc857" stroke-width="5">
+        <path d="M1050 570 V120 M1090 570 V120"/>
+        <path d="M1090 560 L1050 520 M1050 520 L1090 480 M1090 480 L1050 440 M1050 440 L1090 400 M1090 400 L1050 360 M1050 360 L1090 320 M1090 320 L1050 280 M1050 280 L1090 240 M1090 240 L1050 200 M1050 200 L1090 160 M1090 160 L1050 120" stroke-width="3"/>
+        <path d="M560 120 H1190 M560 150 H1050" />
+        <path d="M590 150 L630 120 L670 150 L710 120 L750 150 L790 120 L830 150 L870 120 L910 150 L950 120 L990 150 L1030 120" stroke-width="3"/>
+        <path d="M1070 120 L1070 60 M1070 60 L570 120 M1070 60 L1190 120"/>
+      </g>
+      <rect x="1120" y="122" width="70" height="46" fill="#4fd1e8" opacity=".85" rx="4"/>
+      <rect x="1130" y="150" width="56" height="40" fill="#2a1a46" rx="4"/>
+      <circle cx="1070" cy="54" r="9" class="beacon" fill="#ff4d5e"/>
+      <!-- trolley + cable + the sign -->
+      <g id="trolley" transform="translate(840 150)">
+        <rect x="-22" y="-6" width="44" height="14" fill="#ffc857" rx="3"/>
+        <line id="cable" x1="0" y1="8" x2="0" y2="100" stroke="#ffd9c6" stroke-width="3"/>
+        <g id="load" transform="translate(0 100)">
+          <g class="swing">
+            <path d="M0 0 L-12 14 M0 0 L12 14" stroke="#ffd9c6" stroke-width="3"/>
+            <circle cx="0" cy="0" r="7" fill="#ffd9c6"/>
+            <path d="M0 14 L-140 46 M0 14 L140 46" stroke="#ffd9c6" stroke-width="2"/>
+            <g class="glow">
+              <rect x="-160" y="46" width="320" height="104" rx="18" fill="#ffc857"/>
+              <text x="0" y="120" text-anchor="middle" class="signtxt">QWEN 4</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <!-- the pedestal where the brain goes -->
+    <g transform="translate(840 0)">
+      <rect x="-110" y="560" width="220" height="50" rx="8" fill="#2a1a46" stroke="#ff7a59" stroke-width="3"/>
+      <text x="0" y="593" text-anchor="middle" class="smalltxt" style="font-size:14px">THE BRAIN GOES HERE</text>
+    </g>
+    <!-- cones -->
+    <g fill="#ff7a59">
+      <path d="M996 610 L1012 560 L1028 610Z"/>
+    </g>
+    <g fill="#fff7ec"><rect x="1003" y="586" width="18" height="6"/></g>
+    <!-- dumpster -->
+    <g transform="translate(40 470)">
+      <path d="M0 40 L20 140 H250 L270 40Z" fill="#2f8a5a" stroke="#174d31" stroke-width="4"/>
+      <rect x="-6" y="28" width="282" height="18" rx="5" fill="#246b45"/>
+      <text x="135" y="105" text-anchor="middle" style="font:800 22px Arch,sans-serif;fill:#d9ffe8;letter-spacing:.12em">RETIRED</text>
+      <circle cx="50" cy="146" r="10" fill="#111"/><circle cx="220" cy="146" r="10" fill="#111"/>
+      <g id="puff" class="puff" style="transform-origin:135px 20px"><circle cx="110" cy="12" r="26" fill="#ffd9c6" opacity=".8"/><circle cx="150" cy="4" r="30" fill="#ffd9c6" opacity=".7"/><circle cx="175" cy="22" r="20" fill="#ffd9c6" opacity=".7"/>
+        <text x="140" y="16" text-anchor="middle" style="font:800 22px Arch,sans-serif;fill:#3a1a2a">BONK</text></g>
+    </g>
+    <!-- pallet of old models (filled by script) -->
+    <rect x="330" y="600" width="1" height="1" fill="none"/>
+    <g id="crates"></g>
+    <!-- the smart plunger in a hard hat -->
+    <g transform="translate(1150 400)">
+      <g class="bob">
+        <rect x="-6" y="30" width="12" height="150" rx="5" fill="#c98a4b"/>
+        <path d="M-58 200 Q0 128 58 200 Z" fill="#ff4f8b"/>
+        <rect x="-42" y="40" width="84" height="64" rx="10" fill="#111" stroke="#ffd9c6" stroke-width="3"/>
+        <text id="plcd" x="0" y="80" text-anchor="middle" class="lcdtxt">BRB</text>
+        <path d="M-34 30 Q0 -12 34 30 Z" fill="#ffc857"/><rect x="-42" y="26" width="84" height="8" rx="4" fill="#ffb020"/>
+        <g transform="translate(-86 52) rotate(-8)">
+          <rect x="-4" y="0" width="8" height="120" fill="#888"/>
+          <rect x="-46" y="-56" width="92" height="56" rx="6" fill="#ff7a59"/>
+          <text x="0" y="-20" text-anchor="middle" style="font:800 24px Arch,sans-serif;fill:#fff">SLOW</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <div class="big">PARDON OUR DUST<small>One model is taking over every job on this stream: the judging, the CAD, the design review. Back soon, live, all Qwen 4.</small></div>
+</main>
+
+<aside>
+  <h2>THE MOVE, LIVE</h2>
+  <p class="sub">Ticked off as it happens.</p>
+  <div id="steps"></div>
+  <div class="nums">
+    <div class="num"><b id="nGB">0</b><span>GB OF OLD MODELS GONE</span></div>
+    <div class="num"><b id="nBench">-</b><span>QWEN 4 ON STEVEBENCH</span></div>
+  </div>
+</aside>
+
+<div id="cap"><div class="who">VV</div><div id="capTxt"></div></div>
+<div class="tape" id="tape1"><div class="run" id="tapeRun"></div></div>
+<div id="fine"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s);
+let C=null,crateState={},lastSteps="";
+const GAGS=[
+ "Removing three Qwen 3s. Installing one Qwen 4. Net Qwens: down. Net brains: up.",
+ "Qwen 4 went 5 for 6 on SteveBench last night. The old models are being told gently.",
+ "No plungers were harmed during this transition.",
+ "Estimated time remaining: yes.",
+ "3 billion active parameters. That is more than the plunger has.",
+ "The 10,000 ideas stay. Everything they turned into goes in the dumpster. We start over, live.",
+ "Every render gets judged again, by a brand new judge. Grudges are not carried over.",
+ "The CAD models are being rebuilt from scratch, in build123d, by a model that can see them.",
+ "Hard hats required beyond this point. The plunger brought its own.",
+ "If you hear hammering, that is just the GPU fans.",
+ "Under new management. Same LCDs. More of them."];
+let gi=Math.floor(Math.random()*GAGS.length);
+function gag(){const t=$("#capTxt");t.style.opacity=0;setTimeout(()=>{t.textContent=(C&&C.say)||GAGS[gi++%GAGS.length];t.style.opacity=1},420)}
+const LCD=["BRB","SWAPPING","QWEN 4","HOLD ON","5 OF 6!","NEW JUDGE","BUILD123D","HARD HAT"];let li=0;
+setInterval(()=>{$("#plcd").textContent=LCD[li++%LCD.length]},1700);
+function tape(){const r=$("#tapeRun");const msg=["CAUTION","MOVING TO QWEN 4","CAUTION","BRAIN TRANSPLANT IN PROGRESS","CAUTION","BACK SOON, LIVE"];
+  for(let k=0;k<2;k++)for(const m of msg){const s=document.createElement("span");s.textContent=m;r.appendChild(s)}}
+tape();
+function crates(list){const g=$("#crates");
+  list.forEach((c,i)=>{let el=crateState[c.name];
+    if(!el){const x=322+(i%4)*100,y=560-Math.floor(i/4)*48;
+      el=document.createElementNS("http://www.w3.org/2000/svg","g");el.setAttribute("class","crate");el.dataset.x=x;el.dataset.y=y;el.style.transform=`translate(${x}px,${y}px)`;
+      const r=document.createElementNS("http://www.w3.org/2000/svg","rect");r.setAttribute("width",96);r.setAttribute("height",44);r.setAttribute("rx",5);r.setAttribute("fill","#d9a05b");r.setAttribute("stroke","#7a4a1c");r.setAttribute("stroke-width",3);
+      const t=document.createElementNS("http://www.w3.org/2000/svg","text");t.setAttribute("x",48);t.setAttribute("y",28);t.setAttribute("text-anchor","middle");t.setAttribute("class","cratetxt");t.textContent=c.name.length>12?c.name.slice(0,11)+"..":c.name;
+      el.append(r,t);g.appendChild(el);crateState[c.name]=el;el.dataset.gone="0"}
+    if(c.gone&&el.dataset.gone==="0"){el.dataset.gone="1";const d=(i%4)*260;setTimeout(()=>{el.style.transform="translate(140px,430px) rotate(-200deg) scale(.6)";el.classList.add("gone");
+      setTimeout(()=>{const p=$("#puff");p.classList.remove("go");void p.getBBox();p.classList.add("go")},1100)},d)}})}
+function steps(list){const k=JSON.stringify(list);if(k===lastSteps)return;lastSteps=k;const box=$("#steps");box.textContent="";
+  for(const s of list){const d=document.createElement("div");d.className="step "+(s.state||"todo");const b=document.createElement("div");b.className="box";b.textContent=s.state==="done"?"✓":"";
+    const w=document.createElement("div");const t=document.createElement("div");t.className="t";t.textContent=s.label;w.appendChild(t);
+    if(s.note){const n=document.createElement("div");n.className="n";n.textContent=s.note;w.appendChild(n)}d.append(b,w);box.appendChild(d)}}
+function lower(frac){/* the sign comes down onto the pedestal as the steps finish */const L=100+Math.round(115*Math.max(0,Math.min(1,frac)));
+  $("#cable").setAttribute("y2",L);$("#load").setAttribute("transform",`translate(0 ${L})`)}
+async function poll(){
+  try{const r=await fetch("/api/construction",{cache:"no-store"});const d=await r.json();
+    if(!d.on){location.reload();return}
+    C=d;steps(d.steps||[]);crates(d.crates||[]);
+    const done=(d.steps||[]).filter(s=>s.state==="done").length,n=(d.steps||[]).length||1;lower(done/n);
+    $("#nGB").textContent=Math.round(d.freed_gb||0);$("#nBench").textContent=d.bench||"-";
+  }catch(e){}
+  try{const r=await fetch("/api/state?since=9e12&bc=1",{cache:"no-store"});const s=await r.json();
+    const g=s.gpu;$("#gpu").textContent="";if(g){$("#gpu").append("RTX 4090  ");for(const [v,u] of [[Math.round(g.util),"%  "],[Math.round(g.temp)," C  "],[Math.round(g.power)," W"]]){const b=document.createElement("b");b.textContent=v;$("#gpu").append(b,u)}}
+    if(s.fine){$("#fine").textContent="";for(const l of s.fine){const d=document.createElement("div");d.textContent=l;$("#fine").appendChild(d)}}
+  }catch(e){}
+}
+poll();setInterval(poll,3000);gag();setInterval(gag,9000);
+</script>
+</body>
+</html>

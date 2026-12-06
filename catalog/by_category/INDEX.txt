@@ -1,13 +1,13 @@
 CATEGORIES (items, best rank, file)
 
   428  best #59    Office and school  ->  office-and-school.csv
-  388  best #435   Edible  ->  edible.csv
+  388  best #461   Edible  ->  edible.csv
   386  best #358   Wild cards  ->  wild-cards.csv
   382  best #2     Kitchen tools  ->  kitchen-tools.csv
   296  best #41    Hobbies and entertainment  ->  hobbies-and-entertainment.csv
   295  best #40    Fitness and sports  ->  fitness-and-sports.csv
   257  best #25    Garden and yard  ->  garden-and-yard.csv
-  254  best #900   Party and holidays  ->  party-and-holidays.csv
+  254  best #899   Party and holidays  ->  party-and-holidays.csv
   250  best #28    Home infrastructure  ->  home-infrastructure.csv
   249  best #51    Bathroom  ->  bathroom.csv
   242  best #7     Car and commute  ->  car-and-commute.csv
@@ -25,7 +25,7 @@ CATEGORIES (items, best rank, file)
   183  best #91    Public and city  ->  public-and-city.csv
   181  best #1316  Music and art  ->  music-and-art.csv
   180  best #12    Pets  ->  pets.csv
-  179  best #612   Nature and found objects  ->  nature-and-found-objects.csv
+  179  best #615   Nature and found objects  ->  nature-and-found-objects.csv
   178  best #47    Living room  ->  living-room.csv
   173  best #81    Workplace and warehouse  ->  workplace-and-warehouse.csv
   164  best #133   Car and travel  ->  car-and-travel.csv
@@ -33,31 +33,31 @@ CATEGORIES (items, best rank, file)
   148  best #396   Farm and ranch  ->  farm-and-ranch.csv
   147  best #255   Clothing and accessories  ->  clothing-and-accessories.csv
   142  best #725   Bathroom oddities  ->  bathroom-oddities.csv
-  141  best #165   Construction and trades  ->  construction-and-trades.csv
+  141  best #164   Construction and trades  ->  construction-and-trades.csv
   139  best #82    Beauty and grooming  ->  beauty-and-grooming.csv
   139  best #271   Public and civic  ->  public-and-civic.csv
   137  best #642   Work and industrial  ->  work-and-industrial.csv
   133  best #745   Pets and farm  ->  pets-and-farm.csv
-  124  best #886   Garden and yard oddities  ->  garden-and-yard-oddities.csv
+  124  best #887   Garden and yard oddities  ->  garden-and-yard-oddities.csv
   118  best #382   Camping and outdoors  ->  camping-and-outdoors.csv
   117  best #874   Laundry and closet oddities  ->  laundry-and-closet-oddities.csv
   110  best #177   Mail and paper goods  ->  mail-and-paper-goods.csv
   108  best #183   Travel and luggage  ->  travel-and-luggage.csv
   100  best #58    Medical facility  ->  medical-facility.csv
-   97  best #46    Shopping and retail  ->  shopping-and-retail.csv
-   94  best #64    Weekly rituals and seasonal  ->  weekly-rituals-and-seasonal.csv
-   91  best #216   Laboratory and science  ->  laboratory-and-science.csv
-   83  best #191   Boating and fishing  ->  boating-and-fishing.csv
-   79  best #569   Emergency and safety  ->  emergency-and-safety.csv
-   69  best #572   Accessibility aids  ->  accessibility-aids.csv
-   60  best #218   Auto shop  ->  auto-shop.csv
-   55  best #60    Senior living  ->  senior-living.csv
-   50  best #1469  Cycling  ->  cycling.csv
-   50  best #1489  Winter and snow  ->  winter-and-snow.csv
-   49  best #593   Bakery and cafe  ->  bakery-and-cafe.csv
-   49  best #1171  Library and books  ->  library-and-books.csv
-   44  best #548   Bar and nightlife  ->  bar-and-nightlife.csv
-   40  best #605   Religious and ceremonial  ->  religious-and-ceremonial.csv
-   40  best #1016  Weddings and events  ->  weddings-and-events.csv
-   40  best #1072  Indoor plants  ->  indoor-plants.csv
-   39  best #477   Home brewing and wine  ->  home-brewing-and-wine.csv
+  97   best #46    Shopping and retail  ->  shopping-and-retail.csv
+  94   best #64    Weekly rituals and seasonal  ->  weekly-rituals-and-seasonal.csv
+  91   best #216   Laboratory and science  ->  laboratory-and-science.csv
+  83   best #191   Boating and fishing  ->  boating-and-fishing.csv
+  79   best #569   Emergency and safety  ->  emergency-and-safety.csv
+  69   best #572   Accessibility aids  ->  accessibility-aids.csv
+  60   best #218   Auto shop  ->  auto-shop.csv
+  55   best #60    Senior living  ->  senior-living.csv
+  50   best #1471  Cycling  ->  cycling.csv
+  50   best #1493  Winter and snow  ->  winter-and-snow.csv
+  49   best #593   Bakery and cafe  ->  bakery-and-cafe.csv
+  49   best #1173  Library and books  ->  library-and-books.csv
+  44   best #548   Bar and nightlife  ->  bar-and-nightlife.csv
+  40   best #604   Religious and ceremonial  ->  religious-and-ceremonial.csv
+  40   best #1020  Weddings and events  ->  weddings-and-events.csv
+  40   best #1075  Indoor plants  ->  indoor-plants.csv
+  39   best #477   Home brewing and wine  ->  home-brewing-and-wine.csv

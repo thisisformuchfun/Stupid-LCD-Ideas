@@ -7,7 +7,7 @@ Long single jobs (a 3D mesh, a CAD batch) wait for target - 3 before they start,
 A power cap (set_power_cap.bat, one admin prompt) does the same job more efficiently; the governor still guards the ceiling.
 The state goes to out/thermal.json for the live view."""
 import json, os, time
-from .util import cfg, log, out, event
+from .util import cfg, log, out, event, jsave
 from . import thermal_lite
 
 _S = {"p": 0.0, "paused": 0.0, "since": time.time(), "w": 0.0, "stops": 0, "lastlog": 0.0, "hot": 0}
@@ -15,7 +15,7 @@ _S = {"p": 0.0, "paused": 0.0, "since": time.time(), "w": 0.0, "stops": 0, "last
 
 def _cfg():
     c = cfg().get("thermal") or {}
-    tmax, target = float(c.get("max_c", 75)), float(c.get("target_c", 71))
+    tmax, target = float(c.get("max_c", 75)), float(c.get("target_c", 69))
     os.environ["LCD_TMAX"] = str(tmax); os.environ["LCD_TTARGET"] = str(target)   # for the CAD workers
     return bool(c.get("enabled", True)), tmax, target
 
@@ -25,8 +25,8 @@ def _note(t, pw, tmax, target, msg=None):
     if msg or now - _S["w"] > 10:
         _S["w"] = now
         try:
-            json.dump({"t": now, "temp": t, "power": pw, "max": tmax, "target": target, "duty": round(_S["p"], 3),
-                       "paused": round(_S["paused"]), "since": _S["since"], "stops": _S["stops"]}, open(out("thermal.json"), "w"))
+            jsave(out("thermal.json"), {"t": now, "temp": t, "power": pw, "max": tmax, "target": target, "duty": round(_S["p"], 3),
+                                        "paused": round(_S["paused"]), "since": _S["since"], "stops": _S["stops"]}, compact=True)
         except Exception:
             pass
     if msg and now - _S["lastlog"] > 120:
@@ -43,7 +43,8 @@ def gate(work_s=None, long=False):
     if t is None:
         return 0.0
     waited = 0.0
-    if t >= tmax - 1 or (long and t > target - 3):
+    hit_ceil = t >= tmax - 1
+    if hit_ceil or (long and t > target - 3):
         # at the ceiling (or before a long job): wait it out. This card sheds heat in seconds, so it is a short wait.
         t0 = time.time(); goal = target - 3
         while time.time() - t0 < 180:
@@ -52,9 +53,14 @@ def gate(work_s=None, long=False):
             if t is None or t <= goal:
                 break
         waited = time.time() - t0; _S["paused"] += waited
-        if not long:
+        now_str = f"{t:.0f} C" if t is not None else "unknown"
+        if hit_ceil:
             _S["stops"] += 1
-            _note(t, pw, tmax, target, f"GPU reached {tmax - 1:.0f} C, cooled for {waited:.0f}s (now {t:.0f} C)")
+            _note(t, pw, tmax, target, f"GPU reached {tmax - 1:.0f} C, cooled for {waited:.0f}s (now {now_str})")
+        elif t is not None and t > goal and waited >= 175:
+            _note(t, pw, tmax, target, f"GPU stayed above {goal:.0f} C after 180s cool-down (now {now_str})")
+        else:
+            _note(t, pw, tmax, target)
         return waited
     # proportional pause: each degree over target adds 30% of the unit's own time (no wind-up: the GPU's temperature
     # answers within seconds, so the next reading already shows the effect)
@@ -77,6 +83,7 @@ def report(f, t):
 
 def status():
     try:
-        return json.load(open(out("thermal.json")))
+        with open(out("thermal.json"), encoding="utf-8") as f:
+            return json.load(f)
     except Exception:
         return None

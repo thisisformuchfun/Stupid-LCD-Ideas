@@ -1,213 +1,213 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-32,29,Running sneakers,Miles on this pair and replace-at-400 countdown,Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,8,7,8,6,6,7,7,82.0,7.0,29.99,68,3.5,5,16,77,23.3
-34,31,Wallet,"Weekly budget left, cash on hand, lost-wallet beep",Clothing and wearables,On you,original,Many times a day,Pocket,Worn / skin,7,8,7,7,6,6,7,7,82.0,5.0,20.99,68,4.1,5,5,77,33.3
-57,46,Bike helmet,"Impact log, replace-after-crash alert, ride time",Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,7,8,6,7,6,8,6,7,79.6,9.0,37.99,68,5.7,8,14,77,18.4
-104,77,Hard hat,"Hours on site, impact log and heat stress",Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,7,7,6,6,6,8,7,7,77.3,9.0,35.99,66,5.7,8,14,72,19.4
-109,80,Keyring,Which key is which and lost-keys beep,Clothing and wearables,On you,original,Many times a day,Pocket,Worn / skin,6,7,7,7,7,6,6,7,76.9,5.0,20.99,68,4.1,5,5,78,28.6
-113,84,Backpack,"Shoulder load, forgotten-item checklist, laptop-inside check",Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,7,7,7,6,5,6,7,76.4,7.0,28.99,67,3.5,5,16,72,24.1
-132,91,Hearing protection earmuffs,Noise dose today in dB,Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,7,6,6,6,8,6,7,76.2,7.5,29.99,66,4.1,7,16,72,23.3
-144,98,Medical ID bracelet,Rotating allergy and condition info,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,7,7,5,6,6,8,7,7,75.8,6.0,23.99,66,5.2,8,10,72,29.2
-158,104,Knee brace,Bend angle and rehab rep count,Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,7,6,6,7,7,6,7,75.1,7.5,29.99,66,4.1,7,16,78,23.3
-172,114,Suitcase,Weight before the airport and overweight warning,Clothing and wearables,On you,original,Weekly,Large,Worn / skin,8,8,7,7,6,4,6,5,74.7,11.0,45.99,68,3.5,5,65,77,17.4
-181,120,Insoles,Pressure hot spots for diabetic feet and step count,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,7,7,5,6,7,8,7,6,74.4,6.0,23.99,66,5.2,8,10,78,29.2
-222,144,Sunglasses,UV index on the arm and time in sun,Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,6,7,6,7,6,6,6,7,73.3,9.0,36.99,67,5.7,8,14,72,16.2
-224,146,Carry-on bag,Weight limit check and gate info,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,7,7,7,7,6,5,6,6,73.1,7.0,28.99,67,3.5,5,32,72,24.1
-226,148,Umbrella,Rain forecast on the handle and left-behind beep,Clothing and wearables,On you,original,Weekly,Handheld,Outdoor / UV,7,8,7,7,7,5,6,5,73.1,8.5,35.99,68,5.1,6,29,83,19.4
-264,177,Medical ID pendant,Medical info on tap for first responders,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,6,7,5,6,7,8,6,7,72.0,6.0,23.99,66,5.2,8,10,78,25.0
-296,190,Baseball cap,UV and heat index under the brim,Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,6,6,7,71.3,9.0,35.99,66,5.7,8,14,78,16.7
-312,2485,Sneaker tongue,Miles walked and replace at 400,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,16,72,20.7
-413,248,Passport holder,Days until passport expires and visa countdowns,Clothing and wearables,On you,original,Weekly,Pocket,Worn / skin,6,7,6,6,7,6,6,7,69.3,5.5,21.99,66,4.7,7,19,78,27.3
-424,256,Purse,Contents checklist and phone-left-behind alert,Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,6,7,6,6,7,4,6,7,69.1,7.5,29.99,66,4.1,7,16,78,20.0
-431,2595,Diaper backpack,Diapers and wipes left,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,6,7,7,7,6,5,4,5,68.9,7.0,28.99,67,3.5,5,16,72,20.7
-446,2540,Nursing bra,Feedings and side to start next,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,6,7,7,7,5,5,4,5,68.9,5.0,20.99,68,4.1,5,10,66,28.6
-546,2581,Bike helmet strap,Rides and helmet age replace at 5 years,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,6,7,6,6,5,6,5,5,67.6,7.5,29.99,66,4.1,7,16,66,20.0
-734,2583,Motorcycle helmet,Rides and crash check,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,6,5,5,66.0,9.5,37.99,66,6.2,9,14,66,15.8
-741,334,Badge holder,Next meeting and room,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,6,7,6,3,6,7,66.0,5.5,21.99,66,4.7,7,10,67,22.7
-766,352,Reading glasses,Hours worn and 20-20-20 eye-strain timer,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,6,7,6,6,7,65.8,6.0,22.99,65,5.2,8,10,73,21.7
-770,356,Work boots,"Steps, standing hours and sole wear",Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,5,6,5,6,7,6,6,7,65.8,8.0,30.99,65,4.6,8,16,73,16.1
-889,2617,Kids jacket zipper,Jacket-left-at-school reminder,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,7,7,5,5,4,5,64.9,7.0,27.99,66,3.5,5,16,61,17.9
-896,381,Reusable face mask,Hours worn and filter swap,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,6,6,7,6,5,6,64.9,5.5,20.99,65,4.7,7,10,73,23.8
-898,2623,Toddler backpack,Snack and change of clothes check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,7,7,5,5,4,5,64.9,7.0,27.99,66,3.5,5,16,61,17.9
-906,386,Money clip,Cash count and weekly spend,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,6,7,5,6,7,64.7,6.0,22.99,65,5.2,8,10,73,21.7
-961,2582,Ski helmet,Days and crash count,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,6,7,5,6,5,6,5,5,64.0,8.0,31.99,66,4.6,8,25,66,18.8
-1075,2574,Posture corrector,Hours worn per day vs goal,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,7,5,5,4,5,63.3,7.5,29.99,66,4.1,7,16,61,16.7
-1162,441,Hi-vis vest,Heat index and shift timer,Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,5,6,5,5,7,7,5,6,62.4,9.5,35.99,64,6.2,9,14,73,13.9
-1195,2490,Shoe insole,Miles on insole and replace,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,5,5,62.4,7.5,28.99,65,4.1,7,16,61,17.2
-1198,2497,Sports bra,Wears since wash and replace after 6 months,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,5,5,62.4,7.5,28.99,65,4.1,7,16,61,17.2
-1227,2548,Jeans,Wears since wash and stretch-out level,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
-1342,474,Compression sleeve,Wear hours vs prescribed,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,5,6,6,5,6,61.3,6.0,22.99,65,5.2,8,10,67,21.7
-1344,2607,Contact lens wearing case for travel,Days worn this pair,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,10,61,23.8
-1346,2636,Dry cleaning ticket,Pickup date and days waiting,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,5,6,6,7,5,5,4,5,61.3,5.5,21.99,66,4.7,7,19,61,22.7
-1376,2539,Maternity belt,Hours worn and week of pregnancy,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,4,5,61.3,7.5,28.99,65,4.1,7,16,61,17.2
-1386,2545,Nurse clogs,Steps per shift,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,4,5,61.3,7.5,28.99,65,4.1,7,16,61,17.2
-1462,490,Belt,Waist trend and sitting time,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,6,8,4,6,5,60.9,6.0,22.99,65,5.2,8,10,79,21.7
-1480,2608,Hearing protection plugs,Loud hours protected,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,5,6,5,6,5,6,4,5,60.9,6.0,22.99,65,5.2,8,10,61,21.7
-1497,2586,Reflective vest,Night walks and reflective wear,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,9.5,36.99,65,6.2,9,14,61,13.5
-1544,2486,Hiking boots,Trail miles and waterproofing date,Clothing and wearables,Closet,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,9.0,34.99,65,5.7,8,29,61,14.3
-1578,506,Winter gloves,Hand temp and frostbite risk,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,5,6,5,5,7,7,5,6,60.4,8.0,29.99,64,4.6,8,25,73,16.7
-1654,2572,Ankle brace,Hours worn and swelling check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
-1655,2573,Back brace,Hours worn and posture streak,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
-1675,2488,Steel toe boots,Shift hours and sole wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
-1679,2575,Wrist splint,Hours worn and pain log,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
-1683,2615,Kids mittens,"Pairs left in the bin, both-mittens check",Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,4,5,7,7,5,4,4,5,59.8,7.0,26.99,65,3.5,5,13,56,14.8
-1685,530,Name tag,"Name, pronouns and rotating conversation topics",Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,6,6,7,8,1,6,6,59.8,5.5,21.99,66,4.7,7,10,79,18.2
-1747,2635,Rental suit bag,Return-by countdown,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,32,61,17.2
-1775,546,Winter coat,Wind chill and pocket warmer timer,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,4,5,6,59.1,8.0,30.99,65,4.6,8,25,73,16.1
-1928,2594,Gym duffel,Clothes inside and stink warning,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,16,56,13.8
-2129,2637,Clothing tag,Wash count since bought,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,5,5,57.3,5.5,20.99,65,4.7,7,10,56,19.1
-2146,592,Safety glasses,Hours worn compliance,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,5,5,6,6,5,6,57.3,6.0,21.99,63,5.2,8,10,62,18.2
-2151,2513,Sun hat,Sun hours under brim and UV band,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,5,4,5,57.3,9.0,33.99,64,5.7,8,14,56,11.8
-2157,596,Rain jacket,Rain ETA and wind on the sleeve,Clothing and wearables,On you,original,Weekly,Handheld,Outdoor / UV,5,6,5,5,7,4,5,6,57.1,9.5,35.99,64,6.2,9,29,73,13.9
-2161,600,Pocket knife,Edge sharpness and lock check,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,5,6,7,4,5,6,57.1,6.0,22.99,65,5.2,8,10,68,17.4
-2171,2612,Hi-vis jacket,Shifts and reflective wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,6,4,5,56.9,8.0,29.99,64,4.6,8,16,56,13.3
-2174,2587,Reflective ankle band,Night runs,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,6,4,5,56.9,9.5,34.99,63,6.2,9,14,56,11.4
-2283,2618,Baby onesie snap,Wears and size outgrown,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
-2284,2621,Baby shoes,Steps and outgrown warning,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
-2334,2591,Crossbody bag,Items inside checklist,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
-2391,2549,Jeans back pocket,Wallet-in-pocket check before leaving,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
-2418,2592,Messenger bag,Items checklist and weight,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
-2463,2625,School shoes,Wears and outgrown alert,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
-2518,2589,Wallet card sleeve,Cards present check,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
-2521,2633,Wedding dress hanger,Days to wedding and alterations date,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,32,56,13.8
-2532,620,Eyeglasses case,Where you left your glasses and lens-clean reminder,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,5,6,7,3,5,6,56.0,6.0,22.99,65,5.2,8,10,68,17.4
-2638,2578,Compression gloves,Hours worn for arthritis,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,5,4,5,55.8,8.0,29.99,64,4.6,8,16,56,13.3
-2661,2577,Hernia belt,Hours worn,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,5,4,5,55.8,8.0,29.99,64,4.6,8,16,56,13.3
-2782,643,Tote bag,Grocery weight and reusable-bag use count,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,4,5,5,6,8,3,5,7,55.3,8.0,29.99,64,4.6,8,32,74,13.3
-2849,2492,Arch support,Steps and fit reminder,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2854,2501,Bike shorts chamois,Ride hours and wash reminder,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2865,2503,Cycling jersey pocket,Snack and tube inventory,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2882,2571,Knee sleeve,Workouts and stretch wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2897,2541,Postpartum wrap,Hours worn per day,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2900,2499,Running belt,Runs carried and pocket inventory,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2912,2542,Uniform shirt,Shifts worn and wash count,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2918,2609,Workwear knee pads,Kneeling hours,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2919,2620,Baby socks,Pairs and lost-sock count,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,7,7,4,3,4,5,54.7,7.0,25.99,64,3.5,5,16,44,11.5
-3090,2579,Hand warmer pouch,Warmth hours left in the pack,Clothing and wearables,Closet,original,Weekly,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,54.2,5.5,20.99,65,4.7,7,15,56,19.1
-3095,2616,Kids rain boots,Rain days and outgrown size warning,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,32,56,14.3
-3361,705,Travel pillow,Sleep minutes on the flight and landing ETA,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,4,6,5,5,7,3,5,6,53.3,8.0,29.99,64,4.6,8,32,73,13.3
-3478,2628,Cleats,Games and stud wear,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3485,2483,Dress shoes,Wears and polish due,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3532,2504,Ski jacket,Days on mountain and waterproof refresh,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,25,56,13.3
-3540,2481,Suit jacket,Wears and next dry-clean,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3545,2634,Tuxedo jacket,Events worn and rental return date,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3647,741,Coin purse,Coin total value,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,3,5,4,6,8,2,5,7,52.0,6.5,23.99,63,5.8,9,10,74,12.5
-3652,744,Wedding ring,Days married counter,Clothing and wearables,On you,original,Many times a day,Pocket,Worn / skin,3,5,4,5,9,1,6,7,52.0,6.5,23.99,63,5.8,9,5,80,12.5
-3686,756,Winter hat,Outside temp and heat loss,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,4,5,4,5,7,4,5,6,51.6,8.5,30.99,63,5.2,9,25,68,12.9
-3779,761,Watch strap,Mechanical watch drift and service due,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,4,5,7,2,5,6,51.3,6.5,23.99,63,5.8,9,10,68,16.7
-3848,2495,Gym shorts,Wears since wash,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,16,51,11.1
-3860,2557,Leather belt,Notches used over time,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,6,6,5,3,4,5,51.1,5.5,19.99,63,4.7,7,10,51,15.0
-3861,2496,Leggings,Wears and pilling check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,16,51,11.1
-3914,2622,Baby hat,Sun hours and warm hours,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,4,4,5,50.7,8.0,28.99,63,4.6,8,16,51,10.3
-3957,2576,Elbow strap,Hours worn,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,4,4,5,50.7,8.0,28.99,63,4.6,8,16,51,10.3
-3968,2478,Hoodie drawstring,Wears since wash and string pulled-out warning,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,6,7,4,3,3,4,50.7,5.5,19.99,63,4.7,7,10,44,15.0
-4006,2544,Scrub cap,Shifts worn,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,4,4,5,50.7,6.0,21.99,63,5.2,8,10,51,13.6
-4031,785,Scarf,Outside temp and wind chill,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,4,5,4,5,7,4,4,6,50.4,8.5,30.99,63,5.2,9,25,68,12.9
-4045,787,Socks,Wears before wash and matching-pair ID,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,3,5,3,6,9,2,5,7,50.4,7.0,25.99,64,6.3,10,10,80,11.5
-4100,806,Duffel bag,Gym session timer and wet-clothes-inside alert,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,3,5,4,6,7,3,5,6,49.8,8.5,31.99,64,5.2,9,32,68,9.4
-4146,2610,Apron pocket,Tools in pocket inventory,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4194,2562,Bracelet clasp,Wears and clasp wear,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4218,2547,Cargo pocket,Items carried inventory,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4226,2543,Chef coat,Shifts and stain status,Clothing and wearables,Closet,original,Daily,Handheld,High heat,3,4,5,6,5,3,4,5,49.6,10.5,37.99,63,8.6,10,11,51,7.9
-4235,2498,Compression shorts,Wear hours,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4240,2555,Coverall zipper,Shift hours,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4244,2502,Cycling gloves,Rides and wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4261,2482,Dress shirt collar,Wears and ring-around-collar warning,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4276,2596,Fanny belt pouch,Items inside,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4290,2570,Fitness wrist wrap,Lifts supported,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4292,2476,Fleece jacket,Wears since washed,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4293,2511,Flip-top mittens,Wears and pair-together reminder,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,13,51,10.3
-4307,2606,Glasses strap,Wears and sport time,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4317,2491,Heel pad,Wears and blister prevented,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4346,2588,Lanyard,Badge-out check,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4351,2593,Leather briefcase,Documents inside and lock state,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4359,2484,Loafers,Wears and sole wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4392,2506,Neck gaiter,Wears and wash,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,13,51,10.3
-4393,2563,Necklace pendant,Wears and tarnish date,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4401,2535,Pantyhose,Wears and run warning,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4432,2477,Puffer vest,Wears and down clump check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4442,2585,Riding gloves,Rides,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4452,2500,Running cap,Runs and sweat wash due,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4464,2624,School uniform tie,Days worn,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4470,2538,Shapewear,Hours worn and comfort check,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4471,2493,Shoe tree (cedar),Nights used and shoe dry status,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4478,2489,Slippers,Wears and odor reminder,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4517,2508,Thermal underwear,Wears since wash,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4535,2531,Undershirt,Wears and yellowing warning,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4549,2514,Wide brim visor,Sun hours,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4552,2509,Wool socks,Wears and darn reminder,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4553,2546,Work pants,Wears and knee wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4588,2479,Denim jacket,Wears and wash-rarely streak,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,7,4,3,3,4,49.1,8.0,28.99,63,4.6,8,16,44,10.3
-4659,837,Shoelaces,Untied alert,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,2,5,3,6,9,4,4,7,48.9,7.0,25.99,64,6.3,10,10,80,7.7
-4898,2507,Balaclava,Cold hours worn,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-4900,2626,Ballet slippers,Classes and wear,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,19,51,13.6
-4917,2480,Blazer,Wears since dry-clean,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5082,2556,Leather jacket,Wears and condition oil due,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5099,2629,Martial arts gi,Classes and wash,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5118,2522,Overcoat,Wears and brush-down date,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5125,2524,Parka,Cold days and down loft check,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5162,2475,Rain poncho,Uses and dry-before-fold reminder,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5164,2520,Raincoat hood,Rain hours worn,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
-5165,2517,Rash vest,Sun hours in water,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
-5175,2584,Riding boots,Rides,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5209,2505,Ski pants,Days on mountain,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5215,2487,Snow boots,Wears and salt stain clean reminder,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5246,2515,Swimsuit,Swims and chlorine rinse reminder,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
-5255,2627,Tap shoes,Classes and tap plate tightness,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,19,51,13.6
-6043,901,Sandals,Sun exposure and steps,Clothing and wearables,On you,original,Weekly,Pocket,Outdoor / UV,3,4,4,5,7,3,4,6,45.3,8.0,27.99,61,7.3,10,17,63,10.7
-6595,2558,Belt loop,Belt-forgot warning,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,7,4,2,3,4,44.0,6.0,20.99,61,5.2,8,10,39,9.5
-6608,2599,Glove clip,Pairs kept together,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,7,4,2,3,4,44.0,6.0,20.99,61,5.2,8,10,39,9.5
-6612,2600,Mitten string,Pairs kept together,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,7,4,2,3,4,44.0,6.0,20.99,61,5.2,8,10,39,9.5
-7930,2605,Sock suspenders,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,7,4,2,3,4,42.4,6.5,22.99,62,5.8,9,10,39,8.7
-7946,2569,Wristband (fabric),Days worn at the festival,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,7,4,2,3,4,42.4,6.5,22.99,62,5.8,9,10,39,8.7
-7962,2619,Baby bib clip,Meals worn,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
-7981,2526,Cardigan,Wears and pill check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,16,39,7.1
-7983,2550,Chinos,Wears,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,16,39,7.1
-7986,2638,Clothing size tag,Size and how it fit last time,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
-7998,2512,Earflap hat,Cold days worn,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,13,39,7.1
-8003,2597,Hat clip,Hat-left-behind warning,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
-8014,2510,Liner gloves,Wears,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,13,39,7.1
-8029,2529,Polo shirt,Wears since wash,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,16,39,7.1
-8044,2536,Tights,Wears and snag count,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
-8133,974,Hair clip,UV exposure,Clothing and wearables,On you,original,Daily,Pocket,Outdoor / UV,2,3,4,5,7,2,4,5,40.9,8.0,26.99,60,7.3,10,9,58,7.4
-8145,2564,Anklet,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8225,2530,Button-down cuff,Wears and fray warning,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8232,2533,Camisole,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8278,2602,Collar pin,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8389,2632,Graduation gown,Days to ceremony,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,7,4,2,3,4,40.4,8.5,29.99,62,5.2,9,32,39,6.7
-8396,2565,Hair scrunchie band,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8399,2566,Hairpin,Hold hours,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8471,2553,Kilt,Wears and pleat press due,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,7,4,2,3,4,40.4,6.5,22.99,62,5.8,9,19,39,8.7
-8524,2611,Name badge pin,Shifts worn,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8545,2554,Overalls buckle,Wears,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8583,2561,Pocket chain fob,Wears and wind reminder,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,7,4,2,3,4,40.4,6.5,22.99,62,5.8,9,19,39,8.7
-8645,2601,Scarf ring,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8656,2604,Shirt stays,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8704,2559,Suspenders,Wears,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8705,2527,Sweater elbow patch,Wears and hole risk,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8710,2631,Swim team cap,Practices,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8712,2532,Tank top,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8728,2568,Tiara comb,Events worn,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,7,4,2,3,4,40.4,6.5,22.99,62,5.8,9,19,39,8.7
-8749,2528,Turtleneck,Wears,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8751,2598,Umbrella sleeve,Umbrella dry status,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8782,2590,Wrist wallet strap,Wears,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
-8803,2516,Board shorts,Swims and sand-out check,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
-8820,2521,Galoshes,Rain days worn,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
-8848,2613,Rain pants,Rain hours,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,32,39,7.1
-8855,2614,Snow pants zipper,Snow days,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
-8866,2518,Water shoes,Swims and dry-out,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
-8869,2525,Windbreaker,Wears,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,32,39,7.1
-8892,994,Bib overalls,Pocket tool inventory,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,2,4,4,5,9,1,3,6,39.3,8.5,29.99,62,5.2,9,32,75,6.7
-9019,2560,Bow tie clip,Events worn,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
-9140,2519,Cover-up wrap,Beach days,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9150,2603,Cuff weight,Wears,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
-9188,2551,Dress pants hem,Wears and fray,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9222,2567,Fascinator,Events worn,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
-9303,2537,Garter belt,Wears,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
-9607,2580,Rain boot liner,Wears and dry,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9672,2494,Shoe bag,Pairs packed,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
-9688,2552,Skirt waistband,Wears,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9691,2534,Slip dress,Wears,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9787,2523,Trench coat belt,Wears,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9836,2630,Wrestling singlet,Matches,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9902,1029,Bow tie,Event countdown,Clothing and wearables,On you,original,Weekly,Pocket,Worn / skin,1,5,3,5,9,1,3,6,36.4,7.0,25.99,64,6.3,10,19,80,3.8
-10000,1052,Cufflinks,Meeting time,Clothing and wearables,On you,original,Weekly,Pocket,Worn / skin,1,4,3,4,8,1,3,5,31.8,7.0,23.99,61,6.3,10,19,69,4.2
+32,29,Running sneakers,Miles on this pair and remaining life before the cushioning is worn out,Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,8,7,8,6,6,7,7,82.0,7.0,29.99,68,3.5,5,16,77,23.3
+34,31,Wallet,"Cash inside by count, weekly spending against budget and a left-behind alert",Clothing and wearables,On you,original,Many times a day,Pocket,Worn / skin,7,8,7,7,6,6,7,7,82.0,5.0,20.99,68,4.1,5,5,77,33.3
+57,46,Bike helmet,"Impacts recorded with force, a replace-after-crash flag and ride time",Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,7,8,6,7,6,8,6,7,79.6,9.0,37.99,68,5.7,8,14,77,18.4
+104,77,Hard hat,"Impact events with force, hours worn today and a heat-stress index",Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,7,7,6,6,6,8,7,7,77.3,9.0,35.99,66,5.7,8,14,72,19.4
+109,80,Keyring,Label for each key as it is selected and a locate-by-sound mode,Clothing and wearables,On you,original,Many times a day,Pocket,Worn / skin,6,7,7,7,7,6,6,7,76.9,5.0,20.99,68,4.1,5,5,78,28.6
+113,84,Backpack,"Load in kg, left-right strap balance and a packed-items checklist",Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,7,7,7,6,5,6,7,76.4,7.0,28.99,67,3.5,5,16,72,24.1
+132,91,Hearing protection earmuffs,Noise dose today in percent of the daily limit and current dB level,Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,7,6,6,6,8,6,7,76.2,7.5,29.99,66,4.1,7,16,72,23.3
+144,98,Medical ID bracelet,"Allergies, conditions, medications and emergency contact, shown in rotation",Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,7,7,5,6,6,8,7,7,75.8,6.0,23.99,66,5.2,8,10,72,29.2
+158,104,Knee brace,"Bend angle in degrees, reps completed and range-of-motion progress",Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,7,7,6,6,7,7,6,7,75.1,7.5,29.99,66,4.1,7,16,78,23.3
+172,114,Suitcase,Total weight against the airline limit and locked status,Clothing and wearables,On you,original,Weekly,Large,Worn / skin,8,8,7,7,6,4,6,5,74.7,11.0,45.99,68,3.5,5,65,77,17.4
+181,120,Insoles,"Pressure map hot spots, step count and an offload warning for at-risk feet",Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,7,7,5,6,7,8,7,6,74.4,6.0,23.99,66,5.2,8,10,78,29.2
+222,144,Sunglasses,Current UV index and minutes of sun exposure accumulated today,Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,6,7,6,7,6,6,6,7,73.3,9.0,36.99,67,5.7,8,14,72,16.2
+224,146,Carry-on bag,Dimensions-and-weight check against the airline cabin limit,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,7,7,7,7,6,5,6,6,73.1,7.0,28.99,67,3.5,5,32,72,24.1
+226,148,Umbrella,Rain probability for the next three hours and a left-behind alert,Clothing and wearables,On you,original,Weekly,Handheld,Outdoor / UV,7,8,7,7,7,5,6,5,73.1,8.5,35.99,68,5.1,6,29,83,19.4
+264,177,Medical ID pendant,"Conditions, medications and emergency contact, shown when the pendant is pressed",Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,6,7,5,6,7,8,6,7,72.0,6.0,23.99,66,5.2,8,10,78,25.0
+296,190,Baseball cap,UV index and heat index measured at the brim,Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,6,6,7,71.3,9.0,35.99,66,5.7,8,14,78,16.7
+312,2485,Sneaker tongue,Steps in this pair today and total distance on the midsole,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,16,72,20.7
+413,248,Passport holder,Days to expiry for the passport and each visa stored inside,Clothing and wearables,On you,original,Weekly,Pocket,Worn / skin,6,7,6,6,7,6,6,7,69.3,5.5,21.99,66,4.7,7,19,78,27.3
+424,256,Purse,"Checklist of essentials detected inside: keys, wallet, phone",Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,6,7,6,6,7,4,6,7,69.1,7.5,29.99,66,4.1,7,16,78,20.0
+430,2595,Diaper backpack,"Diapers, wipes and spare outfits left in the bag",Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,6,7,7,7,6,5,4,5,68.9,7.0,28.99,67,3.5,5,16,72,20.7
+444,2540,Nursing bra,Side to start on next and time since the last feed,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,6,7,7,7,5,5,4,5,68.9,5.0,20.99,68,4.1,5,10,66,28.6
+546,2581,Bike helmet strap,Strap tension correct and buckle closed before riding,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,6,7,6,6,5,6,5,5,67.6,7.5,29.99,66,4.1,7,16,66,20.0
+734,2583,Motorcycle helmet,Helmet age against the five-year limit and any recorded impact,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,6,5,5,66.0,9.5,37.99,66,6.2,9,14,66,15.8
+741,334,Badge holder,"Name, access level and time the visitor badge expires",Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,6,7,6,3,6,7,66.0,5.5,21.99,66,4.7,7,10,67,22.7
+766,352,Reading glasses,Hours worn today and a look-away reminder every 20 minutes,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,6,7,6,6,7,65.8,6.0,22.99,65,5.2,8,10,73,21.7
+770,356,Work boots,Hours on feet this shift and outsole wear in percent,Clothing and wearables,On you,original,Daily,Handheld,Worn / skin,5,6,5,6,7,6,6,7,65.8,8.0,30.99,65,4.6,8,16,73,16.1
+889,2617,Kids jacket zipper,"Child's name and classroom, and a left-behind flag when separated from the backpack",Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,7,7,5,5,4,5,64.9,7.0,27.99,66,3.5,5,16,61,17.9
+895,381,Reusable face mask,Hours worn since the last wash and filter hours remaining,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,6,6,7,6,5,6,64.9,5.5,20.99,65,4.7,7,10,73,23.8
+898,2623,Toddler backpack,"Packed check for snack, spare clothes and diapers before leaving",Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,7,7,5,5,4,5,64.9,7.0,27.99,66,3.5,5,16,61,17.9
+907,386,Money clip,Notes held by count and amount spent this week,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,6,7,5,6,7,64.7,6.0,22.99,65,5.2,8,10,73,21.7
+961,2582,Ski helmet,"Days of use this season and an impact-detected, replace-helmet flag",Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,6,7,5,6,5,6,5,5,64.0,8.0,31.99,66,4.6,8,25,66,18.8
+1078,2574,Posture corrector,Hours worn today against the prescribed time,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,7,5,5,4,5,63.3,7.5,29.99,66,4.1,7,16,61,16.7
+1162,441,Hi-vis vest,Heat index and hours into the shift,Clothing and wearables,On you,original,Daily,Handheld,Outdoor / UV,5,6,5,5,7,7,5,6,62.4,9.5,35.99,64,6.2,9,14,73,13.9
+1195,2490,Shoe insole,Kilometers on the insole and cushioning left,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,5,5,62.4,7.5,28.99,65,4.1,7,16,61,17.2
+1199,2497,Sports bra,Wears since washing and months in service,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,5,5,62.4,7.5,28.99,65,4.1,7,16,61,17.2
+1228,2548,Jeans,Wears since the last wash,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
+1344,474,Compression sleeve,Hours worn today against the prescribed hours and compression level,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,5,6,6,5,6,61.3,6.0,22.99,65,5.2,8,10,67,21.7
+1346,2636,Dry cleaning ticket,Pickup date and days the order has been ready,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,5,6,6,7,5,5,4,5,61.3,5.5,21.99,66,4.7,7,19,61,22.7
+1375,2539,Maternity belt,Hours worn today and the recommended daily maximum,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,4,5,61.3,7.5,28.99,65,4.1,7,16,61,17.2
+1384,2545,Nurse clogs,Steps this shift and hours on feet,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,6,6,5,5,4,5,61.3,7.5,28.99,65,4.1,7,16,61,17.2
+1428,2607,Travel contact lens case,Days this pair has been worn against its replacement schedule,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,10,61,23.8
+1462,490,Belt,Waist setting in centimeters and minutes seated today,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,5,6,5,6,8,4,6,5,60.9,6.0,22.99,65,5.2,8,10,79,21.7
+1478,2608,Hearing protection plugs,Hours of noise exposure protected today and a fit check,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,5,6,5,6,5,6,4,5,60.9,6.0,22.99,65,5.2,8,10,61,21.7
+1500,2586,Reflective vest,Reflectivity remaining after washes and minutes walked after dark,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,9.5,36.99,65,6.2,9,14,61,13.5
+1546,2486,Hiking boots,Trail kilometers and date the waterproofing was last renewed,Clothing and wearables,Closet,original,Weekly,Handheld,Outdoor / UV,5,6,6,6,5,5,5,5,60.4,9.0,34.99,65,5.7,8,29,61,14.3
+1578,506,Winter gloves,Finger temperature and a frostbite risk warning,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,5,6,5,5,7,7,5,6,60.4,8.0,29.99,64,4.6,8,25,73,16.7
+1654,2572,Ankle brace,Hours worn today and strap tension against the fitted setting,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
+1655,2573,Back brace,Hours worn today and minutes spent bent past the safe angle,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
+1675,2488,Steel toe boots,Impacts on the toe cap and a replace-after-impact flag,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
+1679,2575,Wrist splint,Nights worn this week and hours worn last night,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,5,6,5,6,5,5,4,5,59.8,8.0,30.99,65,4.6,8,16,61,16.1
+1683,2615,Kids mittens,"Both mittens present or one missing, and the owner's name",Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,4,5,7,7,5,4,4,5,59.8,7.0,26.99,65,3.5,5,13,56,14.8
+1685,530,Name tag,"Name, role and pronouns",Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,6,6,7,8,1,6,6,59.8,5.5,21.99,66,4.7,7,10,79,18.2
+1747,2635,Rental suit bag,Return-by date and days remaining,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,32,61,17.2
+1775,546,Winter coat,Wind chill outside and temperature inside the coat,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,4,5,6,59.1,8.0,30.99,65,4.6,8,25,73,16.1
+1928,2594,Gym duffel,Damp gear inside warning and days since the bag was emptied,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,16,56,13.8
+2130,2637,Clothing tag,Washes since purchase and the care instructions,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,5,5,57.3,5.5,20.99,65,4.7,7,10,56,19.1
+2147,592,Safety glasses,Hours worn this shift out of hours in the hazard zone,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,5,5,6,6,5,6,57.3,6.0,21.99,63,5.2,8,10,62,18.2
+2152,2513,Sun hat,Hours of sun on the brim today and the UV index now,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,5,4,5,57.3,9.0,33.99,64,5.7,8,14,56,11.8
+2157,596,Rain jacket,"Minutes until rain starts and wind speed, on the sleeve",Clothing and wearables,On you,original,Weekly,Handheld,Outdoor / UV,5,6,5,5,7,4,5,6,57.1,9.5,35.99,64,6.2,9,29,73,13.9
+2161,600,Pocket knife,Blade lock engaged or not and edge sharpness,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,5,6,7,4,5,6,57.1,6.0,22.99,65,5.2,8,10,68,17.4
+2171,2612,Hi-vis jacket,Shifts worn and reflective performance remaining,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,6,4,5,56.9,8.0,29.99,64,4.6,8,16,56,13.3
+2173,2587,Reflective ankle band,Night runs this month and visibility light on or off,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,6,4,5,56.9,9.5,34.99,63,6.2,9,14,56,11.4
+2283,2618,Baby onesie snap,Size of the garment and the weight range it fits,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
+2284,2621,Baby shoes,Steps taken in this pair and toe room remaining,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
+2337,2591,Crossbody bag,"Phone, wallet and keys inside or missing",Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
+2393,2549,Jeans back pocket,"Wallet in the pocket or not, checked on standing up",Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
+2421,2592,Messenger bag,Bag weight and laptop present or not,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
+2464,2625,School shoes,Days worn this term and toe room remaining,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
+2518,2589,Wallet card sleeve,Cards present out of those usually carried,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,10,56,19.1
+2520,2633,Wedding dress hanger,Days until the wedding and the next fitting date,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,32,56,13.8
+2532,620,Eyeglasses case,Glasses in the case or out and time they were taken,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,5,6,7,3,5,6,56.0,6.0,22.99,65,5.2,8,10,68,17.4
+2632,2578,Compression gloves,Hours worn today and hand temperature,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,5,4,5,55.8,8.0,29.99,64,4.6,8,16,56,13.3
+2652,2577,Hernia belt,Hours worn today and pad position correct or shifted,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,5,4,5,55.8,8.0,29.99,64,4.6,8,16,56,13.3
+2782,643,Tote bag,Weight carried and trips made with this bag,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,4,5,5,6,8,3,5,7,55.3,8.0,29.99,64,4.6,8,32,74,13.3
+2849,2492,Arch support,Steps on these supports and months in use,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2854,2501,Bike shorts chamois,Ride hours since washing,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2866,2503,Cycling jersey pocket,"Tube, levers and food carried or missing",Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2883,2571,Knee sleeve,Workouts worn and elasticity remaining,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2895,2541,Postpartum wrap,Hours worn today against the advised daily maximum,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2898,2499,Running belt,"Phone, keys and gel present in the pockets",Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2911,2542,Uniform shirt,Shifts worn since washing and total washes,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2917,2609,Workwear knee pads,Hours kneeling this shift and pad compression remaining,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2919,2620,Baby socks,Pairs complete in the set and singles missing,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,7,7,4,3,4,5,54.7,7.0,25.99,64,3.5,5,16,44,11.5
+3089,2579,Hand warmer pouch,Hours of warmth remaining in the pack,Clothing and wearables,Closet,original,Weekly,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,54.2,5.5,20.99,65,4.7,7,15,56,19.1
+3094,2616,Kids rain boots,Days worn and toe room remaining for the child,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,32,56,14.3
+3361,705,Travel pillow,Minutes slept and time until landing,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,4,6,5,5,7,3,5,6,53.3,8.0,29.99,64,4.6,8,32,73,13.3
+3479,2628,Cleats,Games played and stud length remaining,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3486,2483,Dress shoes,Wears since the last polish and sole wear,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3536,2504,Ski jacket,Days worn on the mountain and washes since reproofing,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,25,56,13.3
+3543,2481,Suit jacket,Wears since dry cleaning,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3547,2634,Tuxedo jacket,Events worn to and the rental return date,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3646,741,Coin purse,Coin count by denomination,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,3,5,4,6,8,2,5,7,52.0,6.5,23.99,63,5.8,9,10,74,12.5
+3652,744,Wedding ring,Wedding date and years married,Clothing and wearables,On you,original,Many times a day,Pocket,Worn / skin,3,5,4,5,9,1,6,7,52.0,6.5,23.99,63,5.8,9,5,80,12.5
+3686,756,Winter hat,Outside temperature and temperature under the hat,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,4,5,4,5,7,4,5,6,51.6,8.5,30.99,63,5.2,9,25,68,12.9
+3779,761,Watch strap,Daily drift of the watch in seconds and service due date,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,4,5,4,5,7,2,5,6,51.3,6.5,23.99,63,5.8,9,10,68,16.7
+3851,2495,Gym shorts,Wears since washing and a wash-now flag,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,16,51,11.1
+3862,2557,Leather belt,Hole in use and leather stretch since new,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,6,6,5,3,4,5,51.1,5.5,19.99,63,4.7,7,10,51,15.0
+3863,2496,Leggings,Wears since washing and fabric wear at the seams,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,16,51,11.1
+3915,2622,Baby hat,Minutes of sun on the hat and skin temperature under it,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,4,4,5,50.7,8.0,28.99,63,4.6,8,16,51,10.3
+3953,2576,Elbow strap,Hours worn today and strap pressure,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,4,4,5,50.7,8.0,28.99,63,4.6,8,16,51,10.3
+3963,2478,Hoodie drawstring,Wears since washing and cord ends even or pulled through,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,6,7,4,3,3,4,50.7,5.5,19.99,63,4.7,7,10,44,15.0
+4002,2544,Scrub cap,Shifts worn since washing,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,4,4,5,50.7,6.0,21.99,63,5.2,8,10,51,13.6
+4031,785,Scarf,Outside temperature and wind chill,Clothing and wearables,On you,original,Weekly,Handheld,Cold / fridge,4,5,4,5,7,4,4,6,50.4,8.5,30.99,63,5.2,9,25,68,12.9
+4045,787,Socks,Wears since washing and the pair's matching code,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,3,5,3,6,9,2,5,7,50.4,7.0,25.99,64,6.3,10,10,80,11.5
+4103,806,Duffel bag,Wet items inside warning and hours since packing,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,3,5,4,6,7,3,5,6,49.8,8.5,31.99,64,5.2,9,32,68,9.4
+4148,2610,Apron pocket,Tools in the pocket out of the usual set,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4198,2562,Bracelet clasp,Clasp closed or open and wear at the hinge,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4223,2547,Cargo pocket,Items in the pocket and flap closed or open,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4228,2493,Cedar shoe tree,Nights in the shoe and moisture drawn out,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4231,2543,Chef coat,Shifts worn since laundering and stains flagged,Clothing and wearables,Closet,original,Daily,Handheld,High heat,3,4,5,6,5,3,4,5,49.6,10.5,37.99,63,8.6,10,11,51,7.9
+4240,2498,Compression shorts,Hours worn this session and washes since new,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4245,2555,Coverall zipper,Zipper fully closed or open in the work zone,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4248,2502,Cycling gloves,Rides since washing and palm padding wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4265,2482,Dress shirt collar,Wears since laundering and collar soil level,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4276,2596,Fanny belt pouch,Pouch zipped or open and items inside by count,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4290,2570,Fitness wrist wrap,Lifts supported this session and wrap tension,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4292,2476,Fleece jacket,Wears since washing and pilling at the cuffs,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4293,2511,Flip-top mittens,Mitten flap open or closed and hand temperature,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,13,51,10.3
+4306,2606,Glasses strap,Strap tension and minutes of sport today,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4317,2491,Heel pad,Days worn and cushion thickness remaining,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4354,2588,Lanyard,Badge attached to the lanyard or missing,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4358,2593,Leather briefcase,Locked or unlocked and documents inside by count,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4366,2484,Loafers,Wears this month and sole wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4395,2506,Neck gaiter,Wears since washing and temperature at the neck,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,13,51,10.3
+4396,2563,Necklace pendant,Wears since cleaning and tarnish detected,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4407,2535,Pantyhose,Wears and a snag or run detected,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4434,2477,Puffer vest,Wears since washing and down distribution even or clumped,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4449,2585,Riding gloves,Rides since conditioning and palm wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4456,2500,Running cap,Runs since washing,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4467,2624,School uniform tie,Days worn this term and clip intact,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4475,2538,Shapewear,Hours worn today against a comfortable limit,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4481,2489,Slippers,Days worn since washing,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4518,2508,Thermal underwear,Wears since washing and warmth layer rating,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4537,2531,Undershirt,Wears since washing and fabric discoloration,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4550,2514,Wide brim visor,Hours of sun shaded today,Clothing and wearables,Closet,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4554,2509,Wool socks,Wears since washing and thin spots at heel or toe,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4555,2546,Work pants,Wears since washing and knee fabric wear,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4589,2479,Denim jacket,Wears since the last wash and months owned,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,3,4,5,7,4,3,3,4,49.1,8.0,28.99,63,4.6,8,16,44,10.3
+4659,837,Shoelaces,Lace tension and untied detected,Clothing and wearables,On you,original,Daily,Pocket,Worn / skin,2,5,3,6,9,4,4,7,48.9,7.0,25.99,64,6.3,10,10,80,7.7
+4899,2507,Balaclava,Hours worn in the cold and breath moisture buildup,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+4901,2626,Ballet slippers,Classes danced and sole wear,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,19,51,13.6
+4918,2480,Blazer,Wears since dry cleaning and the next event,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5080,2556,Leather jacket,Wears this season and months since conditioning,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5096,2629,Martial arts gi,Classes since washing,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5116,2522,Overcoat,Wears this season and date last brushed,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5123,2524,Parka,Cold days worn and down loft remaining,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5158,2475,Rain poncho,Uses and dried before folding or not,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5159,2520,Raincoat hood,Hours worn in rain and water repellency remaining,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5160,2517,Rash vest,Hours of sun in the water and UPF remaining,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5170,2584,Riding boots,Rides since cleaning and sole wear,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5203,2505,Ski pants,Days worn on the mountain and reproofing due,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5208,2487,Snow boots,Wears this winter and salt residue detected,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5240,2515,Swimsuit,Swims since rinsing and fabric elasticity,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5248,2627,Tap shoes,Classes danced and tap plate screws tight or loose,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,19,51,13.6
+6043,901,Sandals,Steps today and minutes of sun on the feet,Clothing and wearables,On you,original,Weekly,Pocket,Outdoor / UV,3,4,4,5,7,3,4,6,45.3,8.0,27.99,61,7.3,10,17,63,10.7
+6595,2558,Belt loop,Belt threaded through or missed,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,7,4,2,3,4,44.0,6.0,20.99,61,5.2,8,10,39,9.5
+6606,2599,Glove clip,Both gloves on the clip or one missing,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,7,4,2,3,4,44.0,6.0,20.99,61,5.2,8,10,39,9.5
+6611,2600,Mitten string,Both mittens on the string or one detached,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,7,4,2,3,4,44.0,6.0,20.99,61,5.2,8,10,39,9.5
+7928,2605,Sock suspenders,Wears this month and strap tension,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,7,4,2,3,4,42.4,6.5,22.99,62,5.8,9,10,39,8.7
+7946,2569,Wristband (fabric),Event name and days worn,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,7,4,2,3,4,42.4,6.5,22.99,62,5.8,9,10,39,8.7
+7962,2619,Baby bib clip,Meals worn since washing,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
+7982,2526,Cardigan,Wears since washing and pilling check date,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,16,39,7.1
+7984,2550,Chinos,Wears since washing and waist size,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,16,39,7.1
+7987,2638,Clothing size tag,Size and fit note from the last wear,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
+7999,2512,Earflap hat,Days worn below freezing this winter,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,13,39,7.1
+8004,2597,Hat clip,Hat attached or left behind,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
+8015,2510,Liner gloves,Wears since washing and hand temperature,Clothing and wearables,Closet,original,Daily,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,13,39,7.1
+8030,2529,Polo shirt,Wears since washing and collar shape check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,5,6,4,2,3,4,42.0,8.0,27.99,61,4.6,8,16,39,7.1
+8044,2536,Tights,Wears and snags found,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,5,6,4,2,3,4,42.0,6.0,20.99,61,5.2,8,10,39,9.5
+8133,974,Hair clip,UV index and minutes of sun on the hair,Clothing and wearables,On you,original,Daily,Pocket,Outdoor / UV,2,3,4,5,7,2,4,5,40.9,8.0,26.99,60,7.3,10,9,58,7.4
+8145,2564,Anklet,Days worn in a row and steps today,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8225,2530,Button-down cuff,Wears since washing and fray warning,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8232,2533,Camisole,Wears since washing and care cycle,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8278,2602,Collar pin,Days worn this month and pin closed,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8387,2632,Graduation gown,Days to the ceremony and gown size,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,7,4,2,3,4,40.4,8.5,29.99,62,5.2,9,32,39,6.7
+8394,2565,Hair scrunchie band,Wears and stretch remaining,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8397,2566,Hairpin,Hours holding today,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8469,2553,Kilt,Wears and date the pleats need pressing,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,7,4,2,3,4,40.4,6.5,22.99,62,5.8,9,19,39,8.7
+8522,2611,Name badge pin,Shifts worn and name shown,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8543,2554,Overalls buckle,Buckle fastened and wears since washing,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8582,2561,Pocket chain fob,Days worn and watch winding reminder,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,7,4,2,3,4,40.4,6.5,22.99,62,5.8,9,19,39,8.7
+8645,2601,Scarf ring,Wears this season and ring closed,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8656,2604,Shirt stays,Wears and stay tension,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8702,2559,Suspenders,Wears and clip grip check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8703,2527,Sweater elbow patch,Wears and fabric thickness left,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8708,2631,Swim team cap,Practices swum this season,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8710,2532,Tank top,Wears since washing and warm days worn,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8726,2568,Tiara comb,Events worn and comb secure,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,7,4,2,3,4,40.4,6.5,22.99,62,5.8,9,19,39,8.7
+8747,2528,Turtleneck,Wears since washing and neck stretch check,Clothing and wearables,Closet,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8749,2598,Umbrella sleeve,Umbrella inside wet or dry,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8782,2590,Wrist wallet strap,Strap fastened and contents present,Clothing and wearables,Closet,original,Daily,Pocket,Worn / skin,2,3,4,6,4,2,3,4,40.4,6.5,22.99,62,5.8,9,10,39,8.7
+8803,2516,Board shorts,Swims since washing and pocket drained,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
+8820,2521,Galoshes,Rain days worn this season,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
+8848,2613,Rain pants,Hours worn in rain and seam check date,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,32,39,7.1
+8855,2614,Snow pants zipper,Zipper closed and snow days worn,Clothing and wearables,Closet,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
+8866,2518,Water shoes,Swims worn and dry or damp,Clothing and wearables,Closet,original,Weekly,Handheld,Wet / splash,2,3,5,6,4,2,3,4,40.0,8.5,28.99,60,6.2,9,32,39,6.9
+8869,2525,Windbreaker,Wears and wind speed now,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,32,39,7.1
+8892,994,Bib overalls,Tools present in each pocket,Clothing and wearables,On you,original,Weekly,Handheld,Worn / skin,2,4,4,5,9,1,3,6,39.3,8.5,29.99,62,5.2,9,32,75,6.7
+9018,2560,Bow tie clip,Events worn and clip secure,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
+9138,2519,Cover-up wrap,Beach days worn and sun minutes,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9148,2603,Cuff weight,Weight worn and minutes today,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
+9186,2551,Dress pants hem,Hem length and fray check,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9221,2567,Fascinator,Events worn and band or clip fitted,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
+9302,2537,Garter belt,Wears and clip tension,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
+9605,2580,Rain boot liner,Wears and dry or damp,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9671,2494,Shoe bag,Pairs inside and which pair,Clothing and wearables,Closet,original,Weekly,Pocket,Worn / skin,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,19,39,8.7
+9687,2552,Skirt waistband,Wears since washing and waist setting,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9690,2534,Slip dress,Wears since washing and hang or fold,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9787,2523,Trench coat belt,Belt on the coat or missing,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9836,2630,Wrestling singlet,Matches wrestled this season,Clothing and wearables,Closet,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9902,1029,Bow tie,Event name and time until it starts,Clothing and wearables,On you,original,Weekly,Pocket,Worn / skin,1,5,3,5,9,1,3,6,36.4,7.0,25.99,64,6.3,10,19,80,3.8
+10000,1052,Cufflinks,Next meeting time and pair complete,Clothing and wearables,On you,original,Weekly,Pocket,Worn / skin,1,4,3,4,8,1,3,5,31.8,7.0,23.99,61,6.3,10,19,69,4.2

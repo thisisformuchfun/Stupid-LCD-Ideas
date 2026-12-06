@@ -1,142 +1,142 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-165,5605,Scaffold tag holder,"Green, yellow or red tag status",Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,7,8,6,6,5,8,6,5,74.9,9.0,36.99,67,5.7,8,14,71,18.9
-217,5609,Hole cover (plywood),Covered and marked check,Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,7,8,5,6,5,8,6,5,73.3,9.5,38.99,67,6.2,9,14,71,18.0
-291,5643,Rigging sling tag,Rated load and inspection,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,7,8,5,6,5,8,6,5,71.3,9.5,38.99,67,6.2,9,29,71,18.0
-293,5621,Utility locate flag,Utility type and dig date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,7,8,5,6,5,8,6,5,71.3,9.5,38.99,67,6.2,9,29,71,18.0
-348,5563,Roof harness anchor,Anchor installed check,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,7,8,5,6,5,8,5,5,70.2,9.5,38.99,67,6.2,9,29,71,18.0
-495,5636,Punch list clipboard,Items open,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,7.0,28.99,67,6.2,8,9,72,20.7
-625,5607,Guardrail post (job),Installed check,Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,9.5,37.99,66,6.2,9,14,66,15.8
-626,5647,Ladder tag (job),Inspection date and duty rating,Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,9.5,37.99,66,6.2,9,14,66,15.8
-628,5606,Scaffold wheel lock,Locked check,Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,9.5,37.99,66,6.2,9,14,66,15.8
-796,5637,Permit card (posted),Inspections passed and next,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,5,6,5,5,65.6,9.0,35.99,66,5.7,8,29,66,16.7
-850,5620,Excavation stake,Depth and utilities marked,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,65.1,9.5,37.99,66,6.2,9,29,66,15.8
-862,5608,Safety net,Inspection date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,65.1,9.5,37.99,66,6.2,9,29,66,15.8
-867,5622,Trench box tag,Inspection date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,65.1,9.5,37.99,66,6.2,9,29,66,15.8
-1154,5639,Daily log book (job),Workers on site and weather,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
-1177,5615,Material delivery ticket,Delivered vs ordered,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
-1187,5634,Plan set (paper),Sheet revision and RFI count,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
-1206,5627,Water cooler (job),Water left in heat,Construction and trades,Job site,original,Daily,Pocket,High heat,5,6,6,6,5,6,4,5,62.4,8.0,30.99,65,8.7,9,6,61,16.1
-1365,5613,Job box,Tools present and locked,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,7.0,26.99,65,6.2,8,9,61,18.5
-1474,5628,First aid box (job),Items used,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
-1626,5641,Fall protection plan board,Anchors and users,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,5,5,60.0,9.5,36.99,65,6.2,9,29,61,13.5
-1664,5616,Concrete truck ticket holder,Pour time and slump,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,7.5,28.99,65,6.8,9,9,61,17.2
-1792,5645,Chain sling,Inspection date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
-1797,5617,Concrete test cylinder,Cure days and break date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,5,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
-1810,5638,Inspection sticker,Inspection date and inspector,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,5,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
-1820,5644,Shackle,Load rating,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
-2059,5548,Concrete form stake,Pour date and cure days left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
-2064,5580,PVC cement can,Open time and cure before pressure test,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
-2071,5587,Test cap (plumbing),Pressure held minutes,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
-2144,5625,Portable toilet door,Last serviced,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,5,4,5,57.3,7.0,25.99,64,6.2,8,9,56,15.4
-2392,5612,Job site trailer door,Superintendent in or out,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
-2633,5611,Caution sign (job),Hazard and date posted,Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
-2653,5614,Gang box lock,Locked check,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
-2834,5602,Welding curtain,Arc zone marked,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,6,4,5,54.9,9.5,34.99,63,6.2,9,29,56,11.4
-2909,5629,Tool belt pouch,Tools present,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
-3222,5642,Crane signal card,Signals reviewed,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3223,5604,Cutoff wheel guard,Wheel wear,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3231,5588,Drain test ball,Test hold time,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3298,5565,Roof jack,Load check,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3304,5623,Shoring jack,Load,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3317,5566,Tar bucket,Temp and pot life,Construction and trades,Job site,original,Weekly,Handheld,High heat,4,5,5,6,5,5,4,5,53.8,10.5,38.99,64,8.6,10,22,56,10.3
-3322,5640,Toolbox talk card,Topic and signatures,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
-3477,5595,Circuit directory card,Circuits listed,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
-3492,5549,Grade stake ribbon,Cut or fill depth,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
-3504,5572,Lumber stack tag,Pieces and length,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
-3506,5655,Measuring wheel,Distance rolled,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
-3508,5553,Mortar board,Mix age and set time,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
-3537,5577,Spray foam can,Open time left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
-3551,5590,Wire spool cart,Feet left by gauge,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
-3964,5626,Hand wash station (job),Water left,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
-4110,5603,Grinding disc box,Discs left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,9.5,33.99,62,6.2,9,29,51,8.8
-4129,5561,Stilts (drywall),Hours on stilts,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,9.5,33.99,62,6.2,9,29,51,8.8
-4704,5558,Drywall lift,Sheets hung,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
-4725,5649,Fuel can (job),Gallons left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
-4744,5571,Header board,Span and load,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
-4761,5598,Line set cap,Capped check,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
-4799,5651,Silt fence stake,Inspection after rain,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
-4822,5653,Tree protection fence,Root zone protected,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
-4833,5601,Weld rod can,Rods left and dryness,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
-4919,5635,Blueprint tube,Plans inside,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-4969,5591,Conduit bender,Bend angle,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-4973,5668,Countertop seam clamp,Cure time,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-4998,5624,Dumpster bag (job),Fill level and pickup,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5022,5568,Framing square (job),Rafter cut math,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5072,5576,Insulation batt bag,Square feet left and R-value,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5083,5657,Leveling rod,Elevation read,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5084,5550,Line level,Level check on string,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5110,5559,Mud pan,Coats and dry time,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5153,5676,Post hole digger,Holes and depth,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5199,5564,Shingle bundle,Squares covered,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5223,5686,Sod roll,Rolls laid and water schedule,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5262,5556,Tile leveling clip,Clips placed and removal time,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-8522,5630,Nail apron,Nails left,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8941,5618,Asphalt tamper,Passes,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-8961,5610,Barricade tape roll,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9027,5552,Brick tongs,Bricks carried,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9041,5667,Cabinet install jig,Cabinets hung,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9043,5589,Cable staple box,Staples left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9070,5671,Carpet knee kicker,Stretches,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9072,5672,Carpet tack strip bundle,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9080,5661,Caulk gun (job),Tubes used,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9088,5631,Chalk box (job),Chalk left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9125,5582,Copper pipe fitting box,Fittings left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9126,5648,Cord reel stand,Feet out,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9133,5560,Corner bead roll,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9162,5675,Deck screw bucket,Screws left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9180,5664,Door shim pack,Shims left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9194,5597,Duct mastic bucket,Pot life,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9197,5599,Ductwork section,Pieces and run length,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9205,5683,Edging roll,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9215,5652,Erosion blanket,Area covered,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9231,5677,Fence post level,Plumb check,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9250,5592,Fish tape reel,Feet out,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9257,5557,Floor scraper (job),Square feet,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9259,5669,Flooring spacer bag,Spacers placed,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9260,5670,Flooring tapping block,Boards tapped,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9262,5584,Flux tin,Uses,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9304,5678,Gate hinge kit,Gates hung,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9310,5662,Glazing points box,Points left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9327,5679,Gravel bag,Bags left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9334,5554,Grout bag,Fill left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9338,5596,HVAC duct tape roll,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9344,5619,Hand tamper,Compactions,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9359,5665,Hinge jig,Doors hung,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9366,5574,House wrap roll,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9369,5688,Hydroseed tank lid,Area covered,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9381,5684,Irrigation fitting bag,Fittings left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9388,5570,Joist hanger box,Hangers left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9390,5593,Junction box bin,Boxes left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9413,5682,Landscape fabric roll,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9415,5632,Laser target card,Line height,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9436,5666,Lockset box,Sets left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9454,5551,Mason's line,Course height,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9482,5569,Nail bucket,Nails left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9503,5581,PEX crimp ring bag,Rings left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9511,5660,Paint bucket grid,Coats,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9513,5654,Paint marking can,Lines marked,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9517,5659,Painter's pole,Rooms rolled,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9529,5680,Paver sand bag,Bags left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9555,5586,Pipe dope can,Uses,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9568,5658,Plumb level (job),True check,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9569,5579,Plumbing pipe cutter,Cuts,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9606,5674,Railing baluster box,Balusters left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9618,5681,Retaining wall block,Courses laid,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9628,5562,Roofing nail pouch,Nails left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9647,5650,Sandbag (job),Placed,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9657,5687,Seed spreader (job),Pounds spread,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9665,5573,Sheathing panel,Panels left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9666,5600,Sheet metal snips,Cuts,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9682,5567,Siding gauge,Reveal set,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9704,5583,Solder spool,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9715,5685,Sprinkler flag,Heads marked,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9718,5673,Stair nosing,Treads done,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9728,5633,Story pole,Course marks,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9739,5656,Surveyor tripod,Setup level,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9743,5646,Tag line,Loads guided,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9762,5555,Tile scorer,Tiles cut,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9769,5585,Torch striker,Strikes,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9799,5578,Vapor barrier roll,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9818,5575,Window flashing tape,Feet left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9820,5663,Window putty tub,Cure days,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9827,5594,Wire label book,Circuits labeled,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+164,5605,Scaffold tag holder,"Inspection status green, yellow or red, inspector name and date",Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,7,8,6,6,5,8,6,5,74.9,9.0,36.99,67,5.7,8,14,71,18.9
+217,5609,Hole cover (plywood),"Cover secured and labeled check, with load rating shown",Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,7,8,5,6,5,8,6,5,73.3,9.5,38.99,67,6.2,9,14,71,18.0
+291,5643,Rigging sling tag,Rated capacity for each hitch type and last inspection date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,7,8,5,6,5,8,6,5,71.3,9.5,38.99,67,6.2,9,29,71,18.0
+293,5621,Utility locate flag,"Utility type marked, locate ticket number and its expiry date",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,7,8,5,6,5,8,6,5,71.3,9.5,38.99,67,6.2,9,29,71,18.0
+348,5563,Roof harness anchor,"Anchor torque verified, installer and date of installation",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,7,8,5,6,5,8,5,5,70.2,9.5,38.99,67,6.2,9,29,71,18.0
+495,5636,Punch list clipboard,Open items by trade and items closed today,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,7.0,28.99,67,6.2,8,9,72,20.7
+625,5607,Guardrail post (job),"Rail height and post anchorage verified, with inspection date",Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,9.5,37.99,66,6.2,9,14,66,15.8
+626,5647,Ladder tag (job),"Duty rating, last inspection date and inspector name",Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,9.5,37.99,66,6.2,9,14,66,15.8
+628,5606,Scaffold wheel lock,Each caster locked confirmation before anyone climbs,Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,67.1,9.5,37.99,66,6.2,9,14,66,15.8
+797,5637,Posted permit card,Inspections passed and the next one required,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,5,6,5,5,65.6,9.0,35.99,66,5.7,8,29,66,16.7
+852,5620,Excavation stake,Depth to grade at this stake and the utility marked nearby,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,65.1,9.5,37.99,66,6.2,9,29,66,15.8
+863,5608,Safety net,Date of the last inspection and the drop-test certificate date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,65.1,9.5,37.99,66,6.2,9,29,66,15.8
+866,5622,Trench box tag,"Daily inspection by the competent person, date and depth rating",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,5,7,5,5,65.1,9.5,37.99,66,6.2,9,29,66,15.8
+1169,5639,Job site daily log book,Workers on site today and weather recorded at start,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
+1170,5627,Job site water cooler,Cups drawn per worker this hour against heat guidance,Construction and trades,Job site,original,Daily,Pocket,High heat,5,6,6,6,5,6,4,5,62.4,8.0,30.99,65,8.7,9,6,61,16.1
+1179,5615,Material delivery ticket,Quantity delivered against quantity ordered,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
+1184,5634,Paper plan set,Revision of this sheet and whether a newer one is issued,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,5,5,62.4,7.0,26.99,65,6.2,8,9,61,18.5
+1367,5613,Job box,Box locked or not and tools signed out,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,6,6,5,5,4,5,61.3,7.0,26.99,65,6.2,8,9,61,18.5
+1484,5628,Job site first aid box,Items used since the last restock,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1625,5641,Fall protection plan board,Anchor points in use and workers tied off now,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,5,5,60.0,9.5,36.99,65,6.2,9,29,61,13.5
+1662,5616,Concrete truck ticket holder,"Batch time, minutes since batching and slump",Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,5,4,5,59.8,7.5,28.99,65,6.8,9,9,61,17.2
+1792,5645,Chain sling,Date of the last inspection and working load limit,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1797,5617,Concrete test cylinder,Days cured and the scheduled break date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,5,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1808,5638,Inspection sticker,"Inspection date, inspector and result",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,5,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+1820,5644,Shackle,Load on the shackle against its working load limit,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,6,4,5,58.9,9.5,36.99,65,6.2,9,29,61,13.5
+2059,5548,Concrete form stake,Date poured and days of curing remaining before stripping,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
+2064,5580,PVC cement can,Minutes since the can was opened and cure time before pressure testing,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
+2067,5587,Plumbing test cap,Test pressure and minutes it has held,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,5,5,4,5,57.8,9.5,36.99,65,6.2,9,29,61,13.5
+2145,5625,Portable toilet door,Date last serviced and occupied or vacant,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,5,4,5,57.3,7.0,25.99,64,6.2,8,9,56,15.4
+2394,5612,Job site trailer door,Superintendent in or out and visitors signed in,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,7.0,25.99,64,6.2,8,9,56,15.4
+2645,5614,Gang box lock,Box locked or open and the time it was last opened,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2663,5611,Job site caution sign,"Hazard, date posted and the person responsible",Construction and trades,Job site,original,Daily,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,9.5,34.99,63,6.2,9,14,56,11.4
+2834,5602,Welding curtain,Welding in progress behind the curtain or clear,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,6,4,5,54.9,9.5,34.99,63,6.2,9,29,56,11.4
+2908,5629,Tool belt pouch,Tools in the pouch out of the standard set,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,4,4,5,54.7,7.5,27.99,64,6.8,9,9,56,14.3
+3222,5642,Crane signal card,Signal in use for this lift and the designated signaler,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3223,5604,Cutoff wheel guard,Wheel diameter remaining and guard in place,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3232,5588,Drain test ball,Minutes the test has held and water level drop,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3299,5565,Roof jack,Jack load and fasteners set in the rafter,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3305,5623,Shoring jack,Load on the jack against its rating,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3318,5566,Tar bucket,Tar temperature and working minutes remaining,Construction and trades,Job site,original,Weekly,Handheld,High heat,4,5,5,6,5,5,4,5,53.8,10.5,38.99,64,8.6,10,22,56,10.3
+3323,5640,Toolbox talk card,Today's topic and signatures collected,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,9.5,34.99,63,6.2,9,29,56,11.4
+3478,5595,Circuit directory card,"Circuit number, load served and breaker rating for each line",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3495,5549,Grade stake ribbon,Cut or fill depth at this stake,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3506,5572,Lumber stack tag,"Pieces in the stack, their length and grade",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3509,5655,Measuring wheel,Distance rolled in meters since reset,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3511,5553,Mortar board,Minutes since the mix was made and working time left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3541,5577,Spray foam can,Minutes since the can was first used and nozzle clear or blocked,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3552,5590,Wire spool cart,Meters remaining on each spool by gauge,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,4,5,5,6,5,4,4,5,52.7,9.5,34.99,63,6.2,9,29,56,11.4
+3969,5626,Job site hand wash station,Fresh water remaining and soap level,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+4102,5561,Drywall stilts,Hours worn today and strap tightness,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,9.5,33.99,62,6.2,9,29,51,8.8
+4111,5603,Grinding disc box,Discs remaining in the box by grit,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,49.8,9.5,33.99,62,6.2,9,29,51,8.8
+4703,5558,Drywall lift,Sheets lifted today and load on the cradle,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4738,5571,Header board,"Span, load carried and deflection",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4752,5649,Job site fuel can,Liters remaining and fuel type,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4760,5598,Line set cap,Line capped or open,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4797,5651,Silt fence stake,Fence intact after rain and sediment depth behind it,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4821,5653,Tree protection fence,Fence intact around the root zone and breaches,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4833,5601,Weld rod can,Rods remaining and humidity inside the can,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,9.5,33.99,62,6.2,9,29,51,8.8
+4920,5635,Blueprint tube,Sheets inside and their revision,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4969,5591,Conduit bender,Bend angle reached,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+4973,5668,Countertop seam clamp,Cure minutes remaining at the seam,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5069,5576,Insulation batt bag,Square meters remaining and the R-value,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5072,5568,Job framing square,Pitch set and the rafter length it gives,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5073,5624,Job site dumpster bag,Fill level and pickup scheduled or not,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5081,5657,Leveling rod,Elevation read at the rod,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5082,5550,Line level,"String level or off, with slope in millimeters per meter",Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5106,5559,Mud pan,Coats applied and minutes until the next,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5146,5676,Post hole digger,Holes dug and depth of the current one,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5190,5564,Shingle bundle,Roof area this bundle covers and bundles left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5216,5686,Sod roll,Rolls laid and hours since watering,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5256,5556,Tile leveling clip,Clips placed and the earliest removal time,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+8520,5630,Nail apron,Nails left by size in each pocket,Construction and trades,Job site,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8940,5618,Asphalt tamper,Passes on this patch and mat temperature,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+8960,5610,Barricade tape roll,Meters of barricade tape left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9026,5552,Brick tongs,Bricks carried today and load now,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9039,5667,Cabinet install jig,Cabinets hung and level reading,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9041,5589,Cable staple box,Staples left by size,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9068,5671,Carpet knee kicker,Stretches this room and tooth depth set,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9070,5672,Carpet tack strip bundle,Meters of tack strip left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9078,5661,Caulk gun (job),Tubes used today and tube left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9086,5631,Chalk box (job),Chalk left and line color,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9123,5582,Copper pipe fitting box,Fittings left by type,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9124,5648,Cord reel stand,Meters of cord paid out,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9131,5560,Corner bead roll,Meters of corner bead left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9160,5675,Deck screw bucket,Screws left by weight,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9178,5664,Door shim pack,Shims left in the pack,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9192,5597,Duct mastic bucket,Pot life left and date opened,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9195,5599,Ductwork section,Section size and position in the run,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9203,5683,Edging roll,Meters of edging left on the roll,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9214,5652,Erosion blanket,Area covered and staples placed,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9230,5677,Fence post level,Plumb reading in both directions,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9249,5592,Fish tape reel,Meters of tape fed into the conduit,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9256,5557,Floor scraper (job),Area scraped this shift,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9258,5669,Flooring spacer bag,Spacers placed and left in the bag,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9259,5670,Flooring tapping block,Boards tapped in this row,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9261,5584,Flux tin,Joints fluxed and flux left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9303,5678,Gate hinge kit,Parts present and gate weight rating,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9309,5662,Glazing points box,Points left in the box,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9326,5679,Gravel bag,Bags left on the pallet,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9333,5554,Grout bag,Grout left in the bag and pot life,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9337,5596,HVAC duct tape roll,Meters of foil tape left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9343,5619,Hand tamper,Blows on this lift and lift number,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9358,5665,Hinge jig,Doors hung and hinge size set,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9365,5574,House wrap roll,Square meters of wrap left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9368,5688,Hydroseed tank lid,Tank level and area sprayed,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9380,5684,Irrigation fitting bag,Fittings left by size,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9387,5570,Joist hanger box,Hangers left and joist size,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9389,5593,Junction box bin,Boxes left by gang count,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9412,5682,Landscape fabric roll,Meters of fabric left on the roll,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9414,5632,Laser target card,Line height on the card,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9435,5666,Lockset box,Locksets left and finish,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9453,5551,Mason's line,Course number and line height,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9480,5569,Nail bucket,Nails left by weight,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9501,5581,PEX crimp ring bag,Rings left by size,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9509,5660,Paint bucket grid,Coats rolled and paint level,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9511,5654,Paint marking can,Meters marked and paint left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9515,5659,Painter's pole,Pole length set and rooms rolled,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9527,5680,Paver sand bag,Sand bags left for the job,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9553,5586,Pipe dope can,Joints sealed and compound left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9566,5658,Plumb level (job),Plumb reading and calibration date,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9567,5579,Plumbing pipe cutter,Cuts made and wheel wear,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9604,5674,Railing baluster box,Balusters left in the box,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9617,5681,Retaining wall block,Course number and blocks laid today,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9626,5562,Roofing nail pouch,Nails left in the pouch,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9646,5650,Sandbag (job),Bags placed and wall height,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9656,5687,Seed spreader (job),Kilograms spread and rate setting,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9664,5573,Sheathing panel,Panels left in the stack,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9665,5600,Sheet metal snips,Cuts today and cut direction,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9681,5567,Siding gauge,Reveal set in millimeters,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9703,5583,Solder spool,Meters of solder left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9714,5685,Sprinkler flag,Head number and zone marked,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9717,5673,Stair nosing,Treads fitted of the flight,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9727,5633,Story pole,Course marks and current course,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9738,5656,Surveyor tripod,Level bubble reading and height set,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9743,5646,Tag line,Line tension and loads guided today,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9762,5555,Tile scorer,Tiles cut and wheel wear,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9769,5585,Torch striker,Strikes made and flint left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9799,5578,Vapor barrier roll,Square meters of barrier left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9818,5575,Window flashing tape,Meters of flashing tape left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9820,5663,Window putty tub,Days of curing left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9827,5594,Wire label book,Circuits labeled and labels left,Construction and trades,Job site,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7

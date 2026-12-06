@@ -1,101 +1,101 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-58,5842,Med cart drawer,Patient doses due this hour,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,7,8,7,7,6,7,5,6,79.6,4.0,16.99,68,2.5,4,5,77,41.2
-75,5837,Hospital chart holder,Last vitals time and next due,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,7,8,7,7,6,6,5,6,78.4,4.0,16.99,68,2.5,4,5,77,41.2
-108,5857,Oxygen tank cart,Tank pressure and time left at this flow,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,7,8,6,7,6,8,6,5,76.9,4.5,18.99,68,3.1,6,11,77,36.9
-122,7019,Patient room whiteboard,"Nurse name, goals and next meds",Medical facility,Hospital,original,Daily,Pocket,Dry indoor,7,8,7,7,6,6,5,6,76.4,4.0,16.99,68,2.5,4,11,77,41.2
-202,5839,Bed rail card,Fall-risk level and turn schedule,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,7,8,6,6,5,7,6,5,73.8,4.5,18.99,68,3.1,6,11,71,36.9
-215,5855,Crash cart lock,Seal intact and check date,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,7,8,5,6,5,8,6,5,73.3,5.0,20.99,68,3.6,7,11,71,33.3
-330,5843,Med cup tray,Doses given vs due,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,6,5,7,5,5,70.7,4.5,17.99,66,3.1,6,5,66,33.4
-333,5850,Exam room door,Patient waiting minutes,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,5,5,70.4,4.5,18.99,68,3.1,6,5,72,31.6
-338,5885,Nurse station board,Patient assignments,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,5,5,70.4,4.5,18.99,68,3.1,6,5,72,31.6
-393,5887,Patient help flag,Patient needs help,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,6,5,6,5,5,69.6,4.5,17.99,66,3.1,6,5,66,33.4
-402,5851,Check-in clipboard (clinic),Patients ahead of you,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
-415,5849,Room door flag,"Doctor in, nurse needed or ready",Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
-464,7031,Baby ID band (hospital),Match check with parent,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
-469,5841,IV bag tag,Volume left and rate,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
-470,5840,IV pole hook,Bag hung time and next change,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
-473,5838,Patient wristband (clinic),Allergy flag and room,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
-487,7035,Incentive spirometer,Breaths per hour goal,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,4,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
-500,5886,Shift report clipboard,Patients handed off,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
-557,5902,EMT jump bag,Items used and restock,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-564,5847,Gown hook,Isolation status of the room,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-577,5845,Sharps container (clinic),Fill level and swap,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-581,5906,Vaccine vial tray,Doses left and discard-after time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-596,5863,Discharge folder,Instructions and follow-up date,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
-617,5900,Ambulance stretcher strap,Buckled check,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
-622,5897,Fall precautions card,Fall precautions active,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
-691,5892,Hospital water pitcher,Refilled time and intake,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
-701,5891,Patient meal tray,Diet type and delivered time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
-1033,7034,Hallway walk chart,Laps walked after surgery,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1037,5862,Housekeeping clean tag,Room cleaned at time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1068,5870,Pharmacy bin,Prescription ready,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1155,5873,Dental tray,Instruments sterilized check,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1163,7018,Hospital parking ticket,Hours parked and validation,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1168,5848,Isolation cart,Gowns and masks left,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1197,5844,Specimen rack,Samples waiting and time collected,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1265,5904,Triage tag,Priority color reason,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,5,5,62.0,5.0,19.99,66,3.6,7,11,61,25.0
-1329,7032,Breastfeeding log (hospital),Feeds,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1375,7029,Maternity bag (hospital),Items packed,Medical facility,Hospital,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
-1391,7036,Pain level card,Pain level log,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1392,5880,Parallel bars (rehab),Steps walked today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1398,5872,Pharmacy bag (clinic),Patient name and pickup,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1404,5871,Pill counting tray,Pills counted,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1421,7041,Surgery status card,Patient stage,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1456,5901,Ambulance cabinet,Supplies restock,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1491,5896,Pressure mattress tag,Inspection date,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1504,5867,Tourniquet strap (lab),Time applied,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1507,5853,Wheelchair (hospital),Floor and cleaned status,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1657,5893,Bedside urinal (hospital),Output measured,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
-2136,5846,Glove dispenser (clinic),Boxes left,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,5,4,5,57.3,4.5,16.99,64,3.1,6,11,56,23.5
-2153,5888,Visitor log (hospital),Visitors today and hours,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,5,4,5,57.3,4.5,16.99,64,3.1,6,11,56,23.5
-2169,5856,Code steps card,Code steps,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,6,4,5,56.9,5.0,18.99,64,3.6,7,11,56,21.1
-2323,5852,Clinic sign-out sheet,Patients seen today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2342,7027,Discharge bag,Items for home,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2382,7020,Hospital meal menu,Order cutoff time,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2403,5860,Linen cart (hospital),Clean sets left,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2431,7021,Patient belongings bag,Items inside,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2515,7017,Visitor badge sticker,Visit time left,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2622,5894,Bed pan (hospital),Uses logged,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2636,5895,Commode (hospital),Uses logged,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2651,7026,Family contact card (hospital),Contacts,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2673,5865,Lab requisition clipboard,Orders pending,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2674,5868,Lab tube rack,Tubes by color drawn,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2687,5858,Oxygen tubing,Days since changed,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2702,5881,Rehab stairs,Climbs,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2713,5854,Stretcher rail,Patient transport time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2715,5859,Suction canister,Fill level,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2727,5905,Vaccine temp log,Temp checks done,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2893,5879,Physical therapy band (clinic),Reps prescribed,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-3716,7025,Flower vase (hospital),Water and days fresh,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3718,7024,Get-well card stand,Cards received,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3743,5910,Pediatric sticker jar,Stickers left for brave kids,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3929,5866,Blood draw chair arm,Draws today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3937,5869,Clot timer card,Clot time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3946,5875,Dental chair headrest,Appointment time left,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3958,5877,Eye chart (paper),Line reached,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3962,5907,Flu shot sticker roll,Shots given today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3963,5876,Fluoride tray,Timer,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-4256,5861,Dirty linen hamper,Fill level,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4323,7033,Hospital slippers,Walks in the hallway,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4408,7037,Patient education folder,Topics read,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4548,7028,Wheelchair escort card,Pickup time,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4769,5899,Morgue tag,Respectful ID and time,Medical facility,Clinic,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-7883,7039,Family lounge coffee pot,Freshness,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7888,7023,Get-well balloon,Days afloat,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7893,7022,Hospital gift shop bag,Gifts,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7905,5911,Lollipop jar (clinic),Lollipops left,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7944,7040,Waiting room puzzle,Pieces placed,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-8154,7030,Baby going-home outfit hook,Outfit ready,Medical facility,Hospital,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8254,5882,Cast removal tray,Casts removed,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8298,5883,Crutch rack (clinic),Pairs available,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8307,5874,Dental bib clip,Patients,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8413,5878,Hearing test booth door,Test in progress,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8415,5908,Height board (clinic),Heights measured,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8428,5890,Hospital cafeteria tray,Meals served,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8429,5898,Hospital curtain,Privacy closed time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8456,5909,Infant measuring basket,Babies measured,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8605,5864,Prescription pad,Scripts written,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8681,5884,Splint drawer,Sizes left,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8745,5903,Trauma shears,Uses,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-9089,5889,Chapel door,Services today,Medical facility,Clinic,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9364,7038,Hospital chapel card,Service times,Medical facility,Hospital,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+58,5842,Med cart drawer,Doses due this hour for the patients assigned to this drawer,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,7,8,7,7,6,7,5,6,79.6,4.0,16.99,68,2.5,4,5,77,41.2
+75,5837,Hospital chart holder,Time of the last vitals check and when the next set is due,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,7,8,7,7,6,6,5,6,78.4,4.0,16.99,68,2.5,4,5,77,41.2
+108,5857,Oxygen tank cart,Tank pressure and minutes of oxygen left at the current flow rate,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,7,8,6,7,6,8,6,5,76.9,4.5,18.99,68,3.1,6,11,77,36.9
+122,7019,Patient room whiteboard,"Nurse on duty, today's care goals and time of the next medication",Medical facility,Hospital,original,Daily,Pocket,Dry indoor,7,8,7,7,6,6,5,6,76.4,4.0,16.99,68,2.5,4,11,77,41.2
+202,5839,Bed rail card,Fall-risk level and the repositioning schedule for this patient,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,7,8,6,6,5,7,6,5,73.8,4.5,18.99,68,3.1,6,11,71,36.9
+215,5855,Crash cart lock,"Seal intact or broken, date last checked and earliest item expiry inside",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,7,8,5,6,5,8,6,5,73.3,5.0,20.99,68,3.6,7,11,71,33.3
+330,5843,Med cup tray,Doses prepared against doses due for this medication pass,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,6,5,7,5,5,70.7,4.5,17.99,66,3.1,6,5,66,33.4
+333,5850,Exam room door,"Patient roomed at, minutes waiting and who is next to enter",Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,5,5,70.4,4.5,18.99,68,3.1,6,5,72,31.6
+338,5885,Nurse station board,Nurse assigned to each room and the acuity of each patient,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,5,5,70.4,4.5,18.99,68,3.1,6,5,72,31.6
+393,5887,Patient help flag,Reason for the call and seconds since the patient asked for help,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,6,5,6,5,5,69.6,4.5,17.99,66,3.1,6,5,66,33.4
+402,5851,Check-in clipboard (clinic),Patients ahead and estimated minutes until you are called,Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
+415,5849,Room door flag,"Room status: empty, patient waiting, provider in, or needs cleaning",Medical facility,Clinic,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
+464,7031,Baby ID band (hospital),Infant and parent band numbers matched or mismatched at each check,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
+469,5841,IV bag tag,"Volume left, infusion rate and time the bag will run dry",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
+470,5840,IV pole hook,Time the line set was hung and when tubing is due for change,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
+473,5838,Patient wristband (clinic),"Allergy alerts, fall risk and assigned room",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,7,5,5,68.7,4.5,17.99,66,3.1,6,11,66,33.4
+487,7035,Incentive spirometer,Breaths completed this hour against ten and volume achieved,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,4,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+500,5886,Shift report clipboard,"Patients handed off, pending tasks per patient and items acknowledged",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+557,5902,EMT jump bag,Items used on the last call and what must be restocked,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+564,5847,Gown hook,Isolation type for the room and protective equipment required to enter,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+577,5845,Sharps container (clinic),Fill level against the fill line and a replace-now signal,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+581,5906,Vaccine vial tray,Doses left in each vial and discard time after first puncture,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+595,5863,Discharge folder,Follow-up appointment date and medications to start at home,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
+617,5900,Ambulance stretcher strap,All straps buckled confirmation before the stretcher moves,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
+622,5897,Fall precautions card,"Precautions in place for this patient: alarm on, bed low, call light in reach",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
+690,5892,Hospital water pitcher,Time last refilled and intake recorded this shift,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
+700,5891,Patient meal tray,"Diet order, allergies and time the tray was delivered",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
+1037,7034,Hallway walk chart,Laps walked today after surgery against the daily goal,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1041,5862,Housekeeping clean tag,Terminal clean completed time and room released for the next patient,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1071,5870,Pharmacy bin,Prescriptions in the bin ready for pickup and days waiting,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1156,5873,Dental tray,"Sterilization cycle passed, with the date and load number",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1163,7018,Hospital parking ticket,Hours parked and validated or not,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1168,5848,Isolation cart,"Gowns, gloves and masks remaining",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1198,5844,Specimen rack,Samples waiting and minutes since the oldest was collected,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1265,5904,Triage tag,Priority category and the time of the last reassessment,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,5,5,62.0,5.0,19.99,66,3.6,7,11,61,25.0
+1338,5872,Clinic pharmacy bag,Patient name check and counseling required or not,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1363,7032,Hospital breastfeeding log,Feeds in the past 24 hours and time since the last,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1364,7029,Hospital maternity bag,Items packed out of the checklist,Medical facility,Hospital,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1389,7036,Pain level card,Pain score at each check and the time of the last dose,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1398,5871,Pill counting tray,"Pills counted on the tray, by weight",Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1402,5880,Rehab parallel bars,Steps walked today and weight borne through the arms,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1419,7041,Surgery status card,"Stage of the patient: pre-op, in surgery, recovery or ready for visitors",Medical facility,Hospital,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1456,5901,Ambulance cabinet,Supplies below par level and the last restock time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1481,5853,Hospital wheelchair,Home floor it belongs to and cleaned or not since last use,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1487,5867,Lab tourniquet strap,Seconds applied with a release warning at 60,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1496,5896,Pressure mattress tag,Date of the last inspection and inflation pressure,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1667,5893,Hospital bedside urinal,Output volume in milliliters for this void and the shift total,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
+2129,5846,Clinic glove dispenser,Gloves remaining in the box in use and boxes in reserve,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,5,4,5,57.3,4.5,16.99,64,3.1,6,11,56,23.5
+2138,5888,Hospital visitor log,Visitors now in the room and visiting hours today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,5,4,5,57.3,4.5,16.99,64,3.1,6,11,56,23.5
+2168,5856,Code steps card,Resuscitation steps in order with elapsed time since the code began,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,6,4,5,56.9,5.0,18.99,64,3.6,7,11,56,21.1
+2325,5852,Clinic sign-out sheet,Patients seen today and those still waiting,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2345,7027,Discharge bag,"Medications, instructions and follow-up date inside",Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2382,5860,Hospital linen cart,Clean sets remaining by type,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2383,7020,Hospital meal menu,Minutes until the meal order cutoff,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2434,7021,Patient belongings bag,Items inside by checklist and the patient's room,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2516,7017,Visitor badge sticker,Visit time remaining and the ward being visited,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2656,5894,Hospital bed pan,Output volume recorded and time of use,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2657,5895,Hospital commode,Uses logged today and cleaned since last use,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2658,7026,Hospital family contact card,"Primary contact, phone and password for phone updates",Medical facility,Hospital,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2667,5865,Lab requisition clipboard,Orders pending collection and the oldest order time,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2668,5868,Lab tube rack,Tubes drawn by cap color for this patient against the order,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2683,5858,Oxygen tubing,Days since the tubing was changed and flow setting,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2696,5881,Rehab stairs,Steps climbed this session and the best so far,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2711,5854,Stretcher rail,Minutes this patient has been in transport and the destination,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2713,5859,Suction canister,Fill level in milliliters and a change-canister warning,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2726,5905,Vaccine temp log,Refrigerator temperature at each check and checks done today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2861,5879,Clinic physical therapy band,Repetitions prescribed and band resistance level,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3715,7024,Get-well card stand,Cards received and names of senders,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3720,7025,Hospital flower vase,Water level and days since delivery,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3746,5910,Pediatric sticker jar,Stickers remaining in the jar,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3927,5866,Blood draw chair arm,Draws performed in this chair today and time last wiped down,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3934,5869,Clot timer card,Clotting time for this sample in seconds,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3943,5875,Dental chair headrest,Minutes remaining in the appointment,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3954,5877,Eye chart (paper),Smallest line read correctly and the acuity it equals,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3958,5907,Flu shot sticker roll,Shots given today from this roll,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3959,5876,Fluoride tray,Minutes of treatment remaining in the tray,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4259,5861,Dirty linen hamper,Fill level and bag change due,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4324,7033,Hospital slippers,Hallway walks today and sole grip wear,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4412,7037,Patient education folder,Topics read out of those assigned before discharge,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4549,7028,Wheelchair escort card,Escort pickup time and destination department,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4770,5899,Morgue tag,"Identifier, time of arrival and release status",Medical facility,Clinic,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+7876,7039,Family lounge coffee pot,Cups remaining and minutes since brewing,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7882,7023,Get-well balloon,Days afloat and message,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7887,7022,Hospital gift shop bag,Items inside and the room to deliver to,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7906,5911,Pediatric reward sticker roll,Stickers remaining on the roll and given today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7944,7040,Waiting room puzzle,Pieces placed and pieces missing from the box,Medical facility,Hospital,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8155,7030,Baby going-home outfit hook,Outfit ready and discharge date,Medical facility,Hospital,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8254,5882,Cast removal tray,Tools present and casts removed today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8298,5883,Crutch rack (clinic),Pairs available by size,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8307,5874,Dental bib clip,Patients today and clip sterilized,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8411,5878,Hearing test booth door,Test in progress and minutes left,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8413,5908,Height board (clinic),Height measured and patients today,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8426,5890,Hospital cafeteria tray,Diet type and patient room for this tray,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8427,5898,Hospital curtain,Closed or open and minutes closed,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8454,5909,Infant measuring basket,Infant weight and length just measured,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8605,5864,Prescription pad,Sheets left and pad locked away or out,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8679,5884,Splint drawer,Splints left by size,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8743,5903,Trauma shears,Cuts made and sterilized since last use,Medical facility,Clinic,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+9087,5889,Chapel door,Services today and open or in session,Medical facility,Clinic,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9363,7038,Hospital chapel card,Service times and chaplain on call,Medical facility,Hospital,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

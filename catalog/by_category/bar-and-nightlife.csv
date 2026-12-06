@@ -1,45 +1,45 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-548,6026,Bouncer clicker card,Capacity count,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-829,6003,Bar tab card,Tab total and drinks,Bar and nightlife,Bar,original,Many times a day,Pocket,Dry indoor,5,6,6,7,6,5,4,5,65.3,4.5,17.99,66,3.1,6,5,67,27.8
-1498,6029,Ride home card,Rides booked,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1506,6030,Water cup (bar),Water between drinks,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1931,6042,Happy hour sign,Minutes left of happy hour,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1936,6016,Last call bell,Minutes to closing,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-2326,6007,Coat check ticket,Hanger number and claim time,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2393,6015,Karaoke sign-up sheet,Singers ahead of you,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-2526,6004,Wristband (club),Entry time and re-entry,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2643,6028,Designated driver wristband,Free sodas,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-3971,6027,ID check card,Underage refusals,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-4157,6038,Bar fruit tray,Fruit cut time,Bar and nightlife,Bar,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-4158,6014,Bar trivia sheet,Team scores,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4224,6025,Champagne bucket,Chill time,Bar and nightlife,Bar,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-4262,6020,Drink ticket,Tickets left,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-5206,6039,Simple syrup bottle,Made date,Bar and nightlife,Bar,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
-5639,6046,Bar coaster stack (crazy),Coasters stolen,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6861,6045,Concert wristband (crazy),Days worn after the show,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7848,6043,Bar specials board,Specials,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7854,6018,Beer tap handle (crazy),Pints poured,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7859,6017,Bottle opener (bar mount),Bottles opened tonight,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7873,6009,Dance floor tile (club),Steps per song,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7874,6012,Dartboard chalkboard,Scores,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7915,6023,Pitcher (beer),Pours left,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7932,6013,Song request pad,Requests,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7943,6006,VIP rope post,Guests on the list inside,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-8035,6019,Shot ruler,Shots lined up,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,5,7,4,2,3,4,42.0,5.0,17.99,62,3.6,7,22,39,11.1
-8149,6033,Ashtray (patio),Butts and empty,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8165,6035,Bar mop,Spills wiped,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8167,6010,Bar stool (club),Hours occupied,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8172,6037,Bartender wine key,Bottles opened,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8269,6008,Club stamp ink pad,Stamps tonight,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8272,6021,Cocktail napkin stack,Napkins left,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8279,6044,Comedy club ticket,Show time,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8293,6005,Cover charge stamp,Entry time,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8334,6022,Drink coaster (bar),Rounds,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8422,6031,Hookah hose,Sessions and hose cleaning,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8450,6024,Ice bucket (bottle service),Melt and bottle left,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8556,6034,Patio blanket bin,Blankets out,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8587,6011,Pool rack (bar),Games queued,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8679,6036,Speed rail (crazy),Bottles low,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8958,6041,Bar recipe book,Drinks,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-8994,6040,Bitters bottle,Dashes,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9102,6032,Cigar cutter,Cuts,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+548,6026,Bouncer clicker card,People inside against legal capacity and entries this hour,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+829,6003,Bar tab card,Running tab total and number of drinks on it,Bar and nightlife,Bar,original,Many times a day,Pocket,Dry indoor,5,6,6,7,6,5,4,5,65.3,4.5,17.99,66,3.1,6,5,67,27.8
+1458,6030,Bar water cup,Glasses of water drunk tonight against drinks served,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1501,6029,Ride home card,Ride booked or not and the pickup time,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1931,6042,Happy hour sign,Minutes remaining of the reduced-price period,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1935,6016,Last call bell,Minutes until last call and until closing,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2328,6004,Club wristband,Entry time and re-entry allowed or not,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2329,6007,Coat check ticket,Hanger number and time the coat was checked,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2395,6015,Karaoke sign-up sheet,Singers ahead and estimated minutes until the turn,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2636,6028,Designated driver wristband,Driver for a named group and soft drinks served,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+3966,6027,ID check card,Minimum birth date for legal age today,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4165,6038,Bar fruit tray,Hours since the fruit was cut and tray temperature,Bar and nightlife,Bar,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4166,6014,Bar trivia sheet,Team scores by round,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4230,6025,Champagne bucket,Minutes chilling and bottle temperature,Bar and nightlife,Bar,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4266,6020,Drink ticket,Tickets remaining and their value,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+5201,6039,Simple syrup bottle,Date made and days until discard,Bar and nightlife,Bar,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
+5639,6046,Bar coaster stack,Coasters remaining,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6975,6045,Festival re-entry band,Entries used and valid day,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7848,6017,Bar mount bottle opener,Bottles opened tonight,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7849,6043,Bar specials board,Tonight's specials and the time they end,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7854,6018,Beer tap handle,Beer on this tap and pours today,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7866,6009,Club dance floor tile,Steps on this tile tonight,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7869,6012,Dartboard chalkboard,Scores chalked for each player,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7910,6023,Pitcher (beer),Pours remaining and beer temperature,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7930,6013,Song request pad,Requests queued and next song up,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7943,6006,VIP rope post,Guests inside against the list size,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7965,6019,Bar pour measure rack,Measures in the rack and pours tonight,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,5,7,4,2,3,4,42.0,5.0,17.99,62,3.6,7,22,39,11.1
+8149,6033,Ashtray (patio),Butts since emptying and fill level,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8165,6035,Bar mop,Spills wiped tonight and rinse due,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8167,6010,Bar stool (club),Seat reserved or open and hours used tonight,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8172,6037,Bartender wine key,Corks pulled this shift,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8269,6008,Club stamp ink pad,Stamps tonight and ink level,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8272,6021,Cocktail napkin stack,Napkins left in the stack,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8279,6044,Comedy club ticket,"Show time, seat and door time",Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8293,6005,Cover charge stamp,Entry time and reentry allowed until,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8333,6022,Drink coaster (bar),Rounds served at this seat,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8420,6031,Hookah hose,Sessions since the hose was cleaned,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8448,6024,Ice bucket (bottle service),Ice level and bottle temperature,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8554,6034,Patio blanket bin,Blankets out on the patio and ones in the bin,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8586,6011,Pool rack (bar),Games queued and table time left,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8766,6036,Well bottle rail (bar),Bottles running low by position,Bar and nightlife,Bar,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8957,6041,Bar recipe book,Recipe open and times made tonight,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+8993,6040,Bitters bottle,Dashes left and dashes this drink,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9100,6032,Cigar cutter,Cuts made and blade sharpness check,Bar and nightlife,Bar,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

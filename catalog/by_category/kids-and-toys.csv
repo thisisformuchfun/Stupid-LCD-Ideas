@@ -1,220 +1,220 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-533,1966,Diaper bag strap,Diapers and wipes left,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,5,6,5,7,9,5,6,8,68.0,7.0,27.99,66,3.0,7,18,85,17.9
-672,1964,Car seat buckle (kids),Buckled check,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,4,6,5,6,7,8,6,8,66.7,5.0,19.99,66,3.6,7,11,73,20.0
-721,1954,Kids allowance wallet,Allowance and savings goal,Kids and toys,Nursery,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,8,66.4,6.5,25.99,66,2.5,6,36,85,19.2
-1103,1957,Backpack keychain (kids),Pickup time and bus number,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,4,6,5,6,8,5,6,8,63.3,5.0,19.99,66,3.6,7,11,79,20.0
-1448,1936,Nursery door hanger,Baby asleep do not knock,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,4,6,5,6,8,4,5,8,61.1,7.0,26.99,65,3.0,7,18,79,14.8
-1854,1960,Sun hat (kids),UV and sunscreen reapply,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,6,4,8,58.7,10.0,38.99,65,6.8,10,29,79,10.3
-2025,8837,Lego brick (stepped on),Barefoot incidents,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
-2104,1940,Kids bike training wheel,Balance score: ready to remove,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,9,4,5,8,57.6,10.0,38.99,65,6.8,10,29,85,10.3
-2268,8807,Stuffed animal (favorite),Hugs today and wash date,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2573,8829,Lemonade stand sign,Cups sold and profit,Kids and toys,Playroom,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2746,1932,Baby spoon cover,Bites eaten,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
-2755,1958,Name label sticker,Lost and found return ping,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
-2758,1931,Sippy straw,Sips counted,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
-2941,1941,Kids scooter handle,Speed and distance,Kids and toys,Nursery,crazy,Daily,Handheld,Outdoor / UV,3,5,4,6,8,4,4,8,54.4,10.0,36.99,64,6.8,10,14,74,8.1
-2944,1967,Pacifier clip,Pacifier dropped count,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,5,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
-2953,1918,Teddy bear,Hugs counted and bedtime story timer,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,5,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
-2954,1933,Teething ring,Chill temp,Kids and toys,Nursery,crazy,Daily,Pocket,Cold / fridge,3,5,4,6,8,4,4,8,54.4,6.5,23.99,63,5.8,9,8,74,12.5
-3338,1959,Swim floaties,Water time and safety,Kids and toys,Nursery,crazy,Weekly,Pocket,Wet / splash,3,5,4,5,8,7,4,8,53.8,7.0,25.99,64,7.3,10,19,74,11.5
-3343,1939,Baby walker (push),Steps taken first time ever,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,3,5,4,5,9,4,5,8,53.6,7.5,27.99,64,3.5,8,18,80,10.7
-3344,1938,Bouncer seat,Bounce count and nap timer,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,4,5,8,53.6,7.5,27.99,64,3.5,8,18,74,10.7
-3353,1937,Playpen rail,Play time and nap due,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,4,5,8,53.6,7.5,27.99,64,3.5,8,18,74,10.7
-3372,1946,Jump rope handle (kids),Jumps and record,Kids and toys,Nursery,crazy,Daily,Pocket,Outdoor / UV,3,5,4,6,8,3,4,8,53.3,8.0,29.99,64,7.3,10,9,74,10.0
-3375,1955,Lunchbox note clip,Message from parents,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
-3381,1928,Shape sorter,Shapes matched,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,3,4,8,53.3,5.5,20.99,65,4.1,8,11,74,14.3
-3386,1919,Toy block letter,Word spelled with the blocks,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
-3389,1927,Wooden puzzle board,Pieces placed,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,3,4,8,53.3,5.5,20.99,65,4.1,8,11,74,14.3
-3762,1962,Snow boots (kids),Feet temp and wet sock alert,Kids and toys,Nursery,crazy,Weekly,Handheld,Cold / fridge,3,5,4,5,8,5,4,8,51.6,8.5,30.99,63,5.2,9,25,74,9.7
-3796,1953,Hula hoop,Spins and calories,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,4,8,51.3,5.5,20.99,65,4.1,8,22,80,14.3
-3797,1963,Kids mittens clip,Lost mitten alert,Kids and toys,Nursery,crazy,Weekly,Pocket,Cold / fridge,3,5,4,6,9,3,4,8,51.3,6.5,23.99,63,5.8,9,15,80,12.5
-3798,1948,Kite spool,Line out and altitude,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,3,4,8,51.3,10.0,36.99,64,6.8,10,29,74,8.1
-5327,8771,Ball pit ball,Balls found under the couch,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5334,8800,Board game (kids),Games and cheating accusations,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5336,8772,Bouncy ball,Bounce height record,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5339,8824,Bug catcher jar,Bugs caught and released,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5354,8792,Coloring book (crazy),Pages colored outside the lines,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5369,8750,Domino chain,Dominoes toppled,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5376,8804,Fidget spinner,Spin seconds,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5380,8769,Fort cushion,Forts built,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5383,8784,Giant bubble wand,Bubbles blown,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5394,8775,Hula hoop (crazy),Spins record,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5398,8774,Jump rope (kids),Jumps in a row,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5412,8763,Magic wand (toy),Spells cast,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5413,8749,Marble run,Marbles finished,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5414,8799,Memory card game,Matches,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5419,8833,Night monster spray bottle,Sprays before bed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5428,8828,Piggy bank (crazy),Coins and shake rattle,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5430,8776,Pogo stick (crazy),Bounces in a row,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5431,8805,Pop-it toy,Pops,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5436,8798,Puzzle (24 piece),Pieces placed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5437,8748,Race track (toy),Races and winner,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5444,8741,Shape sorter (crazy),Square in round hole attempts,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5450,8785,Sidewalk chalk (crazy),Drawings before rain,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5454,8790,Slime jar,Stretchiness and dry-out,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5461,8740,Stacking cup,Tower height record,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5476,9971,Toy abacus,Beads counted,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5477,8836,Toy box lid (crazy),Toys out on the floor,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5478,8744,Toy car (die-cast),Distance pushed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5479,8815,Toy drum,Bangs and parent patience,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5480,8760,Toy sword (foam),Duels,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5484,8778,Wagon (red),Rides given,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5566,1956,Pencil topper,Homework minutes,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,2,4,4,5,9,2,4,8,46.2,5.5,19.99,63,4.1,8,11,75,10.0
-5568,1929,Stacking rings,Rings stacked record,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,2,4,4,5,9,2,4,8,46.2,5.5,19.99,63,4.1,8,11,75,10.0
-5630,1951,Pogo stick,Bounces and height,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,6,9,3,4,8,45.8,8.5,30.99,63,7.9,11,17,75,6.5
-5631,8759,Action figure (crazy),Battles won,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5632,8831,Allowance jar (crazy),Candy budget left,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5641,8796,Bead kit,Bracelets made,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5643,8834,Bedtime stuffed guard,Monsters stopped,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5654,8782,Bucket and spade,Holes dug,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5656,8825,Butterfly net (kids),Catches,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5693,8766,Costume cape (kids),Swoops,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5696,8793,Crayon (broken),Pieces,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5723,8757,Doll bed,Naps,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5724,8756,Doll bottle,Feedings,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5725,8755,Doll stroller,Walks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5726,8758,Dollhouse (crazy),Rooms decorated,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5730,8767,Dress-up shoes,Clomps,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5736,8764,Fairy wings,Flight minutes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5749,8797,Friendship bracelet loom,Bracelets,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5768,8786,Hopscotch chalk,Games,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5782,8773,Kickball (kids),Kicks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5783,8835,Kid bedroom door sign (crazy),No parents allowed hours,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5790,8787,Kite (kids),Flight minutes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5804,8823,Magnifying glass (kids),Bugs inspected,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5820,8813,Music box (kids),Plays,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5832,8788,Paper airplane launcher,Flights,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5848,8768,Play tent (crazy),Campouts in the living room,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5849,8770,Play tunnel,Crawls,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5850,8791,Play-dough knife,Cuts,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5851,8809,Plush unicorn,Dreams guarded,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5865,8826,Rock collection box (kids),Rocks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5870,8781,Sand mold,Castles,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5882,8779,Sled (kids),Runs,Kids and toys,Playroom,crazy,Daily,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,8,46,4.0
-5884,8803,Slinky (crazy),Stairs,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5886,8780,Snow saucer (kids),Spins,Kids and toys,Playroom,crazy,Daily,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,8,46,4.0
-5890,8801,Spinning top (crazy),Spin seconds,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5895,8806,Squishy toy,Squeezes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5898,8795,Stamp set (kids),Stamps,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5902,8794,Sticker sheet,Stickers left,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5903,8777,Stilts (crazy),Steps,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5907,8765,Superhero mask,Missions,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5910,8808,Teddy bear (crazy),Tea parties attended,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5918,9936,Toy airplane,Flights,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5919,9935,Toy ambulance,Rescues,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5920,9980,Toy armor,Battles,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5921,9966,Toy bandage,Owies,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5922,9942,Toy barn,Animals inside,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5923,9997,Toy beach shovel,Holes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5924,9975,Toy binocular strap,Birds,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5925,8821,Toy binoculars,Birds spotted,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5926,9955,Toy blender cup,Pretend smoothies,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5927,9937,Toy boat,Voyages,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5928,9978,Toy bow (suction),Shots,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5929,9985,Toy broom,Flights,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5930,9932,Toy bus,Passengers,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5931,9981,Toy cape,Swoops,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5932,9968,Toy cash box,Sales,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5933,8752,Toy cash register,Pretend sales,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5934,9943,Toy castle,Sieges,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5935,9986,Toy cauldron,Potions,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5936,9995,Toy coins (pirate),Coins,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5937,9974,Toy compass,Directions,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5938,8747,Toy crane,Lifts,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5939,8762,Toy crown,Royal hours,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5940,9983,Toy crown (crazy),Royal hours,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5941,8810,Toy dinosaur (crazy),Roars,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5942,8753,Toy doctor kit,Pretend checkups,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5943,9945,Toy dragon,Roars,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5944,8746,Toy excavator,Scoops,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5945,9992,Toy eye patch,Pirate hours,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5946,9941,Toy farm animal set,Animals present,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5947,9933,Toy fire truck,Fires put out,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5948,9972,Toy globe,Spins,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5949,9976,Toy glow wand,Glow minutes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5950,9953,Toy grocery food,Items,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5951,8817,Toy guitar,Strums,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5952,9961,Toy hammer,Hits,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5953,8742,Toy hammer bench,Pegs pounded,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5954,9959,Toy hand drill,Holes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5955,9963,Toy helmet,Missions,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5956,9991,Toy hook hand,Captain hours,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5957,9940,Toy horse,Rides,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5958,9949,Toy jewelry box,Pieces,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5959,8751,Toy kitchen pot,Pretend meals cooked,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5960,9944,Toy knight,Battles,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5961,9973,Toy magnifier,Bugs,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5962,9969,Toy mailbox,Letters,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5963,9948,Toy makeup kit,Makeovers,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5964,9994,Toy map (pirate),X marks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5965,9982,Toy mask,Disguises,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5966,8818,Toy microphone,Concerts,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5967,8830,Toy money,Pretend dollars,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5968,9954,Toy oven mitt,Pretend bakes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5969,8789,Toy parachute man,Drops,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5970,9990,Toy parrot,Squawks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5971,8816,Toy piano,Songs,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5972,9989,Toy pirate ship,Voyages,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5973,9934,Toy police car,Arrests,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5974,9947,Toy pony brush,Brushes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5975,9950,Toy purse,Items carried,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5976,9957,Toy push mower,Lawns mowed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5977,9956,Toy push popper,Pops,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5978,9939,Toy rocket,Launches,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5979,8819,Toy rotary telephone,Calls to grandma,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5980,9998,Toy sand rake,Rakes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5981,9999,Toy sand sifter,Shells found,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5982,9996,Toy sandcastle bucket,Castles,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5983,9960,Toy saw,Cuts,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5984,9962,Toy screwdriver,Turns,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5985,8761,Toy shield,Blocks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5986,9979,Toy shield (wood),Blocks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5987,9952,Toy shopping cart,Groceries,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5988,8820,Toy snapshot box,Pretend photos,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5989,9987,Toy spell book,Spells learned,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5990,9964,Toy stethoscope,Heartbeats,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5991,8838,Toy storage cube,Cubes full,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5992,9938,Toy submarine,Dives,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5993,9977,Toy sword (wood),Duels,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5994,9965,Toy syringe,Shots,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5995,9931,Toy tea set cup,Pretend tea parties,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5996,8822,Toy telescope,Stars named,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5997,9993,Toy telescope (pirate),Ships spotted,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5998,9967,Toy thermometer,Fevers,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5999,9970,Toy time teacher dial,Times set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6000,8754,Toy tool belt,Repairs made,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6001,9988,Toy treasure chest,Treasures,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6002,8745,Toy truck (dump),Loads hauled,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6003,9946,Toy unicorn,Rainbows,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6004,9951,Toy wallet,Pretend dollars,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6005,9984,Toy wand (crazy),Spells,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6006,10000,Toy water can,Plants watered,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6007,9958,Toy workbench,Repairs,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6008,8814,Toy xylophone,Notes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6009,8827,Treasure map (kids),X marks found,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6016,8783,Water table,Splash minutes,Kids and toys,Playroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
-6021,8812,Wind-up mouse,Laps,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6022,8811,Wind-up tin walker,Steps walked,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6025,8743,Wooden train car,Track laps,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6028,8802,Yo-yo (crazy),Walk-the-dog tricks,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6063,1942,Wagon handle,Kids load and steps,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,8,45.3,10.0,34.99,61,6.8,10,29,69,5.7
-6492,8832,Tooth fairy pillow,Teeth exchanged,Kids and toys,Playroom,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6538,1935,Crib mobile arm,Spins and nap timer,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,3,4,6,44.7,7.5,26.99,62,3.5,8,18,69,7.4
-6545,1947,Kids water gun,Water left and soak count,Kids and toys,Nursery,crazy,Weekly,Pocket,Wet / splash,2,4,3,6,9,2,4,8,44.7,7.5,26.99,62,7.9,11,19,75,7.4
-6553,1926,Toy train track,Laps and speed,Kids and toys,Nursery,crazy,Weekly,Handheld,Dry indoor,2,4,3,6,9,2,4,8,44.7,8.0,28.99,63,4.1,9,36,75,6.9
-6569,1949,Frisbee disc golf,Throw distance,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
-6577,1961,Kids umbrella,Rain and puddle depth,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
-7773,1965,Stroller cup holder,Snacks left,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,6,43.6,7.5,26.99,62,3.5,8,18,69,7.4
-7956,1950,Slingshot,Launch speed,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,9,4,4,8,42.2,8.5,29.99,62,7.9,11,17,75,3.3
-8058,1920,Plastic dinosaur,Roar count,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,1,4,3,6,9,1,3,8,41.8,6.0,21.99,63,4.7,9,11,75,4.5
-8059,1921,Rocking horse,Rocks and imaginary miles,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,1,4,3,6,9,1,3,8,41.8,8.0,28.99,63,4.1,9,18,75,3.4
-8061,1922,Toy kitchen stove,Pretend food doneness,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,1,4,3,6,9,1,3,8,41.8,8.0,28.99,63,4.1,9,18,75,3.4
-8139,1952,Stilts,Height and steps,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,9,4,4,8,40.9,8.5,28.99,60,7.9,11,17,70,3.4
-8878,1944,Bubble wand,Bubbles blown,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,6,9,1,3,8,39.8,8.5,30.99,63,7.9,11,17,75,3.2
-9840,1925,Action figure stand,Battles won,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8
-9841,1934,Baby rattle (crazy),Shake count and soothing score,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,1,3,3,5,9,1,3,8,38.4,6.0,20.99,61,4.7,9,11,70,4.8
-9842,1924,Doll house door,Who is home in the doll house,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8
-9846,1923,Tea party teapot (toy),Tea served to stuffed guests,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8
-9949,1930,Bath crayons box,Crayon left,Kids and toys,Nursery,crazy,Weekly,Pocket,Wet / splash,1,3,3,5,9,1,3,6,33.8,7.5,25.99,61,7.9,11,19,70,3.8
-9971,1943,Play sand bucket,Castle height,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,9,1,3,6,33.8,8.5,28.99,60,7.9,11,17,70,3.4
-9979,1945,Sidewalk chalk holder,Art drawn minutes,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,8.5,28.99,60,7.9,11,17,64,3.4
+533,1966,Diaper bag strap,Shoulder load in kilograms and a switch-sides reminder,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,5,6,5,7,9,5,6,8,68.0,7.0,27.99,66,3.0,7,18,85,17.9
+672,1964,Car seat buckle (kids),Buckle latched confirmation with a tone for the child to learn,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,4,6,5,6,7,8,6,8,66.7,5.0,19.99,66,3.6,7,11,73,20.0
+721,1954,Kids allowance wallet,"Allowance balance, amount set aside and progress to a savings goal",Kids and toys,Nursery,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,8,66.4,6.5,25.99,66,2.5,6,36,85,19.2
+1104,1957,Kids backpack keychain,Pickup time and bus number for today,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,4,6,5,6,8,5,6,8,63.3,5.0,19.99,66,3.6,7,11,79,20.0
+1449,1936,Nursery door hanger,"Baby asleep since a stated time, do not knock",Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,4,6,5,6,8,4,5,8,61.1,7.0,26.99,65,3.0,7,18,79,14.8
+1850,1960,Kids sun hat,UV index and minutes until sunscreen reapplication,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,6,4,8,58.7,10.0,38.99,65,6.8,10,29,79,10.3
+2004,8837,Building brick bin,Bricks put away tonight by weight and floor clear or not,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2103,1940,Kids bike training wheel,"Seconds the wheel stayed off the ground this ride, as readiness to remove it",Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,9,4,5,8,57.6,10.0,38.99,65,6.8,10,29,85,10.3
+2236,8807,Favorite stuffed animal,Date last washed and whether it is in the bed or missing,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2577,8829,Lemonade stand sign,Cups sold and takings today,Kids and toys,Playroom,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2746,1932,Baby spoon cover,Spoon temperature and a too-hot-food warning,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
+2755,1958,Name label sticker,Owner's name and a phone number to call if found,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
+2758,1931,Sippy straw,Milliliters drawn through the straw today,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
+2941,1941,Kids scooter handle,Speed and distance on this ride,Kids and toys,Nursery,crazy,Daily,Handheld,Outdoor / UV,3,5,4,6,8,4,4,8,54.4,10.0,36.99,64,6.8,10,14,74,8.1
+2944,1967,Pacifier clip,Clip attached to clothing or dropped and pacifier present,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,5,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
+2953,1918,Teddy bear,Story timer minutes remaining and night light level,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,5,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
+2954,1933,Teething ring,Ring temperature after chilling and a safe-to-chew indicator,Kids and toys,Nursery,crazy,Daily,Pocket,Cold / fridge,3,5,4,6,8,4,4,8,54.4,6.5,23.99,63,5.8,9,8,74,12.5
+3338,1959,Swim floaties,Minutes in the water and inflation pressure,Kids and toys,Nursery,crazy,Weekly,Pocket,Wet / splash,3,5,4,5,8,7,4,8,53.8,7.0,25.99,64,7.3,10,19,74,11.5
+3343,1938,Bouncer seat,Minutes in the seat against a 30-minute limit,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,4,5,8,53.6,7.5,27.99,64,3.5,8,18,74,10.7
+3352,1937,Playpen rail,Minutes of play and a nap-due indicator,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,4,5,8,53.6,7.5,27.99,64,3.5,8,18,74,10.7
+3353,1939,Push baby walker,Steps taken this session and distance covered,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,3,5,4,5,9,4,5,8,53.6,7.5,27.99,64,3.5,8,18,80,10.7
+3373,1946,Kids jump rope handle,Jumps in a row and the personal record,Kids and toys,Nursery,crazy,Daily,Pocket,Outdoor / UV,3,5,4,6,8,3,4,8,53.3,8.0,29.99,64,7.3,10,9,74,10.0
+3375,1955,Lunchbox note clip,Today's note from a parent,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3381,1928,Shape sorter,Shapes matched and seconds taken,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,3,4,8,53.3,5.5,20.99,65,4.1,8,11,74,14.3
+3386,1919,Toy block letter,Letter on the block and the word it forms with its neighbors,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,4,8,53.3,5.5,20.99,65,4.1,8,11,80,14.3
+3389,1927,Wooden puzzle board,Pieces placed out of the board's total,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,3,4,8,53.3,5.5,20.99,65,4.1,8,11,74,14.3
+3730,1962,Kids snow boots,Foot temperature and wet liner detected,Kids and toys,Nursery,crazy,Weekly,Handheld,Cold / fridge,3,5,4,5,8,5,4,8,51.6,8.5,30.99,63,5.2,9,25,74,9.7
+3796,1953,Hula hoop,Rotations in a row and the best run,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,4,8,51.3,5.5,20.99,65,4.1,8,22,80,14.3
+3797,1963,Kids mittens clip,Both mittens on the clip or one missing,Kids and toys,Nursery,crazy,Weekly,Pocket,Cold / fridge,3,5,4,6,9,3,4,8,51.3,6.5,23.99,63,5.8,9,15,80,12.5
+3798,1948,Kite spool,Line paid out in meters and kite altitude,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,3,4,8,51.3,10.0,36.99,64,6.8,10,29,74,8.1
+5323,8798,24-piece puzzle,Pieces placed out of 24,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5330,8771,Ball pit,Balls in the pit and date last sanitized,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5332,8833,Bedtime room spray,Sprays tonight and minutes until lights out,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5336,8772,Bouncy ball,Height of the last bounce,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5338,8824,Bug catcher jar,Insects observed today and jar ventilation open,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5349,8828,Coin sorting bank,Coins inside by denomination,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5350,8792,Coloring pad,Sheets remaining,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5362,8744,Die-cast toy car,Distance of the last push,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5367,8750,Domino chain,Dominoes standing and dominoes toppled,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5373,8804,Fidget spinner,Seconds of the last spin,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5377,8760,Foam play bat,Swings counted and foam intact,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5381,8778,Garden pull cart,Load against the limit and distance pulled,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5382,8784,Giant bubble wand,Solution remaining in the tray,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5396,8774,Jump rope (kids),Jumps this session and trips,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5399,8800,Kids board game,Turns taken and whose turn is next,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5408,8749,Marble run,Marbles through the run and time of the last,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5410,8799,Memory card game,Pairs matched and turns taken,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5420,8785,Pavement chalk tub,Sticks remaining and rain expected,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5425,8769,Play fort kit,Panels and clips present,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5428,8805,Pop-it toy,Bubbles pressed this round,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5433,8748,Race track (toy),Lap time for each lane and the winner,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5445,8741,Shape sorter lid,Attempts and correct fits,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5453,8790,Slime jar,Slime stretch and lid sealed or not,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5457,8776,Spring jumper,Bounces in a row and spring wear,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5458,8740,Stacking cup,Cups stacked and height reached,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5471,9971,Toy abacus,Number shown on the beads,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5472,8815,Toy drum,Beats this session and sound level,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5473,8836,Toy shelf bin,Toys in the bin out of those that belong there,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5474,8763,Toy wand,Shakes counted in the game,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5482,8775,Weighted hoop,Rotations this session and minutes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5566,1956,Pencil topper,Homework minutes today,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,2,4,4,5,9,2,4,8,46.2,5.5,19.99,63,4.1,8,11,75,10.0
+5568,1929,Stacking rings,Rings stacked in the right order,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,2,4,4,5,9,2,4,8,46.2,5.5,19.99,63,4.1,8,11,75,10.0
+5630,1951,Pogo stick,Bounces in a row and height,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,6,9,3,4,8,45.8,8.5,30.99,63,7.9,11,17,75,6.5
+5640,8796,Bead kit,Bracelets made and beads remaining by color,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5652,8782,Bucket and spade,Buckets filled today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5676,8803,Coil spring toy,Steps descended on the last run,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5683,8793,Crayon caddy,Crayons present out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5704,8757,Doll bed,Doll put to bed at the set time or not,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5705,8756,Doll bottle,Pretend feedings today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5706,8755,Doll stroller,Distance pushed today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5707,8758,Dollhouse,Rooms furnished out of the total,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5711,8767,Dress-up shoes,Minutes of dress-up play today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5712,9983,Dress-up tiara,Minutes worn in play and comb intact,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5721,8764,Fairy wings,Minutes worn today and straps secure,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5731,8759,Figure display shelf,Figures on the stand out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5740,8797,Friendship bracelet loom,Bracelets finished and rows on the current one,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5763,8786,Hopscotch chalk,Games played today and chalk remaining,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5765,8808,Hospital comfort bear,"Child's name, ward and procedure day",Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5768,8768,Indoor play teepee,Children inside and minutes of quiet time,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5775,8777,Kids bucket stilts,Steps taken and rope handles held,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5776,8825,Kids butterfly net,Catches and releases today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5778,8766,Kids costume cape,Fastener breakaway tested and length for the child's height,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5779,8835,Kids door sign,Name and reading time or play time,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5780,8773,Kids kickball,Kicks this game and ball pressure,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5781,8787,Kids kite,Minutes aloft today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5783,8823,Kids magnifying glass,Magnification and focus distance in centimeters,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5784,8813,Kids music box,Turns of the crank and plays today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5785,8826,Kids rock collection box,Rocks collected and where each was found,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5786,8779,Kids sled,Rider weight against the limit and runs today,Kids and toys,Playroom,crazy,Daily,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,8,46,4.0
+5787,8780,Kids snow saucer,Spins and distance of the last run,Kids and toys,Playroom,crazy,Daily,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,45.8,7.0,24.99,62,6.3,10,8,46,4.0
+5788,8795,Kids stamp set,Stamps present and ink pad moisture,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5789,8827,Kids treasure map,Marks found out of those on the map,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5800,9984,Light-up play wand,Glow charges left and waves counted,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5823,8791,Modeling tool set,Tools present out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5829,8834,Night light plush,Light level and minutes until it dims,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5840,8788,Paper airplane launcher,Launch angle set and distance of the last flight,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5851,9995,Pirate toy coins,Coins present out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5852,9994,Pirate toy map,Clues found on the map out of the total,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5853,9993,Pirate toy telescope,Extended or collapsed and objects spotted,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5855,8770,Play tunnel,Crawls through today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5856,8809,Plush toy tag,Owner's name and phone if found,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5863,8801,Pull-string top,Seconds of the last spin and the record,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5878,8781,Sand mold,Molds filled today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5894,8831,Spending money jar,Amount available this week and amount spent,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5898,8806,Squishy toy,Squeezes today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5905,8794,Sticker sheet,Stickers remaining on the sheet,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5910,8765,Superhero mask,Minutes worn today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5922,9936,Toy airplane,Flights and distance of the last glide,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5923,9935,Toy ambulance,Pretend calls answered and siren switch on or off,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5924,9980,Toy armor,Pieces of the set present,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5925,9966,Toy bandage,Pretend bandages applied,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5926,9942,Toy barn,Animals inside the barn out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5927,9997,Toy beach shovel,Scoops dug today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5928,9975,Toy binocular strap,Strap around the neck or off and breakaway clasp intact,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5929,8821,Toy binoculars,Magnification and objects spotted today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5930,9955,Toy blender cup,Pretend recipes made and lid on or off,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5931,9937,Toy boat,Minutes afloat and capsizes,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5932,9978,Toy bow (suction),Shots and hits on the target,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5933,9985,Toy broom,Sweeps counted in pretend cleaning,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5934,9932,Toy bus,Passengers aboard out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5935,9981,Toy cape,Minutes worn in play today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5936,9968,Toy cash box,Pretend sales total and coins inside,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5937,8752,Toy cash register,Total of the pretend sale and change due,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5938,9943,Toy castle,Figures in the castle out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5939,9986,Toy cauldron,Ingredients added in the pretend recipe,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5940,9974,Toy compass,"Direction faced: north, south, east or west",Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5941,8747,Toy crane,Lifts and load on the hook,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5942,8762,Toy crown,Minutes worn today and fit size,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5943,8810,Toy dinosaur,Species name and the period it lived in,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5944,8753,Toy doctor kit,Checkups given and tools present in the kit,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5945,9945,Toy dragon,Flaps counted in play and wing joint intact,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5946,8745,Toy dump truck,Loads hauled and bed raised or lowered,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5947,8746,Toy excavator,Scoops and bucket load,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5948,9992,Toy eye patch,Minutes worn and which eye,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5949,9941,Toy farm animal set,Animals present out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5950,9933,Toy fire truck,Pretend fires answered and ladder extended or stowed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5951,9972,Toy globe,Continent facing the child and its name,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5952,9976,Toy glow wand,Minutes of glow remaining,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5953,9953,Toy grocery food,Items present out of the pretend grocery set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5954,8817,Toy guitar,Strums and the chord shape pressed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5955,9961,Toy hammer,Hits counted,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5956,8742,Toy hammer bench,Pegs pounded flush out of the row,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5957,9959,Toy hand drill,Turns of the drill and pretend holes made,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5958,9963,Toy helmet,Minutes worn and strap fastened,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5959,9991,Toy hook hand,Minutes worn in play,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5960,9940,Toy horse,Rides today and distance rocked,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5961,9949,Toy jewelry box,Pieces inside out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5962,8751,Toy kitchen pot,Pretend meals cooked and lid on or off,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5963,9944,Toy knight,Figures standing and fallen,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5964,9973,Toy magnifier,Lens clean or smudged and minutes used,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5965,9969,Toy mailbox,Letters posted and collected today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5966,9948,Toy makeup kit,Pieces present in the kit,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5967,9982,Toy mask,Minutes worn and eye holes aligned,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5968,8818,Toy microphone,Songs performed and sound level,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5969,8830,Toy money,Pretend notes by value and total,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5970,9954,Toy oven mitt,Pretend bakes and mitt on the correct hand,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5971,8789,Toy parachute man,Drops and seconds of descent,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5972,9990,Toy parrot,Words repeated today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5973,8816,Toy piano,Songs played and the note pressed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5974,9989,Toy pirate ship,Crew figures aboard out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5975,9934,Toy police car,Pretend patrols and siren switch on or off,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5976,9947,Toy pony brush,Brush strokes in the grooming game,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5977,9950,Toy purse,Items carried inside,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5978,9957,Toy push mower,Distance pushed and lawns finished in play,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5979,9956,Toy push popper,Pops this walk and steps taken,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5980,9939,Toy rocket,Launches and height of the last,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5981,8819,Toy rotary telephone,Number dialed and calls made today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5982,9998,Toy sand rake,Rows raked in the sand,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5983,9999,Toy sand sifter,Shells sifted out today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5984,9996,Toy sandcastle bucket,Buckets turned out as castles,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5985,9960,Toy saw,Strokes sawn in play,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5986,9962,Toy screwdriver,Turns and screws driven in the play board,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5987,8761,Toy shield,Blocks in the game and strap intact,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5988,9952,Toy shopping cart,Items in the cart and distance pushed,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5989,8820,Toy snapshot box,Pretend photos taken today,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5990,9987,Toy spell book,Pages read aloud,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5991,9964,Toy stethoscope,Heartbeats listened to in play,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5992,8838,Toy storage cube,Cubes filled out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5993,9938,Toy submarine,Dives and depth reached in the bath,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5994,9965,Toy syringe,Pretend shots given,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5995,9931,Toy tea set cup,Cups poured at the pretend tea,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5996,8822,Toy telescope,Stars or objects viewed and magnification,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5997,9967,Toy thermometer,Pretend temperature shown,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5998,9970,Toy time teacher dial,Time set on the dial and correct or not,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5999,8754,Toy tool belt,Tools on the belt out of the set,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6000,9988,Toy treasure chest,Items inside and lid latched,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6001,9946,Toy unicorn,Mane brushed in play and accessories present,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6002,9951,Toy wallet,Pretend notes inside by value,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6003,10000,Toy water can,Milliliters poured on real or pretend plants,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6004,9958,Toy workbench,Repairs finished and tools returned to the bench,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6005,8814,Toy xylophone,Notes struck and the tune in progress,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6007,8802,Trick yo-yo,Tricks landed and string wear,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6015,8783,Water table,Water depth and minutes of play,Kids and toys,Playroom,crazy,Daily,Pocket,Wet / splash,1,3,3,8,5,1,3,9,45.8,7.5,26.99,62,7.9,11,10,46,3.7
+6019,8812,Wind-up mouse,Laps run on one winding,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6020,8811,Wind-up tin walker,Steps walked on one winding,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6024,9979,Wooden toy shield,Shield weight and grip strap secure,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6025,9977,Wooden toy sword,Tip guard in place and swings counted,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6026,8743,Wooden train car,Laps of the track and cars coupled,Kids and toys,Playroom,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6063,1942,Wagon handle,Load in the wagon against the limit and handle angle,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,8,3,4,8,45.3,10.0,34.99,61,6.8,10,29,69,5.7
+6489,8832,Tooth fairy pillow,Tooth inside or collected and the date,Kids and toys,Playroom,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6538,1935,Crib mobile arm,Rotations and minutes of the nap,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,3,4,6,44.7,7.5,26.99,62,3.5,8,18,69,7.4
+6545,1947,Kids water gun,Water remaining and shots fired,Kids and toys,Nursery,crazy,Weekly,Pocket,Wet / splash,2,4,3,6,9,2,4,8,44.7,7.5,26.99,62,7.9,11,19,75,7.4
+6553,1926,Toy train track,Laps and speed of the train,Kids and toys,Nursery,crazy,Weekly,Handheld,Dry indoor,2,4,3,6,9,2,4,8,44.7,8.0,28.99,63,4.1,9,36,75,6.9
+6569,1949,Disc golf basket,Discs landed today,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
+6577,1961,Kids umbrella,Rain on the canopy and wind gust warning,Kids and toys,Nursery,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,10.0,34.99,61,6.8,10,29,75,5.7
+7773,1965,Stroller cup holder,Snack remaining in the holder,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,6,43.6,7.5,26.99,62,3.5,8,18,69,7.4
+7956,1950,Slingshot,Pull length and launch speed of the last shot,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,5,9,4,4,8,42.2,8.5,29.99,62,7.9,11,17,75,3.3
+8057,1920,Plastic dinosaur,"Species name, length and era it lived",Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,1,4,3,6,9,1,3,8,41.8,6.0,21.99,63,4.7,9,11,75,4.5
+8058,1921,Rocking horse,Rocks this ride and minutes ridden,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,1,4,3,6,9,1,3,8,41.8,8.0,28.99,63,4.1,9,18,75,3.4
+8061,1922,Toy kitchen stove,Burner on or off and play timer,Kids and toys,Nursery,crazy,Daily,Handheld,Dry indoor,1,4,3,6,9,1,3,8,41.8,8.0,28.99,63,4.1,9,18,75,3.4
+8139,1952,Stilts,Height off the ground and steps taken,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,9,4,4,8,40.9,8.5,28.99,60,7.9,11,17,70,3.4
+8878,1944,Bubble wand,Bubbles blown and solution left,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,6,9,1,3,8,39.8,8.5,30.99,63,7.9,11,17,75,3.2
+9840,1925,Action figure stand,Figure name and series number,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8
+9841,1924,Doll house door,Door open or closed and room lights on,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8
+9845,1923,Tea party teapot (toy),Pretend cups poured this party,Kids and toys,Nursery,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8
+9849,1934,Wooden ring rattle,Shakes this play and minutes held,Kids and toys,Nursery,crazy,Daily,Pocket,Dry indoor,1,3,3,5,9,1,3,8,38.4,6.0,20.99,61,4.7,9,11,70,4.8
+9949,1930,Bath crayons box,Crayons left by color,Kids and toys,Nursery,crazy,Weekly,Pocket,Wet / splash,1,3,3,5,9,1,3,6,33.8,7.5,25.99,61,7.9,11,19,70,3.8
+9971,1943,Play sand bucket,Sand weight and bucket level,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,9,1,3,6,33.8,8.5,28.99,60,7.9,11,17,70,3.4
+9979,1945,Sidewalk chalk holder,Chalk length left and minutes drawing,Kids and toys,Nursery,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,8,1,3,6,33.8,8.5,28.99,60,7.9,11,17,64,3.4

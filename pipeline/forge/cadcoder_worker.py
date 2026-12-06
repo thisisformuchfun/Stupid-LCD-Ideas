@@ -18,6 +18,7 @@ import argparse, itertools, json, os, re, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import tokens                                           # token counter for the stream (stdlib only)
 import thermal_lite                                     # GPU temperature guard (stdlib only)
 
 REPO = "CADCODER/CAD-Coder"
@@ -230,6 +231,11 @@ def generate(model, tok, images, max_new, sample=False, temperature=0.7):
         kw["stopping_criteria"] = StoppingCriteriaList([Progress()])
     with torch.inference_mode():
         out = model.generate(input_ids=ids.to(model.device), attention_mask=att.to(model.device), pixel_values=pix, **kw)
+    try:
+        gen = out[:, ids.shape[1]:] if out.shape[1] > ids.shape[1] else out
+        tokens.add("CAD-Coder 13B", int(att.sum()), int((gen != tok.pad_token_id).sum()), len(images))
+    except Exception:
+        pass
     if torch.cuda.is_available():
         new = int(out.shape[1] - ids.shape[1]) if out.shape[1] > ids.shape[1] else int(out.shape[1])
         dt = time.time() - t0
@@ -399,4 +405,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        tokens.flush()                                 # the last few calls of the run

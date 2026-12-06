@@ -1,204 +1,204 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-428,1362,Key bowl,Keys home vs missing,Home decor and curios,Living room,crazy,Many times a day,Handheld,Dry indoor,5,6,6,7,9,4,6,7,69.1,6.5,25.99,66,2.5,6,9,85,19.2
-637,1338,Decorative bowl,Keys and wallet inventory,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,5,6,6,7,9,4,6,7,67.1,6.5,25.99,66,2.5,6,18,85,19.2
-869,1360,Coin jar,Total value in the jar,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,7,65.1,6.5,25.99,66,2.5,6,36,85,19.2
-955,7872,Prayer rug,Prayer times today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,4,6,5,8,5,3,4,9,64.2,5.0,19.99,66,3.6,7,11,61,20.0
-1268,1344,Fireplace screen,Ember danger level,Home decor and curios,Living room,crazy,Daily,Large,High heat,4,6,4,5,7,7,6,8,62.0,15.0,55.99,64,9.2,11,22,73,7.1
-1284,1373,Umbrella hook,Umbrella needed today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,4,6,5,7,8,4,5,7,61.8,5.0,19.99,66,3.6,7,11,79,20.0
-1296,1348,Ash bucket,Ash temp safe-to-dump alert,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,5,6,4,5,7,7,5,8,61.6,11.0,41.99,65,9.2,11,22,73,11.9
-1684,1363,Mail basket,Unopened mail count,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,4,6,5,6,9,4,5,7,59.8,7.0,26.99,65,3.0,7,18,85,14.8
-1833,1325,Aneroid barometer,Pressure trend arrow and storm alert,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,4,6,5,7,6,4,6,4,58.9,7.0,27.99,66,3.0,7,18,67,14.3
-1867,1368,Window planter box,Soil moisture and sun,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,4,6,4,6,8,3,5,8,58.4,10.0,38.99,65,6.8,10,14,79,10.3
-1982,7861,Height marks door frame,Kid growth since last mark,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,5,8,5,3,4,9,58.2,7.0,26.99,65,3.0,7,36,56,11.1
-1986,7868,Urn,Days remembered and photos shared,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,5,8,5,3,4,9,58.2,7.0,26.99,65,3.0,7,36,56,11.1
-2119,1326,Weather vane,Wind speed with the direction,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,4,6,4,5,8,4,5,8,57.6,10.0,37.99,64,6.8,10,14,79,10.5
-2121,1377,Stair runner,Steps climbed per day,Home decor and curios,Living room,crazy,Many times a day,Large,Dry indoor,3,5,4,6,8,4,5,8,57.6,11.5,42.99,64,3.5,8,18,74,7.0
-2215,1367,Hanging planter,Weight as water level,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,3,5,8,56.4,7.5,28.99,65,3.5,8,36,79,13.8
-2217,1366,Plant saucer,Overflow alert,Home decor and curios,Living room,crazy,Weekly,Handheld,Wet / splash,4,6,4,6,8,4,4,8,56.4,9.0,34.99,65,6.8,10,32,79,11.4
-2228,7909,Brass bell,Rings for dinner,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2231,7822,Crystal ball,Fortune of the day,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2232,7910,Dinner gong,Gongs,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2243,7912,Hotel desk bell,Dings,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2244,7903,Inspirational quote block,Quote of the day,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2249,7826,Magic answer ball,Answer reroll count,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2250,7873,Mezuzah case,Times touched entering,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2263,7871,Rosary,Decades prayed,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2269,7823,Tarot box,Card of the day,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2743,1319,Terrarium,"Humidity, light and mist due",Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,4,6,4,5,8,4,5,8,55.6,7.5,27.99,64,3.5,8,36,79,14.3
-2750,1316,Door knocker,Knocks today and visitor time,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
-2925,1384,Wall shelf bracket,Load and sag warning,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,3,5,4,5,8,5,5,8,54.7,5.5,19.99,63,4.1,8,11,74,15.0
-2930,1382,Blackout curtain,Light leak and sleep darkness score,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,4,6,8,3,5,8,54.4,11.5,42.99,64,3.5,8,36,74,7.0
-2935,1380,Door draft stopper,Draft temp and energy lost,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,5,8,54.4,7.5,27.99,64,3.5,8,18,74,10.7
-2938,1324,Grandfather clock,Drift seconds today and wind due,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,4,6,7,3,5,8,54.4,11.5,42.99,64,3.5,8,36,68,7.0
-2952,1354,Tealight holder,Burn time left,Home decor and curios,Living room,crazy,Daily,Pocket,High heat,3,5,4,6,8,4,4,8,54.4,9.0,33.99,64,9.8,11,6,74,8.8
-2959,7840,Air plant holder,Soak day,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,4,2,4,9,54.4,5.0,19.99,66,3.6,7,22,49,10.0
-2967,7859,Bucket list board,Items done,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
-2978,7811,Decorative globe,Places visited pins,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
-2983,7839,Fake succulent,Days you watered it by accident,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
-3002,7904,Letter board,Message and days since updated,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
-3006,7857,Map pin board,Trips taken vs dreamed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
-3008,7869,Memorial candle,Lit hours in memory,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
-3025,7858,Scratch-off world map,Countries scratched,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
-3371,1335,Hat rack,Hat for today's weather,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,3,4,8,53.3,7.5,27.99,64,3.5,8,18,80,10.7
-3383,1375,Shoe cubby,Pairs inside and who is home,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,4,8,53.3,7.5,27.99,64,3.5,8,18,74,10.7
-3384,1334,Standing coat rack,Coats on and who is home,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,4,6,8,3,4,8,53.3,11.5,42.99,64,3.5,8,36,74,7.0
-3422,1323,Cuckoo clock,Cuckoo count and wind-up due,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,3,6,8,3,5,8,52.9,12.0,44.99,64,4.1,9,36,74,6.7
-3606,1336,Picture hook,Frame weight and level check,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,4,4,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
-3629,1359,Collectible display case,Value of the collection today,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,6,7,52.2,7.5,27.99,64,3.5,8,36,74,10.7
-3636,1365,Remote holder (pocket),Remote here or lost,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,2,4,8,52.2,7.5,27.99,64,3.5,8,18,80,10.7
-3806,1353,Reed diffuser,Scent strength days left,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,2,5,8,51.3,7.5,27.99,64,3.5,8,36,74,10.7
-3813,1341,Vase stand,Water level in the vase,Home decor and curios,Living room,crazy,Weekly,Handheld,Wet / splash,3,5,4,6,8,3,4,8,51.3,9.0,33.99,64,6.8,10,32,74,8.8
-3814,1317,Wind sock,Wind speed and direction,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,3,5,4,5,8,3,4,8,51.3,10.0,36.99,64,6.8,10,14,74,8.1
-4847,1385,Floating shelf,Weight on the shelf,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,4,4,8,48.4,7.5,26.99,62,3.5,8,18,69,7.4
-5303,1374,Boot tray,Wetness and salt level,Home decor and curios,Living room,crazy,Daily,Handheld,Wet / splash,2,4,4,5,8,3,4,8,47.3,9.0,31.99,62,6.8,10,16,69,6.3
-5310,1320,Snow globe,Shake count and the weather in the scene's city,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,2,4,9,47.3,6.0,22.99,65,4.7,9,22,80,8.7
-5332,7935,Bean bag (giant),Sinks,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5338,7830,Buddha statue,Meditation minutes nearby,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5342,7911,Butler bell,Rings ignored,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5352,7933,Chunky knit blanket,Naps under it,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5372,7882,Drinking bird toy,Dips per hour,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5391,7936,Hanging chair,Swings and reading hours,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5396,7874,Incense coil,Burn time left,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,4,1,3,9,47.1,6.0,22.99,65,4.7,9,11,44,4.3
-5418,7881,Newton's cradle,Clacks,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5425,7883,Perpetual motion desk toy,Rotations (not perpetual),Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5433,7917,Prism on the windowsill,Rainbow minutes,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5451,7875,Singing bowl,Rings and resonance seconds,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5465,7918,Sun catcher,Rainbows thrown,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5467,7878,Tabletop fountain bowl,Water level,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,4,1,3,9,47.1,6.0,22.99,65,4.7,9,11,44,4.3
-5471,7932,Throw pillow (sequin),Flips of the sequins,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5487,7876,Zen sand garden,Rake patterns made,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5517,1378,Hallway runner rug,Foot traffic count,Home decor and curios,Living room,crazy,Many times a day,Large,Dry indoor,2,4,4,5,8,3,4,6,46.7,11.5,39.99,61,3.5,8,18,69,5.0
-5553,1339,Bookend,Books between them and genre,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,8,46.2,7.5,26.99,62,3.5,8,18,69,7.4
-5557,1352,Essential oil bottle,Drops left and scent,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,4,6,8,2,4,8,46.2,5.5,19.99,63,4.1,8,22,69,10.0
-5562,1321,Hourglass,Digital readout of sand remaining lol,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,1,4,9,46.2,6.0,22.99,65,4.7,9,22,80,8.7
-5570,1340,Throw blanket basket,Blankets available and which are clean,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,8,46.2,7.5,26.99,62,3.5,8,18,69,7.4
-5575,1372,Welcome doormat edge,Visitors wiped feet count,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,46.2,10.0,34.99,61,6.8,10,14,75,5.7
-5576,1381,Window film,UV blocked today,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,2,4,4,5,7,2,4,8,46.2,11.5,39.99,61,3.5,8,36,63,5.0
-5650,7877,Bonsai rake,Raked minutes,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
-5729,7921,Dreamcatcher feather,Dreams caught (claimed),Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5738,7934,Faux fur rug,Pets napping on it,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5773,7885,Hourglass (giant),Flips today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5788,7884,Kinetic sand tray,Sculpt minutes,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5794,7907,Lava rock coaster,Drinks,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
-5814,7919,Mobile (art),Spins,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5826,7930,Ottoman tray,Snacks on it,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
-5854,7931,Pouf,Feet rested hours,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
-5904,7929,Stone coaster set,Rings prevented,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
-6020,7920,Wind chime (indoor),Chimes,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6073,1332,Curtain tieback,Room temp and light,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,3,8,45.1,5.5,19.99,63,4.1,8,11,69,10.0
-6099,7886,Barometer (decor),Storm coming guess,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6128,7837,Bowl of fake fruit,Bites attempted by guests,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6155,7905,Chalk wall,Messages and erasures,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6176,7928,Coffee table book,Times opened (rare),Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6211,7838,Fake cake,Fooled guests count,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6212,7913,Fake security sign,Burglars deterred (claimed),Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6214,7860,Family tree frame,Ancestors traced,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6225,7825,Fortune teller fish,Fish curl reading,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6234,7887,Galileo thermometer,Floating bulbs read,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6300,7851,License plate wall,States collected,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6310,7829,Lucky cat statue,Waves of luck counted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6322,7867,Military medal case,Service years honored,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,4.1,9,36,44,3.3
-6327,7816,Model sailboat,Wind direction outside,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6330,7808,Moose head mount,Hats hung on the antlers,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6332,7841,Moss frame,Mist day,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,4,1,3,9,45.1,6.0,22.99,65,4.7,9,22,44,4.3
-6343,7815,Old film reel,Movie title and year,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6349,7824,Ouija board planchette,Spirit messages (all fake),Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6387,7836,Plastic skeleton,Days until it goes back to the attic,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6396,7870,Prayer candle,Prayers lit,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6401,7896,Puppet theater,Shows performed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6411,7924,Rock with googly eyes,Days as a pet,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6431,7848,Shot glass collection,Cities visited,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6436,7835,Skull candle holder,Halloween countdown,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6442,7849,Snow globe collection,Shakes,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6479,7807,Taxidermy squirrel,Days since dusted and judgment level,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6505,7813,Typewriter (decor),Keys pressed by guests,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6515,7864,Wedding dress shadow box,Anniversary count,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
-6530,1383,Ceiling hook,Weight hanging,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,8,4,4,8,44.9,6.0,20.99,61,4.7,9,22,69,9.5
-6531,1349,Fire log tongs,Log temp,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,2,4,3,5,8,4,4,8,44.9,11.5,39.99,61,9.7,12,22,69,5.0
-6535,1337,Wall nail,Load on the nail and fall warning,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,4,4,8,44.9,6.0,20.99,61,4.7,9,22,75,9.5
-6570,1318,Garden flag,Weather and holiday countdown,Home decor and curios,Living room,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,7,2,4,8,44.2,10.0,34.99,61,6.8,10,29,63,5.7
-6582,1370,Porch rocker,Rocks counted and porch time,Home decor and curios,Living room,crazy,Weekly,Large,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,14.0,48.99,61,6.8,10,58,75,4.1
-6634,1355,Lantern (candle),Candle hours left,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,2,4,3,5,8,3,4,8,43.8,11.5,39.99,61,9.7,12,22,69,5.0
-6657,7818,Anchor wall hook,Coats docked,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6660,7908,Antique brass weights,Weights stacked,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6661,7844,Antique key collection,Keys and imagined doors,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6675,7866,Award plaque,Years since award,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6676,7863,Baby shoe bronze,Years since first step,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6711,7854,Beer coaster wall,Bars visited,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6748,7852,Bottle cap table,Caps embedded,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6803,7899,Cat figurine row,Cats arranged,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6870,7820,Coral sculpture,Reef facts,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6890,7889,Cuckoo bird figurine,Cuckoos per hour,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6912,7865,Diploma frame,Years since graduation,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6913,7906,Disco ball,Spins,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6925,7819,Driftwood art,Beach of origin,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6972,7938,Fireplace bellows (antique),Puffs,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6976,7923,Fishbowl of matchbooks,Matchbooks,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6979,7901,Flamingo statue,Leg up days,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-6989,7922,Fortune cookie jar,Cookies left,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7014,7831,Garden fairy statue,Fairy sightings,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7033,7832,Gargoyle,Nights on guard,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7041,7821,Geode bookend,Crystal count,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7049,7900,Gnome army,Gnomes in formation,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7051,7914,Gnome with a fishing rod,Fish caught (zero),Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7078,7862,Hand print plaque,Year made,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7123,7843,Insect specimen box,Species,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7128,7926,Jar of buttons (decor),Buttons,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7129,7925,Jar of sea glass,Pieces and beaches,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7139,7916,Kaleidoscope,Patterns viewed,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7162,7834,Knight armor stand,Visitors spooked,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7175,7806,Lava rock bookend,Books held up and lean angle,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7216,7850,Magnet collection,Fridge coverage percent,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7226,7897,Marionette,Strings tangled,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7230,7855,Matchbook bowl,Restaurants remembered,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7251,7827,Mood ring tray,Mood colors logged,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7297,7902,Painted shop sign,Slogan of the day,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7339,7890,Pendulum key,Wind days,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7381,7845,Pocket knife collection,Blades,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7402,7893,Porcelain doll,Stare level,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7403,7937,Porch rocking horse,Rocks,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7405,7856,Postcard wall,Places,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7409,7842,Pressed butterfly frame,Wing span,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7434,7879,Rain stick,Rain sounds made,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7464,7812,Rotary telephone prop,Calls it never makes,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7469,7895,Russian nesting dolls,Dolls inside count,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7500,7892,Ship in a bottle tag,Build hours,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7501,7817,Ship wheel decor,Turns,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7557,7846,Spoon collection rack,Places visited,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7563,7915,Stained glass panel,Sunlight hours through it,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7581,7891,Sundial plaque,Accuracy vs real time,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7588,7833,Sword on the wall,Times taken down for photos,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7606,7847,Thimble collection,Thimbles,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7684,7809,Velvet painting,Compliments received,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7685,7894,Ventriloquist dummy,Days stared at you,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7689,7814,Vintage suitcase stack,Trips imagined,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7690,7927,Vintage tin collection,Tins,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7703,7810,Wave motion bottle,Wave count when tilted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7706,7888,Weather rock,Rock is wet: it is raining,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7721,7880,Wind spinner (indoor),Spins,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7724,7853,Wine cork board,Corks pinned,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7727,7828,Wishing jar,Wishes made,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7734,7898,Wooden duck decoy shelf,Ducks on shelf,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
-7759,1330,Dream catcher,Sleep quality last night,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,4,3,5,9,1,4,8,43.6,6.0,20.99,61,4.7,9,11,75,9.5
-7766,1329,Potpourri bowl,Scent strength left,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,4,3,6,9,2,3,8,43.6,8.0,28.99,63,4.1,9,36,75,6.9
-7771,1333,Shoe scraper,Mud removed today,Home decor and curios,Living room,crazy,Daily,Pocket,Outdoor / UV,2,4,3,5,9,2,3,8,43.6,8.5,29.99,62,7.9,11,9,75,6.7
-7777,1356,Wall calendar hook,Day highlighted,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
-7783,1350,Candle snuffer,Candles snuffed and smoke-free timer,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,3,8,43.1,5.5,19.99,63,4.1,8,22,75,10.0
-7809,1345,Fireplace bellows,Air pumped and fire boost,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,2,4,3,5,8,2,4,8,42.7,11.5,39.99,61,9.7,12,22,69,5.0
-7823,1346,Log carrier,Logs carried today,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,4,3,5,8,2,4,8,42.7,8.0,27.99,61,4.1,9,36,69,7.1
-7957,1327,Sundial,Correction to clock time and cloud excuse,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,1,4,3,5,9,1,4,9,42.2,10.5,36.99,62,7.3,11,14,75,2.7
-8087,1364,Magazine basket,Issues unread,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,3.5,8,36,69,7.4
-8117,1322,Wind-up music box,Plays left on the spring,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,1,4,8,41.6,6.0,20.99,61,4.7,9,22,75,9.5
-8795,1342,Fake plant,Days since dusted and zero water needed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,5,9,1,4,9,40.2,8.0,27.99,61,4.1,9,36,75,3.6
-9848,1369,Wind chime striker,Strikes per hour,Home decor and curios,Living room,crazy,Daily,Pocket,Outdoor / UV,1,3,3,5,8,1,3,8,38.4,8.5,28.99,60,7.9,11,9,64,3.4
-9864,1361,Bottle cap collection board,Caps collected count,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,5,9,1,3,8,37.8,8.0,27.99,61,4.1,9,36,75,3.6
-9881,1331,Wall tapestry,Fade from sun exposure,Home decor and curios,Living room,crazy,Weekly,Large,Dry indoor,1,4,3,5,7,1,3,8,37.8,12.0,41.99,61,4.1,9,72,63,2.4
-9905,1343,Faux fireplace mantel,Stockings hung count,Home decor and curios,Living room,crazy,Weekly,Large,Dry indoor,1,3,3,5,8,1,3,8,36.4,12.0,40.99,60,4.1,9,72,64,2.4
-9912,1371,Porch swing chain,Swing count,Home decor and curios,Living room,crazy,Weekly,Large,Outdoor / UV,1,3,3,5,8,1,3,8,36.4,14.5,48.99,60,7.3,11,58,64,2.0
-9914,1328,Ship in a bottle,Days to build and sea state,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,8,36.4,6.0,20.99,61,4.7,9,22,64,4.8
-9924,1379,Room divider screen,Privacy status,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,1,3,3,5,7,1,3,6,35.8,12.0,40.99,60,4.1,9,36,58,2.4
-9925,1357,Wall mirror clip,Steam fog status,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,5,8,1,3,6,35.8,6.0,20.99,61,4.7,9,11,64,4.8
-9937,1347,Coal scuttle,Coal left,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,5,7,2,3,6,34.9,8.0,26.99,60,4.1,9,36,58,3.7
-9965,1351,Incense box,Sticks left,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
-9970,1376,Pet hair roller dock,Rolls left,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
-9978,1358,Shadow box,Story of the items inside,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,5,7,1,3,6,33.8,8.0,26.99,60,4.1,9,36,58,3.7
+428,1362,Key bowl,Which family members' keys are in the bowl,Home decor and curios,Living room,crazy,Many times a day,Handheld,Dry indoor,5,6,6,7,9,4,6,7,69.1,6.5,25.99,66,2.5,6,9,85,19.2
+637,1338,Dresser valet tray,"Items present on leaving: keys, wallet, glasses, transit card",Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,5,6,6,7,9,4,6,7,67.1,6.5,25.99,66,2.5,6,18,85,19.2
+869,1360,Coin jar,"Total value of the coins inside, by weight",Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,7,65.1,6.5,25.99,66,2.5,6,36,85,19.2
+955,7872,Prayer rug,Today's five prayer times and the direction of the qibla,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,4,6,5,8,5,3,4,9,64.2,5.0,19.99,66,3.6,7,11,61,20.0
+1268,1344,Fireplace screen,Screen surface temperature and a hot-to-touch warning,Home decor and curios,Living room,crazy,Daily,Large,High heat,4,6,4,5,7,7,6,8,62.0,15.0,55.99,64,9.2,11,22,73,7.1
+1284,1373,Umbrella hook,Chance of rain in the next 12 hours,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,4,6,5,7,8,4,5,7,61.8,5.0,19.99,66,3.6,7,11,79,20.0
+1296,1348,Ash bucket,Ash temperature and a safe-to-empty indicator,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,5,6,4,5,7,7,5,8,61.6,11.0,41.99,65,9.2,11,22,73,11.9
+1684,1363,Mail basket,Days since the basket was emptied and items inside,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,4,6,5,6,9,4,5,7,59.8,7.0,26.99,65,3.0,7,18,85,14.8
+1833,1325,Aneroid barometer,Pressure change over three hours and a storm warning,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,4,6,5,7,6,4,6,4,58.9,7.0,27.99,66,3.0,7,18,67,14.3
+1867,1368,Window planter box,Soil moisture and hours of direct sun today,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,4,6,4,6,8,3,5,8,58.4,10.0,38.99,65,6.8,10,14,79,10.3
+1980,7861,Door frame height marks,Each child's latest height mark and its date,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,5,8,5,3,4,9,58.2,7.0,26.99,65,3.0,7,36,56,11.1
+1986,7868,Urn,"Name, dates and the anniversary coming up next",Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,5,8,5,3,4,9,58.2,7.0,26.99,65,3.0,7,36,56,11.1
+2119,1326,Weather vane,Wind speed and direction in degrees,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,4,6,4,5,8,4,5,8,57.6,10.0,37.99,64,6.8,10,14,79,10.5
+2121,1377,Stair runner,Stair trips today and a loose-runner warning,Home decor and curios,Living room,crazy,Many times a day,Large,Dry indoor,3,5,4,6,8,4,5,8,57.6,11.5,42.99,64,3.5,8,18,74,7.0
+2215,1367,Hanging planter,Water remaining as percent of the watered weight and days since watering,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,3,5,8,56.4,7.5,28.99,65,3.5,8,36,79,13.8
+2217,1366,Plant saucer,Water standing in the saucer and an overflow alert,Home decor and curios,Living room,crazy,Weekly,Handheld,Wet / splash,4,6,4,6,8,4,4,8,56.4,9.0,34.99,65,6.8,10,32,79,11.4
+2233,7822,Desk paperweight,Room temperature and humidity on the desk,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2234,7910,Dining hall gong,Meal now being served and minutes until service ends,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2243,7912,Hotel desk bell,Rings waiting for attention and minutes since the first,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2244,7903,Inspirational quote block,Quote for today and its author,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2250,7873,Mezuzah case,Date the scroll inside was last checked and the next check due,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2258,7826,Random turn picker,"Whose turn it is, chosen fairly from the household list",Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2262,7871,Rosary,Decade and bead in progress and the mysteries for today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2267,7909,Ship's bell,Watch time in bells and time of the next watch change,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2270,7823,Tarot box,Cards present in the box out of the full deck,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2743,1319,Terrarium,Humidity and light level inside and a mist-due indicator,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,4,6,4,5,8,4,5,8,55.6,7.5,27.99,64,3.5,8,36,79,14.3
+2750,1316,Door knocker,Knocks today and the time of the last,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,3,5,4,6,8,4,5,8,55.6,5.5,20.99,65,4.1,8,11,74,14.3
+2925,1384,Wall shelf bracket,Load on the shelf against the bracket rating and sag,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,3,5,4,5,8,5,5,8,54.7,5.5,19.99,63,4.1,8,11,74,15.0
+2930,1382,Blackout curtain,Light leaking past the curtain in lux,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,4,6,8,3,5,8,54.4,11.5,42.99,64,3.5,8,36,74,7.0
+2934,1380,Door draft stopper,Temperature at the door gap and draft detected,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,5,8,54.4,7.5,27.99,64,3.5,8,18,74,10.7
+2937,1324,Grandfather clock,Seconds gained or lost today and days until winding,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,4,6,7,3,5,8,54.4,11.5,42.99,64,3.5,8,36,68,7.0
+2952,1354,Tealight holder,Burn minutes remaining in the tealight,Home decor and curios,Living room,crazy,Daily,Pocket,High heat,3,5,4,6,8,4,4,8,54.4,9.0,33.99,64,9.8,11,6,74,8.8
+2958,7840,Air plant holder,Days since the last soak and the next one due,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,4,2,4,9,54.4,5.0,19.99,66,3.6,7,22,49,10.0
+2965,7859,Bucket list board,Items completed out of the list,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+2979,7811,Decorative globe,Local time at the point touched on the globe,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3002,7904,Letter board,Message on the board and days since it was changed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3005,7857,Map pin board,Places pinned and distance traveled in total,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3006,7869,Memorial candle,Hours lit and the name being remembered,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3021,7858,Scratch-off world map,Countries visited out of the total,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3028,7839,Succulent pot,Soil dryness and days since watering,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,5,5,8,5,2,4,9,54.4,7.0,26.99,65,3.0,7,36,56,7.4
+3371,1335,Hat rack,Hats on the rack and the forecast for choosing one,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,3,4,8,53.3,7.5,27.99,64,3.5,8,18,80,10.7
+3383,1375,Shoe cubby,Pairs in the cubby and who is home by their shoes,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,4,8,53.3,7.5,27.99,64,3.5,8,18,74,10.7
+3384,1334,Standing coat rack,Coats on the rack and guests' coats counted,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,4,6,8,3,4,8,53.3,11.5,42.99,64,3.5,8,36,74,7.0
+3422,1323,Cuckoo clock,Days until winding is due and time error in seconds,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,3,5,3,6,8,3,5,8,52.9,12.0,44.99,64,4.1,9,36,74,6.7
+3606,1336,Picture hook,Frame weight on the hook against its rating and level,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,4,4,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3629,1359,Collectible display case,Items in the case and the humidity inside,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,3,6,7,52.2,7.5,27.99,64,3.5,8,36,74,10.7
+3635,1365,Remote holder (pocket),Remote in the pocket or missing since a stated time,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,2,4,8,52.2,7.5,27.99,64,3.5,8,18,80,10.7
+3806,1353,Reed diffuser,Days of scent remaining and oil level,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,3,5,4,6,8,2,5,8,51.3,7.5,27.99,64,3.5,8,36,74,10.7
+3814,1341,Vase stand,Water level in the vase above,Home decor and curios,Living room,crazy,Weekly,Handheld,Wet / splash,3,5,4,6,8,3,4,8,51.3,9.0,33.99,64,6.8,10,32,74,8.8
+3815,1317,Wind sock,Wind speed and direction,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,3,5,4,5,8,3,4,8,51.3,10.0,36.99,64,6.8,10,14,74,8.1
+4847,1385,Floating shelf,Weight on the shelf against its rating,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,4,4,8,48.4,7.5,26.99,62,3.5,8,18,69,7.4
+5303,1374,Boot tray,Water in the tray and salt residue,Home decor and curios,Living room,crazy,Daily,Handheld,Wet / splash,2,4,4,5,8,3,4,8,47.3,9.0,31.99,62,6.8,10,16,69,6.3
+5310,1320,Snow globe,Date and place the globe commemorates,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,2,4,9,47.3,6.0,22.99,65,4.7,9,22,80,8.7
+5340,7911,Call bell,Rings today and time of the last,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5345,7933,Chunky knit blanket,Hours used this week and date last washed,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5360,7883,Desk kinetic sculpture,Rotations per minute,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5370,7882,Drinking bird toy,Dips per hour and water level in the glass,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5375,7935,Floor lounger cushion,Fill level remaining and minutes seated,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5388,7936,Hanging chair,Load on the suspension point and minutes seated,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5395,7874,Incense coil,Burn minutes remaining on the coil,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,4,1,3,9,47.1,6.0,22.99,65,4.7,9,11,44,4.3
+5409,7830,Meditation corner statue,Minutes of practice today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5413,7881,Newton's cradle,Swings since release and seconds until rest,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5431,7917,Prism on the windowsill,Minutes of direct sun on the prism today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5444,7932,Sequin throw pillow,Days since the cover was washed,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5451,7875,Singing bowl,Seconds of resonance after the last strike,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5467,7918,Sun catcher,Hours of sun through the catcher today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5469,7878,Tabletop fountain bowl,Water level in the bowl,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,4,1,3,9,47.1,6.0,22.99,65,4.7,9,11,44,4.3
+5487,7876,Zen sand garden,Minutes raked today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5517,1378,Hallway runner rug,Passes along the runner today,Home decor and curios,Living room,crazy,Many times a day,Large,Dry indoor,2,4,4,5,8,3,4,6,46.7,11.5,39.99,61,3.5,8,18,69,5.0
+5553,1339,Bookend,Books held between the ends,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,8,46.2,7.5,26.99,62,3.5,8,18,69,7.4
+5558,1352,Essential oil bottle,Drops remaining and the oil's name,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,4,6,8,2,4,8,46.2,5.5,19.99,63,4.1,8,22,69,10.0
+5563,1321,Hourglass,Minutes of sand remaining,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,5,3,6,9,1,4,9,46.2,6.0,22.99,65,4.7,9,22,80,8.7
+5570,1340,Throw blanket basket,Blankets in the basket and which are clean,Home decor and curios,Living room,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,2,4,8,46.2,7.5,26.99,62,3.5,8,18,69,7.4
+5575,1372,Welcome doormat edge,Wipes on the mat today,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,2,4,4,5,9,2,4,8,46.2,10.0,34.99,61,6.8,10,14,75,5.7
+5576,1381,Window film,UV blocked today in percent,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,2,4,4,5,7,2,4,8,46.2,11.5,39.99,61,3.5,8,36,63,5.0
+5635,7919,Art mobile,Rotations per hour from air movement,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5648,7877,Bonsai rake,Minutes spent tending the tree today,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
+5710,7921,Dreamcatcher,Year made and maker's name,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5724,7934,Faux fur rug,Days since the rug was cleaned,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5744,7885,Giant hourglass,Flips today and minutes per flip,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5769,7920,Indoor wind chime,"Strikes this hour, as a draft indicator",Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5790,7884,Kinetic sand tray,Minutes of play today and sand moisture,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5793,7907,Lava rock coaster,Drink temperature on the coaster,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
+5833,7930,Ottoman tray,Tray level and weight on it,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
+5860,7931,Pouf,Hours of use this week,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
+5906,7929,Stone coaster set,Coasters in the holder out of the set,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,8,4,1,3,9,45.8,6.0,21.99,63,4.7,9,11,39,4.5
+6073,1332,Curtain tieback,Curtain tied back or released and light level in the room,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,3,8,45.1,5.5,19.99,63,4.1,8,11,69,10.0
+6109,7824,Board game pointer,Whose turn and the space indicated,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6124,7838,Cake display dummy,Design name and price for the real version,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6137,7905,Chalk wall,Messages on the wall and date last wiped,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6155,7928,Coffee table book,Times opened this month and the page last viewed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6174,7813,Decor typewriter,Ribbon ink remaining and keys pressed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6175,7886,Decorative barometer,Pressure in hectopascals and its three-hour change,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6176,7837,Decorative fruit bowl,Days since dusted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6182,7924,Doorstop stone,Door held open or closed and floor grip,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6200,7860,Family tree frame,Generations shown and names entered,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6221,7887,Galileo thermometer,Temperature read from the lowest floating bulb,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6269,7825,Humidity indicator card,Humidity band shown by color and reading,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6290,7851,License plate wall,Plates on the wall by state,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6299,7829,Lucky cat statue,Coins in the base tray and date last dusted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6308,7867,Military medal case,Medals in the case and the service years they mark,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,4,1,3,9,45.1,8.0,29.99,64,4.1,9,36,44,3.3
+6311,7816,Model sailboat,Wind direction and speed outside,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6314,7841,Moss frame,Days since misting and moss moisture,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,4,1,3,9,45.1,6.0,22.99,65,4.7,9,22,44,4.3
+6329,7815,Old film reel,"Film title, year and reel number",Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6356,7835,Pillar candle holder,Burn minutes and wax level,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6376,7870,Prayer candle,Days burning out of the seven-day candle,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6383,7896,Puppet theater,Shows performed and seats set out,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6417,7836,Seasonal decor crate,Decorations inside and the date they go back to storage,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6419,7913,Security yard sign,Monitoring company phone and sign lit or dark,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6425,7848,Shot glass collection,Glasses in the collection and the places they came from,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6437,7849,Snow globe collection,Globes in the collection and the newest one's place,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6447,7807,Specimen display case,Humidity inside and days since dusted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6511,7808,Wall mount hanger,Load on the wall fixing and movement detected,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6515,7864,Wedding dress shadow box,Wedding date and anniversary number this year,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,8,5,1,3,9,45.1,8.0,29.99,64,4.1,9,36,51,3.3
+6530,1383,Ceiling hook,Weight hanging against the hook rating,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,8,4,4,8,44.9,6.0,20.99,61,4.7,9,22,69,9.5
+6531,1349,Fire log tongs,Log temperature at the tongs,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,2,4,3,5,8,4,4,8,44.9,11.5,39.99,61,9.7,12,22,69,5.0
+6535,1337,Wall nail,Load on the nail and movement detected,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,4,4,8,44.9,6.0,20.99,61,4.7,9,22,75,9.5
+6570,1318,Garden flag,Forecast and days to the next holiday,Home decor and curios,Living room,crazy,Weekly,Handheld,Outdoor / UV,2,4,4,5,7,2,4,8,44.2,10.0,34.99,61,6.8,10,29,63,5.7
+6582,1370,Porch rocker,Rocks today and minutes on the porch,Home decor and curios,Living room,crazy,Weekly,Large,Outdoor / UV,2,4,4,5,9,2,4,8,44.2,14.0,48.99,61,6.8,10,58,75,4.1
+6629,1355,Candle lantern,Candle hours remaining,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,2,4,3,5,8,3,4,8,43.8,11.5,39.99,61,9.7,12,22,69,5.0
+6652,7818,Anchor wall hook,Coats on the hook and load against its rating,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6657,7908,Antique brass weights,Weights present out of the set and total stacked,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6658,7938,Antique fireplace bellows,Puffs this fire and leather condition,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6660,7844,Antique key collection,Keys in the collection and the era of each,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6680,7866,Award plaque,Award title and year received,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6682,7863,Baby shoe bronze,Date of the first steps and years since,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6712,7854,Beer coaster wall,Coasters on the wall and the newest one's origin,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6744,7852,Bottle cap table,Caps set in the table,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6792,7899,Cat figurine row,Figurines in the row and date last dusted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6854,7820,Coral sculpture,Species represented and a reef fact,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6880,7889,Cuckoo bird figurine,Hour last called and strikes,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6893,7926,Decor button jar,Buttons inside by count,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6910,7865,Diploma frame,Graduation year and years since,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6912,7906,Disco ball,Rotations per minute and light spots on the floor,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6932,7819,Driftwood art,Beach of origin and year found,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6976,7900,Figurine shelf,Figures on the shelf and date dusted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6980,7923,Fishbowl of matchbooks,Matchbooks in the bowl,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+6982,7901,Flamingo statue,Statue upright or tipped by wind,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7004,7922,Fortune cookie jar,Cookies remaining in the jar,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7040,7832,Gargoyle,Rain flow through the spout and blockage,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7045,7821,Geode bookend,Books held and bookend slipping or firm,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7082,7862,Hand print plaque,Year made and whose hand,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7125,7880,Indoor wind spinner,"Rotations per minute, as air movement",Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7128,7843,Insect specimen box,Species in the box and collection date of each,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7132,7925,Jar of sea glass,Pieces inside and the beaches they came from,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7138,7916,Kaleidoscope,Patterns viewed and lens clean or dusty,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7156,7834,Knight armor stand,Stand stable or leaning and date dusted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7170,7806,Lava rock bookend,Books held and lean angle,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7206,7850,Magnet collection,Magnets in the collection and the places they mark,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7213,7897,Marionette,Strings tangled or free and the control bar level,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7216,7855,Matchbook bowl,Matchbooks in the bowl and the places they come from,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7228,7831,Miniature garden kit,Pieces placed and plants watered,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7283,7902,Painted shop sign,Sign text and date last repainted,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7324,7890,Pendulum key,Key on its hook and the day it was last used to wind,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7352,7845,Pocket knife collection,Knives in the collection and blades locked closed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7367,7914,Pond figurine,Water level at its base,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7376,7893,Porcelain doll,"Maker, year and condition grade",Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7377,7937,Porch rocking horse,Rocks today and rider weight against the limit,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7379,7856,Postcard wall,Cards on the wall and the places they are from,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7386,7842,Pressed butterfly frame,Species name and wingspan,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7411,7888,Rain sensor stone,Stone wet or dry and rain in the past hour,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7412,7879,Rain stick,Seconds the sound lasts per turn,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7442,7827,Ring tray,Ring sizes of the pieces in the tray,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7453,7812,Rotary phone prop,Number last dialed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7457,7895,Russian nesting dolls,Dolls nested inside out of the set,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7500,7892,Ship in a bottle tag,Ship name and hours spent building,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7501,7817,Ship wheel decor,Wheel angle and turns from center,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7563,7846,Spoon collection rack,Spoons on the rack and the places they mark,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7576,7915,Stained glass panel,Hours of sun through the panel today,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7592,7891,Sundial plaque,Shadow hour line now and the date line reached,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7598,7833,Sword on the wall,Mount locked or released and date last removed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7617,7847,Thimble collection,Thimbles in the collection and the newest,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7684,7809,Velvet painting,"Title, artist and year",Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7685,7894,Ventriloquist dummy,Character name and maker,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7689,7814,Vintage suitcase stack,Suitcases in the stack and load on the bottom one,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7690,7927,Vintage tin collection,Tins in the collection and the oldest,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7707,7810,Wave motion bottle,Tilt angle and wave period,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7730,7853,Wine cork board,Corks pinned and the date of each,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7731,7828,Wishing jar,Notes in the jar,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7734,7898,Wooden duck decoy shelf,Decoys on the shelf and the maker of each,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,4.1,9,36,46,3.4
+7759,1330,Dream catcher,Hung above the bed and date made,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,4,3,5,9,1,4,8,43.6,6.0,20.99,61,4.7,9,11,75,9.5
+7766,1329,Potpourri bowl,Scent strength remaining and days since refreshed,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,4,3,6,9,2,3,8,43.6,8.0,28.99,63,4.1,9,36,75,6.9
+7771,1333,Shoe scraper,Mud removed today by weight,Home decor and curios,Living room,crazy,Daily,Pocket,Outdoor / UV,2,4,3,5,9,2,3,8,43.6,8.5,29.99,62,7.9,11,9,75,6.7
+7777,1356,Wall calendar hook,Today's date and the calendar hanging level,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
+7783,1350,Candle snuffer,Candles snuffed tonight and wick trimmed,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,3,8,43.1,5.5,19.99,63,4.1,8,22,75,10.0
+7809,1345,Fireplace bellows,Air delivered per puff and nozzle clear,Home decor and curios,Living room,crazy,Weekly,Handheld,High heat,2,4,3,5,8,2,4,8,42.7,11.5,39.99,61,9.7,12,22,69,5.0
+7823,1346,Log carrier,Logs carried today and load in the carrier,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,4,3,5,8,2,4,8,42.7,8.0,27.99,61,4.1,9,36,69,7.1
+7957,1327,Sundial,Minutes to add or subtract for clock time today,Home decor and curios,Living room,crazy,Daily,Handheld,Outdoor / UV,1,4,3,5,9,1,4,9,42.2,10.5,36.99,62,7.3,11,14,75,2.7
+8087,1364,Magazine basket,Issues unread and oldest issue date,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,3.5,8,36,69,7.4
+8117,1322,Wind-up music box,Seconds of play left on the spring,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,2,4,3,5,9,1,4,8,41.6,6.0,20.99,61,4.7,9,22,75,9.5
+8795,1342,Faux plant pot,Days since dusting and next dusting date,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,5,9,1,4,9,40.2,8.0,27.99,61,4.1,9,36,75,3.6
+9847,1369,Wind chime striker,Strikes per hour and wind speed,Home decor and curios,Living room,crazy,Daily,Pocket,Outdoor / UV,1,3,3,5,8,1,3,8,38.4,8.5,28.99,60,7.9,11,9,64,3.4
+9863,1361,Bottle cap collection board,Caps on the board and empty slots,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,4,3,5,9,1,3,8,37.8,8.0,27.99,61,4.1,9,36,75,3.6
+9882,1331,Wall tapestry,Sun exposure hours and fade level,Home decor and curios,Living room,crazy,Weekly,Large,Dry indoor,1,4,3,5,7,1,3,8,37.8,12.0,41.99,61,4.1,9,72,63,2.4
+9905,1343,Faux fireplace mantel,Items on the mantel and weight,Home decor and curios,Living room,crazy,Weekly,Large,Dry indoor,1,3,3,5,8,1,3,8,36.4,12.0,40.99,60,4.1,9,72,64,2.4
+9912,1371,Porch swing chain,Chain tension and link wear check,Home decor and curios,Living room,crazy,Weekly,Large,Outdoor / UV,1,3,3,5,8,1,3,8,36.4,14.5,48.99,60,7.3,11,58,64,2.0
+9914,1328,Ship in a bottle,Ship name and days it took to build,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,8,36.4,6.0,20.99,61,4.7,9,22,64,4.8
+9924,1379,Room divider screen,Panels open and area screened,Home decor and curios,Living room,crazy,Daily,Large,Dry indoor,1,3,3,5,7,1,3,6,35.8,12.0,40.99,60,4.1,9,36,58,2.4
+9925,1357,Wall mirror clip,Clip holding and mirror fogged or clear,Home decor and curios,Living room,crazy,Daily,Pocket,Dry indoor,1,3,3,5,8,1,3,6,35.8,6.0,20.99,61,4.7,9,11,64,4.8
+9937,1347,Coal scuttle,Coal left by weight,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,5,7,2,3,6,34.9,8.0,26.99,60,4.1,9,36,58,3.7
+9965,1351,Incense box,Sticks left by scent,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9970,1376,Pet hair roller dock,Roller docked and sheets left,Home decor and curios,Living room,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9978,1358,Shadow box,Story and date of the items inside,Home decor and curios,Living room,crazy,Weekly,Handheld,Dry indoor,1,3,3,5,7,1,3,6,33.8,8.0,26.99,60,4.1,9,36,58,3.7

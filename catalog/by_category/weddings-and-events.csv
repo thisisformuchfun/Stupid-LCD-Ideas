@@ -1,41 +1,41 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-1016,6734,Conference schedule card,Next session and room,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1101,6702,Wedding countdown card,Days to the wedding and tasks left,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1412,6703,Seating chart (wedding),Guests seated,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,5,6,6,7,5,5,4,5,61.3,4.5,17.99,66,3.1,6,22,61,27.8
-2450,6738,Registration table sign,Checked in count,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2472,6736,Silent auction sheet,Highest bid,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-2496,6731,Thank-you card stack (wedding),Cards sent vs owed,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-3127,6705,Place card (wedding),Meal choice,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-4217,6709,Card box (wedding),Cards inside,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4269,6732,Event badge holder,Sessions attended,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4271,6740,Event cooler (drinks),Drinks left,Weddings and events,Venue,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-4272,6733,Event lanyard (conference),Talks attended,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4309,6708,Guest book (wedding),Signatures,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4443,6710,Ring box,Days since proposal,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4521,6718,Toast notes card,Speech minutes,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4926,6712,Bridal bouquet,Hours fresh,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-4946,6707,Centerpiece vase,Water and flower freshness,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5007,6704,Escort card,Table number,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5176,6722,Ring bearer box,Rings present,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5248,6706,Table number (wedding),Courses served,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-8229,6716,Cake knife (wedding),Cut time,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8259,6717,Champagne tower base,Glasses filled,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8306,6727,Dance floor sign,Songs danced,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8341,6739,Event coat rack,Coats,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8362,6721,Flower girl basket,Petals left,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8378,6715,Garter (wedding),Toss done,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8382,6729,Getaway car sign,Cans tied,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8420,6730,Honeymoon fund box,Dollars,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8525,6737,Name tag holder (event),Names,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8567,6724,Photo booth backdrop,Photos,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8609,6719,Program fan,Fans used in heat,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8617,6735,Raffle bowl,Tickets in,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8630,6711,Ring pillow,Steps to the altar,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8676,6728,Sparkler send-off box,Sparklers left,Weddings and events,Venue,original,Weekly,Pocket,High heat,2,3,4,7,4,2,3,4,40.4,9.0,31.99,62,9.8,11,13,39,6.3
-8752,6723,Unity candle,Lit time,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8763,6726,Wedding shoe,Dance hours,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8931,6720,Aisle runner,Walks,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-8956,6741,Banquet chair cover,Events,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9018,6713,Boutonniere box,Pins present,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9225,6725,Favor box (wedding),Favors left,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9800,6714,Veil comb,Hours worn,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+1020,6734,Conference schedule card,"Next session, its room and minutes until it starts",Weddings and events,Venue,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1102,6702,Wedding countdown card,Days until the wedding and planning tasks still open,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1431,6703,Wedding seating chart,"Guests seated out of those expected, by table",Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,5,6,6,7,5,5,4,5,61.3,4.5,17.99,66,3.1,6,22,61,27.8
+2453,6738,Registration table sign,Guests checked in out of those registered,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2474,6736,Silent auction sheet,Highest bid and minutes until bidding closes,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2521,6731,Wedding thank-you card stack,Cards sent out of gifts received,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+3178,6705,Wedding place card,Guest name and meal choice,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+4241,6733,Conference lanyard,"Attendee name, company and access level",Weddings and events,Venue,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4271,6732,Event badge holder,Sessions attended and the next one booked,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4273,6740,Event drinks cooler,Drinks remaining by type,Weddings and events,Venue,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4450,6710,Ring box,Ring in the box or out and the engagement date,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4522,6718,Toast notes card,Speech length in minutes and time remaining,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4546,6709,Wedding card box,Cards inside and box locked or open,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4547,6708,Wedding guest book,Signatures collected out of guests present,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4928,6712,Bridal bouquet,Hours since the bouquet was made and stems in water,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4948,6707,Centerpiece vase,Water level and days since the flowers were arranged,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5004,6704,Escort card,Guest name and table number,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5171,6722,Ring bearer box,Rings in the box or handed over,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5274,6706,Wedding table number,Courses served at this table,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+8229,6716,Cake knife (wedding),Scheduled cake cutting time and countdown,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8259,6717,Champagne tower base,Glasses filled and base level,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8306,6727,Dance floor sign,Song playing and next dance on the program,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8339,6739,Event coat rack,Coats checked and tickets issued,Weddings and events,Venue,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8360,6721,Flower girl basket,Petals left by weight,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8376,6715,Garter (wedding),Toss time on the program and done or pending,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8380,6729,Getaway car sign,Departure time and sign attached,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8418,6730,Honeymoon fund box,Cards and envelopes inside the box,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8523,6737,Name tag holder (event),"Guest name, company and badge returned or out",Weddings and events,Venue,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8565,6724,Photo booth backdrop,Photos taken tonight,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8609,6719,Program fan,Ceremony order and air temperature,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8617,6735,Raffle bowl,Tickets in the bowl and drawing time,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8630,6711,Ring pillow,Rings secured and processional cue,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8675,6728,Sparkler send-off box,Sparklers left and send-off time,Weddings and events,Venue,original,Weekly,Pocket,High heat,2,3,4,7,4,2,3,4,40.4,9.0,31.99,62,9.8,11,13,39,6.3
+8750,6723,Unity candle,Minutes lit and ceremony step,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8761,6726,Wedding shoe,Hours worn and steps danced,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8930,6720,Aisle runner,Runner length laid and walk cue,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+8955,6741,Banquet chair cover,Events used and wash due,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9017,6713,Boutonniere box,Boutonnieres and pins present,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9224,6725,Favor box (wedding),Favors left and guests served,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9800,6714,Veil comb,Hours worn and comb secure,Weddings and events,Venue,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

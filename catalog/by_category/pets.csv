@@ -1,181 +1,181 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-12,11,Litter box,"Visits per day, cat weight and scoop reminder",Pets,Pets,original,Many times a day,Handheld,Dry indoor,8,8,7,7,5,7,7,7,85.8,6.0,24.99,68,1.9,4,9,71,32.0
-26,23,Dog collar,Name and owner phone on a lost-mode display,Pets,Pets,original,Many times a day,Pocket,Dry indoor,7,8,7,6,6,7,8,7,82.2,4.0,16.99,68,2.5,4,5,77,41.2
-27,24,Pet medication pouch,Dose given and next dose due,Pets,Pets,original,Daily,Handheld,Dry indoor,7,8,7,7,6,8,7,7,82.2,6.0,24.99,68,1.9,4,18,77,28.0
-29,26,Dog food bowl,Food eaten today and feeding times,Pets,Pets,original,Many times a day,Handheld,Food contact,7,8,7,7,7,6,7,7,82.0,8.0,33.99,68,5.1,6,8,83,20.6
-31,28,Pet water bowl,Water drunk today and refill alert,Pets,Pets,original,Many times a day,Handheld,Wet / splash,7,8,7,7,7,6,7,7,82.0,7.5,30.99,67,5.1,6,8,83,22.6
-68,55,Dog leash,"Walk time, distance and bathroom log",Pets,Pets,original,Daily,Handheld,Dry indoor,7,8,7,7,7,6,6,7,78.9,6.0,24.99,68,1.9,4,18,83,28.0
-150,4695,Heartworm pill box,Month given check,Pets,Home,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,7,5,6,75.6,4.0,16.99,68,2.5,4,22,77,41.2
-186,122,Dog tag,"Owner contact, meds and vaccine dates",Pets,Pets,original,Many times a day,Pocket,Dry indoor,6,7,6,6,7,6,7,7,74.4,4.5,17.99,66,3.1,6,5,78,33.4
-221,143,Pet door,Who went out and who is in,Pets,Pets,original,Many times a day,Handheld,Dry indoor,6,7,6,6,6,6,6,7,73.3,6.5,25.99,66,2.5,6,9,72,23.1
-223,145,Treat jar,Treats given today vs calorie limit,Pets,Pets,original,Daily,Handheld,Food contact,6,7,6,7,7,5,7,7,73.3,8.5,34.99,67,5.7,8,16,78,17.1
-314,196,Dog crate,Time in crate and temp,Pets,Pets,original,Daily,Handheld,Dry indoor,6,7,6,6,6,7,6,6,71.1,6.5,25.99,66,2.5,6,18,72,23.1
-414,249,Pet food storage bin,Days of food left and reorder,Pets,Pets,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,5,7,7,69.3,6.5,25.99,66,2.5,6,36,78,23.1
-432,4641,Dog bowl stand,Meals served and water level,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,7,7,6,5,4,5,68.9,4.0,16.99,68,2.5,4,11,72,35.3
-554,4690,Dog ID tag (address),Owner phone and microchip number,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-561,4692,Flea collar,Days left of protection,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-571,295,Pet carrier,Inside temp and trip time,Pets,Pets,original,Weekly,Handheld,Dry indoor,6,7,5,6,6,7,6,6,67.6,7.0,27.99,66,3.0,7,36,72,21.4
-602,4743,Pet sitter notes clipboard,Feedings and walks done,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
-607,303,Reptile tank thermometer,Basking and cool-side temp,Pets,Pets,original,Daily,Handheld,Dry indoor,6,7,6,6,6,7,5,4,67.3,6.5,25.99,66,2.5,6,18,72,23.1
-661,318,Chicken coop door,Hens in at dusk and egg count,Pets,Pets,original,Daily,Large,Outdoor / UV,6,7,5,5,6,5,6,7,66.7,13.5,52.99,66,6.2,9,29,72,11.3
-690,4739,Horse water trough,Water level and freeze warning,Pets,Home,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,5,5,5,66.4,7.0,27.99,66,6.2,8,9,66,21.4
-702,4698,Pet medication syringe,Dose drawn by weight,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
-714,4702,Vet record folder,Next vaccines due,Pets,Home,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
-764,350,Litter scoop,Clump count health trend,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,7,6,6,7,65.8,7.0,26.99,65,3.0,7,18,73,18.5
-837,367,Hamster wheel,"Laps, distance and night activity",Pets,Pets,original,Daily,Handheld,Dry indoor,5,7,6,6,7,4,5,7,65.3,6.5,25.99,66,2.5,6,18,78,19.2
-904,385,Chicken feeder,Feed level and flock intake,Pets,Pets,original,Daily,Handheld,Outdoor / UV,5,6,5,6,6,5,6,7,64.7,9.5,36.99,65,6.2,9,14,67,13.5
-910,4712,Aquarium lid,Feed day and water change countdown,Pets,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,22,66,33.4
-936,392,Pet gate,Left-open alert,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,7,7,5,6,64.4,7.0,26.99,65,3.0,7,18,73,18.5
-976,408,Fish food container,Feedings today and overfeed warning,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,6,6,7,5,5,6,63.8,6.5,24.99,65,2.5,6,18,73,20.0
-1007,420,Bird cage,"Cage temp, food and water level",Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,6,6,5,6,63.3,7.0,26.99,65,3.0,7,18,67,18.5
-1018,4667,Crate door latch,Crate time and potty break due,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
-1022,4704,Dog walk log,Walks today and potty,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
-1063,422,Pet bed,Sleep hours and bed temp,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,6,5,6,6,63.3,7.0,26.99,65,3.0,7,18,67,18.5
-1064,4699,Pet cone,Days left to wear,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
-1065,4710,Pet door flap (cat),Trips in and out tonight,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1067,4644,Pet water bowl (large),Water left and refill,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
-1073,4706,Poop bag holder (leash),Bags left on the walk,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1074,4705,Poop bag roll,Bags left,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1221,449,Dog harness,Pull force for training,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,7,4,6,6,62.2,7.0,26.99,65,3.0,7,18,73,18.5
-1237,4643,Pet food scoop,Cups served and daily target,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
-1244,4647,Treat pouch,Treats given today and calorie budget,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
-1308,7347,Pet rabies tag,Expiry,Pets,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
-1471,7336,Dog kennel (outdoor),Shade and water check,Pets,Home,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
-1524,4717,Aquarium test kit,Last ammonia reading,Pets,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1561,501,Pet nail clipper,Quick-distance warning and trim log,Pets,Pets,original,Weekly,Pocket,Dry indoor,5,6,5,5,6,7,5,6,60.4,5.0,18.99,64,3.6,7,22,67,26.3
-2281,4714,Aquarium temp strip,Water temp band,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2298,4732,Bird seed cup,Seed left,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2318,4645,Cat food dish,Meals and leftovers,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2370,4728,Guinea pig hay rack,Hay left,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2372,4726,Hamster water bottle,Water left,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2381,4738,Horse hay bag,Hay left,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2408,4662,Litter box liner,Days since change,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2409,4664,Litter disposal bin,Fill level,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2433,7214,Pet water bottle (walk),Water left on the walk,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2447,4729,Rabbit hay feeder,Hay left,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2510,4648,Training treat bag,Rewards this session,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2522,4646,Wet food can lid,Days open in fridge,Pets,Home,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,8,56,19.1
-2632,4691,Cat collar (breakaway),Wear and release check,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2644,4649,Dog chew holder,Chew minutes and size-down warning,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2645,7337,Dog run gate,Closed check,Pets,Home,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
-2664,4740,Horse blanket,Blanket on and temp band,Pets,Home,original,Daily,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,55.8,6.0,22.99,65,5.2,8,8,56,17.4
-2692,4709,Pet gate (stairs),Latched check,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2793,646,Egg collection basket,Eggs collected today and week,Pets,Pets,original,Daily,Handheld,Outdoor / UV,4,5,5,5,7,4,5,6,55.1,9.5,34.99,63,6.2,9,14,68,11.4
-2824,659,Poop bag dispenser,Bags left and walk count,Pets,Pets,original,Daily,Pocket,Dry indoor,4,5,5,6,8,2,5,6,54.9,5.0,18.99,64,3.6,7,11,74,21.1
-2889,4684,No-pull harness,Pull count per walk,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-2899,4685,Retractable leash,Distance out and lock check,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-3052,4719,Betta bowl,Water change day,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3089,4725,Hamster cage,Bedding change date,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3123,4703,Pet weight log card,Weight trend,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3221,4680,Cooling vest (dog),Heat minutes,Pets,Home,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
-3230,4681,Dog life vest,Swims,Pets,Home,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,5,4,5,53.8,6.5,23.99,63,6.8,9,19,56,16.7
-3285,4701,Pet insurance card,Policy and claim number,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3286,7346,Pet license tag,Expiry,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3467,4715,Aquarium filter sponge,Rinse date,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
-3688,4655,Ball thrower stick,Throws today,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3697,4658,Cat teaser wand,Play minutes,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3733,4653,Kong toy,Fill date and chew time,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3749,4651,Puzzle feeder,Solve time,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3932,4650,Bully stick holder,Chew minutes,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3951,7338,Dog tie-out stake,Cable tangle check,Pets,Home,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
-4075,794,Pet first-aid kit,Expiry of contents,Pets,Pets,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,5,5,6,50.0,7.5,27.99,64,3.5,8,36,62,10.7
-4085,800,Aquarium net,Water temp at the tank and feed log,Pets,Pets,original,Daily,Pocket,Wet / splash,3,5,4,5,6,3,5,6,49.8,7.0,25.99,64,7.3,10,10,62,11.5
-4089,802,Cat tree,Scratch and climb activity,Pets,Pets,original,Daily,Handheld,Dry indoor,3,5,4,5,6,3,5,6,49.8,7.5,27.99,64,3.5,8,18,62,10.7
-4090,803,Cat wand toy,Play minutes today,Pets,Pets,original,Daily,Pocket,Dry indoor,3,5,4,5,7,3,5,6,49.8,5.5,19.99,63,4.1,8,11,68,15.0
-4130,4694,Tick key,Ticks removed,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+12,11,Litter box,"Visits today per cat, weight at each visit and a clean-now signal",Pets,Pets,original,Many times a day,Handheld,Dry indoor,8,8,7,7,5,7,7,7,85.8,6.0,24.99,68,1.9,4,9,71,32.0
+26,23,Dog collar,"Pet name, owner phone and a lost-mode message when away from home",Pets,Pets,original,Many times a day,Pocket,Dry indoor,7,8,7,6,6,7,8,7,82.2,4.0,16.99,68,2.5,4,5,77,41.2
+27,24,Pet medication pouch,"Dose given today yes or no, time given and next dose due",Pets,Pets,original,Daily,Handheld,Dry indoor,7,8,7,7,6,8,7,7,82.2,6.0,24.99,68,1.9,4,18,77,28.0
+29,26,Dog food bowl,"Grams eaten today, meal times and a fed-already indicator for the family",Pets,Pets,original,Many times a day,Handheld,Food contact,7,8,7,7,7,6,7,7,82.0,8.0,33.99,68,5.1,6,8,83,20.6
+31,28,Pet water bowl,"Volume drunk today, water level and time since last refill",Pets,Pets,original,Many times a day,Handheld,Wet / splash,7,8,7,7,7,6,7,7,82.0,7.5,30.99,67,5.1,6,8,83,22.6
+68,55,Dog leash,"Walk duration, distance and whether the dog has relieved itself",Pets,Pets,original,Daily,Handheld,Dry indoor,7,8,7,7,7,6,6,7,78.9,6.0,24.99,68,1.9,4,18,83,28.0
+150,4695,Heartworm pill box,This month's dose given or not and date of the next one,Pets,Home,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,7,5,6,75.6,4.0,16.99,68,2.5,4,22,77,41.2
+186,122,Dog tag,"Rabies and vaccine dates, medication needs and vet phone number",Pets,Pets,original,Many times a day,Pocket,Dry indoor,6,7,6,6,7,6,7,7,74.4,4.5,17.99,66,3.1,6,5,78,33.4
+221,143,Pet door,Which tagged pet is inside or outside and time of the last pass,Pets,Pets,original,Many times a day,Handheld,Dry indoor,6,7,6,6,6,6,6,7,73.3,6.5,25.99,66,2.5,6,9,72,23.1
+223,145,Treat jar,Treats taken today and remaining calorie allowance for the pet,Pets,Pets,original,Daily,Handheld,Food contact,6,7,6,7,7,5,7,7,73.3,8.5,34.99,67,5.7,8,16,78,17.1
+314,196,Dog crate,Minutes in the crate today and temperature inside,Pets,Pets,original,Daily,Handheld,Dry indoor,6,7,6,6,6,7,6,6,71.1,6.5,25.99,66,2.5,6,18,72,23.1
+414,249,Pet food storage bin,Days of food left by weight and reorder-by date,Pets,Pets,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,5,7,7,69.3,6.5,25.99,66,2.5,6,36,78,23.1
+431,4641,Dog bowl stand,Bowl height setting for the dog's size and meals served today,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,7,7,6,5,4,5,68.9,4.0,16.99,68,2.5,4,11,72,35.3
+554,4690,Dog ID tag (address),"Home address, owner phone and microchip number",Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+561,4692,Flea collar,Days of protection left and date fitted,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+571,295,Pet carrier,Temperature inside the carrier and minutes the pet has been in it,Pets,Pets,original,Weekly,Handheld,Dry indoor,6,7,5,6,6,7,6,6,67.6,7.0,27.99,66,3.0,7,36,72,21.4
+601,4743,Pet sitter notes clipboard,"Feedings, walks and medications completed this visit",Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
+606,303,Reptile tank thermometer,Basking-side and cool-side temperatures against the species range,Pets,Pets,original,Daily,Handheld,Dry indoor,6,7,6,6,6,7,5,4,67.3,6.5,25.99,66,2.5,6,18,72,23.1
+661,318,Chicken coop door,Hens counted in at dusk and door closed confirmation,Pets,Pets,original,Daily,Large,Outdoor / UV,6,7,5,5,6,5,6,7,66.7,13.5,52.99,66,6.2,9,29,72,11.3
+689,4739,Horse water trough,"Water level, water temperature and hours since it was cleaned",Pets,Home,original,Daily,Pocket,Outdoor / UV,6,7,6,6,5,5,5,5,66.4,7.0,27.99,66,6.2,8,9,66,21.4
+701,4698,Pet medication syringe,Volume drawn in milliliters against the dose for the pet's weight,Pets,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,4,5,66.4,4.5,17.99,66,3.1,6,11,66,33.4
+714,4702,Vet record folder,Vaccines due next with dates and the clinic phone number,Pets,Home,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
+764,350,Litter scoop,"Clumps removed per day, with a rise flagged for the vet",Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,7,6,6,7,65.8,7.0,26.99,65,3.0,7,18,73,18.5
+838,367,Hamster wheel,Revolutions and distance run overnight,Pets,Pets,original,Daily,Handheld,Dry indoor,5,7,6,6,7,4,5,7,65.3,6.5,25.99,66,2.5,6,18,78,19.2
+904,385,Chicken feeder,Feed remaining in kilograms and daily flock intake,Pets,Pets,original,Daily,Handheld,Outdoor / UV,5,6,5,6,6,5,6,7,64.7,9.5,36.99,65,6.2,9,14,67,13.5
+910,4712,Aquarium lid,Days since the last water change and feedings logged today,Pets,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,22,66,33.4
+935,392,Pet gate,Latch open or closed and minutes the gate has been left open,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,7,7,5,6,64.4,7.0,26.99,65,3.0,7,18,73,18.5
+976,408,Fish food container,Feedings dispensed today against the daily limit,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,6,6,7,5,5,6,63.8,6.5,24.99,65,2.5,6,18,73,20.0
+1010,420,Bird cage,"Cage temperature, seed level and water level",Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,6,6,5,6,63.3,7.0,26.99,65,3.0,7,18,67,18.5
+1022,4667,Crate door latch,Hours crated and a break-due indicator,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1026,4704,Dog walk log,Walks today and time since the last one,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1066,422,Pet bed,Hours slept today and bed surface temperature,Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,6,5,6,6,63.3,7.0,26.99,65,3.0,7,18,67,18.5
+1067,4699,Pet cone,Days remaining to wear it after surgery,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1068,4710,Pet door flap (cat),In or out status and trips through the flap tonight,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1070,4644,Pet water bowl (large),Water remaining in liters and a refill alert,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1076,4706,Poop bag holder (leash),Bags remaining in the holder and a low warning at three,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1077,4705,Poop bag roll,Bags remaining on this roll and rolls left in the box,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1222,449,Dog harness,"Pull force on the leash, for loose-leash training",Pets,Pets,original,Daily,Handheld,Dry indoor,5,6,5,6,7,4,6,6,62.2,7.0,26.99,65,3.0,7,18,73,18.5
+1237,4643,Pet food scoop,Grams in the scoop against the pet's portion,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1244,4647,Treat pouch,Treats given today against the daily calorie allowance,Pets,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1308,7347,Pet rabies tag,Rabies vaccination expiry date and the clinic phone,Pets,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
+1489,7336,Outdoor dog kennel,Shade temperature in the kennel and water bowl level,Pets,Home,original,Daily,Pocket,Outdoor / UV,5,6,5,6,5,6,4,5,60.9,7.5,28.99,65,6.8,9,9,61,17.2
+1525,4717,Aquarium test kit,"Last ammonia, nitrite and pH readings and the test date",Pets,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1561,501,Pet nail clipper,Distance from the blade to the quick and nails trimmed this session,Pets,Pets,original,Weekly,Pocket,Dry indoor,5,6,5,5,6,7,5,6,60.4,5.0,18.99,64,3.6,7,22,67,26.3
+2281,4714,Aquarium temp strip,"Water temperature band: cold, safe or hot for the species",Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2298,4732,Bird seed cup,Seed remaining in grams and time of the last refill,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2318,4645,Cat food dish,Meals served today and grams left uneaten,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2372,4728,Guinea pig hay rack,Hay remaining in the rack in percent,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2374,4726,Hamster water bottle,Milliliters remaining and milliliters drunk today,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2381,4738,Horse hay bag,Hay remaining in kilograms and hours it has lasted,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2410,4662,Litter box liner,Days since the liner was changed and scoops since then,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2411,4664,Litter disposal bin,Bags inside against capacity and the next trash day,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2435,7214,Pet walk water bottle,Milliliters remaining for the walk and drinks offered,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2450,4729,Rabbit hay feeder,Hay remaining and grams eaten today,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2512,4648,Training treat bag,Rewards given this session and remaining in the bag,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2522,4646,Wet food can lid,Days open in the refrigerator against a 3-day limit,Pets,Home,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,8,56,19.1
+2624,4691,Breakaway cat collar,Breakaway clasp tested date and collar fit in finger-widths,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2637,4649,Dog chew holder,Minutes chewed and a too-small-to-be-safe warning,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2638,7337,Dog run gate,Gate closed or open and dogs inside,Pets,Home,original,Daily,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,55.8,7.5,27.99,64,6.8,9,9,56,14.3
+2654,4740,Horse blanket,Blanket weight on the horse against tonight's temperature,Pets,Home,original,Daily,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,55.8,6.0,22.99,65,5.2,8,8,56,17.4
+2708,4709,Stair pet gate,Gate latched at the top or bottom of the stairs and openings today,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2793,646,Egg collection basket,"Eggs in the basket by count and weight, and cracked eggs detected",Pets,Pets,original,Daily,Handheld,Outdoor / UV,4,5,5,5,7,4,5,6,55.1,9.5,34.99,63,6.2,9,14,68,11.4
+2825,659,Poop bag dispenser,Bags remaining on the roll and walks today,Pets,Pets,original,Daily,Pocket,Dry indoor,4,5,5,6,8,2,5,6,54.9,5.0,18.99,64,3.6,7,11,74,21.1
+2889,4684,No-pull harness,Pulls counted on this walk and peak force,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2897,4685,Retractable leash,Leash length paid out and brake locked or free,Pets,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3052,4719,Betta bowl,Days since the water was changed and water temperature,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3088,4725,Hamster cage,Days since the bedding was changed,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3121,4703,Pet weight log card,Latest weight and change since the last entry,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3230,4680,Dog cooling vest,Vest wet or dry and dog temperature,Pets,Home,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
+3231,4681,Dog life vest,Buoyancy check date and minutes in the water,Pets,Home,original,Weekly,Pocket,Wet / splash,4,5,5,6,5,5,4,5,53.8,6.5,23.99,63,6.8,9,19,56,16.7
+3286,4701,Pet insurance card,"Policy number, claims phone and deductible remaining",Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3287,7346,Pet license tag,License expiry date and owner phone,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3467,4715,Aquarium filter sponge,Date last rinsed and flow restriction through the sponge,Pets,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3687,4655,Ball thrower stick,Throws this session and distance of the longest,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3695,4658,Cat teaser wand,Minutes of play today,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3709,4653,Fillable chew toy,Date filled and minutes chewed,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3750,4651,Puzzle feeder,Seconds to solve and grams released,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3929,4650,Bully stick holder,Minutes chewed and length remaining,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3948,7338,Dog tie-out stake,Cable free or tangled and length paid out,Pets,Home,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,50.7,7.5,26.99,62,6.8,9,9,51,11.1
+4075,794,Pet first-aid kit,Earliest expiry among the contents and items missing,Pets,Pets,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,5,5,6,50.0,7.5,27.99,64,3.5,8,36,62,10.7
+4085,800,Aquarium net,"Net dry since last use or still wet, for disease control",Pets,Pets,original,Daily,Pocket,Wet / splash,3,5,4,5,6,3,5,6,49.8,7.0,25.99,64,7.3,10,10,62,11.5
+4089,802,Cat tree,Climbs and scratching sessions today,Pets,Pets,original,Daily,Handheld,Dry indoor,3,5,4,5,6,3,5,6,49.8,7.5,27.99,64,3.5,8,18,62,10.7
+4090,803,Cat wand toy,Play sessions today and wand feather wear,Pets,Pets,original,Daily,Pocket,Dry indoor,3,5,4,5,7,3,5,6,49.8,5.5,19.99,63,4.1,8,11,68,15.0
+4129,4694,Tick key,Ticks removed this season and date of the last,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
 4134,814,Horse saddle,Ride time and girth tension,Pets,Pets,original,Weekly,Handheld,Outdoor / UV,4,5,4,4,5,4,5,6,49.6,10.0,35.99,62,6.8,10,29,56,11.1
-4175,4733,Bird water cup,Water change,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4221,7222,Cat litter scoop holder,Scoops today,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4222,4661,Cat scratching board,Scratches and claw-trim date,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4284,4718,Fish feeder ring,Feedings today,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4285,7226,Fish food pinch jar,Pinches today,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4316,4683,Head halter,Pull-free walks,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4350,4686,Leash (training),Heel minutes,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4412,4672,Pet hair brush,Brush days and shedding season,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4413,4697,Pet pill pocket bag,Pockets left and doses hidden,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4414,4700,Pet recovery suit,Days worn,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4415,4696,Pet vitamin jar,Doses left,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4433,4730,Rabbit litter tray,Change day,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4440,4722,Reptile water dish,Water change,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4479,4642,Slow feeder bowl,Meal duration,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4494,4742,Stall door,Mucked today check,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4527,4689,Training clicker (pet),Clicks this session,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4603,4663,Litter bag,Pounds left,Pets,Home,original,Weekly,Handheld,Dry indoor,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,2.5,6,36,51,12.5
-4648,833,Pet stroller,Temp inside and walk time,Pets,Pets,original,Weekly,Large,Outdoor / UV,3,5,4,5,7,4,5,6,48.9,14.0,50.99,63,6.8,10,58,68,5.9
-4695,4678,Dog boots,Walks in snow or heat,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4720,4693,Flea comb,Fleas found,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4774,7348,Pet ID tag (travel),Destination phone,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4775,7350,Pet insurance claim folder,Claims open,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4776,7349,Pet microchip card,Registration updated,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4852,849,Dog ball,Fetch count,Pets,Pets,original,Daily,Pocket,Outdoor / UV,3,5,4,6,9,2,4,5,48.2,8.0,29.99,64,7.3,10,9,80,10.0
-4880,860,Pet brush,Shedding volume trend,Pets,Pets,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,5,6,47.8,5.5,19.99,63,4.1,8,22,68,15.0
-4974,4723,Cricket keeper,Crickets left,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-4988,4668,Dog bed cover,Wash date,Pets,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5130,4744,Pet boarding bag,Food portions packed,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5132,4674,Pet shampoo bottle,Baths and next bath,Pets,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5133,4745,Pet travel water bowl,Water left on the trip,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5134,7344,Pet weight chart,Weight trend,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5152,4707,Pooper scooper bin,Fill level and empty day,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5275,4716,Water conditioner bottle,Doses left,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5312,4654,Squeaky toy,Squeaks until it dies,Pets,Home,original,Daily,Pocket,Dry indoor,2,4,5,8,4,2,3,4,47.3,5.0,18.99,64,3.6,7,11,44,10.5
-5673,7221,Cat brush (crazy),Hairballs prevented,Pets,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5721,7217,Dog toy bin (crazy),Toys out,Pets,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5840,7213,Pet food mat (crazy),Kibble spilled,Pets,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6058,4749,Pet costume,Minutes worn before revolt,Pets,Home,original,Weekly,Pocket,Dry indoor,2,4,5,8,4,2,3,4,45.3,5.0,18.99,64,3.6,7,22,44,10.5
-6801,7223,Cat carrier (crazy),Vet trips survived,Pets,Home,original,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7754,921,Chew toy,Chew time,Pets,Pets,original,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
-7758,922,Dog toy rope,Tug force,Pets,Pets,original,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
-7770,924,Scratching post,Scratch count,Pets,Pets,original,Daily,Handheld,Dry indoor,2,4,4,5,7,2,4,6,43.6,7.5,26.99,62,3.5,8,18,63,7.4
-7864,4660,Cat tunnel,Zoomies,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7865,4711,Cat window hammock,Bird-watching minutes,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7885,4656,Flirt pole,Chase minutes,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7904,4652,Lick mat,Lick minutes,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7911,4736,Parrot perch (play),Play minutes,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7941,4657,Tug toy,Tug minutes,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7942,4720,Turtle dock,Basking hours,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-8132,973,Feeding mat,Spill count,Pets,Pets,original,Daily,Pocket,Dry indoor,2,3,4,5,7,2,4,5,40.9,5.5,18.99,61,4.1,8,11,58,10.5
-8195,4735,Bird cage cover,Covered hours,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8196,4731,Bird cage perch,Perch time,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8255,7224,Cat collar tag,Indoor or outdoor,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8256,7341,Cat garden enclosure door,Cat inside count,Pets,Home,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8258,4659,Catnip toy,Potency left,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8260,7342,Chicken treat bag,Treats,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8308,4673,Deshedding tool,Fur removed,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8322,4748,Dog bandana (holiday),Photos taken,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8323,7216,Dog chew rotation box,Chews by day,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8324,4666,Dog crate pad,Nap hours,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8325,7218,Dog harness tag,Fit check,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8326,7219,Dog leash clip,Walks,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8327,7339,Dog pool (kiddie),Water change,Pets,Home,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
-8328,7340,Dog shade tent,Shade hours,Pets,Home,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8402,4727,Hamster hideout,Nap hours,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8423,4741,Horse fly mask,Wear hours,Pets,Home,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8425,7343,Horse treat jar (barn),Treats,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8557,4676,Paw wipes,Walks wiped,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8562,7215,Pet bowl stand (raised),Meals,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8563,4751,Pet memorial stone,Years remembered,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8564,7227,Pet sitter key,Visits,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8565,4670,Pet stairs (bed),Climbs,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8566,4750,Pet urn,Days remembered,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8626,4721,Reptile hide,Hide time,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8785,4708,Yard poop flag,Spots to clean,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-9078,4665,Cat carrier door,Vet visits,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9096,4737,Chicken grit dish,Grit left,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9158,4734,Cuttlebone clip,Bone left,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9172,4679,Dog coat,Cold walks,Pets,Home,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
-9173,4682,Dog muzzle,Wear minutes,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9174,4747,Dog park bag,Toys and bags packed,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9175,7220,Dog seat cover (back),Fur level,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9176,4688,Dog whistle,Recalls,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9249,4713,Fish tank net,Fish moved,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9437,4687,Long line,Recall drills,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9457,4724,Mealworm tub,Worms left,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9530,4677,Paw balm,Applications in winter,Pets,Home,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
-9541,7345,Pet adoption folder,Records,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9542,4669,Pet blanket,Wash date,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9543,4671,Pet ramp (car),Climbs,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9544,4746,Pet seat cover,Hair level,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9545,4675,Pet towel,Baths,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9693,7225,Small pet bedding bag,Changes left,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9857,1018,Pooper scooper,Yard cleanup log,Pets,Pets,original,Weekly,Handheld,Outdoor / UV,2,3,4,5,8,2,3,5,37.8,10.0,33.99,60,6.8,10,29,64,5.9
-9897,1028,Hoof pick,Hoof check log,Pets,Pets,original,Weekly,Pocket,Outdoor / UV,2,3,3,4,5,3,4,5,36.4,8.5,27.99,59,7.9,11,17,46,7.1
+4182,4733,Bird water cup,Water level in the cup and hours since it was changed,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4226,7222,Cat litter scoop holder,Scoops today and holder cleaned date,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4227,4661,Cat scratching board,Scratching sessions today and board wear,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4284,4718,Fish feeder ring,Feedings today and food left floating,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4285,7226,Fish food pinch jar,Pinches taken today out of the daily number,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4316,4683,Head halter,Walk minutes without a pull,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4415,4672,Pet hair brush,Days since brushing and hair collected by weight,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4416,4697,Pet pill pocket bag,Pockets remaining and doses given today,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4417,4700,Pet recovery suit,Days worn since surgery and days remaining,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4418,4689,Pet training clicker,Clicks this session and session minutes,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4419,4696,Pet vitamin jar,Doses remaining and the pet's daily dose by weight,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4436,4730,Rabbit litter tray,Days since the tray was changed and litter depth,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4446,4722,Reptile water dish,Hours since the water was changed and water temperature,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4482,4642,Slow feeder bowl,Minutes the meal lasted and grams eaten,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4495,4742,Stall door,Stall cleaned today or not and bedding depth,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4527,4686,Training leash,Minutes at heel on this walk,Pets,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4604,4663,Litter bag,Kilograms of litter remaining,Pets,Home,original,Weekly,Handheld,Dry indoor,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,2.5,6,36,51,12.5
+4649,833,Pet stroller,Temperature inside the stroller and minutes of the walk,Pets,Pets,original,Weekly,Large,Outdoor / UV,3,5,4,5,7,4,5,6,48.9,14.0,50.99,63,6.8,10,58,68,5.9
+4695,4678,Dog boots,Walks worn and pavement temperature,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4717,4693,Flea comb,Fleas found at the last combing and its date,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4776,7350,Pet insurance claim folder,Claims open and the oldest filing date,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4777,7349,Pet microchip card,Chip number and date the registration was last updated,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4820,7348,Travel pet ID tag,Destination address and phone for this trip,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4852,849,Dog ball,Fetches this session,Pets,Pets,original,Daily,Pocket,Outdoor / UV,3,5,4,6,9,2,4,5,48.2,8.0,29.99,64,7.3,10,9,80,10.0
+4880,860,Pet brush,"Hair collected per brushing, as a shedding trend",Pets,Pets,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,5,6,47.8,5.5,19.99,63,4.1,8,22,68,15.0
+4974,4723,Cricket keeper,Crickets remaining and days of food they cover,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4988,4668,Dog bed cover,Date the cover was last washed,Pets,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5127,4744,Pet boarding bag,Food portions packed against days of boarding,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5128,4674,Pet shampoo bottle,Baths remaining in the bottle and date of the last bath,Pets,Home,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5129,4745,Pet travel water bowl,Water remaining in the bowl during the trip,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5130,7344,Pet weight chart,Weight at each weigh-in and the trend,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5145,4707,Pooper scooper bin,Fill level and the emptying day,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5270,4716,Water conditioner bottle,Doses remaining and the dose for the tank volume,Pets,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5312,4654,Squeaky toy,Minutes of play today and squeaker working or not,Pets,Home,original,Daily,Pocket,Dry indoor,2,4,5,8,4,2,3,4,47.3,5.0,18.99,64,3.6,7,11,44,10.5
+5663,7221,Cat brush,Days since brushing and hair removed,Pets,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5703,7217,Dog toy basket,Toys out of the basket now,Pets,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5844,7213,Pet food mat,Food spilled on the mat by weight,Pets,Home,original,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6058,4749,Pet costume,Minutes worn and the animal's temperature,Pets,Home,original,Weekly,Pocket,Dry indoor,2,4,5,8,4,2,3,4,45.3,5.0,18.99,64,3.6,7,22,44,10.5
+7543,7223,Soft-sided pet carrier,Zips closed and weight inside,Pets,Home,original,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7754,921,Chew toy,Minutes chewed today and wear,Pets,Pets,original,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
+7758,922,Dog toy rope,Tug force and fraying detected,Pets,Pets,original,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
+7770,924,Scratching post,Scratches today and rope wear,Pets,Pets,original,Daily,Handheld,Dry indoor,2,4,4,5,7,2,4,6,43.6,7.5,26.99,62,3.5,8,18,63,7.4
+7863,4660,Cat tunnel,Runs through the tunnel today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7864,4711,Cat window hammock,Minutes occupied and suction secure,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7879,4656,Flirt pole,Minutes of chase play today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7897,4652,Lick mat,Minutes licked this session and wash due,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7905,4736,Parrot perch (play),Play minutes today and time out of the cage,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7941,4657,Tug toy,Peak pull force and tug sessions today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7942,4720,Turtle dock,Basking hours today and lamp temperature,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8132,973,Feeding mat,Bowls in place and spills since wiping,Pets,Pets,original,Daily,Pocket,Dry indoor,2,3,4,5,7,2,4,5,40.9,5.5,18.99,61,4.1,8,11,58,10.5
+8195,4735,Bird cage cover,Hours covered tonight and uncover time,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8196,4731,Bird cage perch,Time on this perch today and grip wear check,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8255,7224,Cat collar tag,Indoor or outdoor cat and owner phone,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8256,7341,Cat garden enclosure door,Cats inside the enclosure and door latched,Pets,Home,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8258,4659,Catnip toy,Days since refilled and play minutes today,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8260,7342,Chicken treat bag,Treat portions left and given today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8308,4673,Deshedding tool,Grams of fur removed this session,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8321,4748,Dog bandana (holiday),Holiday it is for and days worn,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8322,7216,Dog chew rotation box,Chew assigned to each day and today's pick,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8323,4666,Dog crate pad,Nap hours today and pad temperature,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8324,7218,Dog harness tag,Fit check date and strap setting,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8325,7219,Dog leash clip,Walks today and clip closed,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8326,7339,Dog pool (kiddie),Water temperature and days since changed,Pets,Home,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8327,7340,Dog shade tent,Shade temperature and hours occupied,Pets,Home,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8400,4727,Hamster hideout,Hours inside today and bedding change due,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8421,4741,Horse fly mask,Hours worn today and mask on or off,Pets,Home,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8423,7343,Horse treat jar (barn),Treats left and given per horse today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8555,4676,Paw wipes,Wipes left and walks wiped today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8560,7215,Pet bowl stand (raised),Bowl height and meals today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8561,4751,Pet memorial stone,Name and years remembered,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8562,7227,Pet sitter key,Visits made and time of the last,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8563,4670,Pet stairs (bed),Climbs today,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8564,4750,Pet urn,Name and years together,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8626,4721,Reptile hide,Hours hidden today and hide temperature,Pets,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8785,4708,Yard poop flag,Spots flagged to clean,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+9076,4665,Cat carrier door,Door latched and date of the last vet visit,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9094,4737,Chicken grit dish,Grit left in the dish,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9156,4734,Cuttlebone clip,Cuttlebone left and date replaced,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9170,4679,Dog coat,Outside temperature and walks worn,Pets,Home,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
+9171,4682,Dog muzzle,Minutes worn this outing and strap fit check,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9172,4747,Dog park bag,Toys and waste bags packed,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9173,7220,Dog seat cover (back),Fur level and date washed,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9174,4688,Dog whistle,Recalls today and response time,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9248,4713,Fish tank net,Fish moved and net rinsed,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9436,4687,Long line,Line length out and recalls practiced,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9456,4724,Mealworm tub,Worms left and feed date,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9528,4677,Paw balm,Applications this week and tin left,Pets,Home,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
+9539,7345,Pet adoption folder,Records inside and adoption date,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9540,4669,Pet blanket,Date washed and pet on it,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9541,4671,Pet ramp (car),Climbs today and ramp locked,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9542,4746,Pet seat cover,Hair level and date vacuumed,Pets,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9543,4675,Pet towel,Baths since washing,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9692,7225,Small pet bedding bag,Cage changes left in the bag,Pets,Home,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9857,1018,Pooper scooper,Yard cleanups this week and last time,Pets,Pets,original,Weekly,Handheld,Outdoor / UV,2,3,4,5,8,2,3,5,37.8,10.0,33.99,60,6.8,10,29,64,5.9
+9897,1028,Hoof pick,Hooves checked and date of the last check,Pets,Pets,original,Weekly,Pocket,Outdoor / UV,2,3,3,4,5,3,4,5,36.4,8.5,27.99,59,7.9,11,17,46,7.1

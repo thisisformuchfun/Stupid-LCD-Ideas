@@ -1,383 +1,383 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-2,2,Food storage container,"Date stored, contents and eat-by countdown on the lid",Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,9,8,8,9,6,8,8,5,93.6,5.5,23.99,69,5.1,5,5,77,37.5
-15,14,Cutting board,"Built-in scale, nutrition per item, raw-meat cross-contamination timer",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,8,8,7,8,5,7,7,6,84.4,8.0,33.99,68,5.1,6,16,71,23.5
-17,16,Coffee mug,"Drink temp, too-hot warning and caffeine tally",Kitchen tools,Kitchen,original,Many times a day,Handheld,Food contact,7,8,8,9,6,6,6,5,83.8,7.5,32.99,69,4.5,5,8,77,21.2
-18,17,Reusable water bottle,"Ounces drunk today, sip reminders, goal ring",Kitchen tools,Kitchen,original,Many times a day,Handheld,Food contact,8,7,8,9,5,6,7,3,83.6,7.5,31.99,68,4.5,5,8,66,25.0
-23,21,Salt shaker,Daily sodium tally per person,Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,7,7,7,8,7,7,7,6,82.4,6.0,24.99,68,5.7,6,5,78,28.0
-39,34,Oven mitt,Grip surface temp warning before you get burned,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,8,7,7,7,8,6,7,81.1,9.5,39.99,68,7.5,7,11,83,17.5
-44,38,Water filter pitcher,"Gallons filtered, filter life and TDS readout",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,8,6,8,8,4,7,8,3,80.4,7.5,29.99,66,4.5,5,16,54,26.7
-50,40,Nonstick frying pan,Surface temp with overheat warning before coating damage,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,8,7,8,7,5,7,6,5,80.2,9.0,36.99,67,7.0,6,11,66,21.6
-52,42,Lunch box,"Food temp, safe-to-eat window, ate-it-or-not for kids",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,8,7,7,7,7,6,7,80.0,8.0,33.99,68,5.1,6,16,83,20.6
-88,64,Dinner plate,Portion sizes and calories by section,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,8,7,6,7,5,78.0,8.0,32.99,67,5.1,6,16,78,21.2
-94,70,Cast iron skillet,Surface temp in the handle and seasoning health,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,8,8,7,7,5,6,5,5,77.8,9.5,39.99,68,7.5,7,11,71,20.0
-101,75,Grill tongs,Tip temp and doneness by meat type,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,8,7,7,6,6,6,6,77.6,9.5,39.99,68,7.5,7,11,77,17.5
-111,82,Grill skewer,Meat core temp right on the skewer handle,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,7,7,7,7,6,7,6,7,76.7,9.5,38.99,67,7.5,7,22,72,18.0
-125,88,Stovetop tea kettle,"Water temp to the degree for green, oolong, black",Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,8,7,7,5,6,5,6,76.4,9.5,39.99,68,7.5,7,11,71,17.5
-130,89,Kitchen sponge,Bacteria-age counter: swap or sanitize now,Kitchen tools,Kitchen,original,Many times a day,Pocket,Wet / splash,6,7,6,7,8,7,6,7,76.4,6.0,24.99,68,6.2,8,5,84,24.0
-131,90,Toddler spoon,Bite counter and too-hot food warning,Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,6,7,6,7,7,7,6,7,76.4,6.5,26.99,67,6.2,8,5,78,22.2
-148,101,Wooden spoon,Built-in probe: stir temp and candy/sugar stages,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,8,6,5,6,5,75.8,8.0,32.99,67,5.1,6,16,72,21.2
-160,106,Sauce pot,Simmer temp and boil-over alert,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,7,7,7,5,6,5,6,75.1,9.5,38.99,67,7.5,7,11,66,18.0
-166,108,Sourdough starter jar,"Rise height, feed timer and peak detection",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,8,6,7,8,5,6,6,74.9,8.5,35.99,68,5.7,8,16,89,19.4
-167,109,Bag clip,Date opened and freshness countdown,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,8,6,6,7,74.9,6.0,24.99,68,5.7,6,10,84,24.0
-171,113,Wine glass,"Pour volume, glasses tonight, BAC estimate",Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,6,7,8,7,7,8,74.9,8.5,34.99,67,5.7,8,32,84,17.1
-175,117,Thermos,Liquid temp and hours until lukewarm,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,8,8,5,6,5,3,74.7,7.5,30.99,67,4.5,5,16,66,22.6
-190,126,Sugar bowl,Teaspoons added today vs sugar budget,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,6,7,8,7,6,7,74.4,6.5,26.99,67,6.2,8,10,84,22.2
-193,127,Measuring cups,Digital volume and weight with unit conversion,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,7,8,8,7,5,4,6,4,74.2,5.5,22.99,68,5.1,5,10,71,30.4
-195,129,French press,"Steep timer starts when the lid closes, brew temp",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,7,6,4,6,6,74.0,8.0,32.99,67,5.1,6,16,72,21.2
-198,131,Mixing bowl,Built-in scale with tare and recipe step guide,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,7,5,4,6,6,74.0,8.0,32.99,67,5.1,6,16,66,21.2
-241,159,Fork,Bite pace coach with slow-down alert,Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,6,7,6,7,9,6,6,5,72.7,6.5,26.99,67,6.2,8,5,90,22.2
-244,4148,Cutting board (meat),Raw meat used today and sanitize reminder,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,6,6,5,6,72.4,6.0,24.99,68,5.7,6,10,72,24.0
-247,164,Pot lid,"Steam level, boil status and simmer timer",Kitchen tools,Kitchen,original,Daily,Handheld,High heat,6,7,7,7,6,5,6,6,72.4,9.5,38.99,67,7.5,7,11,72,15.4
-341,213,Serving platter,Food-out timer for the 2-hour party rule,Kitchen tools,Kitchen,original,Weekly,Large,Food contact,6,7,6,6,7,7,6,7,70.4,12.5,49.99,66,5.7,8,65,78,12.0
-374,4191,Frying pan handle,Oil temp guess and smoke-point warning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,6,7,6,7,6,6,4,6,69.8,8.0,32.99,67,8.7,9,6,72,18.2
-380,235,Dutch oven,Internal temp through the lid and braise timer,Kitchen tools,Kitchen,original,Weekly,Large,High heat,7,7,6,6,5,6,5,6,69.6,14.0,55.99,66,8.1,9,43,66,12.5
-390,7062,Leftover tag clip,Cooked date,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,6,7,6,7,6,6,5,5,69.6,5.5,22.99,68,4.7,7,8,72,26.1
-391,240,Mason jar,Ferment day counter and pH readout,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,6,6,6,5,6,8,69.6,8.5,33.99,66,5.7,8,32,72,17.7
-403,244,Chef's knife,Edge sharpness score and cuts since last hone,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,6,6,7,4,5,8,69.3,8.5,33.99,66,5.7,8,16,78,17.7
-440,4306,Lunch thermos,Food temp at noon,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,6,5,4,5,68.9,6.0,24.99,68,5.7,6,10,72,24.0
-443,4272,Meal plan board,Tonight's dinner and prep start time,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,6,5,4,5,68.9,6.0,24.99,68,5.7,6,10,72,24.0
-445,262,Moka pot,Brew pressure and done-before-it-burns alert,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,6,7,6,6,7,5,6,6,68.9,10.0,39.99,66,8.1,9,11,78,15.0
-457,265,Silicone spatula,Temp readout for tempering chocolate and custards,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,7,7,6,4,5,5,68.9,8.0,32.99,67,5.1,6,16,72,18.2
-471,271,Measuring spoons,Grams readout and recipe scaling,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,5,4,6,4,68.7,6.0,24.99,68,5.7,6,10,66,24.0
-475,274,Jigger,Pour amount and standard drinks counted,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,5,7,6,7,8,6,6,7,68.7,8.5,34.99,67,5.7,8,32,84,14.3
-501,276,Spice jar,"Grams left, ground date and potency fade countdown",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,6,8,2,6,7,68.4,6.0,23.99,66,5.7,6,10,84,25.0
-503,7060,Thaw tray,Thaw minutes and food-safe window,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,6,7,6,7,6,6,4,5,68.4,5.5,22.99,68,4.7,7,8,72,26.1
-520,280,Trivet,Pan temp and safe-to-touch countdown,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,5,7,6,7,6,6,5,6,68.2,10.0,40.99,67,8.1,9,11,72,12.2
-523,283,Bread box,"Days since baked, stale and mold countdown",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,6,6,7,4,5,7,68.0,8.5,33.99,66,5.7,8,16,78,17.7
-525,284,Fermentation crock,"Days fermenting, temp and pH",Kitchen tools,Kitchen,original,Weekly,Large,Food contact,6,7,5,6,6,5,6,8,68.0,13.0,51.99,66,6.2,9,65,72,11.5
-530,285,Pour-over dripper,"Flow rate, brew time and ratio",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,7,6,6,4,6,5,68.0,8.0,31.99,66,5.1,6,16,72,18.8
-531,286,Spice rack,Per-jar freshness and low-stock list,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,6,6,7,3,6,7,68.0,8.5,33.99,66,5.7,8,16,78,17.7
-534,288,Pot holder,Too-hot warning and handle temp,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,7,6,7,5,6,68.0,8.0,30.99,65,8.7,9,6,67,16.1
-549,4182,Cast iron handle sleeve,Hot handle warning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,6,7,6,6,5,7,4,5,67.6,8.0,31.99,66,8.7,9,6,66,18.8
-604,4223,Pour-over kettle,Water temp and pour timer,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,6,7,6,7,6,5,4,5,67.3,8.0,32.99,67,8.7,9,6,72,18.2
-640,313,Olive oil cruet,Pour volume and calories added,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,5,6,6,7,8,4,6,7,67.1,8.5,32.99,65,5.7,8,16,79,15.2
-693,4278,Kitchen fire extinguisher bracket,Mounted and gauge check,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,6,7,5,6,5,7,5,6,66.4,7.0,27.99,66,6.8,9,19,66,21.4
-727,328,Jam jar,Days since opened and fridge-safe countdown,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,5,6,6,7,7,5,6,7,66.2,6.5,25.99,66,6.2,8,19,73,19.2
-730,331,Tea infuser,Steep timer per tea type,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,7,7,7,7,3,6,5,66.2,6.0,24.99,68,5.7,6,10,78,20.0
-754,342,Cake pan,"Internal cake temp, done at 98 C",Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,6,7,5,6,7,4,5,8,65.8,10.5,41.99,66,8.6,10,22,78,14.3
-755,343,Griddle,Surface temp map,Kitchen tools,Kitchen,original,Weekly,Large,High heat,6,7,6,6,7,5,5,6,65.8,14.0,55.99,66,8.1,9,43,78,10.7
-756,344,Pizza stone,Stone surface temp and ready-to-bake signal,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,6,7,6,6,6,5,5,6,65.8,10.0,39.99,66,8.1,9,22,72,15.0
-758,345,Wok,Pan temp and wok-hei zone readout,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,6,7,6,6,7,5,5,6,65.8,10.0,39.99,66,8.1,9,22,78,15.0
-798,361,Proofing basket,Dough rise percentage and proof timer,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,5,6,7,4,6,7,65.6,9.0,35.99,66,6.2,9,32,78,16.7
-815,364,Fruit bowl,Ripeness countdown per fruit,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,5,6,7,3,5,7,65.3,9.0,35.99,66,6.2,9,16,78,16.7
-861,370,Rolling pin,Dough thickness readout and evenness map,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,6,6,7,2,5,8,65.1,8.5,33.99,66,5.7,8,32,78,17.7
-912,4197,Casserole carrier,Hours since cooked and food-safe window,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,6,7,6,6,5,6,4,5,64.4,6.5,25.99,66,6.2,8,19,66,23.1
-918,4159,Mandoline slicer,Slices and finger-guard on check,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,6,7,6,6,5,6,4,5,64.4,6.5,25.99,66,6.2,8,19,66,23.1
-937,393,Reusable egg tray,Eggs left and buy date per egg,Kitchen tools,Kitchen,original,Weekly,Handheld,Cold / fridge,5,7,6,6,7,4,6,7,64.4,7.5,29.99,66,4.1,7,25,78,16.7
-946,396,Stock pot,"Liquid level, simmer time, reduction percentage",Kitchen tools,Kitchen,original,Weekly,Large,High heat,6,7,5,6,6,5,5,6,64.2,14.5,56.99,66,8.6,10,43,72,10.5
-963,4187,Stovetop pressure pot,Pressure stage and release timer,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,6,7,5,6,5,7,4,5,64.0,8.5,33.99,66,9.2,10,13,66,17.7
-965,402,Cookie jar,Cookie count and who opened it last,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,5,7,5,6,8,3,5,8,64.0,9.0,35.99,66,6.2,9,16,84,13.9
-967,404,Knife block,Per-knife sharpness and last-honed date,Kitchen tools,Kitchen,original,Daily,Handheld,Dry indoor,5,6,6,6,7,3,6,7,64.0,6.5,24.99,65,2.5,6,18,73,20.0
-998,419,Zip-top bag,Date sealed and contents on a flexible strip,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,5,6,9,4,6,7,63.6,7.0,26.99,65,6.8,9,10,85,18.5
-1013,7456,Coffee bean canister (vacuum),Days since roast,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
-1014,4221,Coffee grinder (hand),Grams ground and grind setting,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
-1038,7449,Insulated lunch bag,Food safe hours,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
-1042,4216,Kitchen timer (wind-up),"Minutes left, readable from across the room",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,6,5,4,5,63.3,6.5,25.99,66,6.2,8,10,67,19.2
-1047,7448,Lunch box ice pack,Cold hours left,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,5,6,6,7,5,5,4,5,63.3,5.5,21.99,66,4.7,7,8,61,22.7
-1052,7059,Marinade bag,Marinate hours left,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,5,6,6,7,5,5,4,5,63.3,5.5,21.99,66,4.7,7,8,61,22.7
-1080,4186,Rice pot,Simmer and rest countdown,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,7,5,5,4,5,63.3,8.0,30.99,65,8.7,9,6,61,16.1
-1081,4190,Sauce pan handle,Boil-over watch,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,7,5,5,4,5,63.3,8.0,30.99,65,8.7,9,6,61,16.1
-1121,427,Butter dish,Butter softness temp and days out of the fridge,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,6,7,3,5,7,62.9,6.5,24.99,65,6.2,8,10,73,20.0
-1169,442,Kitchen apron,Stacked timers for multiple dishes on the chest pocket,Kitchen tools,Kitchen,original,Daily,Handheld,Worn / skin,5,6,5,6,8,4,5,7,62.4,8.0,30.99,65,4.6,8,16,79,16.1
-1181,7064,Pan handle sleeve,Handle hot warning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,6,5,6,4,5,62.4,8.0,30.99,65,8.7,9,6,61,16.1
-1226,4238,Insulated tumbler lid,Drink temp,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
-1246,4307,Water bottle cap (sport),Refills today,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
-1247,4235,Water glass,Glasses today vs goal,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
-1249,452,Chopsticks,Bite counter and eating pace,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,6,5,6,9,4,6,8,62.2,7.0,26.99,65,6.8,9,10,85,14.8
-1270,460,Cocktail shaker,"Shake timer, dilution temp, recipe step",Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,5,7,5,6,7,4,5,7,61.8,9.0,35.99,66,6.2,9,32,78,13.9
-1272,462,Recipe book stand,Step timer synced to the page,Kitchen tools,Kitchen,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,4,6,6,61.8,6.5,24.99,65,2.5,6,36,73,20.0
-1338,4226,Cold brew jar,Steep hours left,Kitchen tools,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,6,7,6,5,4,5,61.3,7.5,29.99,66,4.1,7,25,67,16.7
-1433,485,Placemat,Meal timer and family-dinner streak,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,6,6,6,8,3,6,7,61.3,8.5,32.99,65,5.7,8,16,79,12.1
-1511,493,Teacup,Tea temp and steep time,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,6,6,7,6,3,5,6,60.9,8.5,32.99,65,5.7,8,16,67,12.1
-1699,532,Whisk,Stroke counter and soft/stiff peak detection,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,5,7,5,6,8,2,5,7,59.6,9.0,35.99,66,6.2,9,32,84,13.9
-1724,4181,Dutch oven lid,Steam time and remove-lid timer,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,5,6,6,6,5,5,4,5,59.3,8.0,30.99,65,8.7,9,13,61,16.1
-1748,4193,Roasting pan,Roast time and baste reminder,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,5,6,6,6,5,5,4,5,59.3,8.0,30.99,65,8.7,9,13,61,16.1
-1769,541,Baking sheet,Pan surface temp and per-batch cookie timer,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,5,6,5,6,6,4,5,6,59.1,10.5,39.99,65,8.6,10,22,67,12.5
-1802,4279,Fire blanket (kitchen),Mounted check,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,5,6,5,6,5,6,4,5,58.9,7.0,26.99,65,6.8,9,19,61,18.5
-1836,550,Beer mug,Pints logged and pour quality,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,6,5,6,8,5,5,7,58.9,9.0,34.99,65,6.2,9,32,79,11.4
-1910,7358,Coffee press plunger,Steep time,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,4,5,6,7,5,4,4,5,58.2,8.0,29.99,64,8.7,9,6,56,13.3
-1911,560,Corkscrew,Logs bottle-open date and drink-by suggestion,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,6,6,6,7,3,5,7,58.2,6.5,24.99,65,6.2,8,19,73,16.0
-1935,7110,Kitchen chalkboard,Meal plan,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,6.2,8,10,56,16.0
-2056,7058,Brine bucket,Brine hours left,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,5,6,5,6,5,5,4,5,57.8,6.0,22.99,65,5.2,8,15,61,21.7
-2057,4188,Canning pot rack,Jars processing countdown,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,5,6,5,6,5,5,4,5,57.8,8.5,32.99,65,9.2,10,13,61,15.2
-2076,577,Ice cream scoop,Scoop weight and calorie count,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,4,6,5,6,8,4,5,7,57.8,6.0,22.99,65,5.2,8,15,79,17.4
-2126,587,Box grater,Grams grated and knuckle-proximity warning,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,4,6,8,6,4,8,57.3,9.5,34.99,63,6.8,10,32,74,11.4
-2139,4157,Kitchen shears,Snips and sanitize after chicken,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,5,4,5,57.3,6.5,23.99,63,6.2,8,10,56,16.7
-2142,589,Pepper grinder,Grams ground per dish and refill warning,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,7,7,2,4,6,57.3,6.5,24.99,65,6.2,8,10,68,16.0
-2214,610,Dish drying rack,"Dry status, load count, unload reminder",Kitchen tools,Kitchen,original,Daily,Handheld,Wet / splash,4,5,6,6,7,2,5,6,56.4,8.0,29.99,64,5.7,8,16,68,13.3
-2223,612,Bottle opener,Bottles opened tonight and drinking pace,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,6,6,7,8,3,4,7,56.4,6.5,25.99,66,6.2,8,19,79,11.5
-2328,4222,Coffee ratio scoop,Scoops for the brew ratio,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2329,4248,Compost caddy,Days since emptied,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
-2344,4242,Dish towel hook,Towel days since changed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2374,4243,Hand towel (kitchen),Days since changed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2378,4266,Herb pot (windowsill),Water day and harvest,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2379,4152,Honing rod,Strokes per side and days since honed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2406,4214,Liquid measuring cup,Measure line hit check,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2417,4213,Measuring jug,Volume poured,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2428,616,Paring knife,Cut count and sharpening reminder,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,5,6,7,3,4,7,56.2,7.0,25.99,64,6.8,9,10,68,15.4
-2438,7063,Pot lid knob,Simmer minutes,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,4,5,6,6,5,4,4,5,56.2,8.0,29.99,64,8.7,9,6,56,13.3
-2461,4154,Santoku knife,Cuts since sharpened,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2473,4245,Sink strainer basket,Food scraps caught and empty,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2481,4267,Sprouting jar,Rinse reminders and harvest day,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2519,618,Water pitcher,"Volume, temp and time in fridge",Kitchen tools,Kitchen,original,Daily,Handheld,Cold / fridge,4,5,6,6,6,3,5,5,56.2,7.5,27.99,64,4.1,7,13,62,14.3
-2525,7459,Wine stopper (vacuum),Days since opened,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,6.2,8,19,56,16.0
-2531,619,Dish towel,Days used and bacteria-risk swap alert,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,5,5,6,7,3,5,6,56.0,9.0,33.99,64,6.2,9,16,68,11.8
-2641,7061,Defrost plate,Thaw time,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,6.8,9,10,56,15.4
-2770,4192,Grill pan,Sear marks and flip timer,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,6,6,5,5,4,5,55.3,8.0,29.99,64,8.7,9,13,56,13.3
-3047,4196,Baking dish lid,Bake countdown,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,6,6,5,4,4,5,54.2,8.0,29.99,64,8.7,9,13,56,13.3
-3094,4255,Jar lid (wide mouth),Contents and date,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3098,4151,Knife sharpener (pull),Pulls and edge restored,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3139,7047,Salad dressing shaker,Shake-before-serve reminder and made date,Kitchen tools,Kitchen,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3155,673,Splatter guard,Oil temp under the guard,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,5,5,5,6,5,5,6,54.2,10.5,37.99,63,8.6,10,22,62,10.5
-3247,4277,Food handler card,Expiry,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,6.8,9,19,56,15.4
-3267,4270,Kitchen first aid box,Burn gel present,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,6.8,9,19,56,15.4
-3289,4217,Rack edge guard,Burns prevented,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
-3402,714,Dish soap bottle,Squirts used and refill alert,Kitchen tools,Kitchen,original,Many times a day,Pocket,Wet / splash,3,4,4,7,7,2,6,5,53.1,7.0,25.99,64,7.3,10,5,63,11.5
-3472,7081,Caramel pot,Color stage,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,9.2,10,13,56,12.5
-3495,7082,Jam pot,Set point check,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,9.2,10,13,56,12.5
-3539,4189,Stock pot lid,Simmer hours,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,9.2,10,13,56,12.5
-3631,4149,Cutting board (veg),Uses and knife-scar depth,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,6,6,5,4,4,5,52.2,6.5,23.99,63,6.2,8,10,51,12.5
-3642,739,Steamer basket,Steam time and veg doneness,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,5,5,5,6,3,5,6,52.0,10.5,37.99,63,8.6,10,22,62,10.5
-3654,745,Colander,Drained indicator and pasta timer,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,6,5,5,7,2,4,5,51.8,9.0,33.99,64,6.2,9,16,73,11.8
-3657,748,Salad spinner,RPM and dryness percentage,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,5,6,7,2,4,6,51.8,9.0,33.99,64,6.2,9,32,68,11.8
-3703,7074,Cookie jar (glass),Cookies left,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
-3741,757,Paper towel holder,Sheets left and daily use,Kitchen tools,Kitchen,original,Daily,Handheld,Dry indoor,3,4,5,7,7,2,5,5,51.6,7.0,25.99,64,3.0,7,18,63,11.5
-3778,760,Ladle,Volume ladled and serving count,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,5,5,6,7,2,3,5,51.3,9.0,33.99,64,6.2,9,16,68,11.8
-3856,767,Ice cube tray,Freeze-done countdown,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,3,5,5,6,7,2,4,6,51.1,6.0,22.99,65,5.2,8,8,68,13.0
-3858,4249,Kitchen roll holder,Sheets left,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3912,773,Muffin tin,Per-cup done indicator,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,6,4,5,7,3,4,6,50.7,11.0,41.99,65,9.2,11,22,73,9.5
-4092,804,Cereal bowl,Milk temp and sog timer,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,3,5,4,6,9,1,4,7,49.8,9.5,34.99,63,6.8,10,16,80,8.6
-4195,7451,Bread box (bamboo),Days fresh,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4241,7100,Cream pitcher,Days fresh,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-4264,7103,Egg basket (kitchen),Eggs left,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4268,4224,Espresso tamper,Tamp count,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4379,4215,Measuring spoon ring,Spoons present,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4382,4268,Microgreens tray,Days to harvest,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4383,4225,Milk frother (hand pump),Froth pumps,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4384,7359,Milk pan,Boil-over watch,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,3,4,5,6,5,3,4,5,49.6,8.5,30.99,63,9.2,10,6,51,9.7
-4423,7467,Pitcher lid (iced tea),Brew time,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-4441,7090,Rice measure cup,Cups and water ratio,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4480,7450,Snack container (kids),Snacks left,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4499,4239,Straw (reusable),Uses and clean reminder,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4512,4220,Tea kettle whistle,Boil count,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,3,4,5,6,5,3,4,5,49.6,8.5,30.99,63,9.2,10,6,51,9.7
-4534,4247,Under-sink bin,Fill level,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,3,4,5,6,5,3,4,5,49.6,9.0,31.99,62,6.2,9,16,51,9.4
-4543,7462,Water bottle (glass),Refills,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4562,822,Pie dish,Crust browning timer and filling temp,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,5,4,5,6,3,4,6,49.3,11.0,39.99,63,9.2,11,22,62,10.0
-4595,4252,Food storage bag box,Bags left by size,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4609,4200,Parchment roll,Feet left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,6.2,8,19,51,12.5
-4643,830,Gravy boat,Gravy temp and refill alert,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,5,4,6,9,2,4,7,48.9,9.5,34.99,63,6.8,10,32,80,8.6
-4857,850,Vegetable peeler,Peel counter and dull-blade alert,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,4,6,8,2,4,6,48.2,7.5,26.99,62,7.3,10,10,69,11.1
-4897,7066,Baking stone (bread),Preheat minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-4901,4170,Balloon whisk,Peaks reached,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-4912,4254,Beeswax wrap,Uses left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-4920,4150,Board oil bottle,Last oiled date,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-4924,7067,Bread cloche,Steam phase timer,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-4930,4262,Butter crock,Water change day,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-4933,7071,Cake carrier,Cake inside and age,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-4949,7080,Chocolate tempering bowl,Temp band,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-4954,4163,Citrus press,Juice ounces,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-4959,7365,Clay pot (cooking),Soak time before use,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-4972,4202,Cookie scoop,Cookies scooped per batch,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5000,7065,Dutch oven knob,Braise hours,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-5002,7044,Egg poacher cup,Poach time,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-5023,4264,Fruit ripening bag,Ripe-day forecast,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5043,4280,Grease jar,Fill level,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5045,7053,Grill basket,Veg turned and timer,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-5075,4274,Knife roll (chef),Knives present,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5088,4178,Loaf pan,Breads baked and rise height,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5089,7369,Lobster pot,Boil minutes by weight,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-5122,4256,Pantry door rack,Items low,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5137,7046,Pickle crock weight,Ferment days,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5138,7372,Pickling jar (quick),Ready-to-eat countdown,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
-5141,868,Pizza cutter,Slice count and even-slice guide,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,5,4,6,9,2,4,6,47.6,7.5,27.99,64,7.3,10,19,80,10.7
-5142,7454,Pizza dough box,Proof time,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5144,7054,Plank (cedar),Soak time,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5167,4271,Recipe binder,Recipes and last cooked date,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5178,4194,Roasting rack,Rest time,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5179,4203,Rolling pin rings,Dough thickness set,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5197,4198,Sheet pan liner,Uses left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5204,4199,Silicone baking mat,Bakes and grease buildup,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5205,4253,Silicone storage bag,Uses and wash,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5207,7052,Skewer bag (bamboo),Soak time before grilling,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5224,7461,Soda bottle pump cap,Fizz kept days,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5231,4177,Springform pan,Leak test result,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5232,4185,Steamer lid,Steam minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-5263,7093,Tofu press,Press time left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
-5273,4265,Vegetable keeper,Days fresh,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
-5274,4282,Water bath pot,Bath temp hold time,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+2,2,Food storage container,"Contents, date stored and days until it should be eaten, set at the lid",Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,9,8,8,9,6,8,8,5,93.6,5.5,23.99,69,5.1,5,5,77,37.5
+15,14,Cutting board,"Weight of what is on the board and nutrition per item, with a raw-meat wash flag",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,8,8,7,8,5,7,7,6,84.4,8.0,33.99,68,5.1,6,16,71,23.5
+17,16,Coffee mug,"Drink temperature, safe-to-sip indicator and cups of caffeine today",Kitchen tools,Kitchen,original,Many times a day,Handheld,Food contact,7,8,8,9,6,6,6,5,83.8,7.5,32.99,69,4.5,5,8,77,21.2
+18,17,Reusable water bottle,Volume drunk today against a goal and time since the last drink,Kitchen tools,Kitchen,original,Many times a day,Handheld,Food contact,8,7,8,9,5,6,7,3,83.6,7.5,31.99,68,4.5,5,8,66,25.0
+23,21,Salt shaker,Grams of salt dispensed today per household member against a limit,Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,7,7,7,8,7,7,7,6,82.4,6.0,24.99,68,5.7,6,5,78,28.0
+39,34,Oven mitt,Surface temperature of what is being gripped and seconds of safe hold time,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,8,7,7,7,8,6,7,81.1,9.5,39.99,68,7.5,7,11,83,17.5
+44,38,Water filter pitcher,"Liters filtered, filter life left in percent and dissolved-solids reading",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,8,6,8,8,4,7,8,3,80.4,7.5,29.99,66,4.5,5,16,54,26.7
+50,40,Nonstick frying pan,Pan surface temperature with a warning before the coating overheats,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,8,7,8,7,5,7,6,5,80.2,9.0,36.99,67,7.0,6,11,66,21.6
+52,42,Lunch box,"Food temperature inside, hours in the safe zone and eaten or not",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,8,7,7,7,7,6,7,80.0,8.0,33.99,68,5.1,6,16,83,20.6
+88,64,Dinner plate,Weight per plate section and estimated calories of the portion,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,8,7,6,7,5,78.0,8.0,32.99,67,5.1,6,16,78,21.2
+94,70,Cast iron skillet,Cooking surface temperature shown in the handle and preheat-ready signal,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,8,8,7,7,5,6,5,5,77.8,9.5,39.99,68,7.5,7,11,71,20.0
+101,75,Grill tongs,Grate-side tip temperature and doneness target for the selected meat,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,8,7,7,6,6,6,6,77.6,9.5,39.99,68,7.5,7,11,77,17.5
+111,82,Grill skewer,Core temperature of the meat on the skewer and done-at target,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,7,7,7,7,6,7,6,7,76.7,9.5,38.99,67,7.5,7,22,72,18.0
+125,88,Stovetop tea kettle,Water temperature to the degree with presets for each tea type,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,8,7,7,5,6,5,6,76.4,9.5,39.99,68,7.5,7,11,71,17.5
+130,89,Kitchen sponge,"Days in use, hours left damp and a replace-or-sanitize signal",Kitchen tools,Kitchen,original,Many times a day,Pocket,Wet / splash,6,7,6,7,8,7,6,7,76.4,6.0,24.99,68,6.2,8,5,84,24.0
+131,90,Toddler spoon,Food temperature at the bowl of the spoon and too-hot warning,Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,6,7,6,7,7,7,6,7,76.4,6.5,26.99,67,6.2,8,5,78,22.2
+148,101,Wooden spoon,Temperature at the spoon tip with candy and sauce stage names,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,8,6,5,6,5,75.8,8.0,32.99,67,5.1,6,16,72,21.2
+160,106,Sauce pot,"Liquid temperature, simmer or boil state and a boil-over warning",Kitchen tools,Kitchen,original,Daily,Handheld,High heat,7,7,7,7,5,6,5,6,75.1,9.5,38.99,67,7.5,7,11,66,18.0
+165,108,Sourdough starter jar,"Rise height in percent, hours since feeding and peak-reached signal",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,8,6,7,8,5,6,6,74.9,8.5,35.99,68,5.7,8,16,89,19.4
+167,109,Bag clip,Date the bag was opened and days of freshness left for that food type,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,8,6,6,7,74.9,6.0,24.99,68,5.7,6,10,84,24.0
+171,113,Wine glass,Volume poured in mL and standard drinks counted this evening,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,6,7,8,7,7,8,74.9,8.5,34.99,67,5.7,8,32,84,17.1
+175,117,Thermos,Liquid temperature now and estimated hours until it drops below hot,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,8,8,5,6,5,3,74.7,7.5,30.99,67,4.5,5,16,66,22.6
+190,126,Sugar bowl,Grams of sugar taken today against a personal daily limit,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,6,7,8,7,6,7,74.4,6.5,26.99,67,6.2,8,10,84,22.2
+193,127,Measuring cups,"Measured weight converted to cups, mL or grams for the chosen ingredient",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,7,8,8,7,5,4,6,4,74.2,5.5,22.99,68,5.1,5,10,71,30.4
+196,129,French press,"Brew timer started by the plunger, water temperature and press-now signal",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,7,6,4,6,6,74.0,8.0,32.99,67,5.1,6,16,72,21.2
+199,131,Mixing bowl,Weight with tare and the next ingredient amount from the loaded recipe,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,7,7,7,7,5,4,6,6,74.0,8.0,32.99,67,5.1,6,16,66,21.2
+241,159,Fork,Seconds between bites and a pace indicator for slower eating,Kitchen tools,Kitchen,original,Many times a day,Pocket,Food contact,6,7,6,7,9,6,6,5,72.7,6.5,26.99,67,6.2,8,5,90,22.2
+244,4148,Cutting board (meat),Hours since raw meat touched it and a sanitize-before-reuse flag,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,6,6,5,6,72.4,6.0,24.99,68,5.7,6,10,72,24.0
+247,164,Pot lid,"Pot temperature under the lid, boil state and a countdown timer",Kitchen tools,Kitchen,original,Daily,Handheld,High heat,6,7,7,7,6,5,6,6,72.4,9.5,38.99,67,7.5,7,11,72,15.4
+341,213,Serving platter,Minutes the food has been out against the two-hour limit,Kitchen tools,Kitchen,original,Weekly,Large,Food contact,6,7,6,6,7,7,6,7,70.4,12.5,49.99,66,5.7,8,65,78,12.0
+374,4191,Frying pan handle,Handle temperature and a too-hot-to-grab warning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,6,7,6,7,6,6,4,6,69.8,8.0,32.99,67,8.7,9,6,72,18.2
+380,235,Dutch oven,Internal temperature under the lid and braise time elapsed,Kitchen tools,Kitchen,original,Weekly,Large,High heat,7,7,6,6,5,6,5,6,69.6,14.0,55.99,66,8.1,9,43,66,12.5
+390,7062,Leftover tag clip,"Date cooked, contents and the day to discard",Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,6,7,6,7,6,6,5,5,69.6,5.5,22.99,68,4.7,7,8,72,26.1
+391,240,Mason jar,"Days fermenting, brine pH and a ready-to-refrigerate signal",Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,6,6,6,5,6,8,69.6,8.5,33.99,66,5.7,8,32,72,17.7
+403,244,Chef's knife,Cuts since last honing and an edge-sharpness estimate,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,6,6,7,4,5,8,69.3,8.5,33.99,66,5.7,8,16,78,17.7
+438,4306,Lunch thermos,Food temperature now and hours it has stayed in the safe zone,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,6,5,4,5,68.9,6.0,24.99,68,5.7,6,10,72,24.0
+441,4272,Meal plan board,"Tonight's dinner, prep start time and who is cooking",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,6,5,4,5,68.9,6.0,24.99,68,5.7,6,10,72,24.0
+443,262,Moka pot,Boiler pressure and a remove-from-heat signal when extraction ends,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,6,7,6,6,7,5,6,6,68.9,10.0,39.99,66,8.1,9,11,78,15.0
+456,265,Silicone spatula,Temperature at the blade edge with chocolate tempering targets,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,7,7,6,4,5,5,68.9,8.0,32.99,67,5.1,6,16,72,18.2
+471,271,Measuring spoons,Weight on the spoon in grams and the amount scaled for the batch size,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,5,4,6,4,68.7,6.0,24.99,68,5.7,6,10,66,24.0
+475,274,Jigger,Volume poured in milliliters and ounces,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,5,7,6,7,8,6,6,7,68.7,8.5,34.99,67,5.7,8,32,84,14.3
+501,276,Spice jar,"Grams left by weight, date ground and months of potency remaining",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,6,7,7,6,8,2,6,7,68.4,6.0,23.99,66,5.7,6,10,84,25.0
+503,7060,Thaw tray,Surface temperature of the food and minutes left in the safe thawing window,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,6,7,6,7,6,6,4,5,68.4,5.5,22.99,68,4.7,7,8,72,26.1
+520,280,Trivet,Temperature of the pan resting on it and a safe-to-touch indicator,Kitchen tools,Kitchen,original,Daily,Handheld,High heat,5,7,6,7,6,6,5,6,68.2,10.0,40.99,67,8.1,9,11,72,12.2
+523,283,Bread box,Days since the loaf went in and humidity inside the box,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,6,6,7,4,5,7,68.0,8.5,33.99,66,5.7,8,16,78,17.7
+525,284,Fermentation crock,"Days fermenting, crock temperature and brine acidity",Kitchen tools,Kitchen,original,Weekly,Large,Food contact,6,7,5,6,6,5,6,8,68.0,13.0,51.99,66,6.2,9,65,72,11.5
+530,285,Pour-over dripper,"Brew time, water poured in grams and coffee-to-water ratio",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,7,6,6,4,6,5,68.0,8.0,31.99,66,5.1,6,16,72,18.8
+531,286,Spice rack,"Jar that is running low and jar that is oldest, by position on the rack",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,6,6,7,3,6,7,68.0,8.5,33.99,66,5.7,8,16,78,17.7
+534,288,Pot holder,Temperature of what is being held and a let-go warning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,7,6,7,5,6,68.0,8.0,30.99,65,8.7,9,6,67,16.1
+549,4182,Cast iron handle sleeve,Handle temperature under the sleeve and a color band for safe grip,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,6,7,6,6,5,7,4,5,67.6,8.0,31.99,66,8.7,9,6,66,18.8
+603,4223,Pour-over kettle,Water temperature in the kettle and flow rate while pouring,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,6,7,6,7,6,5,4,5,67.3,8.0,32.99,67,8.7,9,6,72,18.2
+640,313,Olive oil cruet,Oil poured this use in milliliters and grams of fat added,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,5,6,6,7,8,4,6,7,67.1,8.5,32.99,65,5.7,8,16,79,15.2
+692,4278,Kitchen fire blanket pouch,"Pouch sealed, never-used confirmation and replacement date",Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,6,7,5,6,5,7,5,6,66.4,7.0,27.99,66,6.8,9,19,66,21.4
+727,328,Jam jar,Days since opening and whether it has been kept refrigerated,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,5,6,6,7,7,5,6,7,66.2,6.5,25.99,66,6.2,8,19,73,19.2
+730,331,Tea infuser,Steep time remaining for the tea type and water temperature,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,7,7,7,7,3,6,5,66.2,6.0,24.99,68,5.7,6,10,78,20.0
+754,342,Cake pan,Center temperature of the cake and a done signal at 98 C,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,6,7,5,6,7,4,5,8,65.8,10.5,41.99,66,8.6,10,22,78,14.3
+755,343,Griddle,Surface temperature in three zones and a preheated indicator,Kitchen tools,Kitchen,original,Weekly,Large,High heat,6,7,6,6,7,5,5,6,65.8,14.0,55.99,66,8.1,9,43,78,10.7
+756,344,Pizza stone,Stone temperature and minutes since it reached baking heat,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,6,7,6,6,6,5,5,6,65.8,10.0,39.99,66,8.1,9,22,72,15.0
+758,345,Wok,Wok surface temperature and time above searing heat,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,6,7,6,6,7,5,5,6,65.8,10.0,39.99,66,8.1,9,22,78,15.0
+798,361,Proofing basket,Dough rise in percent and minutes of proof elapsed,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,5,6,7,4,6,7,65.6,9.0,35.99,66,6.2,9,32,78,16.7
+815,364,Fruit bowl,"Days until each fruit type is past ripe, from ethylene level",Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,6,7,5,6,7,3,5,7,65.3,9.0,35.99,66,6.2,9,16,78,16.7
+862,370,Rolling pin,Dough thickness in millimeters and evenness across the width,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,6,7,6,6,7,2,5,8,65.1,8.5,33.99,66,5.7,8,32,78,17.7
+912,4197,Casserole carrier,Food temperature and hours remaining in the safe holding window,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,6,7,6,6,5,6,4,5,64.4,6.5,25.99,66,6.2,8,19,66,23.1
+918,4159,Mandoline slicer,Slice thickness set and hand guard attached or not,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,6,7,6,6,5,6,4,5,64.4,6.5,25.99,66,6.2,8,19,66,23.1
+936,393,Reusable egg tray,Eggs remaining and the purchase date of the oldest,Kitchen tools,Kitchen,original,Weekly,Handheld,Cold / fridge,5,7,6,6,7,4,6,7,64.4,7.5,29.99,66,4.1,7,25,78,16.7
+946,396,Stock pot,Liquid level in liters and percent reduced since the start,Kitchen tools,Kitchen,original,Weekly,Large,High heat,6,7,5,6,6,5,5,6,64.2,14.5,56.99,66,8.6,10,43,72,10.5
+963,4187,Stovetop pressure pot,Pressure stage reached and minutes until safe to open,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,6,7,5,6,5,7,4,5,64.0,8.5,33.99,66,9.2,10,13,66,17.7
+965,402,Cookie jar,Count remaining and times opened today,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,5,7,5,6,8,3,5,8,64.0,9.0,35.99,66,6.2,9,16,84,13.9
+967,404,Knife block,"Date each knife was last honed, by slot",Kitchen tools,Kitchen,original,Daily,Handheld,Dry indoor,5,6,6,6,7,3,6,7,64.0,6.5,24.99,65,2.5,6,18,73,20.0
+998,419,Zip-top bag,"Date sealed and contents, on a flexible strip",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,5,6,9,4,6,7,63.6,7.0,26.99,65,6.8,9,10,85,18.5
+1016,7456,Coffee bean canister (vacuum),Days since roast and vacuum held or lost,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
+1017,4221,Coffee grinder (hand),Grams ground and the grind setting in clicks,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
+1042,7449,Insulated lunch bag,Interior temperature and hours of safe holding left,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
+1046,4216,Kitchen timer (wind-up),Minutes remaining in digits large enough to read across the room,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,6,5,4,5,63.3,6.5,25.99,66,6.2,8,10,67,19.2
+1051,7448,Lunch box ice pack,Pack temperature and hours of cooling left,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,5,6,6,7,5,5,4,5,63.3,5.5,21.99,66,4.7,7,8,61,22.7
+1055,7059,Marinade bag,Hours marinating and hours left to the recipe target,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,5,6,6,7,5,5,4,5,63.3,5.5,21.99,66,4.7,7,8,61,22.7
+1083,4186,Rice pot,"Simmer minutes left, then rest minutes left",Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,7,5,5,4,5,63.3,8.0,30.99,65,8.7,9,6,61,16.1
+1084,4190,Sauce pan handle,Contents temperature and a boil-over warning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,7,5,5,4,5,63.3,8.0,30.99,65,8.7,9,6,61,16.1
+1121,427,Butter dish,Butter temperature for spreading and days out of the refrigerator,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,6,7,3,5,7,62.9,6.5,24.99,65,6.2,8,10,73,20.0
+1171,442,Kitchen apron,Up to three running cooking timers on the chest pocket,Kitchen tools,Kitchen,original,Daily,Handheld,Worn / skin,5,6,5,6,8,4,5,7,62.4,8.0,30.99,65,4.6,8,16,79,16.1
+1183,7064,Pan handle sleeve,Time the pan came off the heat and a still-hot warning for the handle,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,5,6,6,6,5,6,4,5,62.4,8.0,30.99,65,8.7,9,6,61,16.1
+1227,4238,Insulated tumbler lid,Drink temperature and hours it will stay above 60 C,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
+1246,4307,Water bottle cap (sport),Refills today and milliliters drunk since the last one,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
+1247,4235,Water glass,Glasses drunk today against the daily goal,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
+1249,452,Chopsticks,"Bites per minute, for paced eating",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,6,5,6,9,4,6,8,62.2,7.0,26.99,65,6.8,9,10,85,14.8
+1270,460,Cocktail shaker,Shake seconds and the temperature of the mix,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,5,7,5,6,7,4,5,7,61.8,9.0,35.99,66,6.2,9,32,78,13.9
+1272,462,Recipe book stand,Timer for the current recipe step and the step number,Kitchen tools,Kitchen,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,4,6,6,61.8,6.5,24.99,65,2.5,6,36,73,20.0
+1340,4226,Cold brew jar,Hours steeped and hours remaining to the target,Kitchen tools,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,6,7,6,5,4,5,61.3,7.5,29.99,66,4.1,7,25,67,16.7
+1434,485,Placemat,Minutes at the table for this meal and family dinners this week,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,6,6,6,8,3,6,7,61.3,8.5,32.99,65,5.7,8,16,79,12.1
+1511,493,Teacup,Tea temperature and minutes until it cools to drinking range,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,6,6,7,6,3,5,6,60.9,8.5,32.99,65,5.7,8,16,67,12.1
+1699,532,Whisk,Strokes per minute and elapsed whisking time,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,5,7,5,6,8,2,5,7,59.6,9.0,35.99,66,6.2,9,32,84,13.9
+1725,4181,Dutch oven lid,Minutes covered and the time to remove the lid,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,5,6,6,6,5,5,4,5,59.3,8.0,30.99,65,8.7,9,13,61,16.1
+1748,4193,Roasting pan,Minutes roasting and minutes until the next basting,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,5,6,6,6,5,5,4,5,59.3,8.0,30.99,65,8.7,9,13,61,16.1
+1769,541,Baking sheet,Sheet surface temperature in the oven and bake minutes elapsed,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,5,6,5,6,6,4,5,6,59.1,10.5,39.99,65,8.6,10,22,67,12.5
+1809,4279,Kitchen fire blanket,Blanket in its wall mount and distance from the stove,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,5,6,5,6,5,6,4,5,58.9,7.0,26.99,65,6.8,9,19,61,18.5
+1836,550,Beer mug,Milliliters poured and beer temperature,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,6,5,6,8,5,5,7,58.9,9.0,34.99,65,6.2,9,32,79,11.4
+1910,7358,Coffee press plunger,Minutes steeped and a press-now indicator,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,4,5,6,7,5,4,4,5,58.2,8.0,29.99,64,8.7,9,6,56,13.3
+1911,560,Corkscrew,"Date the bottle was opened, logged on pulling the cork",Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,6,6,6,7,3,5,7,58.2,6.5,24.99,65,6.2,8,19,73,16.0
+1934,7110,Kitchen chalkboard,Meal plan for the week and tonight's cook,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,6.2,8,10,56,16.0
+2056,7058,Brine bucket,Hours in the brine and hours remaining,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,5,6,5,6,5,5,4,5,57.8,6.0,22.99,65,5.2,8,15,61,21.7
+2057,4188,Canning pot rack,Minutes of processing remaining and water at a rolling boil or not,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,5,6,5,6,5,5,4,5,57.8,8.5,32.99,65,9.2,10,13,61,15.2
+2075,577,Ice cream scoop,Weight of the current scoop in grams and scoops served,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,4,6,5,6,8,4,5,7,57.8,6.0,22.99,65,5.2,8,15,79,17.4
+2126,587,Box grater,Grams grated and a food-getting-short warning for fingers,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,4,6,8,6,4,8,57.3,9.5,34.99,63,6.8,10,32,74,11.4
+2140,4157,Kitchen shears,"Used on raw poultry since the last wash, yes or no",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,5,4,5,57.3,6.5,23.99,63,6.2,8,10,56,16.7
+2143,589,Pepper grinder,Grams ground into this dish and peppercorns remaining,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,7,7,2,4,6,57.3,6.5,24.99,65,6.2,8,10,68,16.0
+2214,610,Dish drying rack,Items on the rack dry or still wet and hours since loading,Kitchen tools,Kitchen,original,Daily,Handheld,Wet / splash,4,5,6,6,7,2,5,6,56.4,8.0,29.99,64,5.7,8,16,68,13.3
+2223,612,Bottle opener,Bottles opened this evening and the time of the first,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,6,6,7,8,3,4,7,56.4,6.5,25.99,66,6.2,8,19,79,11.5
+2331,4222,Coffee ratio scoop,Scoops needed for the water volume at the chosen ratio,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2332,4248,Compost caddy,Fill level and the next collection day,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
+2347,4242,Dish towel hook,Days since the towel was changed and damp or dry,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2379,4152,Honing rod,Strokes per side this session and days since the last honing,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2398,4243,Kitchen hand towel,Uses since the last wash,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2408,4214,Liquid measuring cup,"Volume at the current level in milliliters, cups and ounces",Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2419,4213,Measuring jug,Volume poured out since the last fill,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2431,616,Paring knife,Cuts since sharpening and a sharpen-now indicator,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,5,6,7,3,4,7,56.2,7.0,25.99,64,6.8,9,10,68,15.4
+2441,7063,Pot lid knob,Minutes at a simmer and steam detected under the lid,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,4,5,6,6,5,4,4,5,56.2,8.0,29.99,64,8.7,9,6,56,13.3
+2463,4154,Santoku knife,Cutting force trend since the last sharpening,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2475,4245,Sink strainer basket,Scraps caught as percent full and a slow-drain warning,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2483,4267,Sprouting jar,Hours since the last rinse and the harvest day,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2519,618,Water pitcher,Liters remaining and hours since it was filled,Kitchen tools,Kitchen,original,Daily,Handheld,Cold / fridge,4,5,6,6,6,3,5,5,56.2,7.5,27.99,64,4.1,7,13,62,14.3
+2524,4266,Windowsill herb pot,Soil moisture and days since the last cutting,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2526,7459,Wine stopper (vacuum),Days since the bottle was opened and vacuum held or lost,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,6.2,8,19,56,16.0
+2531,619,Dish towel,Days in use and damp hours since the last wash,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,5,5,6,7,3,5,6,56.0,9.0,33.99,64,6.2,9,16,68,11.8
+2634,7061,Defrost plate,Plate temperature and estimated minutes until thawed through,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,4,5,5,6,5,5,4,5,55.8,7.0,25.99,64,6.8,9,10,56,15.4
+2769,4192,Grill pan,Pan surface temperature and seconds until the flip,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,6,6,5,5,4,5,55.3,8.0,29.99,64,8.7,9,13,56,13.3
+3047,4196,Baking dish lid,Bake minutes remaining for the dish underneath,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,6,6,5,4,4,5,54.2,8.0,29.99,64,8.7,9,13,56,13.3
+3127,4151,Pull-through knife sharpener,Pulls this session and edge angle set,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3136,7047,Salad dressing shaker,Date made and a shake-before-serving prompt,Kitchen tools,Kitchen,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3153,673,Splatter guard,Oil temperature under the guard,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,5,5,5,6,5,5,6,54.2,10.5,37.99,63,8.6,10,22,62,10.5
+3181,4255,Wide mouth jar lid,"Contents, date filled and vacuum held or lost",Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3247,4277,Food handler card,Card expiry date and certificate number,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,6.8,9,19,56,15.4
+3269,4270,Kitchen first aid box,"Burn gel, bandages and eye wash present or missing",Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,6.8,9,19,56,15.4
+3290,4217,Rack edge guard,Rack edge temperature and a hot-surface warning,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
+3402,714,Dish soap bottle,Squirts remaining by weight,Kitchen tools,Kitchen,original,Many times a day,Pocket,Wet / splash,3,4,4,7,7,2,6,5,53.1,7.0,25.99,64,7.3,10,5,63,11.5
+3471,7081,Caramel pot,Sugar temperature and the caramel stage it matches,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,9.2,10,13,56,12.5
+3499,7082,Jam pot,Jam temperature against the setting point,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,9.2,10,13,56,12.5
+3542,4189,Stock pot lid,Hours at a simmer and lid on or off,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,9.2,10,13,56,12.5
+3639,4149,Vegetable cutting board,Uses since sanitizing and groove depth,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,6,6,5,4,4,5,52.2,6.5,23.99,63,6.2,8,10,51,12.5
+3642,739,Steamer basket,Minutes steaming and water level in the pot below,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,5,5,5,6,3,5,6,52.0,10.5,37.99,63,8.6,10,22,62,10.5
+3654,745,Colander,Weight of water still draining and a drained indicator,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,6,5,5,7,2,4,5,51.8,9.0,33.99,64,6.2,9,16,73,11.8
+3657,748,Salad spinner,Spin speed and water removed in milliliters,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,4,5,5,6,7,2,4,6,51.8,9.0,33.99,64,6.2,9,32,68,11.8
+3716,7074,Glass cookie jar,Count remaining by weight and lid sealed or not,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
+3743,757,Paper towel holder,Sheets remaining and sheets used today,Kitchen tools,Kitchen,original,Daily,Handheld,Dry indoor,3,4,5,7,7,2,5,5,51.6,7.0,25.99,64,3.0,7,18,63,11.5
+3778,760,Ladle,Volume per ladle and servings dished,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,4,5,5,6,7,2,3,5,51.3,9.0,33.99,64,6.2,9,16,68,11.8
+3858,767,Ice cube tray,Minutes until frozen and cubes remaining,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,3,5,5,6,7,2,4,6,51.1,6.0,22.99,65,5.2,8,8,68,13.0
+3860,4249,Kitchen roll holder,Sheets remaining and rolls in reserve,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3912,773,Muffin tin,Core temperature per cup and a done indicator for each,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,6,4,5,7,3,4,6,50.7,11.0,41.99,65,9.2,11,22,73,9.5
+4092,804,Cereal bowl,Milk temperature and minutes since pouring,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,3,5,4,6,9,1,4,7,49.8,9.5,34.99,63,6.8,10,16,80,8.6
+4162,7451,Bamboo bread box,Humidity inside and crust condition,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4246,7100,Cream pitcher,Hours out of the refrigerator and cream temperature,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4270,4224,Espresso tamper,Tamping force applied in kilograms,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4304,7462,Glass water bottle,Refills today and milliliters drunk,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4314,4225,Hand pump milk frother,Pumps this froth and milk temperature,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4333,7467,Iced tea pitcher lid,Minutes brewing and time to remove the bags,Kitchen tools,Kitchen,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4349,7450,Kids snack container,Snack remaining by weight and time packed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4350,7103,Kitchen egg basket,Eggs remaining and days since collected,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4384,4215,Measuring spoon ring,Spoons present on the ring and sizes missing,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4387,4268,Microgreens tray,Days since sowing and days to harvest,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4388,7359,Milk pan,Milk temperature and a boil-over warning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,3,4,5,6,5,3,4,5,49.6,8.5,30.99,63,9.2,10,6,51,9.7
+4447,4239,Reusable straw,Uses since washing and brush-cleaned or rinsed only,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4448,7090,Rice measure cup,Cups measured and the water to add for them,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4513,4220,Tea kettle whistle,Boils today and time of the last,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,3,4,5,6,5,3,4,5,49.6,8.5,30.99,63,9.2,10,6,51,9.7
+4536,4247,Under-sink bin,Fill level under the sink and odor detected,Kitchen tools,Kitchen,original,Daily,Handheld,Food contact,3,4,5,6,5,3,4,5,49.6,9.0,31.99,62,6.2,9,16,51,9.4
+4562,822,Pie dish,Filling temperature and crust browning stage,Kitchen tools,Kitchen,original,Weekly,Handheld,High heat,4,5,4,5,6,3,4,6,49.3,11.0,39.99,63,9.2,11,22,62,10.0
+4596,4252,Food storage bag box,Bags remaining by size,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4610,4200,Parchment roll,Meters remaining on the roll and cutter edge covered,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,6.2,8,19,51,12.5
+4643,830,Gravy boat,Gravy temperature and volume remaining,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,5,4,6,9,2,4,7,48.9,9.5,34.99,63,6.8,10,32,80,8.6
+4857,850,Vegetable peeler,Peels since the blade was changed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,3,4,4,6,8,2,4,6,48.2,7.5,26.99,62,7.3,10,10,69,11.1
+4902,4170,Balloon whisk,Whisking seconds and the peak stage reached,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4903,7052,Bamboo skewer bag,Minutes soaked before grilling and skewers remaining,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4914,4254,Beeswax wrap,Uses since new and washes remaining before re-waxing,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+4921,4150,Board oil bottle,Date the board was last oiled and the next due,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+4925,7066,Bread baking stone,Stone temperature and minutes of preheating,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+4926,7067,Bread cloche,Minutes of covered baking remaining before the lid comes off,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+4932,4262,Butter crock,Days since the water was changed,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+4935,7071,Cake carrier,Cake inside or empty and days since it was baked,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4947,7054,Cedar grilling plank,Minutes soaked and plank surface temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4951,4274,Chef knife roll,Knives present in the roll out of the set,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4952,7080,Chocolate tempering bowl,Chocolate temperature against the working band for its type,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4957,4163,Citrus press,Milliliters of juice pressed this session,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4961,7365,Clay cooking pot,Minutes soaked before use and ready or not,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4972,4202,Cookie scoop,Scoops this batch and scoop size in grams,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+4996,7065,Dutch oven knob,Hours braising and lid temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+4998,7044,Egg poacher cup,Seconds poaching and water at a simmer or not,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+5021,4264,Fruit ripening bag,Days in the bag and ethylene level inside,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5037,4280,Grease jar,Fill level and days since it was emptied,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5040,7053,Grill basket,Minutes over the heat and time since the last turn,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+5085,4178,Loaf pan,Loaf rise height in the pan and loaves baked in it,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5086,7369,Lobster pot,Boil minutes for the weight in the pot and minutes elapsed,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+5120,4256,Pantry door rack,Items on the rack running low,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5133,7046,Pickle crock weight,Days fermenting and weight fully submerged or not,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5135,868,Pizza cutter,Slices cut and angle guide for equal slices,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,5,4,6,9,2,4,6,47.6,7.5,27.99,64,7.3,10,19,80,10.7
+5136,7454,Pizza dough box,Minutes of proof elapsed and dough temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5154,7372,Quick pickling jar,Hours until ready and days of life after that,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
+5162,4271,Recipe binder,Recipes in the binder and the date each was last cooked,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5173,4194,Roasting rack,Minutes resting and meat temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5174,4203,Rolling pin rings,Thickness ring fitted in millimeters,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5189,4198,Sheet pan liner,Uses on this liner and uses remaining,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5199,4199,Silicone baking mat,Bakes since washing and surface grease buildup,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5200,4253,Silicone storage bag,Uses since washing and seal closed or open,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5217,7461,Soda bottle pump cap,Pressure held in the bottle and days since opening,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5225,4177,Springform pan,Clasp latched and a leak detected at the base,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5226,4185,Steamer lid,Minutes steaming under the lid,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+5257,7093,Tofu press,Minutes of pressing remaining and water expelled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,6.8,9,19,51,12.0
+5267,4265,Vegetable keeper,Days since the produce went in and vent setting,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
+5269,4282,Water bath pot,Bath temperature and minutes held at the target,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
 5488,874,Dish brush,Days in use and bristle wear,Kitchen tools,Kitchen,original,Daily,Pocket,Wet / splash,3,4,4,6,8,2,4,5,46.9,7.0,24.99,62,7.3,10,10,69,12.0
-5549,891,Honey jar,Spoons used and crystallization warning,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,4,6,8,2,4,6,46.2,7.5,26.99,62,7.3,10,19,69,11.1
-5888,7355,Soup ladle (crazy),Ladles,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,7.9,11,10,46,3.4
-6524,905,Aluminum foil box,Feet left and cutting guide,Kitchen tools,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,4,6,7,2,4,5,44.9,7.5,26.99,62,3.5,8,36,63,11.1
-6526,907,Manual can opener,Turns remaining and safe-edge confirmation,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,4,6,8,2,4,5,44.9,7.5,26.99,62,7.3,10,19,69,11.1
-6527,908,Plastic wrap dispenser,Feet left on the roll,Kitchen tools,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,4,6,7,2,4,5,44.9,7.5,26.99,62,3.5,8,36,63,11.1
-6555,909,Mortar and pestle,Grind fineness level,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,5,4,5,8,2,3,6,44.4,7.5,27.99,64,7.3,10,19,74,10.7
-6766,7069,Bundt pan (crazy),Cakes stuck,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
-7112,7113,Hot plate trivet (crazy),Pans,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
-7876,7111,Dinner bell (farmhouse),Dinner called,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
-8054,948,Napkin holder,Napkins left,Kitchen tools,Kitchen,original,Daily,Handheld,Dry indoor,2,3,4,6,8,2,3,5,41.8,7.5,25.99,61,3.5,8,18,64,7.7
-8089,951,Meat tenderizer,Impact force and evenness,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,7.3,10,19,69,7.4
-8147,4275,Apron (chef),Shifts,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8222,7101,Butter knife (spreader),Spreads,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8223,7360,Butter pan,Melt time,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,9.8,11,6,39,6.5
-8261,4305,Children's cutlery set,Pieces present,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8274,7096,Coffee filter holder,Filters left,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8372,7104,Fruit basket (hanging),Fruit left,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8419,7098,Honey dipper (pro),Dips,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8452,7464,Ice scoop (home),Scoops,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8460,4236,Juice glass,Glasses,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8466,4237,Kids cup,Spills prevented,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8474,4273,Kitchen drawer divider,Utensils present,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8508,4228,Matcha whisk,Whisks and tine wear,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8509,7351,Measuring scoop set,Scoops present,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8513,7354,Metal spatula,Flips,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8515,7352,Mixing spoon (big),Stirs,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8534,7092,Noodle strainer,Batches,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8543,4260,Oil mister,Sprays,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8554,7089,Pasta measure,Servings,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8561,4259,Pepper mill (giant),Grinds,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8597,4294,Pot drying rack,Pots dry,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8598,4219,Pot holder hook,Holders present,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8600,4244,Pot scrubber,Uses,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8629,7091,Rice rinse bowl,Rinses,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8640,4258,Salt cellar,Pinches,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8665,4246,Sink mat,Days since cleaned,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8680,4257,Spice grinder (hand),Grinds,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8684,7373,Sprouting lid,Rinses,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8691,7042,Stock pot ladle,Ladles to empty,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8694,7356,Strainer spoon,Scoops,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8696,4240,Straw cleaning brush,Straws cleaned,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8701,7099,Sugar tongs,Cubes,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8717,7097,Tea bag squeezer,Bags squeezed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8718,7457,Tea caddy,Bags left,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8721,7357,Tea kettle lid (stovetop),Boil count,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,9.8,11,6,39,6.5
-8722,4227,Tea strainer,Steeps,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8731,7102,Toast rack,Slices,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8747,4218,Trivet (cork),Hot pots placed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8754,4261,Vinegar cruet,Pours,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8780,7353,Wooden spatula,Uses,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8818,4250,Foil cutter box,Feet left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+5549,891,Honey jar,Spoonfuls taken today and jar weight,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,4,6,8,2,4,6,46.2,7.5,26.99,62,7.3,10,19,69,11.1
+5858,7355,Portion ladle,Milliliters per ladle and ladles served,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,1,3,3,8,5,1,3,9,45.8,8.0,28.99,63,7.9,11,10,46,3.4
+6524,905,Aluminum foil box,Meters of foil remaining in the box,Kitchen tools,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,4,6,7,2,4,5,44.9,7.5,26.99,62,3.5,8,36,63,11.1
+6526,907,Manual can opener,Lid cut fully and edge safe or sharp,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,4,4,6,8,2,4,5,44.9,7.5,26.99,62,7.3,10,19,69,11.1
+6527,908,Plastic wrap dispenser,Meters of wrap remaining,Kitchen tools,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,4,6,7,2,4,5,44.9,7.5,26.99,62,3.5,8,36,63,11.1
+6555,909,Mortar and pestle,Grind fineness and strokes,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,3,5,4,5,8,2,3,6,44.4,7.5,27.99,64,7.3,10,19,74,10.7
+6991,7069,Fluted cake mold,Pan greased check and minutes baked,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7117,7113,Hot plate trivet,Surface temperature of the dish on it,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,1,3,3,8,5,1,3,9,43.8,8.0,28.99,63,7.9,11,19,46,3.4
+7877,7111,Farmhouse dinner bell,Meal being called and rings,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
+8054,948,Napkin holder,Napkins remaining and refill level,Kitchen tools,Kitchen,original,Daily,Handheld,Dry indoor,2,3,4,6,8,2,3,5,41.8,7.5,25.99,61,3.5,8,18,64,7.7
+8089,951,Meat tenderizer,Impact force and thickness evenness,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,4,4,5,8,2,4,6,41.6,7.5,26.99,62,7.3,10,19,69,7.4
+8147,4275,Apron (chef),Shifts since washing and wearer name,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8222,7101,Butter knife (spreader),Butter temperature and spreadable or hard,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8223,7360,Butter pan,Pan temperature and melted or browning,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,9.8,11,6,39,6.5
+8261,4305,Children's cutlery set,Pieces present of the cutlery set,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8274,7096,Coffee filter holder,Filters left in the holder,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8370,7104,Fruit basket (hanging),Fruit weight and days since stocked,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8417,7098,Honey dipper (pro),Honey temperature and grams per dip,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8450,7464,Ice scoop (home),Scoops taken today and scoop in its holder,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8458,4236,Juice glass,Milliliters poured and glasses today,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8464,4237,Kids cup,Milliliters drunk today and lid on,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8472,4273,Kitchen drawer divider,Utensils in each section and ones missing,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8506,4228,Matcha whisk,Whisking seconds and tine wear,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8507,7351,Measuring scoop set,Scoops present of the set,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8511,7354,Metal spatula,Flips this shift and edge temperature,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8513,7352,Mixing spoon (big),Stirs counted and batter temperature,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8532,7092,Noodle strainer,Batches drained and water temperature,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8541,4260,Oil mister,Sprays left and milliliters per spray,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8552,7089,Pasta measure,Servings measured and grams per serving,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8559,4259,Pepper mill (giant),Peppercorn level and grind setting,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8597,4294,Pot drying rack,Pots on the rack and ones dry,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8598,4219,Pot holder hook,Holders hanging or missing,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8600,4244,Pot scrubber,Uses since replaced,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8629,7091,Rice rinse bowl,Rinses done and water clarity,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8640,4258,Salt cellar,Grams of salt left and lid closed,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8664,4246,Sink mat,Days since the mat was cleaned,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8678,4257,Spice grinder (hand),Spice inside and turns this use,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8682,7373,Sprouting lid,Rinses today and day of sprouting,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8689,7042,Stock pot ladle,Ladles left in the pot,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8692,7356,Strainer spoon,Oil temperature and items lifted out,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8694,4240,Straw cleaning brush,Straws cleaned and bristle wear,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8699,7099,Sugar tongs,Cubes served this cup,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8715,7097,Tea bag squeezer,Steep seconds before squeezing,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8716,7457,Tea caddy,Tea bags left by blend,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8719,7357,Tea kettle lid (stovetop),Water temperature and boiling now,Kitchen tools,Kitchen,original,Daily,Pocket,High heat,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,9.8,11,6,39,6.5
+8720,4227,Tea strainer,Steep time elapsed and target,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8729,7102,Toast rack,Slices in the rack and minutes since toasting,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8745,4218,Trivet (cork),Surface temperature of the pot on it,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8752,4261,Vinegar cruet,Milliliters left and vinegar type,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8779,7353,Wooden spatula,Uses since oiling the wood,Kitchen tools,Kitchen,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8818,4250,Foil cutter box,Meters of foil left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
 8819,4211,Food coloring bottles,Drops left by color,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,6.8,9,19,39,8.3
-8843,4251,Plastic wrap (cling),Feet left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8858,4210,Sprinkle jar,Sprinkles left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,6.8,9,19,39,8.3
-8867,4201,Wax paper roll,Feet left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,6.8,9,19,39,8.3
-8894,996,Garlic press,Clove counter,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,4,4,5,8,1,3,6,39.3,7.5,26.99,62,7.3,10,19,69,7.4
-8895,997,Potato masher,Lump detector and stroke counter,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,4,4,5,9,1,3,6,39.3,7.5,26.99,62,7.3,10,19,75,7.4
-8940,7367,Asparagus steamer,Steam minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-8952,7068,Baguette pan,Loaves,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-8955,4180,Banneton liner,Proofs and wash,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-8959,4232,Bar spoon (long),Stirs,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-8962,7056,Basting mop,Bastes,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-8977,7460,Beer cap remover,Caps,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-8978,4234,Beer stein,Pours,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-8981,4173,Bench knife,Cuts,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-8992,4205,Biscuit cutter,Biscuits,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9016,4241,Bottle cleaning tablets,Tabs left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9024,4153,Bread knife guard,Loaves sliced,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9025,4179,Bread lame,Scores,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9033,7051,Burger patty paper stack,Sheets left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9034,7452,Butter crock (French),Water change,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9035,7043,Butter curler,Curls,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9036,4301,Butter warmer pot,Melt time,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9044,4206,Cake leveler,Layers leveled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9045,7070,Cake strip,Even bake check,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9046,4207,Cake turntable,Spins while frosting,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9051,7079,Candy funnel,Candies,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9052,7083,Canning funnel,Jars filled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9053,7371,Canning rack,Jars,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9093,4263,Cheese dome,Days covered,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9094,7095,Cheesecloth roll,Feet left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9097,4298,Chip and dip bowl,Dip left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9100,4304,Chopstick holder,Pairs,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9104,4155,Cleaver,Chops,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9106,7466,Cocktail napkin holder,Napkins,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9107,7465,Cocktail pick jar,Picks left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9108,4230,Cocktail strainer,Drinks strained,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9122,7073,Cookie sheet (insulated),Batches,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9123,7453,Cookie stamp,Cookies,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9132,7368,Corn pot,Boil minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9141,7370,Crab pot (kitchen),Boil minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9145,7361,Crepe pan,Crepes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9152,7072,Cupcake stand,Cupcakes left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9164,4209,Decorating tip box,Tips present,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9182,4172,Dough scraper,Benches cleared,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9183,4171,Dough whisk,Batches,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9198,4288,Dumpling press,Dumplings,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9207,7045,Egg topper,Eggs opened,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9224,7049,Fat trap jar,Fill level,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9233,7374,Fermenting weight,Days under brine,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9236,4156,Fillet knife,Fish filleted,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9245,7366,Fish poacher,Poach minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9248,4166,Fish spatula,Flips,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9261,4212,Flour sifter,Cups sifted,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9264,7078,Fondant smoother,Cakes,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9265,4302,Fondue fork set,Forks present,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9270,7086,Fruit drying screen,Days drying,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9271,7087,Fruit leather tray,Dry hours,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9299,7106,Garlic jar,Bulbs left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9328,4300,Gravy boat stand,Gravy temp,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9329,7048,Gravy separator (pro),Fat level,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9330,4169,Gravy whisk,Lumps beaten,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9341,4276,Hairnet box,Nets left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9352,7085,Headspace tool,Jars checked,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9355,7088,Herb drying rack,Days drying,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9356,4292,Herb stripper,Stems stripped,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9373,7463,Ice cube bag,Cubes left,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
-9377,7057,Injector (marinade),Ounces injected,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9382,7084,Jar lifter,Jars lifted,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9389,4161,Julienne peeler,Strips,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9402,4269,Kitchen compost bag,Bags left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9404,7375,Kraut pounder,Pounds,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9458,7050,Meat claws,Pork pulled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9461,4162,Microplane,Zest grams,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9465,4290,Mochi mallet,Pounds,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9470,4291,Mortar (stone),Grinds,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9478,4231,Muddler (bar),Drinks,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9492,7094,Nut milk bag,Batches,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9497,4208,Offset spatula,Cakes frosted,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9498,4281,Oil disposal bottle,Fill level,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9500,7362,Omelet pan,Omelets,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9501,7105,Onion bag (kitchen),Onions left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9508,7363,Paella pan (home),Socarrat time,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9519,4285,Pasta drying rack,Dry time,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9520,4286,Pasta roller (hand),Sheets rolled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9521,4165,Pasta tongs,Twirls,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9523,7077,Pastry bag holder,Bags,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9524,4174,Pastry blender,Butter cut in,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9525,4204,Pastry wheel,Cuts,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9550,7455,Pie crust bag,Days in fridge,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
-9551,7075,Pie crust shield (pro),Bake minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9552,4175,Pie weights jar,Blind bakes,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9566,4295,Plate rack,Plates stored,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9567,4296,Platter stand,Servings,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9585,7107,Potato drawer,Potatoes left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9590,4158,Poultry shears,Birds spatchcocked,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9593,4195,Probe sleeve,Probe stored check,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9597,4299,Punch bowl ladle,Cups served,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9609,4287,Ravioli mold,Ravioli made,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9611,7109,Recipe box (cards),Recipes,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9643,4229,Sake set,Pours,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9644,4293,Salad spinner lid,Spins,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9645,4164,Salad tongs (serving),Servings,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9662,4297,Serving bowl,Refills,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9663,7112,Serving cart,Courses,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9687,4168,Skimmer spider,Fry baskets lifted,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9692,4167,Slotted spoon,Scoops,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9695,4283,Smoker box (stovetop),Smoke minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9696,7055,Smoking chip box,Smoke minutes,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9707,7108,Spice tin (bulk),Refill,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9708,4160,Spiralizer,Zoodles made,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9724,4303,Steak knife block,Knives present,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9740,4289,Sushi mold,Rolls,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9744,7364,Tagine lid,Braise hours,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9749,4176,Tart pan,Bakes,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9750,7076,Tart tamper,Tarts,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9770,4284,Tortilla press,Tortillas pressed,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9824,4233,Wine key,Corks pulled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9825,7458,Wine pourer,Glasses poured,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9829,4184,Wok ring,Wok stability,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
-9830,4183,Wok spatula,Tosses,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9916,1032,Fine mesh sieve,Grams of flour sifted,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,3,5,7,2,3,5,36.2,8.0,26.99,60,7.9,11,19,58,7.4
-9917,1033,Kitchen funnel,Volume poured,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,3,5,7,2,3,5,36.2,8.0,26.99,60,7.9,11,19,58,7.4
-9945,1041,Basting brush,Sauce temp,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,3,4,7,2,3,5,34.2,9.5,31.99,60,10,12,13,58,6.3
-9946,1042,Turkey baster,Juice temp,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,3,4,7,2,3,5,34.2,9.5,31.99,60,10,12,13,58,6.3
+8843,4251,Plastic wrap (cling),Meters of cling film left,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8858,4210,Sprinkle jar,Grams of sprinkles left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,6.8,9,19,39,8.3
+8867,4201,Wax paper roll,Meters of wax paper left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,6.8,9,19,39,8.3
+8894,996,Garlic press,Cloves pressed this meal,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,4,4,5,8,1,3,6,39.3,7.5,26.99,62,7.3,10,19,69,7.4
+8895,997,Potato masher,Strokes counted and lumps remaining,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,4,4,5,9,1,3,6,39.3,7.5,26.99,62,7.3,10,19,75,7.4
+8939,7367,Asparagus steamer,Spears standing and steam minutes left,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+8951,7068,Baguette pan,Loaves baked and pan temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+8954,4180,Banneton liner,Proofs since washing,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+8958,4232,Bar spoon (long),Stirs this drink and target count,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+8961,7056,Basting mop,Bastes this cook and minutes since the last,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+8976,7460,Beer cap remover,Caps pulled this week,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+8977,4234,Beer stein,Volume poured and beer temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+8980,4173,Bench knife,Portions cut and weight of each,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+8991,4205,Biscuit cutter,Biscuits cut from this dough,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9015,4241,Bottle cleaning tablets,Tablets left in the pack,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9023,4153,Bread knife guard,Guard on or off and loaves sliced,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9024,4179,Bread lame,Loaves scored and blade change due,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9031,7051,Burger patty paper stack,Sheets left in the stack,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9032,7452,Butter crock (French),Water seal level and days since changed,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9033,7043,Butter curler,Curls made and butter temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9034,4301,Butter warmer pot,Butter temperature and minutes melting,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9042,4206,Cake leveler,Cut height set and layers leveled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9043,7070,Cake strip,Strip soaked and oven minutes left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9044,4207,Cake turntable,Turns while frosting and cake weight,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9049,7079,Candy funnel,Syrup temperature and molds filled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9050,7083,Canning funnel,Jars filled this batch,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9051,7371,Canning rack,Jars on the rack and minutes processing,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9091,4263,Cheese dome,Days under the dome and humidity,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9092,7095,Cheesecloth roll,Meters of cheesecloth left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9095,4298,Chip and dip bowl,Dip level and chips refilled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9098,4304,Chopstick holder,Pairs in the holder,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9102,4155,Cleaver,Chops this prep and edge honing due,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9104,7466,Cocktail napkin holder,Napkins left in the holder,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9105,7465,Cocktail pick jar,Picks left in the jar,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9106,4230,Cocktail strainer,Drinks strained tonight,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9120,7073,Cookie sheet (insulated),Sheet temperature and batches baked,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9121,7453,Cookie stamp,Cookies stamped this batch,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9130,7368,Corn pot,Boil minutes left and ears in the pot,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9139,7370,Crab pot (kitchen),Boil minutes left and water level,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9143,7361,Crepe pan,Pan temperature and crepes made,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9150,7072,Cupcake stand,Cupcakes left on the stand,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9162,4209,Decorating tip box,Tips present of the set,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9180,4172,Dough scraper,Bench clears this bake,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9181,4171,Dough whisk,Batches mixed today,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9196,4288,Dumpling press,Dumplings pressed this batch,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9205,7045,Egg topper,Eggs opened this breakfast,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9223,7049,Fat trap jar,Fill level and date started,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9232,7374,Fermenting weight,Days under brine and brine level,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9235,4156,Fillet knife,Fillets cut and blade flex rating,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9244,7366,Fish poacher,Poach minutes left and liquid temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9247,4166,Fish spatula,Flips this service and slot cleaning due,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9260,4212,Flour sifter,Grams sifted this recipe,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9263,7078,Fondant smoother,Cakes smoothed and surface flatness,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9264,4302,Fondue fork set,Forks present by color,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9269,7086,Fruit drying screen,Days drying and humidity,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9270,7087,Fruit leather tray,Hours drying and temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9298,7106,Garlic jar,Bulbs left and days stored,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9327,4300,Gravy boat stand,Gravy temperature and warmer on,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9328,7048,Gravy separator (pro),Fat layer depth and stock volume,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9329,4169,Gravy whisk,Whisking seconds and lump check,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9340,4276,Hairnet box,Nets left in the box,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9351,7085,Headspace tool,Headspace measured and jars checked,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9354,7088,Herb drying rack,Days drying and bundles hanging,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9355,4292,Herb stripper,Stems stripped and hole size used,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9372,7463,Ice cube bag,Bags frozen and date filled,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
+9376,7057,Injector (marinade),Milliliters injected and needle cleaned,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9381,7084,Jar lifter,Jars lifted this batch and grip closed,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9388,4161,Julienne peeler,Strips cut and blade wear,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9401,4269,Kitchen compost bag,Compost liners left and bin change day,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9403,7375,Kraut pounder,Tamps this batch and brine risen,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9457,7050,Meat claws,Meat pulled by weight this cook,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9463,4290,Mochi mallet,Strikes this batch and rhythm per minute,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9468,4291,Mortar (stone),Grinding seconds and spice inside,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9476,4231,Muddler (bar),Drinks muddled tonight,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9490,7094,Nut milk bag,Batches strained and wash due,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9495,4208,Offset spatula,Cakes frosted and blade wiped,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9496,4281,Oil disposal bottle,Fill level and full flag,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9498,7362,Omelet pan,Pan temperature and omelets this morning,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9499,7105,Onion bag (kitchen),Onions left and one soft warning,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9506,7363,Paella pan (home),Minutes on the crust stage and pan temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9517,4285,Pasta drying rack,Minutes drying and strands hung,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9518,4286,Pasta roller (hand),Thickness setting and sheets rolled,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9519,4165,Pasta tongs,Portions plated this meal,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9521,7077,Pastry bag holder,Bags held and filling in each,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9522,4174,Pastry blender,Cuts through the butter and crumb size,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9523,4204,Pastry wheel,Cut length and strips made,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9548,7455,Pie crust bag,Days in the fridge and use-by date,Kitchen tools,Kitchen,original,Weekly,Pocket,Cold / fridge,2,3,4,6,4,2,3,4,38.4,6.5,22.99,62,5.8,9,15,39,8.7
+9549,7075,Pie crust shield (pro),Minutes shielded and bake time left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9550,4175,Pie weights jar,Blind bakes done and weights present,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9564,4295,Plate rack,Plates stored and slots free,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9565,4296,Platter stand,Platter weight and servings left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9583,7107,Potato drawer,Potatoes left and sprouting check,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9588,4158,Poultry shears,Birds cut and blades washed,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9591,4195,Probe sleeve,Probe in the sleeve or missing,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9595,4299,Punch bowl ladle,Cups served and punch left,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9607,4162,Rasp-style zester,Grams zested this recipe,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9608,4287,Ravioli mold,Ravioli made this batch,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9610,7109,Recipe box (cards),Cards in the box and last one pulled,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9642,4229,Sake set,Cups poured and flask temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9643,4293,Salad spinner lid,Spins this wash and basket dry,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9644,4164,Salad tongs (serving),Servings taken from the bowl,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9661,4297,Serving bowl,Weight left in the bowl and refills,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9662,7112,Serving cart,Course on the cart and table it goes to,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9686,4168,Skimmer spider,Lifts this fry and drain seconds,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9691,4167,Slotted spoon,Scoops served and drain seconds,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9694,4283,Smoker box (stovetop),Smoke minutes and chip level,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9695,7055,Smoking chip box,Wood type and handfuls left,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9706,7108,Spice tin (bulk),Spice level and refill date,Kitchen tools,Kitchen,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9707,4160,Spiralizer,Vegetables spiralized and blade in use,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9723,4303,Steak knife block,Knives present in the block,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9739,4289,Sushi mold,Rolls pressed this session,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9744,7364,Tagine lid,Braise hours elapsed and steam vent,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9749,4176,Tart pan,Bakes to date and pan temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9750,7076,Tart tamper,Tart shells pressed this batch,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9770,4284,Tortilla press,Tortillas pressed and thickness,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9824,4233,Wine key,Corks pulled tonight,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9825,7458,Wine pourer,Glasses poured from this bottle,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9829,4184,Wok ring,Wok seated and burner heat,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,7.3,10,19,39,7.7
+9830,4183,Wok spatula,Tosses this dish and wok temperature,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9916,1032,Fine mesh sieve,Grams passed through the sieve,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,3,5,7,2,3,5,36.2,8.0,26.99,60,7.9,11,19,58,7.4
+9917,1033,Kitchen funnel,Volume poured through,Kitchen tools,Kitchen,original,Weekly,Pocket,Food contact,2,3,3,5,7,2,3,5,36.2,8.0,26.99,60,7.9,11,19,58,7.4
+9945,1041,Basting brush,Sauce temperature and coats brushed,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,3,4,7,2,3,5,34.2,9.5,31.99,60,10,12,13,58,6.3
+9946,1042,Turkey baster,Juice temperature and bastes done,Kitchen tools,Kitchen,original,Weekly,Pocket,High heat,2,3,3,4,7,2,3,5,34.2,9.5,31.99,60,10,12,13,58,6.3

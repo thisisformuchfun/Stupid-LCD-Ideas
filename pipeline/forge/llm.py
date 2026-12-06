@@ -1,125 +1,56 @@
-"""Minimal Ollama client: JSON-schema constrained chat, optional images, model unload."""
-import base64, io, json, time, urllib.request, urllib.error
-from .util import cfg, log
-
-
-def _post(path, body, timeout):
-    url = cfg()["ollama"]["url"].rstrip("/") + path
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode())
+"""The forge's language-model client: every call goes to Qwen 4 (forge/qwen.py), whatever model name the caller passes.
+Same interface the stages always used (chat_json with a JSON schema and optional base64 images), so ideas, specs, the
+judge and the review did not change shape. Ollama is gone (Dec 4: this is a Qwen-only system now)."""
+import base64, io
+from .util import log
+from . import qwen
 
 
 def ping():
-    try:
-        url = cfg()["ollama"]["url"].rstrip("/") + "/api/tags"
-        with urllib.request.urlopen(url, timeout=5) as r:
-            return [m["name"] for m in json.loads(r.read().decode()).get("models", [])]
-    except Exception:
-        return None
+    """A list with the model's name when Qwen 4 is set up (weights, vision and engine on disk), else None."""
+    return [qwen.alias()] if qwen.ready() else None
 
 
 def has_model(name):
-    names = ping() or []
-    return name in names or (":" not in name and name + ":latest" in names)
-
-
-_PULL = {"t": None, "name": None, "err": None}
+    return qwen.ready()
 
 
 def pull_bg(name):
-    """Pull a model through Ollama in a background thread (the pipeline keeps working meanwhile)."""
-    import threading
-    t = _PULL["t"]
-    if t is not None and t.is_alive():
-        return
-    def go():
-        t0 = time.time(); shown = -1
-        try:
-            url = cfg()["ollama"]["url"].rstrip("/") + "/api/pull"
-            req = urllib.request.Request(url, data=json.dumps({"model": name, "stream": True}).encode(), headers={"Content-Type": "application/json"}, method="POST")
-            with urllib.request.urlopen(req, timeout=600) as r:          # progress lines stream in; resumes a partial download
-                for ln in r:
-                    try:
-                        m = json.loads(ln)
-                    except Exception:
-                        continue
-                    if m.get("error"):
-                        raise RuntimeError(m["error"])
-                    tot, got = m.get("total") or 0, m.get("completed") or 0
-                    if tot > 5e8:                                          # the big layer
-                        pct = int(100 * got / tot) // 10 * 10
-                        if pct != shown:
-                            shown = pct; log(f"llm: pulling {name}: {pct}% of {tot / 1e9:.1f} GB")
-                    if m.get("status") == "success":
-                        break
-            log(f"llm: pulled {name} in {(time.time() - t0) / 60:.1f} min")
-        except Exception as e:
-            _PULL["err"] = str(e)[:200]; log(f"llm: pull of {name} failed: {_PULL['err']}")
-    _PULL.update(name=name, err=None, t=threading.Thread(target=go, daemon=True)); _PULL["t"].start()
+    """Nothing to pull: the weights come down once with SteveBench's downloader (forge/bench_fetch.py)."""
+    return None
 
 
-_STATS = {}
-
-
-def _stats(model, r, txt):
-    """Log Ollama's own timings for the first calls to each model (and every empty reply), so slow stages can be
-    diagnosed from out/forge.log: load time, prompt and output tokens, tokens/s, and whether it spent tokens thinking."""
-    n = _STATS[model] = _STATS.get(model, 0) + 1
-    if n > 3 and txt:
-        return
-    ns = 1e9
-    ec, ed = r.get("eval_count", 0), r.get("eval_duration", 0) / ns
-    log(f"  llm {model}: load {r.get('load_duration', 0) / ns:.1f}s, prompt {r.get('prompt_eval_count', 0)} tok "
-        f"{r.get('prompt_eval_duration', 0) / ns:.1f}s, out {ec} tok {ed:.1f}s ({ec / ed if ed else 0:.0f} tok/s), "
-        f"total {r.get('total_duration', 0) / ns:.1f}s, thinking {len((r.get('message') or {}).get('thinking') or '')} chars"
-        + ("" if txt else ", EMPTY content"))
-
-
-def chat_json(model, system, user, schema, temperature=0.7, images=None, retries=4, num_ctx=8192):
-    msgs = [{"role": "system", "content": system}, {"role": "user", "content": user}]
-    if images:
-        msgs[-1]["images"] = images
-    body = {"model": model, "messages": msgs, "format": schema, "stream": False, "think": False, "keep_alive": "15m",
-            "options": {"temperature": temperature, "num_ctx": num_ctx}}
+def chat_json(model, system, user, schema, temperature=0.7, images=None, retries=4, num_ctx=8192, think=False,
+              kind="task", task="", live=None, max_tokens=None):
+    """model and num_ctx are ignored (one model, its own context). think: False or "low"/"high" (True = low).
+    With thinking on, the schema is asked for in words and checked here (the grammar applies to the whole reply)."""
+    eff = "off" if not think else ("low" if think is True else str(think))
+    if eff == "off":
+        return qwen.ask_json(system, user, schema, images=images, kind=kind, task=task, temperature=temperature,
+                             max_tokens=max_tokens or 1500, retries=retries, live=live)
+    import json
+    content = [qwen.image_part(im) for im in (images or [])] + [{"type": "text", "text": user + "\n\nAnswer with one JSON object that follows this schema:\n" + json.dumps(schema)}]
+    msgs = [{"role": "system", "content": system}, {"role": "user", "content": content}]
     last = None
     for a in range(retries):
         try:
-            r = _post("/api/chat", body, cfg()["ollama"].get("timeout_s", 300))
-            txt = r["message"]["content"].strip()
-            _stats(model, r, txt)
-            if txt.startswith("```"):
-                txt = txt.strip("`").split("\n", 1)[-1]
-            return json.loads(txt)
-        except urllib.error.HTTPError as e:
-            last = f"HTTP {e.code} {e.read()[:200]}"
-            if e.code == 400 and "think" in str(last):
-                body.pop("think", None)
+            r = qwen.chat(msgs, kind=kind, task=task, effort=eff, max_tokens=max_tokens or 4000, temperature=temperature, live=live)
+            return qwen.parse_json(r["text"])
         except Exception as e:
             last = str(e)[:200]
-        log(f"  llm retry {a + 1}/{retries}: {last}")
-        time.sleep(3 * (a + 1))
+            log(f"  llm retry {a + 1}/{retries}: {last}")
     raise RuntimeError(f"LLM failed: {last}")
 
 
 def unload_all():
-    """Unload every model Ollama has on the GPU (whoever loaded it). Returns the names."""
-    try:
-        url = cfg()["ollama"]["url"].rstrip("/") + "/api/ps"
-        with urllib.request.urlopen(url, timeout=10) as r:
-            names = [m.get("name") or m.get("model") for m in json.loads(r.read().decode()).get("models", [])]
-    except Exception:
-        return []
-    for n in names:
-        unload(n)
-    return names
+    """Free the GPU: stop the Qwen 4 server. Returns the names stopped."""
+    return [qwen.alias()] if qwen.stop("freeing the GPU") else []
 
 
 def unload(model):
-    try:
-        _post("/api/generate", {"model": model, "keep_alive": 0}, 60)
-    except Exception:
-        pass
+    """Kept for the old callers. Does nothing: Qwen 4 stays loaded until something else needs the GPU (images.run and
+    SteveBench stop it themselves), so a judge pass followed by a brief pass does not reload it."""
+    return None
 
 
 def img_b64(pil, side=512):

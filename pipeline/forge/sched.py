@@ -8,27 +8,29 @@
                       (6 hours at most); a run that worked longer than that is started again within a minute.
 To turn it off: schedule.run_while_streaming: false in config.yaml, then restart_forge.bat. Starts are noted in out\\tasks.log.
 """
-import os, subprocess, time
+import os, subprocess, threading, time
 from .util import cfg, out
 
 TASK = "lcd-forge"
 NOWIN = 0x08000000                     # CREATE_NO_WINDOW
 _obs = [0.0, False]
+_OBS_LOCK = threading.Lock()
 
 
 def obs_running(max_age=20):
     """True while OBS is open on this PC (tasklist, remembered for max_age seconds)."""
     if os.name != "nt":
         return False
-    if time.time() - _obs[0] < max_age:
+    with _OBS_LOCK:
+        if time.time() - _obs[0] < max_age:
+            return _obs[1]
+        try:
+            r = subprocess.run(["tasklist", "/FI", "IMAGENAME eq obs64.exe", "/NH"], capture_output=True, text=True, timeout=15, creationflags=NOWIN)
+            _obs[1] = "obs64.exe" in (r.stdout or "").lower()
+        except Exception:
+            pass                           # keep the last answer
+        _obs[0] = time.time()
         return _obs[1]
-    try:
-        r = subprocess.run(["tasklist", "/FI", "IMAGENAME eq obs64.exe", "/NH"], capture_output=True, text=True, timeout=15, creationflags=NOWIN)
-        _obs[1] = "obs64.exe" in (r.stdout or "").lower()
-    except Exception:
-        pass                           # keep the last answer
-    _obs[0] = time.time()
-    return _obs[1]
 
 
 def enabled():
@@ -45,9 +47,20 @@ def _pid_alive(pid):
         h = ctypes.windll.kernel32.OpenProcess(0x1000, False, pid)
         if not h:
             return False
-        code = ctypes.c_ulong()
-        ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code)); ctypes.windll.kernel32.CloseHandle(h)
-        return code.value == 259
+        try:
+            code = ctypes.c_ulong()
+            ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code))
+            if code.value != 259:
+                return False
+            buf = ctypes.create_unicode_buffer(512)
+            sz = ctypes.c_ulong(len(buf))
+            if ctypes.windll.kernel32.QueryFullProcessImageNameW(h, 0, buf, ctypes.byref(sz)):
+                exe = os.path.basename(buf.value).lower()
+                if exe and not exe.startswith("python"):
+                    return False
+            return True
+        finally:
+            ctypes.windll.kernel32.CloseHandle(h)
     try:
         os.kill(pid, 0); return True
     except Exception:
@@ -56,7 +69,8 @@ def _pid_alive(pid):
 
 def run_alive():
     try:
-        pid = int(open(out("run.lock")).read().strip() or 0)
+        with open(out("run.lock"), encoding="utf-8") as f:
+            pid = int(f.read().strip() or 0)
     except Exception:
         return False
     return bool(pid) and _pid_alive(pid)
@@ -103,6 +117,8 @@ def keeper(every=60):
     while True:
         time.sleep(every)
         try:
+            if any(os.path.exists(out(f)) for f in ("restart.flag", "crash.flag", "done.flag", "hold.flag")):
+                continue
             if k.step(time.time(), stream_override(), run_alive()):
                 ok, msg = start_task()
                 _note(f"keeper: OBS is open and no run is active, starting the {TASK} task" + ("" if ok else f" FAILED ({msg})")

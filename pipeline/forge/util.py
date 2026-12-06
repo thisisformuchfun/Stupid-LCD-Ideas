@@ -1,8 +1,10 @@
-import json, os, re, sys, time, hashlib, tempfile
+import json, os, re, sys, time, hashlib, tempfile, threading
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _CFG = None
 _LOGF = None
+_LOG_LOCK = threading.Lock()
+_EV_LOCK = threading.Lock()
 
 
 def load_config(path=None):
@@ -31,12 +33,22 @@ def log(*a):
     global _LOGF
     msg = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
     print(msg, flush=True)
-    try:
-        if _LOGF is None:
-            _LOGF = open(out("forge.log"), "a", encoding="utf-8")
-        _LOGF.write(msg + "\n"); _LOGF.flush()
-    except Exception:
-        pass
+    with _LOG_LOCK:
+        try:
+            p = out("forge.log")
+            if _LOGF is not None and _LOGF.tell() > 10 * 2 ** 20:
+                _LOGF.close(); _LOGF = None
+            if _LOGF is None:
+                if os.path.exists(p) and os.path.getsize(p) > 10 * 2 ** 20:
+                    for i in range(10):
+                        try:
+                            os.replace(p, out("forge.1.log")); break
+                        except PermissionError:
+                            time.sleep(0.05 * (i + 1))
+                _LOGF = open(p, "a", encoding="utf-8")
+            _LOGF.write(msg + "\n"); _LOGF.flush()
+        except Exception:
+            pass
 
 
 _EVF = None
@@ -46,47 +58,68 @@ def event(kind, **kw):
     """One line per thing that happened (a render, a QA verdict, a clip, a mesh, a CAD model, a stage start) in
     out/events.jsonl, for the live dashboard. Never raises; rolls over to events.1.jsonl past 8 MB."""
     global _EVF
-    try:
-        p = out("events.jsonl")
-        if _EVF is None:
-            if os.path.exists(p) and os.path.getsize(p) > 8 * 2 ** 20:
-                os.replace(p, out("events.1.jsonl"))
-            _EVF = open(p, "a", encoding="utf-8")
-        _EVF.write(json.dumps(dict(t=round(time.time(), 2), k=kind, **kw), separators=(",", ":"), ensure_ascii=True) + "\n"); _EVF.flush()
-        if _EVF.tell() > 8 * 2 ** 20:
-            _EVF.close(); _EVF = None
-    except Exception:
-        pass
+    with _EV_LOCK:
+        try:
+            p = out("events.jsonl")
+            if _EVF is None:
+                if os.path.exists(p) and os.path.getsize(p) > 8 * 2 ** 20:
+                    for i in range(20):
+                        try:
+                            os.replace(p, out("events.1.jsonl")); break
+                        except PermissionError:
+                            time.sleep(0.05 * (i + 1))
+                _EVF = open(p, "a", encoding="utf-8")
+            _EVF.write(json.dumps(dict(t=round(time.time(), 2), k=kind, **kw), separators=(",", ":"), ensure_ascii=True) + "\n"); _EVF.flush()
+            if _EVF.tell() > 8 * 2 ** 20:
+                _EVF.close(); _EVF = None
+        except Exception:
+            pass
 
 
 def jload(path, default=None):
     if not os.path.exists(path):
         return default
-    with open(path, encoding="utf-8") as f:
-        return json.load(f)
+    for i in range(8):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f)
+        except (PermissionError, json.JSONDecodeError):
+            if i == 7:
+                raise
+            time.sleep(0.04 * (i + 1))
 
 
 def jsave(path, obj, compact=False):
-    d = os.path.dirname(path); os.makedirs(d, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(dir=d, suffix=".tmp")
-    with os.fdopen(fd, "w", encoding="utf-8") as f:
-        if compact:
-            json.dump(obj, f, separators=(",", ":"), ensure_ascii=True)
-        else:
-            json.dump(obj, f, indent=1, ensure_ascii=True)
+    d = os.path.dirname(path)
+    if d:
+        os.makedirs(d, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=d or ".", suffix=".tmp")
     try:
-        os.chmod(tmp, 0o644)
-    except Exception:
-        pass
-    # Windows refuses to replace a file another process has open (the live view reads these files all the time):
-    # wait for it instead of failing (a failed save here used to end the whole run)
-    for i in range(40):
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            if compact:
+                json.dump(obj, f, separators=(",", ":"), ensure_ascii=True)
+            else:
+                json.dump(obj, f, indent=1, ensure_ascii=True)
         try:
-            os.replace(tmp, path)
-            return
-        except PermissionError:
-            time.sleep(min(0.25, 0.05 * (i + 1)))
-    os.replace(tmp, path)
+            os.chmod(tmp, 0o644)
+        except Exception:
+            pass
+        # Windows refuses to replace a file another process has open (the live view reads these files all the time):
+        # wait for it instead of failing (a failed save here used to end the whole run)
+        for i in range(40):
+            try:
+                os.replace(tmp, path)
+                return
+            except PermissionError:
+                time.sleep(min(0.25, 0.05 * (i + 1)))
+        os.replace(tmp, path)
+    except BaseException:
+        try:
+            if os.path.exists(tmp):
+                os.remove(tmp)
+        except OSError:
+            pass
+        raise
 
 
 def jl_read(path):

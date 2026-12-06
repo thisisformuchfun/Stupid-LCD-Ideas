@@ -1,239 +1,239 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-9,8,Baby formula can,"Scoops left, mix ratio, prepared-bottle safe timer",Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,8,8,7,8,6,8,7,7,86.9,6.0,25.99,69,1.9,4,18,77,30.8
-16,15,Milk jug sleeve,"Clip-on open date, expiry countdown and ounces left",Food packaging,Kitchen,original,Daily,Handheld,Cold / fridge,8,7,7,8,6,7,7,7,84.4,7.0,28.99,67,3.5,5,13,72,27.6
-21,19,Milk carton,Expiry countdown from fill date and sour risk from temp history,Food packaging,Kitchen,original,Daily,Handheld,Cold / fridge,8,8,4,9,6,7,7,7,83.1,8.5,36.99,69,5.2,9,13,77,21.6
-48,3301,Breast milk bottle,Pumped time and safe-until time,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,8,8,7,7,6,8,4,6,80.2,5.0,20.99,68,4.1,5,8,77,38.1
-49,3329,Leftovers container lid,Cooked date and toss-by day,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,8,8,7,7,6,7,5,6,80.2,7.0,28.99,67,3.5,5,13,77,27.6
-77,3323,Milk carton spout,Days to sour and glasses left,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,7,8,7,8,6,6,5,6,78.4,7.0,29.99,68,3.5,5,13,77,23.3
-117,3300,Formula pitcher,Mixed time and 24-hour limit,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,7,8,7,7,6,7,4,6,76.4,5.0,20.99,68,4.1,5,8,77,33.3
-127,3330,Takeout box,Ordered date and still-safe check,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,7,8,7,7,6,6,5,6,76.4,7.0,28.99,67,3.5,5,13,77,24.1
-153,3298,Baby food jar,Days open and toss after 2 days,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,7,8,7,7,6,6,4,6,75.3,5.0,20.99,68,4.1,5,8,77,33.3
-163,107,Meat tray,Actual temp history: still safe or not,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,7,8,4,6,7,8,7,8,74.9,6.5,26.99,67,5.8,9,15,83,25.9
-210,139,Bread bag clip,Days since opened and mold-risk countdown,Food packaging,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,8,5,6,7,73.8,6.0,24.99,68,5.7,6,10,84,24.0
-228,149,Wine stopper,"Date opened, drink-by countdown and vacuum level",Food packaging,Kitchen,original,Weekly,Pocket,Food contact,7,7,7,7,6,5,6,6,73.1,6.0,24.99,68,5.7,6,19,72,28.0
-238,156,Deli meat package,5-day after-opening safety countdown,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,7,7,5,6,7,8,6,7,72.7,6.0,23.99,66,5.2,8,15,78,29.2
-266,179,Coffee canister,Roast-date freshness window and doses left,Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,7,7,7,7,6,2,6,6,71.8,6.0,24.99,68,1.9,4,18,72,28.0
-272,181,Coffee cup sleeve,"Drink temp, burn warning and order name",Food packaging,Kitchen,original,Daily,Pocket,High heat,6,7,5,7,8,6,6,7,71.8,8.5,34.99,67,9.2,10,6,84,17.1
-294,189,5-gallon water jug,Gallons left and delivery reorder,Food packaging,Kitchen,original,Weekly,Large,Food contact,6,7,6,7,6,5,7,7,71.3,12.5,50.99,67,5.7,8,65,72,11.8
-298,3219,Bread loaf bag,Baked date and mold-risk day,Food packaging,Pantry,original,Daily,Handheld,Food contact,6,7,7,7,6,5,5,6,71.3,8.0,32.99,67,5.1,6,16,72,18.2
-300,3229,Coffee bag clip,Days since roast and peak flavor window,Food packaging,Pantry,original,Daily,Handheld,Food contact,6,7,7,7,6,5,5,6,71.3,8.0,32.99,67,5.1,6,16,72,18.2
-302,3234,Creamer bottle,Days since opened and use-by,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,13,72,20.7
-306,3235,Half-and-half carton,Days open and sour warning,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,13,72,20.7
-331,207,Beer keg,"Pints left, keg temp and foam warning",Food packaging,Kitchen,original,Weekly,Large,Cold / fridge,7,7,6,6,6,6,7,5,70.4,11.5,45.99,66,4.1,7,50,72,15.2
-332,208,Fish package,Time-temperature freshness score,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,7,7,4,5,7,8,6,8,70.4,6.5,25.99,66,5.8,9,15,78,26.9
-343,215,Takeout container,Cooked-at time and 2-hour danger-zone countdown,Food packaging,Kitchen,original,Weekly,Handheld,Food contact,6,7,4,7,8,8,6,7,70.4,9.5,38.99,67,6.8,10,32,84,15.4
-361,3299,Baby food pouch,Opened time and 24-hour limit,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,6,7,7,7,6,6,4,5,70.0,5.0,20.99,68,4.1,5,8,72,28.6
-365,3322,Egg carton (opened),Eggs left and oldest-egg date,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,5,5,70.0,7.0,28.99,67,3.5,5,13,72,20.7
-379,3314,Chicken tray,Days to use or freeze,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,7,8,6,6,5,7,4,5,69.6,7.5,30.99,67,4.1,7,25,71,22.6
-381,3315,Ground beef pack,Days to use,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,7,8,6,6,5,7,4,5,69.6,7.5,30.99,67,4.1,7,25,71,22.6
-441,3367,Lunch thermos lid,Food temp at lunchtime,Food packaging,Pantry,original,Daily,Pocket,High heat,6,7,7,7,6,5,4,5,68.9,7.5,30.99,67,8.1,7,6,72,19.4
-442,261,Meal kit box,Per-bag ingredient freshness and recipe step,Food packaging,Kitchen,original,Weekly,Large,Cold / fridge,6,7,5,6,8,6,7,7,68.9,12.0,47.99,66,4.6,8,50,84,12.5
-444,3332,Meal prep container,Day of the week to eat it and macros,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,4,5,68.9,7.0,28.99,67,3.5,5,13,72,20.7
-528,3384,Food label sticker,Made date and use-by,Food packaging,Pantry,original,Weekly,Handheld,Food contact,6,7,7,7,6,5,5,5,68.0,8.0,32.99,67,5.1,6,32,72,18.2
-529,3311,Freezer bag,Contents and frozen date,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,7,7,6,5,5,5,68.0,7.0,28.99,67,3.5,5,25,72,20.7
-542,291,Soy sauce bottle,Sodium per pour,Food packaging,Kitchen,original,Daily,Pocket,Food contact,5,6,5,7,8,6,6,7,67.8,7.0,27.99,66,6.8,9,10,79,17.9
-586,300,Boxed wine,Glasses left and days since tapped,Food packaging,Kitchen,original,Weekly,Handheld,Food contact,5,7,6,7,7,5,6,7,67.6,8.5,34.99,67,5.7,8,32,78,14.3
-614,3236,Oat milk carton,Days open and 7-day limit,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,6,5,5,6,67.3,7.0,27.99,66,3.5,5,13,67,17.9
-616,307,Wine bottle,"Days since opened, oxidation countdown, ideal serve temp",Food packaging,Kitchen,original,Weekly,Handheld,Food contact,7,7,3,7,6,4,6,7,67.1,10.0,40.99,67,7.3,11,32,72,17.1
-621,308,Coffee bean bag valve,"Roast date, days opened, peak flavor window",Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,4,6,7,67.1,6.5,25.99,66,2.5,6,36,78,23.1
-636,311,Chip bag clip,Calories eaten from the bag and opened date,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,5,6,6,7,9,4,6,7,67.1,4.5,17.99,66,3.1,6,11,85,27.8
-639,3369,Kids lunch container,What came back uneaten,Food packaging,Pantry,original,Daily,Pocket,Food contact,5,6,7,8,5,4,4,6,67.1,6.0,23.99,66,5.7,6,10,61,20.8
-752,340,Protein powder tub,Scoops left and daily protein total,Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,5,6,6,7,7,3,6,7,66.0,6.5,25.99,66,2.5,6,18,73,19.2
-892,3237,Orange juice jug,Days open and glasses left,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,6,5,4,5,64.9,7.0,27.99,66,3.5,5,13,67,17.9
-895,3331,Pizza box (leftover),Slices left and days old,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,5,5,4,5,64.9,7.0,27.99,66,3.5,5,13,61,17.9
-911,3380,Canning jar lid,Seal check and canned date,Food packaging,Pantry,original,Weekly,Handheld,Food contact,6,7,6,6,5,6,4,5,64.4,8.5,33.99,66,5.7,8,32,66,17.7
-913,3327,Deli container,Days since bought and 5-day limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,25,66,20.0
-915,3319,Fish fillet tray,Hours since bought and fresh-until,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,25,66,20.0
-919,3313,Meat butcher paper,Packed date and use-by,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,25,66,20.0
-968,405,Sports drink bottle,Electrolytes consumed and hydration,Food packaging,Kitchen,original,Daily,Handheld,Food contact,5,6,4,7,8,4,6,7,64.0,9.5,36.99,65,6.8,10,16,79,13.5
-982,411,Mayonnaise jar,Days since opened and fridge safety,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,6,6,7,63.8,8.0,30.99,65,4.6,8,25,73,16.1
-987,3241,Soda bottle cap,Fizz left estimate,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,5,4,4,5,63.8,7.0,27.99,66,3.5,5,13,61,17.9
-1005,3334,Berry container,Mold risk day,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,6,7,5,5,4,5,63.3,7.5,29.99,66,4.1,7,13,61,16.7
-1066,3303,Pet food bag clip,Days open and scoops left,Food packaging,Pantry,original,Daily,Handheld,Food contact,5,6,6,7,6,5,4,5,63.3,8.5,32.99,65,5.7,8,16,67,15.2
-1077,3338,Produce drawer liner,Oldest produce first,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,6,7,5,5,4,5,63.3,7.5,29.99,66,4.1,7,13,61,16.7
-1123,428,Pizza box,Pizza temp and delivery ETA on the lid,Food packaging,Kitchen,original,Weekly,Large,High heat,5,7,3,7,8,5,6,7,62.9,15.5,62.99,67,9.7,12,43,84,7.9
-1135,432,Growler,Carbonation freshness and ounces left,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,5,6,7,62.7,8.0,30.99,65,4.6,8,25,73,16.1
-1136,433,Pasta sauce jar,Days since opened and fridge countdown,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,5,6,7,62.7,8.0,30.99,65,4.6,8,25,73,16.1
-1214,3344,Avocado bag,Ripe-day forecast,Food packaging,Pantry,original,Daily,Handheld,Food contact,5,6,6,7,5,4,4,5,62.2,8.5,32.99,65,5.7,8,16,61,15.2
-1219,3245,Butter wrapper,Tablespoon marks left,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,13,61,16.7
-1228,3304,Kibble scoop,Cups served and pet's daily target,Food packaging,Pantry,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
-1267,3225,Cookie tin lid,Cookies left and who took the last one,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,7,8,4,3,4,6,62.0,8.0,30.99,65,5.1,6,16,49,12.9
-1276,3242,Wine box spout,Glasses left and days since opened,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,7,7,5,4,4,5,61.8,8.0,30.99,65,5.1,6,32,61,16.1
-1439,487,Cheese package,Days since opened and mold risk,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,5,6,4,6,7,5,6,7,61.1,6.5,24.99,65,5.8,9,15,73,20.0
-1526,497,Berry clamshell,Days to mold and ripeness,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,5,6,3,6,7,5,5,7,60.4,7.0,26.99,65,6.3,10,8,73,18.5
-1557,3286,Pantry can riser,Oldest can in front signal,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,6,6,5,5,5,5,60.4,8.5,32.99,65,5.7,8,32,61,15.2
-1651,525,To-go cup lid,Too-hot-to-sip warning,Food packaging,Kitchen,original,Daily,Pocket,High heat,4,6,4,7,9,6,4,6,60.0,9.0,34.99,65,9.8,11,6,85,11.4
-1682,529,Ketchup bottle,Servings left and opened-date fridge countdown,Food packaging,Kitchen,original,Daily,Handheld,Cold / fridge,4,6,5,6,8,4,5,7,59.8,8.0,30.99,65,4.6,8,13,79,12.9
-1698,531,Bagged salad,Days to wilt and safe window,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,5,6,3,6,7,6,5,7,59.6,7.0,26.99,65,6.3,10,15,73,18.5
-1715,3316,Bacon pack,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
-1721,3325,Cheese block wrap,Days open and mold check,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
-1726,535,Flour canister,Grams left and pantry-pest age,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,3,5,7,59.3,7.0,26.99,65,3.0,7,36,73,18.5
-1727,3309,Freezer meal tray,Frozen date and use-by month,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
-1729,3317,Hot dog pack,Days open and 7-day limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
-1730,3379,Jam jar seal,Pop-test sealed check and canned date,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,6,6,5,5,4,5,59.3,8.5,32.99,65,5.7,8,32,61,15.2
-1735,3328,Lunchmeat clamshell,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
-1870,3270,Baking powder tin,Freshness and fizz-test reminder,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,6,6,5,4,4,5,58.2,8.5,32.99,65,5.7,8,32,61,15.2
-1882,3249,Hummus tub,Days open and 7-day limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,25,61,17.2
-1887,3247,Sour cream tub,Days open and mold risk,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,25,61,17.2
-1891,3272,Yeast jar,Days open and proof-test reminder,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,25,61,17.2
-1894,3339,Banana bag,Ripeness day count,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,7,5,4,4,5,58.2,8.5,31.99,64,5.7,8,16,56,12.5
-1904,3222,Chip bag,Stale clock since opened,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,7,5,4,4,5,58.2,8.5,31.99,64,5.7,8,16,56,12.5
-1933,3291,Instant noodle cup,Steep countdown,Food packaging,Pantry,original,Daily,Pocket,High heat,4,5,6,7,5,4,4,5,58.2,8.0,29.99,64,8.7,9,6,56,13.3
-1959,3288,Snack bin,Kid snacks left and allowance count,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,7,5,4,4,5,58.2,8.5,31.99,64,5.7,8,16,56,12.5
-1960,3240,Sparkling water bottle,Fizz left after opening,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,13,56,13.8
-2122,585,Produce bag,Ripeness countdown per item,Food packaging,Kitchen,original,Weekly,Pocket,Food contact,5,6,3,6,7,4,5,7,57.3,8.0,30.99,65,7.9,11,19,73,16.1
-2191,607,Olive oil bottle,Oxidation clock since opening and light exposure,Food packaging,Kitchen,original,Weekly,Handheld,Food contact,4,6,5,6,7,3,5,7,56.7,9.0,34.99,65,6.2,9,32,73,11.4
-2280,3238,Apple juice jug,Days open,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
-2295,3368,Bento box,Lunch packed time,Food packaging,Pantry,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2306,3274,Brown sugar bag,Hardness warning and softener reminder,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
-2319,3226,Cereal bag liner,Days open and stale warning,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
-2327,3357,Coffee pod sleeve,Pods left,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
-2348,3388,Egg basket,Eggs collected today,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
-2360,3307,Frozen pizza box,Bake time and temp,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,25,56,13.8
-2367,3385,Grocery bag,Items still in the car warning,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
-2368,3251,Guacamole tub,Browning clock,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,25,56,13.8
-2387,3310,Ice cream pint lid,Freezer burn risk and spoonfuls left,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,25,56,13.8
-2399,3336,Lettuce clamshell,Days fresh,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
-2407,3243,Liquor bottle pour spout,Shots poured and bottle level,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
-2423,3372,Overnight oats jar,Soak done time,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,8,56,19.1
-2459,3333,Salad container,Wilt clock,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
-2460,3365,Sandwich bag,Packed time and eat-by,Food packaging,Pantry,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2493,3231,Tea tin lid,Bags left and steep time,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
-2503,3220,Tortilla bag,Days open and dry-out warning,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
-2524,3396,Wine bottle neck tag,Drink-by year and pairing,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
-2527,3324,Yogurt tub lid,Days open,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
-2762,3285,Canned beans can,Expiry and rotation order,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,5,5,55.3,8.5,31.99,64,5.7,8,32,56,12.5
-2763,3282,Canned soup can,Expiry and dent warning,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,5,5,55.3,8.5,31.99,64,5.7,8,32,56,12.5
-2777,3318,Sausage pack,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,5,4,5,55.3,7.5,27.99,64,4.1,7,25,56,14.3
-2781,3320,Shrimp bag,Thaw time,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,5,4,5,55.3,7.5,27.99,64,4.1,7,25,56,14.3
-2859,665,Cereal box,Bowls left and stale countdown since opened,Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,4,5,4,6,8,2,5,7,54.7,7.5,27.99,64,3.5,8,18,74,14.3
-2862,667,Coffee pod box,Pods left and reorder,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,4,5,5,6,7,2,6,5,54.7,5.0,18.99,64,3.6,7,11,68,21.1
-3051,3356,Beer growler cap,Days since filled and flat warning,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3062,3248,Cottage cheese tub,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3063,3246,Cream cheese tub,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3066,3281,Dried bean jar,Soak-start reminder for tomorrow,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3079,3383,Freezer tape,Date written and use-by,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3080,3308,Frozen vegetable bag,Days in freezer and burn risk,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3093,3306,Ice bag,Melt time left in the cooler,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3097,3374,Kimchi jar,Ferment days and burp reminder,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3111,3258,Mayo squeeze bottle,Days open and 2-month limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3120,3287,Pantry bin label,Contents and refill level,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3135,3278,Rice jar,Cups left and bug check,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3138,3259,Salad dressing bottle,Days open and shake-me prompt,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3140,3250,Salsa jar,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3143,3376,Sauerkraut crock lid,Ferment days and taste-test day,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3148,3326,Shredded cheese bag,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3153,3267,Spice blend jar,Freshness by open date,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3154,3394,Spice drawer insert,Spices expiring,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3164,3321,Tofu tub,Days open and water change reminder,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
-3172,3382,Vacuum seal bag,Seal date,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3177,3350,Water bottle case,Bottles left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3178,3351,Water jug spigot,Gallons left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
-3199,684,Juice box,Sugar grams and sip counter for kids,Food packaging,Kitchen,original,Daily,Pocket,Food contact,4,5,3,6,8,4,5,6,54.0,8.0,29.99,64,7.9,11,10,74,13.3
-3259,696,Ice cream tub,Freezer-burn risk and scoops left,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,4,5,4,6,7,3,5,7,53.8,8.5,31.99,64,5.2,9,25,68,12.5
-3283,697,Pasta box,Cook timer for that shape when opened,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,4,5,4,6,8,3,5,7,53.8,7.5,27.99,64,3.5,8,36,74,14.3
-3293,698,Rice bag,Cups left and water ratio by rice type,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,4,5,4,6,7,3,5,7,53.8,7.5,27.99,64,3.5,8,36,68,14.3
-3308,700,Soda can,Ready-to-drink cold indicator,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,4,6,2,7,8,2,4,7,53.8,7.5,29.99,66,6.9,11,8,79,13.3
-3360,704,Store egg carton,Pack date and per-egg freshness,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,4,6,3,6,8,4,5,6,53.3,9.0,34.99,65,5.7,10,25,79,11.4
-3413,3302,Toddler snack cup,Snack refills today,Food packaging,Pantry,original,Daily,Pocket,Food contact,3,4,6,7,5,3,4,5,53.1,6.5,23.99,63,6.2,8,10,51,12.5
-3600,731,Hot sauce bottle,Heat level and drops added,Food packaging,Kitchen,original,Weekly,Pocket,Food contact,3,6,4,6,9,3,5,7,52.4,7.5,28.99,65,7.3,10,19,85,10.3
-3623,732,Beer bottle,Ice-cold indicator and brewery story,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,4,7,2,7,8,3,4,4,52.2,7.5,30.99,67,6.9,11,8,84,12.9
-3624,733,Frozen meal box,Cook timer and freezer age,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,4,5,3,6,8,3,5,7,52.2,9.0,33.99,64,5.7,10,25,74,11.8
-3820,3221,Bagel bag,Days fresh,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3824,3244,Beer can six-pack ring,Cans left cold,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,7,5,3,4,5,51.1,7.5,27.99,64,4.1,7,25,51,10.7
-3835,3397,Champagne stopper,Fizz left days,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,7,5,3,4,5,51.1,8.5,30.99,63,5.7,8,32,51,9.7
-3837,3230,Coffee filter box,Filters left,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3839,3224,Cracker sleeve,Days open,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3846,3228,Granola jar,Servings left,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3847,3335,Grape bag,Days fresh,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,13,51,11.1
-3854,3337,Herb bunch tie,Days fresh and water change,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,13,51,11.1
-3855,3260,Hot sauce cap,Drops left and heat level,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,7,5,3,4,5,51.1,8.5,30.99,63,5.7,8,32,51,9.7
-3864,768,Maple syrup bottle,Pour amount and sugar,Food packaging,Kitchen,original,Weekly,Pocket,Food contact,3,5,4,6,8,3,5,7,51.1,7.5,27.99,64,7.3,10,19,74,10.7
-3866,3227,Oatmeal canister,Servings left,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3869,3289,Pasta bag clip,Servings left,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3873,3312,Popsicle box,Pops left,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,7,5,3,4,5,51.1,7.5,27.99,64,4.1,7,25,51,10.7
-3875,3290,Ramen packet box,Packs left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,7,5,3,4,5,51.1,8.5,30.99,63,5.7,8,32,51,9.7
-3882,3366,Snack bag clip,Days open,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-3888,3345,Tomato basket,Ripeness count,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
-4035,786,Cookie package,Cookies left and how many you ate,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,3,5,3,6,9,2,5,7,50.4,6.0,22.99,65,4.7,9,11,80,13.0
-4055,3283,Canned tomato can,Expiry,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,5,5,50.2,8.5,30.99,63,5.7,8,32,51,9.7
-4056,3284,Canned tuna can,Expiry,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,5,5,50.2,8.5,30.99,63,5.7,8,32,51,9.7
-4073,793,Peanut butter jar,Servings left and stir reminder,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,3,5,4,6,8,2,5,7,50.0,7.5,27.99,64,3.5,8,36,74,10.7
-4332,3377,Kefir grains jar,Ferment hours,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,5,6,5,3,4,5,49.6,9.0,31.99,62,6.2,9,16,51,9.4
-4579,3271,Baking soda tin,Freshness,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4581,3305,Bird seed bag,Scoops left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4583,3273,Chocolate chip bag,Cups left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4584,3346,Citrus mesh bag,Fruit left and mold check,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4586,3347,Coconut water carton,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
-4587,3264,Cooking spray can,Sprays left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4590,3349,Drink pouch,Pouches left in the box,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4592,3297,Energy gel pack,Gels left for the race,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4594,3389,Flour sack,Pounds left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4597,3254,Honey bear bottle,Crystallization warning,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4598,3233,Hot cocoa canister,Servings left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4599,3253,Jelly jar lid,Days open,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4600,3239,Kombucha bottle,Fizz level and days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
-4601,3280,Lentil bag,Cups left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4607,3293,Nut jar,Servings left and rancid warning,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4610,3252,Pesto jar,Days open and oil-top reminder,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
-4611,3341,Potato sack,Sprout risk days,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4613,3296,Protein bar box,Bars left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4614,3279,Quinoa bag,Cups left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4615,3391,Rice sack (bulk),Cups left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4617,3353,Smoothie pack,Frozen date,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
-4618,3255,Syrup jug,Days open and mold check,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4622,3265,Vegetable oil jug,Cups left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
-4624,824,Yogurt cup,Expiry and freshness,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,3,5,3,6,7,3,4,6,49.1,7.0,25.99,64,6.3,10,8,68,11.5
-5086,3398,Liquor shelf,Bottles low,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5091,3232,Loose leaf tea pouch,Grams left and freshness,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5126,3364,Party ice cooler bag,Ice left,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5136,3375,Pickle brine jar,Ferment days,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5193,3266,Sesame oil bottle,Rancid warning by age,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5226,3373,Sourdough discard jar,Days in fridge,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5227,3261,Soy sauce cap,Sodium per dash,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5257,870,Tea box,Bags left and steep guide,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,5,6,7,2,5,5,47.6,7.0,24.99,62,3.0,7,36,63,12.0
-5258,3395,Tea chest,Bags left by type,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
-5537,890,Sugar canister,Grams left,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,5,6,7,2,4,5,46.4,7.0,24.99,62,3.0,7,36,63,12.0
-6536,3355,Wine cork bag,Bottles opened this month,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,4,6,7,4,2,3,4,44.9,8.5,30.99,63,5.7,8,32,44,6.5
-6600,915,Candy bar wrapper,Countdown to next allowed treat,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,2,5,2,6,9,1,4,7,44.0,6.5,23.99,63,5.2,10,11,80,8.3
-6603,3370,Cereal bowl lid (travel),Soggy countdown,Food packaging,Pantry,original,Daily,Pocket,Food contact,2,3,5,7,4,2,3,4,44.0,7.0,24.99,62,6.8,9,10,39,8.0
-7794,929,Gum pack,Pieces left and chew time,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,2,4,3,6,9,1,4,6,42.9,6.0,21.99,63,4.7,9,11,75,9.1
-7960,3340,Apple bag,Apples left,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
-7982,3393,Cereal dispenser knob,Servings poured,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
-7988,3400,Cocktail cherry jar,Cherries left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,7,4,2,3,4,42.0,9.0,31.99,62,6.2,9,32,39,6.3
-7989,3358,Coffee creamer cup bowl,Cups left,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
-7992,3361,Condiment packet drawer,Packets and expiry,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,7,4,2,3,4,42.0,9.0,31.99,62,6.2,9,32,39,6.3
-8005,3295,Jerky bag,Pieces left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,7,4,2,3,4,42.0,9.0,31.99,62,6.2,9,32,39,6.3
-8008,3360,Ketchup pump bottle,Pumps left,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
-8031,3223,Pretzel tub,Servings left,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
-8042,3359,Sugar packet caddy,Packets left,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
-8100,954,Pickle jar,Brine level and age,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,2,4,4,5,8,2,4,6,41.6,8.5,29.99,62,5.2,9,25,69,6.7
-8552,3363,Paper cup sleeve stack,Cups left,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,4,6,4,2,3,4,40.4,9.5,32.99,61,6.8,10,16,39,6.1
-8638,3371,Salad shaker cup,Dressing added time,Food packaging,Pantry,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8811,3294,Dried fruit pouch,Servings left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8812,3352,Drink mix canister,Scoops left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8822,3343,Garlic net,Days stored and sprout check,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8832,3348,Juice concentrate can,Pitchers left,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
-8834,3402,Lemon juice bottle,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
-8838,3256,Mustard bottle,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
-8842,3342,Onion bag,Days stored,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8845,3292,Popcorn kernel jar,Batches left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8847,3275,Powdered sugar bag,Cups left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8849,3257,Relish jar,Days open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
-8850,3268,Salt canister,Pinches left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8857,3354,Sports drink powder,Bottles worth left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8860,3390,Sugar sack,Pounds left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
-8960,3399,Bar tool cup,Tools present,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9026,3277,Breadcrumb canister,Cups left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9030,3392,Bulk bin scoop,Pounds scooped,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9054,3381,Canning ring,Jars sealed this batch,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9136,3276,Cornstarch box,Uses,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9156,3362,Cutlery packet bin,Sets left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9246,3262,Fish sauce bottle,Days open,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9433,3403,Lime squeezer bag,Limes left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9463,3387,Milk crate,Bottles inside,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9499,3401,Olive brine jar,Olives left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9536,3269,Pepper refill bag,Grinds left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9620,3386,Reusable produce bag,Uses and wash,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9801,3263,Vinegar bottle,Uses,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
-9838,3378,Yogurt culture jar,Incubation time,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9,8,Baby formula can,"Scoops left by weight, days since opening and a one-month discard date",Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,8,8,7,8,6,8,7,7,86.9,6.0,25.99,69,1.9,4,18,77,30.8
+16,15,Milk jug sleeve,"Date opened, days left and volume remaining by weight",Food packaging,Kitchen,original,Daily,Handheld,Cold / fridge,8,7,7,8,6,7,7,7,84.4,7.0,28.99,67,3.5,5,13,72,27.6
+21,19,Milk carton,Expiry countdown adjusted for hours spent above fridge temperature,Food packaging,Kitchen,original,Daily,Handheld,Cold / fridge,8,8,4,9,6,7,7,7,83.1,8.5,36.99,69,5.2,9,13,77,21.6
+48,3301,Breast milk bottle,"Time pumped, volume and safe-until time at room or fridge temperature",Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,8,8,7,7,6,8,4,6,80.2,5.0,20.99,68,4.1,5,8,77,38.1
+49,3329,Leftovers container lid,"Date cooked, contents and a discard-by day based on the food type",Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,8,8,7,7,6,7,5,6,80.2,7.0,28.99,67,3.5,5,13,77,27.6
+77,3323,Milk carton spout,Volume left in the carton and pours remaining at a set serving size,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,7,8,7,8,6,6,5,6,78.4,7.0,29.99,68,3.5,5,13,77,23.3
+117,3300,Formula pitcher,"Time mixed, volume left and hours remaining of the 24-hour limit",Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,7,8,7,7,6,7,4,6,76.4,5.0,20.99,68,4.1,5,8,77,33.3
+127,3330,Takeout box,"Time packed, hours at room temperature and refrigerate-by warning",Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,7,8,7,7,6,6,5,6,76.4,7.0,28.99,67,3.5,5,13,77,24.1
+153,3298,Baby food jar,Hours since opening and the discard time for opened baby food,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,7,8,7,7,6,6,4,6,75.3,5.0,20.99,68,4.1,5,8,77,33.3
+162,107,Meat tray,Temperature history since packing and a still-safe or discard verdict,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,7,8,4,6,7,8,7,8,74.9,6.5,26.99,67,5.8,9,15,83,25.9
+210,139,Bread bag clip,"Bake date, days since opening and expected days until stale",Food packaging,Kitchen,original,Daily,Pocket,Food contact,6,7,7,7,8,5,6,7,73.8,6.0,24.99,68,5.7,6,10,84,24.0
+228,149,Wine stopper,"Date opened, wine type and days left before it turns",Food packaging,Kitchen,original,Weekly,Pocket,Food contact,7,7,7,7,6,5,6,6,73.1,6.0,24.99,68,5.7,6,19,72,28.0
+238,156,Deli meat package,Days since opening against the five-day limit and fridge temperature,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,7,7,5,6,7,8,6,7,72.7,6.0,23.99,66,5.2,8,15,78,29.2
+266,179,Coffee canister,"Days since roast, days of peak freshness left and doses remaining by weight",Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,7,7,7,7,6,2,6,6,71.8,6.0,24.99,68,1.9,4,18,72,28.0
+272,181,Coffee cup sleeve,"Drink temperature, order name and a hot-contents warning",Food packaging,Kitchen,original,Daily,Pocket,High heat,6,7,5,7,8,6,6,7,71.8,8.5,34.99,67,9.2,10,6,84,17.1
+294,189,5-gallon water jug,Liters left in the jug and days until the next delivery,Food packaging,Kitchen,original,Weekly,Large,Food contact,6,7,6,7,6,5,7,7,71.3,12.5,50.99,67,5.7,8,65,72,11.8
+298,3219,Bread loaf bag,Days since baking and days until the loaf is past its best,Food packaging,Pantry,original,Daily,Handheld,Food contact,6,7,7,7,6,5,5,6,71.3,8.0,32.99,67,5.1,6,16,72,18.2
+300,3229,Coffee bag clip,Roast date of the bag it seals and grind size recommended for its age,Food packaging,Pantry,original,Daily,Handheld,Food contact,6,7,7,7,6,5,5,6,71.3,8.0,32.99,67,5.1,6,16,72,18.2
+302,3234,Creamer bottle,Days since opening against the use-within period on the label,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,13,72,20.7
+306,3235,Half-and-half carton,"Volume left and days since opening, with a discard date",Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,13,72,20.7
+331,207,Beer keg,"Pints remaining, keg temperature and CO2 pressure",Food packaging,Kitchen,original,Weekly,Large,Cold / fridge,7,7,6,6,6,6,7,5,70.4,11.5,45.99,66,4.1,7,50,72,15.2
+332,208,Fish package,Hours above safe temperature since packing and a freshness grade,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,7,7,4,5,7,8,6,8,70.4,6.5,25.99,66,5.8,9,15,78,26.9
+343,215,Takeout container,Time packed and minutes left of the two-hour room-temperature limit,Food packaging,Kitchen,original,Weekly,Handheld,Food contact,6,7,4,7,8,8,6,7,70.4,9.5,38.99,67,6.8,10,32,84,15.4
+361,3299,Baby food pouch,Time opened and hours left of the 24-hour refrigerated limit,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,6,7,7,7,6,6,4,5,70.0,5.0,20.99,68,4.1,5,8,72,28.6
+365,3322,Egg carton (opened),Eggs left and the pack date of the oldest egg,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,5,5,70.0,7.0,28.99,67,3.5,5,13,72,20.7
+379,3314,Chicken tray,"Days left to cook or freeze, adjusted for the fridge temperature",Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,7,8,6,6,5,7,4,5,69.6,7.5,30.99,67,4.1,7,25,71,22.6
+381,3315,Ground beef pack,Use-by date and hours spent above 40 F since purchase,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,7,8,6,6,5,7,4,5,69.6,7.5,30.99,67,4.1,7,25,71,22.6
+439,3367,Lunch thermos lid,Food temperature now and whether it has stayed above the hot-hold line,Food packaging,Pantry,original,Daily,Pocket,High heat,6,7,7,7,6,5,4,5,68.9,7.5,30.99,67,8.1,7,6,72,19.4
+440,261,Meal kit box,Which recipe to cook first by ingredient freshness and the current step,Food packaging,Kitchen,original,Weekly,Large,Cold / fridge,6,7,5,6,8,6,7,7,68.9,12.0,47.99,66,4.6,8,50,84,12.5
+442,3332,Meal prep container,"Meal label, day to eat it and its calories and protein",Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,6,7,7,7,6,5,4,5,68.9,7.0,28.99,67,3.5,5,13,72,20.7
+528,3384,Food label sticker,"Product name, date made and use-by date",Food packaging,Pantry,original,Weekly,Handheld,Food contact,6,7,7,7,6,5,5,5,68.0,8.0,32.99,67,5.1,6,32,72,18.2
+529,3311,Freezer bag,"Contents, date frozen and months of quality left",Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,7,7,6,5,5,5,68.0,7.0,28.99,67,3.5,5,25,72,20.7
+542,291,Soy sauce bottle,Milliliters poured and milligrams of sodium in that pour,Food packaging,Kitchen,original,Daily,Pocket,Food contact,5,6,5,7,8,6,6,7,67.8,7.0,27.99,66,6.8,9,10,79,17.9
+586,300,Boxed wine,Glasses left in the box and days since it was tapped,Food packaging,Kitchen,original,Weekly,Handheld,Food contact,5,7,6,7,7,5,6,7,67.6,8.5,34.99,67,5.7,8,32,78,14.3
+613,3236,Oat milk carton,Days since opening against the seven-day limit,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,6,5,5,6,67.3,7.0,27.99,66,3.5,5,13,67,17.9
+616,307,Wine bottle,Bottle temperature against the ideal serving range for the wine type,Food packaging,Kitchen,original,Weekly,Handheld,Food contact,7,7,3,7,6,4,6,7,67.1,10.0,40.99,67,7.3,11,32,72,17.1
+621,308,Coffee bean bag valve,Roast date and days since the bag was first opened,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,4,6,7,67.1,6.5,25.99,66,2.5,6,36,78,23.1
+636,311,Chip bag clip,Date opened and servings eaten from the bag by weight,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,5,6,6,7,9,4,6,7,67.1,4.5,17.99,66,3.1,6,11,85,27.8
+639,3369,Kids lunch container,Portions returned uneaten by compartment,Food packaging,Pantry,original,Daily,Pocket,Food contact,5,6,7,8,5,4,4,6,67.1,6.0,23.99,66,5.7,6,10,61,20.8
+752,340,Protein powder tub,Scoops left in the tub and grams of protein taken today,Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,5,6,6,7,7,3,6,7,66.0,6.5,25.99,66,2.5,6,18,73,19.2
+891,3237,Orange juice jug,Days since opening and servings remaining,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,6,5,4,5,64.9,7.0,27.99,66,3.5,5,13,67,17.9
+894,3331,Pizza box (leftover),Slices remaining and the date the box went into the refrigerator,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,5,5,4,5,64.9,7.0,27.99,66,3.5,5,13,61,17.9
+911,3380,Canning jar lid,Vacuum seal intact or failed and the date canned,Food packaging,Pantry,original,Weekly,Handheld,Food contact,6,7,6,6,5,6,4,5,64.4,8.5,33.99,66,5.7,8,32,66,17.7
+913,3327,Deli container,Days since purchase against a 5-day limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,25,66,20.0
+915,3319,Fish fillet tray,Hours since packing and hours spent above 4 C in the cold chain,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,25,66,20.0
+919,3313,Meat butcher paper,"Date packed, cut and use-by date",Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,25,66,20.0
+968,405,Sports drink bottle,Milliliters drunk this session and sodium taken in,Food packaging,Kitchen,original,Daily,Handheld,Food contact,5,6,4,7,8,4,6,7,64.0,9.5,36.99,65,6.8,10,16,79,13.5
+982,411,Mayonnaise jar,Days since opening and hours spent out of the refrigerator,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,6,6,7,63.8,8.0,30.99,65,4.6,8,25,73,16.1
+987,3241,Soda bottle cap,Carbonation pressure remaining in the bottle,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,7,7,5,4,4,5,63.8,7.0,27.99,66,3.5,5,13,61,17.9
+1008,3334,Berry container,Days since purchase and humidity inside the clamshell,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,6,7,5,5,4,5,63.3,7.5,29.99,66,4.1,7,13,61,16.7
+1069,3303,Pet food bag clip,Days since the bag was opened and portions left,Food packaging,Pantry,original,Daily,Handheld,Food contact,5,6,6,7,6,5,4,5,63.3,8.5,32.99,65,5.7,8,16,67,15.2
+1079,3338,Produce drawer liner,Item that has been in the drawer longest and its days,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,6,7,5,5,4,5,63.3,7.5,29.99,66,4.1,7,13,61,16.7
+1123,428,Pizza box,Pizza temperature and minutes since it left the oven,Food packaging,Kitchen,original,Weekly,Large,High heat,5,7,3,7,8,5,6,7,62.9,15.5,62.99,67,9.7,12,43,84,7.9
+1135,432,Growler,Days since filling and carbonation pressure,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,5,6,7,62.7,8.0,30.99,65,4.6,8,25,73,16.1
+1136,433,Pasta sauce jar,Days since opening and days of refrigerated life left,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,5,6,5,6,7,5,6,7,62.7,8.0,30.99,65,4.6,8,25,73,16.1
+1213,3344,Avocado bag,"Days until ripe, from firmness and ethylene",Food packaging,Pantry,original,Daily,Handheld,Food contact,5,6,6,7,5,4,4,5,62.2,8.5,32.99,65,5.7,8,16,61,15.2
+1219,3245,Butter wrapper,Grams of butter remaining in the stick,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,13,61,16.7
+1229,3304,Kibble scoop,Portions served today against the pet's daily amount,Food packaging,Pantry,original,Daily,Pocket,Food contact,5,6,6,7,5,4,4,5,62.2,6.5,25.99,66,6.2,8,10,61,19.2
+1267,3225,Cookie tin lid,Count remaining and date baked,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,7,8,4,3,4,6,62.0,8.0,30.99,65,5.1,6,16,49,12.9
+1276,3242,Wine box spout,Glasses remaining and days since tapping,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,7,7,5,4,4,5,61.8,8.0,30.99,65,5.1,6,32,61,16.1
+1440,487,Cheese package,Days since opening and days left for this type of cheese,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,5,6,4,6,7,5,6,7,61.1,6.5,24.99,65,5.8,9,15,73,20.0
+1528,497,Berry clamshell,Days until spoilage from purchase date and storage temperature,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,5,6,3,6,7,5,5,7,60.4,7.0,26.99,65,6.3,10,8,73,18.5
+1558,3286,Pantry can riser,Purchase year of the front can and count of cans behind it,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,6,6,5,5,5,5,60.4,8.5,32.99,65,5.7,8,32,61,15.2
+1651,525,To-go cup lid,Drink temperature and a too-hot-to-sip warning,Food packaging,Kitchen,original,Daily,Pocket,High heat,4,6,4,7,9,6,4,6,60.0,9.0,34.99,65,9.8,11,6,85,11.4
+1682,529,Ketchup bottle,Servings remaining and days since opening,Food packaging,Kitchen,original,Daily,Handheld,Cold / fridge,4,6,5,6,8,4,5,7,59.8,8.0,30.99,65,4.6,8,13,79,12.9
+1698,531,Bagged salad,Days since packing and days until the use-by date,Food packaging,Kitchen,original,Weekly,Pocket,Cold / fridge,5,6,3,6,7,6,5,7,59.6,7.0,26.99,65,6.3,10,15,73,18.5
+1715,3316,Bacon pack,Days since opening against a 7-day limit for bacon,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
+1722,3325,Cheese block wrap,Days since unwrapping and surface humidity under the wrap,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
+1727,535,Flour canister,Grams remaining and months since the flour was bought,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,3,5,7,59.3,7.0,26.99,65,3.0,7,36,73,18.5
+1728,3309,Freezer meal tray,Date frozen and the use-by month,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
+1730,3317,Hot dog pack,Days since the pack was opened and franks remaining,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
+1731,3379,Jam jar seal,Lid vacuum held or lost and months since canning,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,6,6,5,5,4,5,59.3,8.5,32.99,65,5.7,8,32,61,15.2
+1736,3328,Lunchmeat clamshell,Days since opening against a 5-day limit for sliced meat,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,25,61,17.2
+1870,3270,Baking powder tin,Months since opening and a test-before-use reminder after six,Food packaging,Pantry,original,Weekly,Handheld,Food contact,5,6,6,6,5,4,4,5,58.2,8.5,32.99,65,5.7,8,32,61,15.2
+1882,3249,Hummus tub,Days since opening and time left out at the last serving,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,25,61,17.2
+1887,3247,Sour cream tub,Days since opening and lid sealed or not,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,25,61,17.2
+1891,3272,Yeast jar,Days since opening and a proof-before-use reminder,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,25,61,17.2
+1893,3339,Banana bag,Days in the bag and storage temperature for slow ripening,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,7,5,4,4,5,58.2,8.5,31.99,64,5.7,8,16,56,12.5
+1905,3222,Chip bag,Days since opening and clip sealed or not,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,7,5,4,4,5,58.2,8.5,31.99,64,5.7,8,16,56,12.5
+1933,3291,Instant noodle cup,Seconds remaining of the steep and water temperature,Food packaging,Pantry,original,Daily,Pocket,High heat,4,5,6,7,5,4,4,5,58.2,8.0,29.99,64,8.7,9,6,56,13.3
+1957,3288,Snack bin,Snacks remaining by type and a restock flag,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,7,5,4,4,5,58.2,8.5,31.99,64,5.7,8,16,56,12.5
+1958,3240,Sparkling water bottle,"Carbonation remaining after opening, in percent",Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,13,56,13.8
+2122,585,Produce bag,Days since purchase of the produce inside,Food packaging,Kitchen,original,Weekly,Pocket,Food contact,5,6,3,6,7,4,5,7,57.3,8.0,30.99,65,7.9,11,19,73,16.1
+2191,607,Olive oil bottle,Days since opening and cumulative light exposure,Food packaging,Kitchen,original,Weekly,Handheld,Food contact,4,6,5,6,7,3,5,7,56.7,9.0,34.99,65,6.2,9,32,73,11.4
+2280,3238,Apple juice jug,Days since opening against a 7-day limit,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
+2295,3368,Bento box,Time packed and interior temperature,Food packaging,Pantry,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2304,3274,Brown sugar bag,Sugar hardness and days since the softener was wetted,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
+2319,3226,Cereal bag liner,Days since the liner was opened and servings remaining,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
+2330,3357,Coffee pod sleeve,Pods remaining in the sleeve,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
+2351,3388,Egg basket,Eggs collected today and this week,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
+2362,3307,Frozen pizza box,"Oven temperature and bake minutes for this pizza, with a running timer",Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,25,56,13.8
+2369,3385,Grocery bag,Cold items still in the bag and minutes since checkout,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
+2370,3251,Guacamole tub,Hours since opening and surface browning detected,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,25,56,13.8
+2389,3310,Ice cream pint lid,Days in the freezer since first opened and grams remaining,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,7,5,4,4,5,56.2,7.5,28.99,65,4.1,7,25,56,13.8
+2401,3336,Lettuce clamshell,Days since opening and leaf moisture inside,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
+2409,3243,Liquor bottle pour spout,Measures poured tonight and bottle level in percent,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
+2427,3372,Overnight oats jar,Hours soaked and ready at a stated time,Food packaging,Pantry,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,56.2,5.5,20.99,65,4.7,7,8,56,19.1
+2461,3333,Salad container,Hours since the salad was dressed and packed,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
+2462,3365,Sandwich bag,Time packed and eat-by time,Food packaging,Pantry,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2496,3231,Tea tin lid,Tea bags remaining and the steep time for this tea,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
+2505,3220,Tortilla bag,Days since opening and bag resealed or not,Food packaging,Pantry,original,Daily,Handheld,Food contact,4,5,6,6,5,4,4,5,56.2,8.5,31.99,64,5.7,8,16,56,12.5
+2525,3396,Wine bottle neck tag,Drink-by year and serving temperature,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,7,5,4,4,5,56.2,8.5,31.99,64,5.7,8,32,56,12.5
+2527,3324,Yogurt tub lid,Days since opening and days until the date on the tub,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,13,56,14.3
+2762,3285,Canned beans can,Expiry date and position in the use-first order,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,5,5,55.3,8.5,31.99,64,5.7,8,32,56,12.5
+2763,3282,Canned soup can,Expiry date and a dented-can warning,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,5,5,55.3,8.5,31.99,64,5.7,8,32,56,12.5
+2777,3318,Sausage pack,Days since opening against a 4-day limit for fresh sausage,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,5,4,5,55.3,7.5,27.99,64,4.1,7,25,56,14.3
+2781,3320,Shrimp bag,Minutes thawing and core temperature of the bag,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,5,4,5,55.3,7.5,27.99,64,4.1,7,25,56,14.3
+2859,665,Cereal box,Bowls remaining by weight and days since the box was opened,Food packaging,Kitchen,original,Daily,Handheld,Dry indoor,4,5,4,6,8,2,5,7,54.7,7.5,27.99,64,3.5,8,18,74,14.3
+2863,667,Coffee pod box,Pods remaining and a reorder flag at ten,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,4,5,5,6,7,2,6,5,54.7,5.0,18.99,64,3.6,7,11,68,21.1
+3051,3356,Beer growler cap,Cap seal tight or loose and days since filling,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3063,3248,Cottage cheese tub,Days since opening against a 7-day limit for cottage cheese,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3064,3246,Cream cheese tub,Days since opening against a 10-day limit for cream cheese,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3066,3281,Dried bean jar,Soak start time for tomorrow's cooking and hours soaked,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3079,3383,Freezer tape,Date written and use-by date for the wrapped item,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3080,3308,Frozen vegetable bag,Months in the freezer and resealed or left open,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3092,3306,Ice bag,Ice remaining in percent and hours left in the cooler,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3096,3374,Kimchi jar,Days fermenting and a release-pressure reminder,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3109,3258,Mayo squeeze bottle,Days since opening against a 2-month limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3118,3287,Pantry bin label,Contents of the bin and refill level,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3132,3278,Rice jar,Cups remaining and months in storage,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3135,3259,Salad dressing bottle,Days since opening and a shake-before-use prompt,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3137,3250,Salsa jar,Days since opening against a 2-week limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3140,3376,Sauerkraut crock lid,Brine covering the cabbage or not and days fermenting,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3146,3326,Shredded cheese bag,Days since opening against a 5-day limit for shredded cheese,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3151,3267,Spice blend jar,Months since opening and potency remaining,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3152,3394,Spice drawer insert,Jars in the insert past their best-by date,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3162,3321,Tofu tub,Days since opening and days since the water was changed,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,4,5,6,6,5,4,4,5,54.2,7.5,27.99,64,4.1,7,25,56,14.3
+3170,3382,Vacuum seal bag,"Date sealed, contents and vacuum held or lost",Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3174,3350,Water bottle case,Bottles remaining in the case,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3175,3351,Water jug spigot,Liters remaining in the jug,Food packaging,Pantry,original,Weekly,Handheld,Food contact,4,5,6,6,5,4,4,5,54.2,8.5,31.99,64,5.7,8,32,56,12.5
+3199,684,Juice box,Grams of sugar in the box and milliliters drunk,Food packaging,Kitchen,original,Daily,Pocket,Food contact,4,5,3,6,8,4,5,6,54.0,8.0,29.99,64,7.9,11,10,74,13.3
+3261,696,Ice cream tub,Scoops remaining and days since first opened,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,4,5,4,6,7,3,5,7,53.8,8.5,31.99,64,5.2,9,25,68,12.5
+3285,697,Pasta box,Cook minutes for this shape and a running timer,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,4,5,4,6,8,3,5,7,53.8,7.5,27.99,64,3.5,8,36,74,14.3
+3294,698,Rice bag,Cups remaining and water ratio for this rice,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,4,5,4,6,7,3,5,7,53.8,7.5,27.99,64,3.5,8,36,68,14.3
+3309,700,Soda can,Can temperature and a cold-enough indicator,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,4,6,2,7,8,2,4,7,53.8,7.5,29.99,66,6.9,11,8,79,13.3
+3360,704,Store egg carton,Pack date and days of freshness left,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,4,6,3,6,8,4,5,6,53.3,9.0,34.99,65,5.7,10,25,79,11.4
+3413,3302,Toddler snack cup,Refills today and grams eaten,Food packaging,Pantry,original,Daily,Pocket,Food contact,3,4,6,7,5,3,4,5,53.1,6.5,23.99,63,6.2,8,10,51,12.5
+3600,731,Hot sauce bottle,Scoville rating and drops dispensed onto this dish,Food packaging,Kitchen,original,Weekly,Pocket,Food contact,3,6,4,6,9,3,5,7,52.4,7.5,28.99,65,7.3,10,19,85,10.3
+3623,732,Beer bottle,Bottling date and bottle temperature,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,4,7,2,7,8,3,4,4,52.2,7.5,30.99,67,6.9,11,8,84,12.9
+3624,733,Frozen meal box,Cook minutes for this meal and months in the freezer,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,4,5,3,6,8,3,5,7,52.2,9.0,33.99,64,5.7,10,25,74,11.8
+3820,3221,Bagel bag,Days since baking and bag sealed or open,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3824,3244,Beer can six-pack ring,Cans remaining in the ring and their temperature,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,7,5,3,4,5,51.1,7.5,27.99,64,4.1,7,25,51,10.7
+3834,3397,Champagne stopper,Days since opening and pressure held under the stopper,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,7,5,3,4,5,51.1,8.5,30.99,63,5.7,8,32,51,9.7
+3838,3230,Coffee filter box,Filters remaining in the box,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3841,3224,Cracker sleeve,Days since the sleeve was opened,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3849,3228,Granola jar,Servings remaining in the jar,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3850,3335,Grape bag,Days since purchase and bag temperature,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,13,51,11.1
+3856,3337,Herb bunch tie,Days since picking and stems in water or dry,Food packaging,Pantry,original,Daily,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,51.1,7.5,26.99,62,4.1,7,13,51,11.1
+3857,3260,Hot sauce cap,Drops dispensed today and heat rating,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,7,5,3,4,5,51.1,8.5,30.99,63,5.7,8,32,51,9.7
+3866,768,Maple syrup bottle,Milliliters poured this serving and grams of sugar in it,Food packaging,Kitchen,original,Weekly,Pocket,Food contact,3,5,4,6,8,3,5,7,51.1,7.5,27.99,64,7.3,10,19,74,10.7
+3868,3227,Oatmeal canister,Servings remaining and months since opening,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3872,3289,Pasta bag clip,Servings remaining in the bag,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3876,3312,Popsicle box,Pops remaining in the box,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,7,5,3,4,5,51.1,7.5,27.99,64,4.1,7,25,51,10.7
+3878,3290,Ramen packet box,Packs remaining in the box,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,7,5,3,4,5,51.1,8.5,30.99,63,5.7,8,32,51,9.7
+3886,3366,Snack bag clip,Days open and clip closed tight or loose,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+3890,3345,Tomato basket,Ripe fruit ready today and days until the rest,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,6,6,5,3,4,5,51.1,8.5,30.99,63,5.7,8,16,51,9.7
+4035,786,Cookie package,Cookies remaining in the package,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,3,5,3,6,9,2,5,7,50.4,6.0,22.99,65,4.7,9,11,80,13.0
+4054,3283,Canned tomato can,Expiry date and months remaining,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,5,5,50.2,8.5,30.99,63,5.7,8,32,51,9.7
+4055,3284,Canned tuna can,Expiry date and cans of this kind in the pantry,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,5,5,50.2,8.5,30.99,63,5.7,8,32,51,9.7
+4073,793,Peanut butter jar,Servings remaining and a stir-before-use prompt,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,3,5,4,6,8,2,5,7,50.0,7.5,27.99,64,3.5,8,36,74,10.7
+4339,3377,Kefir grains jar,Hours fermenting and the strain-by time,Food packaging,Pantry,original,Daily,Handheld,Food contact,3,4,5,6,5,3,4,5,49.6,9.0,31.99,62,6.2,9,16,51,9.4
+4579,3271,Baking soda tin,Months since opening and a fizz-test reminder,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4581,3305,Bird seed bag,Scoops remaining in the bag,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4582,3391,Bulk rice sack,Kilograms remaining and weeks of supply,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4584,3273,Chocolate chip bag,Cups remaining in the bag,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4585,3346,Citrus mesh bag,Fruit remaining in the bag and soft fruit detected,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4587,3347,Coconut water carton,Days since opening against a 3-day limit,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
+4588,3264,Cooking spray can,Seconds of spray remaining and nozzle clear or blocked,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4591,3349,Drink pouch,Pouches remaining in the box,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4593,3297,Energy gel pack,Gels remaining for the race and the time the next is due,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4595,3389,Flour sack,Kilograms remaining in the sack,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4598,3254,Honey bear bottle,Honey crystallized or liquid and grams remaining,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4599,3233,Hot cocoa canister,Servings remaining in the canister,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4600,3253,Jelly jar lid,Days since the jar was opened and lid tight or loose,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4601,3239,Kombucha bottle,Days since opening and pressure in the bottle,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
+4602,3280,Lentil bag,Cups remaining and cooking minutes for this lentil type,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4608,3293,Nut jar,Servings remaining and a rancidity warning from storage time,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4612,3252,Pesto jar,Days since opening and oil layer covering the surface or not,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
+4613,3341,Potato sack,Days in storage and sprouting risk from temperature and light,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4615,3296,Protein bar box,Bars remaining in the box,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4616,3279,Quinoa bag,Cups remaining and the water ratio for cooking,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4618,3353,Smoothie pack,Date frozen and blend-by month,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,6,6,5,3,4,5,49.1,7.5,26.99,62,4.1,7,25,51,11.1
+4619,3255,Syrup jug,Days since opening and surface mold check,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4623,3265,Vegetable oil jug,Liters remaining and months since the jug was opened,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,6,6,5,3,4,5,49.1,8.5,30.99,63,5.7,8,32,51,9.7
+4624,824,Yogurt cup,Days until the expiry date and cup temperature,Food packaging,Kitchen,original,Daily,Pocket,Cold / fridge,3,5,3,6,7,3,4,6,49.1,7.0,25.99,64,6.3,10,8,68,11.5
+5084,3398,Liquor shelf,Bottles on the shelf running low,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5088,3232,Loose leaf tea pouch,Grams remaining and months since opening,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5124,3364,Party ice bag,Ice remaining in percent,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5132,3375,Pickle brine jar,Days in the brine and brine reused count,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5186,3266,Sesame oil bottle,Months since opening and storage temperature,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5219,3373,Sourdough discard jar,Days in the refrigerator and jar weight,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5220,3261,Soy sauce cap,Sodium per dash and dashes dispensed,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5250,870,Tea box,Bags remaining and steep minutes for this tea,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,5,6,7,2,5,5,47.6,7.0,24.99,62,3.0,7,36,63,12.0
+5251,3395,Tea chest,Bags remaining by type,Food packaging,Pantry,original,Weekly,Handheld,Food contact,3,4,5,6,5,3,4,5,47.6,9.0,31.99,62,6.2,9,32,51,9.4
+5537,890,Sugar canister,Grams of sugar remaining,Food packaging,Kitchen,original,Weekly,Handheld,Dry indoor,3,4,5,6,7,2,4,5,46.4,7.0,24.99,62,3.0,7,36,63,12.0
+6536,3355,Wine cork bag,Corks collected this month,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,4,6,7,4,2,3,4,44.9,8.5,30.99,63,5.7,8,32,44,6.5
+6599,915,Candy bar wrapper,"Energy in kilojoules and sugar in grams, in large type",Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,2,5,2,6,9,1,4,7,44.0,6.5,23.99,63,5.2,10,11,80,8.3
+6621,3370,Travel cereal bowl lid,Milk compartment sealed and minutes since filling,Food packaging,Pantry,original,Daily,Pocket,Food contact,2,3,5,7,4,2,3,4,44.0,7.0,24.99,62,6.8,9,10,39,8.0
+7794,929,Gum pack,Pieces remaining in the pack,Food packaging,Kitchen,original,Daily,Pocket,Dry indoor,2,4,3,6,9,1,4,6,42.9,6.0,21.99,63,4.7,9,11,75,9.1
+7960,3340,Apple bag,Apples remaining and pack date,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
+7983,3393,Cereal dispenser knob,Servings poured today and level left,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
+7989,3400,Cocktail cherry jar,Cherries remaining and date opened,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,7,4,2,3,4,42.0,9.0,31.99,62,6.2,9,32,39,6.3
+7990,3358,Coffee creamer cup bowl,Creamer cups remaining and earliest expiry,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
+7993,3361,Condiment packet drawer,Packets by type and earliest expiry,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,7,4,2,3,4,42.0,9.0,31.99,62,6.2,9,32,39,6.3
+8006,3295,Jerky bag,Pieces remaining and days since opening,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,7,4,2,3,4,42.0,9.0,31.99,62,6.2,9,32,39,6.3
+8009,3360,Ketchup pump bottle,Pumps remaining and date filled,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
+8032,3223,Pretzel tub,Servings remaining and lid sealed or open,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
+8042,3359,Sugar packet caddy,Packets remaining of each kind,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,5,6,4,2,3,4,42.0,9.0,30.99,61,6.2,9,16,39,6.5
+8100,954,Pickle jar,Brine level and date packed,Food packaging,Kitchen,original,Weekly,Handheld,Cold / fridge,2,4,4,5,8,2,4,6,41.6,8.5,29.99,62,5.2,9,25,69,6.7
+8550,3363,Paper cup sleeve stack,Sleeves left and cup size,Food packaging,Pantry,original,Daily,Handheld,Food contact,2,3,4,6,4,2,3,4,40.4,9.5,32.99,61,6.8,10,16,39,6.1
+8638,3371,Salad shaker cup,Minutes since dressing was added,Food packaging,Pantry,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8811,3294,Dried fruit pouch,Servings left and reseal closed,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8812,3352,Drink mix canister,Scoops left in the canister,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8822,3343,Garlic net,Days stored and sprouting check,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8832,3348,Juice concentrate can,Pitchers the can still makes,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
+8834,3402,Lemon juice bottle,Days since opening and use-by date,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
+8838,3256,Mustard bottle,Days open and amount left,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
+8842,3342,Onion bag,Days stored and onions left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8845,3292,Popcorn kernel jar,Batches left in the jar,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8847,3275,Powdered sugar bag,Cups left in the bag,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8849,3257,Relish jar,Days since opening and spoonfuls left,Food packaging,Pantry,original,Weekly,Handheld,Cold / fridge,2,3,5,6,4,2,3,4,40.0,8.0,27.99,61,4.6,8,25,39,7.1
+8850,3268,Salt canister,Grams left and pour spout open,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8857,3354,Sports drink powder,Bottles the tub still makes,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8860,3390,Sugar sack,Kilograms left in the sack,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,5,6,4,2,3,4,40.0,9.0,30.99,61,6.2,9,32,39,6.5
+8959,3399,Bar tool cup,Tools present of the bar set,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9025,3277,Breadcrumb canister,Cups left and date filled,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9029,3392,Bulk bin scoop,Weight scooped this serve,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9052,3381,Canning ring,Jars sealed in this batch,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9134,3276,Cornstarch box,Grams left and date opened,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9154,3362,Cutlery packet bin,Sets left in the bin,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9245,3262,Fish sauce bottle,Days open and milliliters left,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9432,3403,Lime squeezer bag,Limes left and days since bought,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9461,3387,Milk crate,Bottles inside and crate weight,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9497,3401,Olive brine jar,Olives left and brine level,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9534,3269,Pepper refill bag,Grams left and mill fills remaining,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9619,3386,Reusable produce bag,Uses and wash due,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9801,3263,Vinegar bottle,Milliliters left and vinegar strength,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1
+9838,3378,Yogurt culture jar,Incubation hours elapsed and temperature,Food packaging,Pantry,original,Weekly,Handheld,Food contact,2,3,4,6,4,2,3,4,38.4,9.5,32.99,61,6.8,10,32,39,6.1

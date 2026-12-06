@@ -43,7 +43,8 @@ def stop():
     if os.name != "nt":
         return
     try:
-        open(out("power_guard.stop"), "w").write("stop")
+        with open(out("power_guard.stop"), "w", encoding="utf-8") as f:
+            f.write("stop")
     except OSError:
         pass
     _run_task(OFF)
@@ -52,6 +53,7 @@ def stop():
 def status():
     try:
         import json
-        return json.load(open(out("power_guard.json")))
+        with open(out("power_guard.json"), encoding="utf-8") as f:
+            return json.load(f)
     except Exception:
         return None

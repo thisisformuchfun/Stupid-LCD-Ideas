@@ -55,20 +55,54 @@ def schema(cats):
     return {"type": "object", "properties": {"ideas": {"type": "array", "items": item}}, "required": ["ideas"]}
 
 
+_SEED = {"k": None, "v": None}
+
+
 def seed_items():
-    return jload(data("seed_items.json"))
+    """The 10,000 hand-written ideas, with the Dec 5 rewrite laid over them (data/ideas_v4.jsonl: one line per idea, id, name,
+    concept; an idea not in the file yet keeps its original text). ideas.rewrite: false in config.yaml gives the original list."""
+    import os, json, copy
+    p0, p1 = data("seed_items.json"), data("ideas_v4.jsonl")
+    on = bool(cfg()["ideas"].get("rewrite", True)) and os.path.exists(p1)
+    key = (os.path.getmtime(p0), os.path.getmtime(p1) if on else 0)
+    if _SEED["k"] != key:
+        items = jload(p0)
+        if on:
+            by = {int(x["id"]): x for x in items}
+            with open(p1, encoding="utf-8") as f:
+                for ln in f:
+                    ln = ln.strip()
+                    if not ln:
+                        continue
+                    try:
+                        r = json.loads(ln); x = by.get(int(r["id"]))
+                    except (ValueError, KeyError, TypeError):
+                        continue
+                    if not x or not r.get("concept"):
+                        continue
+                    if r.get("name") and norm_name(r["name"]) != norm_name(x["name"]):
+                        x["was"] = x["name"]; x["name"] = ascii_clean(r["name"]); x["renamed"] = True
+                    x["concept"] = ascii_clean(r["concept"]); x["rw"] = True
+                    for k in "UWFMASRN":
+                        if isinstance(r.get(k), int) and 1 <= r[k] <= 9:
+                            x[k] = r[k]
+        _SEED["k"], _SEED["v"] = key, items
+    return copy.deepcopy(_SEED["v"])
 
 
 class Deduper:
     def __init__(self, items, ratio):
         self.ratio = ratio
         self.exact = set()
+        self.concepts = set()                              # screen jobs already on the list (ideajudge: no two ideas with the same one)
         self.bycat = defaultdict(list)
         for it in items:
             self.add(it)
 
     def add(self, it):
         n = norm_name(it["name"]); self.exact.add(n); self.bycat[it["cat"]].append(n)
+        if it.get("concept"):
+            self.concepts.add(norm_name(it["concept"]))
 
     def dupe(self, it):
         n = norm_name(it["name"])
@@ -108,7 +142,7 @@ def clean_idea(x, cats):
 
 
 def run(limit=None):
-    c = cfg()["ideas"]; oc = cfg()["ollama"]
+    c = cfg()["ideas"]; oc = cfg().get("ollama") or {"url": "(retired)", "idea_model": None}
     seed = seed_items()
     cats = sorted({i["cat"] for i in seed})
     newp = out("ideas", "new.jsonl")

@@ -1,140 +1,140 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-82,2269,SPF stick,Last application and 2-hour reapply countdown,Beauty and grooming,Vanity,original,Many times a day,Pocket,Dry indoor,7,8,7,7,6,6,5,6,78.4,4.0,16.99,68,2.5,4,5,77,41.2
-84,2301,Sunscreen tube for kids,Reapply countdown at the pool,Beauty and grooming,Vanity,original,Many times a day,Pocket,Outdoor / UV,7,8,7,7,6,6,5,6,78.4,6.5,26.99,67,5.7,6,4,77,25.9
-883,2245,Dry shampoo can,Sprays left and days since last wash,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,7,7,5,5,4,5,64.9,4.0,15.99,66,2.5,4,11,61,31.3
-1175,2196,Makeup bag,Products expiring soon and what is missing for tomorrow,Beauty and grooming,Vanity,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,5,5,62.4,6.5,24.99,65,2.5,6,18,61,20.0
-1176,2319,Makeup expiration sticker set,Days left on each product it is stuck to,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,5,5,62.4,4.5,17.99,66,3.1,6,22,67,27.8
-1240,2300,Skincare routine tray,Step 1 to 6 checklist for tonight,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,7,6,4,4,5,62.2,4.5,17.99,66,3.1,6,11,67,27.8
-1349,2201,Eyeliner pencil,Sharpens left and 3-month bacteria warning,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,4,5,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1351,2197,Foundation bottle,Pumps left and shade match note,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1403,2333,Piercing aftercare spray,Cleanings today and healing day count,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1410,2219,Retinol tube,Nights used this week and sun-care reminder,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1413,2216,Serum dropper bottle,Drops left and vitamin C oxidation warning,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,4,5,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1422,2332,Tattoo aftercare balm tin,Days healed and lotion schedule,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1543,2277,Hair removal cream tube,Timer for safe removal time,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,4,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1552,2312,Lice comb,Combing session date and recheck in 7 days,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,4,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1593,2325,Salon color bowl,Developer mix ratio and processing timer,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,4,4,5,60.2,4.5,17.99,66,3.1,6,11,61,27.8
-1752,2293,Teeth whitening strips box,Days into the course and sensitivity check,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
-1881,2247,Hair dye kit box,Processing countdown and root regrowth weeks,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,4,4,5,58.2,4.5,17.99,66,3.1,6,22,61,27.8
-1972,2308,Wave brush,Strokes per session and 360 wave streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-2137,2235,Hair straightener heat mat,Cool-down time before packing,Beauty and grooming,Vanity,original,Daily,Pocket,High heat,4,5,6,6,5,5,4,5,57.3,8.0,29.99,64,8.7,9,6,56,13.3
-2330,2198,Concealer stick,Swipes left and expiry date,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2340,2271,Deodorant cap,Swipes left and reapply nudge,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2352,2214,Face wash pump,Washes left and morning-night streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2373,2262,Hand cream tube,Uses left and winter crack-warning,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2404,2291,Lipstick case,Swipes left and expiry,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2405,2202,Liquid eyeliner pen,Days open and dry-out estimate,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2415,2212,Makeup remover bottle,Removals left and skin-sleep streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2416,2209,Makeup sponge holder,Days since washed and replace after 30 uses,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2419,2217,Moisturizer jar,Days open and scoops left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2683,2328,Nail salon dust brush,Sanitized check per client,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2850,2323,Barber station drawer,Clipper oiled date and blade swap,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-3073,2285,Eyelash glue tube,Days since opened and drying warning,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3074,2286,False lash case,Wears left on this pair,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3109,2320,Makeup travel case,Items packed and missing,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3126,2225,Pimple patch tin,Patches left and hours on,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3146,2266,Self tanner bottle,Days since applied and fade forecast,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3179,2278,Wax strip pack,Strips left and regrowth weeks,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3181,2294,Whitening pen,Clicks left and shade progress,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3321,2314,Toenail clipper,Last trim date and ingrown risk,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3330,2279,Wax melt pot,Wax temp safe-to-apply band,Beauty and grooming,Vanity,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
-3340,2324,Salon cape clip,Client minutes in chair,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,5,6,5,3,4,5,53.6,5.0,18.99,64,3.6,7,11,56,21.1
-3466,2270,After-sun gel,Uses left and burn day count,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
-3480,2254,Clipper guard set,Last guard used and next trim day,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
-3505,2210,Makeup brush cup,Brush wash due dates per brush,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
-3627,2203,Brow pencil,Length left and reorder nudge,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,4,4,5,52.2,4.5,15.99,62,3.1,6,11,51,18.8
-3819,2272,Antiperspirant roll-on,Rolls left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3822,2251,Beard oil bottle,Drops left and beard care streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3826,2297,Blotting paper booklet,Sheets left and shine-check times,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3827,2261,Body lotion pump,Pumps left and dry-skin streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3828,2273,Body spray can,Sprays left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3829,2306,Bonnet,Nights worn and wash date,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3841,2307,Durag,Wave-session minutes,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3843,2218,Eye cream pot,Uses left and expiry,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3845,2259,Fragrance atomizer,Sprays left and scent of the day,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3849,2242,Hair clip claw,Hours worn and headache warning,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3850,2310,Hair growth oil,Nights applied and growth check,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3851,2244,Hair oil bottle,Drops left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3852,2249,Hair spray can,Sprays left and hold rating,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3859,2287,Lash serum tube,Nights applied streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3862,2206,Lip gloss tube,Uses left and expiry,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3865,2213,Micellar water bottle,Pads worth left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3872,2250,Pomade tin,Days left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3876,2329,Salon towel stack,Fresh towels left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3877,2207,Setting spray bottle,Sprays left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3878,2274,Shower gel tube,Washes left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-3880,2305,Silk pillowcase,Nights since washed,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
-4097,2303,Curling wand glove,Sessions and heat burn guard reminder,Beauty and grooming,Vanity,original,Weekly,Pocket,High heat,3,4,5,6,5,5,4,5,49.8,8.5,30.99,63,9.2,10,13,51,9.7
-4177,2199,Blush compact,Pans left and days since opened,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4196,2204,Brow gel tube,Days since opened and clump warning,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4251,2240,Detangling brush,Snags per brush and conditioner reminder,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4296,2263,Foot cream jar,Nightly streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4371,2282,Makeup mirror stand,Tilt angle preset and lighting tip,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4456,2326,Salon foil dispenser,Foils used per client,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4462,2311,Scalp massager,Massage time,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4469,2327,Shampoo bowl neck rest,Client neck-time and comfort tip,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4593,2276,Epsom salt bag,Soaks left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
-4605,2234,Nail glue tube,Uses left before it seals shut,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
-4606,2228,Nail polish remover bottle,Manicures left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
-4612,2233,Press-on nail box,Sets left and wear days,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
-4616,2248,Root touch-up compact,Days since touch-up,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
-4741,2257,Hair cutting scissors,Cuts since sharpened,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4763,2231,Manicure kit case,Tools present check and sterilize reminder,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4927,2211,Brush cleaning mat,Brushes washed tonight and dry time,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-4982,2229,Cuticle oil pen,Clicks left and nail growth week,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5006,2280,Epilator pouch,Sessions and regrowth weeks,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5009,2227,Eyebrow razor,Shaves left on blade,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5021,2316,Foot soak tub,Soak timer and water temp,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5067,2237,Hot roller set,Roller cool status and set time,Beauty and grooming,Vanity,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
-5211,2299,Skin care chill shelf,Products chilled and expiry dates,Beauty and grooming,Vanity,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
-5253,2267,Tanning mitt,Uses and wash reminder,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5314,2200,Eyeshadow palette,Most-used shades and hit-pan count,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,7,4,3,3,4,47.1,5.0,18.99,64,3.6,7,22,44,15.8
-5502,2221,Clay mask jar,Mask drying timer,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,3,4,46.7,4.5,15.99,62,3.1,6,22,51,18.8
-5512,2220,Sheet mask pouch,Mask time countdown,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,3,4,46.7,4.5,15.99,62,3.1,6,22,51,18.8
-5525,2256,Barber cape,Haircuts given at home,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,3,5,46.4,5.0,17.99,62,3.6,7,22,51,16.7
-6036,2309,Edge brush,Edges laid count,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,7,4,2,3,4,45.6,4.5,15.99,62,3.1,6,11,39,12.5
-6052,2223,Gua sha stone,Strokes per side and session streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,4,5,7,4,2,3,4,45.3,5.0,18.99,64,3.6,7,11,44,10.5
-6065,2246,Hair mask jar,Treatment timer,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,3,4,45.1,5.0,17.99,62,3.6,7,22,51,16.7
-6067,2317,Pedicure toe spreader,Polish dry time,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,3,4,45.1,5.0,17.99,62,3.6,7,22,51,16.7
-6604,2321,Compact mirror case,Touch-ups today,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
-6607,2222,Face roller,Roll strokes and chill time left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
-6613,2253,Mustache wax tin,Twirl hold hours,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
-7749,2252,Beard balm tin,Uses left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-7751,2265,Body oil bottle,Uses left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-7757,2284,Cotton swab tin,Swabs left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-7760,2298,Face mist bottle,Spritzes left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-7761,2243,Headband,Wears since washed,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-7762,2205,Lip liner,Length left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-7767,2208,Primer tube,Uses left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-7774,2258,Thinning shears,Cuts since sharpened,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,5,3,4,5,43.6,5.0,17.99,62,3.6,7,22,46,11.1
-7775,2215,Toner bottle,Swipes left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
-8004,2290,Highlighter compact,Swipes left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
-8016,2292,Lip mask jar,Nights used,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
-8023,2313,Nail clipper catcher,Clips caught and trim date,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,7,4,2,3,4,42.0,5.0,17.99,62,3.6,7,22,39,11.1
-8032,2239,Round brush,Blowout passes per section,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,5,2,3,4,42.0,5.0,17.99,62,3.6,7,11,46,11.1
-8038,2331,Spa headband,Client uses since wash,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
-8039,2330,Spa robe,Wears and wash,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
-8045,2283,Vanity tray,Daily products used,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
-8049,2241,Wide-tooth comb,Shower combing streak,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
-8079,2302,Hair accessory organizer,Pieces counted in and out,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,6,6,4,2,3,4,41.6,4.5,15.99,62,3.1,6,22,39,12.5
-8216,2288,Brow stencil card,Shape preset used,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8523,2232,Nail art stamper,Designs used and plate wear,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8797,2275,Bath oil bottle,Soaks left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8804,2315,Callus remover bottle,Treatments left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8807,2289,Contour kit,Pans left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8815,2334,Earring holder card,Pairs stored,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8824,2236,Hair curler clip,Hold time per curl,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8825,2238,Hair diffuser cap,Dry time estimate,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8826,2304,Hair rollers (foam),Roll-out time,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8827,2322,Hairbrush travel size,Last cleaned,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8835,2264,Lip scrub pot,Scrubs left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8836,2318,Manicure bowl,Soak timer,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8839,2230,Nail buffer block,Buff sides left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,5,2,3,4,40.0,5.0,17.99,62,3.6,7,22,46,11.1
-8840,2255,Neck duster brush,Haircut log date,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8841,2295,Nose strip box,Strips left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8856,2260,Solid perfume tin,Uses left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8861,2268,Sunless tan drops,Drops added this week,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8864,2226,Tweezer set,Plucks this session and sharpness wear,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
-8907,2224,Jade roller case,Chill time and session count,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,1,3,4,38.9,5.0,17.99,62,3.6,7,22,39,11.1
-9414,2281,Laser hair aftercare tub,Days of aftercare left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9583,2296,Pore strip tray,Uses this month,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+82,2269,SPF stick,Minutes since last application and reapply-now signal after two hours,Beauty and grooming,Vanity,original,Many times a day,Pocket,Dry indoor,7,8,7,7,6,6,5,6,78.4,4.0,16.99,68,2.5,4,5,77,41.2
+84,2301,Sunscreen tube for kids,Water-exposure minutes since application and a reapply reminder for swimming,Beauty and grooming,Vanity,original,Many times a day,Pocket,Outdoor / UV,7,8,7,7,6,6,5,6,78.4,6.5,26.99,67,5.7,6,4,77,25.9
+884,2245,Dry shampoo can,Sprays remaining in the can,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,7,7,5,5,4,5,64.9,4.0,15.99,66,2.5,4,11,61,31.3
+1177,2196,Makeup bag,Products inside that expire within 30 days,Beauty and grooming,Vanity,original,Daily,Handheld,Dry indoor,5,6,6,6,5,5,5,5,62.4,6.5,24.99,65,2.5,6,18,61,20.0
+1178,2319,Makeup expiration sticker set,Months remaining after opening for the product it is attached to,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,5,5,62.4,4.5,17.99,66,3.1,6,22,67,27.8
+1240,2300,Skincare routine tray,Steps completed tonight out of the routine,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,7,6,4,4,5,62.2,4.5,17.99,66,3.1,6,11,67,27.8
+1349,2201,Eyeliner pencil,Months since first use against a 3-month limit,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,4,5,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1351,2197,Foundation bottle,Pumps remaining and the shade code,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1397,2333,Piercing aftercare spray,Cleanings done today and days since the piercing,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1405,2219,Retinol tube,Nights used this week and a sunscreen reminder for the morning,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1410,2216,Serum dropper bottle,Days since opening and an oxidation warning from color,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,4,5,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1420,2332,Tattoo aftercare balm tin,Days since the tattoo and applications today,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1545,2277,Hair removal cream tube,Minutes remaining before the cream must be removed,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,4,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1553,2312,Lice comb,Date of the last combing and the recheck date seven days on,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,4,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1593,2325,Salon color bowl,Developer ratio mixed and processing minutes remaining,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,5,6,6,6,5,4,4,5,60.2,4.5,17.99,66,3.1,6,11,61,27.8
+1751,2293,Teeth whitening strips box,Day of the course and minutes left on the current strip,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1881,2247,Hair dye kit box,Processing minutes remaining and weeks since the last color,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,4,4,5,58.2,4.5,17.99,66,3.1,6,22,61,27.8
+1972,2308,Wave brush,Strokes this session and consecutive days brushed,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2137,2235,Hair straightener heat mat,Mat surface temperature and minutes until safe to pack,Beauty and grooming,Vanity,original,Daily,Pocket,High heat,4,5,6,6,5,5,4,5,57.3,8.0,29.99,64,8.7,9,6,56,13.3
+2333,2198,Concealer stick,Months since opening against the product's limit,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2343,2271,Deodorant cap,Applications remaining by weight,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2355,2214,Face wash pump,Washes remaining and used this morning and evening or not,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2375,2262,Hand cream tube,Applications remaining and uses today,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2406,2291,Lipstick case,Months since first use and the shade name,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2407,2202,Liquid eyeliner pen,Days since opening and a drying-out estimate,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2417,2212,Makeup remover bottle,Uses remaining and used tonight or not,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2418,2209,Makeup sponge holder,Uses since the sponge was washed against a replacement at 30,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2422,2217,Moisturizer jar,Days since opening and grams remaining,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2679,2328,Nail salon dust brush,Sanitized since the last client or not,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2850,2323,Barber station drawer,Date the clippers were oiled and blade changes this month,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3073,2285,Eyelash glue tube,Days since opening and a drying-out warning,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3074,2286,False lash case,Wears remaining on this pair,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3107,2320,Makeup travel case,Items packed out of the routine and those missing,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3124,2225,Pimple patch tin,Patches remaining and hours the current one has been on,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3143,2266,Self tanner bottle,Days since application and expected fade date,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3176,2278,Wax strip pack,Strips remaining and weeks since the last wax,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3180,2294,Whitening pen,Applications remaining and days into the course,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3322,2314,Toenail clipper,Date of the last trim and weeks since,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3331,2279,Wax melt pot,Wax temperature with a safe-to-apply band,Beauty and grooming,Vanity,original,Weekly,Pocket,High heat,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,9.2,10,13,56,12.5
+3340,2324,Salon cape clip,Minutes the client has been in the chair,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,4,5,5,6,5,3,4,5,53.6,5.0,18.99,64,3.6,7,11,56,21.1
+3466,2270,After-sun gel,Applications remaining and days since the burn,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3481,2254,Clipper guard set,"Guard last used, in millimeters, and the date of the trim",Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3507,2210,Makeup brush cup,Days since each brush was washed,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3627,2203,Brow pencil,Millimeters of pencil remaining and months since opening,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,4,4,5,52.2,4.5,15.99,62,3.1,6,11,51,18.8
+3819,2272,Antiperspirant roll-on,Roll-on remaining in percent and days until empty,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3822,2251,Beard oil bottle,Drops remaining and days used in a row,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3825,2297,Blotting paper booklet,Sheets remaining in the booklet,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3826,2261,Body lotion pump,Pumps remaining in the bottle and days until empty,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3827,2273,Body spray can,Can remaining in percent by weight,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3828,2306,Bonnet,Nights worn since washing and elastic stretch,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3843,2307,Durag,Minutes worn tonight and nights this week,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3845,2218,Eye cream pot,Uses remaining and months since opening,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3847,2259,Fragrance atomizer,Sprays remaining in the atomizer and the scent loaded,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3852,2242,Hair clip claw,Hours worn today and grip tension,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3853,2310,Hair growth oil,Nights applied this month and weeks into the routine,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3854,2244,Hair oil bottle,Drops remaining in the bottle,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3855,2249,Hair spray can,Can remaining by weight and sprays today,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3861,2287,Lash serum tube,Nights applied in a row,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3864,2206,Lip gloss tube,Applications remaining and months since opening,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3867,2213,Micellar water bottle,Uses remaining in pads and days since opening,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3875,2250,Pomade tin,Days of product remaining at current use,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3879,2329,Salon towel stack,Fresh towels remaining in the stack,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3880,2207,Setting spray bottle,Sprays remaining in the bottle and date opened,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3881,2274,Shower gel tube,Washes remaining in the tube,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+3884,2305,Silk pillowcase,Nights since the pillowcase was washed,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,6,6,5,3,4,5,51.1,4.5,15.99,62,3.1,6,11,51,18.8
+4099,2303,Curling wand glove,Glove on the hand or off while the wand is hot,Beauty and grooming,Vanity,original,Weekly,Pocket,High heat,3,4,5,6,5,5,4,5,49.8,8.5,30.99,63,9.2,10,13,51,9.7
+4184,2199,Blush compact,Product remaining in the pan and months since opening,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4199,2204,Brow gel tube,Months since opening and wand dry or clumping,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4254,2240,Detangling brush,Strokes this session and snags detected,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4295,2263,Foot cream jar,Nights applied in a row and grams remaining,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4376,2282,Makeup mirror stand,Tilt angle preset and magnification in use,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4460,2326,Salon foil dispenser,Foils dispensed for this client,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4464,2311,Scalp massager,Minutes of massage this session,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4474,2327,Shampoo bowl neck rest,Minutes the client has been at the bowl and water temperature,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4594,2276,Epsom salt bag,Soaks remaining in the bag and grams per bath,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
+4606,2234,Nail glue tube,Uses remaining and cap sealed or left open,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
+4607,2228,Nail polish remover bottle,Milliliters remaining and uses left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
+4614,2233,Press-on nail box,Sets remaining in the box and days the current set has been worn,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
+4617,2248,Root touch-up compact,Days since the last touch-up,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,4,5,49.1,4.5,15.99,62,3.1,6,22,51,18.8
+4735,2257,Hair cutting scissors,Cuts since sharpening,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4763,2231,Manicure kit case,Tools present in the case and sterilized since last use or not,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4929,2211,Brush cleaning mat,Brushes washed tonight and hours until dry,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4982,2229,Cuticle oil pen,Clicks remaining in the pen,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5003,2280,Epilator pouch,Sessions this month and weeks since the last,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5005,2227,Eyebrow razor,Shaves on this blade and cap on or off,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5020,2316,Foot soak tub,Foot soak minutes remaining and water temperature against a safe maximum,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5062,2237,Hot roller set,Rollers cool or still hot and minutes in the hair,Beauty and grooming,Vanity,original,Weekly,Pocket,High heat,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,9.2,10,13,51,9.7
+5204,2299,Skin care chill shelf,Products on the shelf and those past expiry,Beauty and grooming,Vanity,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
+5246,2267,Tanning mitt,Uses since washing and dry or still damp,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5314,2200,Eyeshadow palette,Months since opening and pans used up,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,7,4,3,3,4,47.1,5.0,18.99,64,3.6,7,22,44,15.8
+5502,2221,Clay mask jar,Minutes until the mask is dry and time to rinse,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,3,4,46.7,4.5,15.99,62,3.1,6,22,51,18.8
+5512,2220,Sheet mask pouch,Minutes of mask time remaining,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,6,6,5,3,3,4,46.7,4.5,15.99,62,3.1,6,22,51,18.8
+5525,2256,Barber cape,Haircuts given and date of the last,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,3,5,46.4,5.0,17.99,62,3.6,7,22,51,16.7
+6036,2309,Edge brush,Days since the brush was washed and bristle wear,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,7,4,2,3,4,45.6,4.5,15.99,62,3.1,6,11,39,12.5
+6052,2223,Gua sha stone,Strokes per side this session,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,4,5,7,4,2,3,4,45.3,5.0,18.99,64,3.6,7,11,44,10.5
+6065,2246,Hair mask jar,Minutes of treatment remaining,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,3,4,45.1,5.0,17.99,62,3.6,7,22,51,16.7
+6067,2317,Pedicure toe spreader,Minutes until the polish is dry,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,3,4,45.1,5.0,17.99,62,3.6,7,22,51,16.7
+6602,2321,Compact mirror case,Mirror opened today and powder remaining,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
+6605,2222,Face roller,Roller temperature and strokes this session,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
+6612,2253,Mustache wax tin,Grams remaining and hours of hold,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
+7749,2252,Beard balm tin,Uses remaining in the tin,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+7751,2265,Body oil bottle,Uses remaining in the bottle,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+7757,2284,Cotton swab tin,Swabs remaining in the tin,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+7760,2298,Face mist bottle,Spritzes remaining and bottle temperature,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+7761,2243,Headband,Wears since washing and elastic tension,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+7762,2205,Lip liner,Liner length remaining and sharpenings left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+7767,2208,Primer tube,Uses remaining in the tube,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+7774,2258,Thinning shears,Cuts since sharpening and tension screw setting,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,5,3,4,5,43.6,5.0,17.99,62,3.6,7,22,46,11.1
+7775,2215,Toner bottle,Applications remaining and days since opening,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,6,6,4,2,3,4,43.6,4.5,15.99,62,3.1,6,11,39,12.5
+8005,2290,Highlighter compact,Uses remaining and date opened,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8017,2292,Lip mask jar,Nights used and grams left,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8024,2313,Nail clipper catcher,Clippings held and date of the last trim,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,7,4,2,3,4,42.0,5.0,17.99,62,3.6,7,22,39,11.1
+8033,2239,Round brush,Passes per section and barrel temperature,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,5,2,3,4,42.0,5.0,17.99,62,3.6,7,11,46,11.1
+8038,2331,Spa headband,Client uses since washing,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8039,2330,Spa robe,Wears since washing and robe size,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8045,2283,Vanity tray,Products used today of the routine,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8049,2241,Wide-tooth comb,Days in a row of shower combing,Beauty and grooming,Vanity,original,Daily,Pocket,Dry indoor,2,3,5,6,4,2,3,4,42.0,5.0,17.99,62,3.6,7,11,39,11.1
+8079,2302,Hair accessory organizer,Pieces in the organizer and ones out,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,6,6,4,2,3,4,41.6,4.5,15.99,62,3.1,6,22,39,12.5
+8216,2288,Brow stencil card,Shape preset selected and uses,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8521,2232,Nail art stamper,Designs stamped and plate wear,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8797,2275,Bath oil bottle,Baths left in the bottle,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8804,2315,Callus remover bottle,Treatments left and minutes to leave on,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8807,2289,Contour kit,Shades used up and date opened,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8815,2334,Earring holder card,Pairs on the card,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8824,2236,Hair curler clip,Minutes held on this curl,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8825,2238,Hair diffuser cap,Estimated minutes to dry,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8826,2304,Hair rollers (foam),Time to take the rollers out,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8827,2322,Hairbrush travel size,Date the brush was last cleaned,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8835,2264,Lip scrub pot,Scrubs left in the pot,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8836,2318,Manicure bowl,Soak minutes left and water temperature,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8839,2230,Nail buffer block,Fresh sides left on the block,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,5,2,3,4,40.0,5.0,17.99,62,3.6,7,22,46,11.1
+8840,2255,Neck duster brush,Clients today and bristle wash due,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8841,2295,Nose strip box,Strips left in the box,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8856,2260,Solid perfume tin,Applications left and scent name,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8861,2268,Sunless tan drops,Drops added this week and bottle left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8864,2226,Tweezer set,Tweezers present and tip alignment,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,2,3,4,40.0,5.0,17.99,62,3.6,7,22,39,11.1
+8907,2224,Jade roller case,Roller temperature and sessions this week,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,5,6,4,1,3,4,38.9,5.0,17.99,62,3.6,7,22,39,11.1
+9413,2281,Laser hair aftercare tub,Days of aftercare left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9581,2296,Pore strip tray,Uses this month and strips left,Beauty and grooming,Vanity,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

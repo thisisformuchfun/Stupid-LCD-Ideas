@@ -13,6 +13,11 @@ Log: out\\voice\\setup.log (setup) and out\\voice\\worker.log (the worker). A fa
 
 config.yaml, voice: enabled (true), threads (4, CPU threads Kokoro may use), cache_mb (400), python (an interpreter that
 already has kokoro_onnx: skips steps 1 and 2), model_dir (where the two model files are).
+Vic and Penny have better voices than Kokoro can do: Chatterbox Nano (Resemble AI, MIT, 110M parameters) speaks their lines
+in the voice of a short clip, data\voices\vic.wav and penny.wav, also on the CPU (forge/clone_worker.py, its own environment
+.venv-voice2, weights in models/chatterbox-nano). The clips were designed from a description with OmniVoice; they are nobody's
+real voice. Put another clip of 6 to 15 s in their place and the booth changes voice. Missing or failing: Kokoro speaks their lines.
+
 Who sounds like what is CAST below: a Kokoro voice or a weighted blend of two, a speed and a pitch for the two booth
 voices and each of the 24 judges.
 """
@@ -25,10 +30,13 @@ FILES = [("kokoro-v1.0.onnx", REL + "kokoro-v1.0.onnx", 300_000_000), ("voices-v
 VER = "1"                              # part of every line's id: bump it to re-voice everything
 NOWIN = 0x08000000 | 0x00004000 if os.name == "nt" else 0      # CREATE_NO_WINDOW | BELOW_NORMAL_PRIORITY_CLASS
 
-# role: (voice or blend, speed, pitch). 28 English voices ship with Kokoro v1.0: af_/am_ American, bf_/bm_ British.
+# role: (voice or blend, speed, pitch, {extras}). Extras: prosody = take the melody from another voice and keep this one's sound;
+# hype = every full stop is said as an exclamation; tight = no pause inside a line is longer than this many seconds. 28 English voices ship with Kokoro v1.0: af_/am_ American, bf_/bm_ British.
 CAST = {
-    "announcer": ("am_onyx:0.6+am_fenrir:0.4", 0.98, 1.0),          # play-by-play
-    "analyst": ("af_heart", 1.08, 1.0),                             # the numbers
+    "announcer": ("am_onyx:0.6+am_fenrir:0.4", 1.18, 1.0, {"prosody": "am_fenrir", "hype": 1, "tight": 0.16}),     # Vic Voltage, play-by-play
+    "analyst": ("af_heart", 1.22, 1.0, {"prosody": "af_sarah", "tight": 0.16}),     # Penny Pixel, the comebacks and the numbers
+    "dj": ("am_eric:0.5+am_onyx:0.5", 1.08, 0.94, {"tight": 0.18}),      # Takeoff FM, the radio between the songs
+    "qwen": ("am_michael", 1.04, 1.0),                              # Qwen 4, the judge: plain and dry
     "pixel-peeper": ("bm_daniel", 0.95, 1.12),
     "captain-bezel": ("am_fenrir:0.5+bm_lewis:0.5", 0.95, 0.92),
     "rgb-inquisitor": ("bm_lewis:0.5+bm_george:0.5", 0.88, 0.85),
@@ -56,6 +64,12 @@ CAST = {
 }
 
 
+CLONE = {                              # tempo = faster at the same pitch; temp = how much each take varies
+    "announcer": {"ref": "vic.wav", "tempo": 1.0, "tight": 0.16, "temp": 0.8},
+    "analyst": {"ref": "penny.wav", "tempo": 1.0, "tight": 0.16, "temp": 0.8},
+}
+
+
 def conf():
     return cfg().get("voice") or {}
 
@@ -65,13 +79,34 @@ def enabled():
 
 
 def cast(role):
-    v, sp, pi = CAST.get(role) or CAST["announcer"]
-    return {"voice": v, "speed": sp, "pitch": pi, "lang": "en-gb" if v.startswith("b") else "en-us"}
+    v, sp, pi, *x = CAST.get(role) or CAST["announcer"]
+    c = {"voice": v, "speed": sp, "pitch": pi, "lang": "en-gb" if v.startswith("b") else "en-us"}
+    c.update(x[0] if x else {})
+    return c
 
 
 def line_id(role, text):
     c = cast(role)
-    return hashlib.sha1("|".join([VER, c["voice"], str(c["speed"]), str(c["pitch"]), text]).encode("utf-8")).hexdigest()[:20]
+    return hashlib.sha1("|".join([VER, c["voice"], str(c["speed"]), str(c["pitch"])] + ([c["accent"]] if c.get("accent") else []) + [f"{k}={c[k]}" for k in ("prosody", "hype", "tight") if c.get(k)] + [text]).encode("utf-8")).hexdigest()[:20]
+
+
+def clone_paths():
+    return (os.path.join(ROOT, ".venv-voice2", "Scripts" if os.name == "nt" else "bin", "python.exe" if os.name == "nt" else "python"),
+            os.path.join(ROOT, "models", "chatterbox-nano"))
+
+
+def clone(role):
+    """What the cloned voice needs for this role, or None: Kokoro speaks it."""
+    c = CLONE.get(role)
+    if not c or not conf().get("clone", True):
+        return None
+    p = os.path.join(ROOT, "data", "voices", c["ref"])
+    return dict(c, ref=p) if os.path.exists(p) else None
+
+
+def clone_id(c, text):
+    st = os.stat(c["ref"])
+    return hashlib.sha1("|".join(["nano1", str(st.st_size), str(int(st.st_mtime)), str(c["tempo"]), str(c["tight"]), str(c["temp"]), text]).encode("utf-8")).hexdigest()[:20]
 
 
 def vdir():
@@ -103,10 +138,12 @@ def base_py():
 
 
 class Booth:
+    lane = None
+
     def __init__(self):
-        self.state = "off"; self.note = ""; self.made = 0; self.failed = 0
+        self.state = "off"; self.note = ""; self.made = 0; self.new_made = 0; self.failed = 0; self.late = 0.0
         self.q = queue.PriorityQueue(); self.seq = 0; self.pending = {}; self.lock = threading.Lock()
-        self.proc = None; self.replies = queue.Queue(); self.jid = 0
+        self.proc = None; self.replies = queue.Queue(); self.jid = 0; self.worker_jobs = 0
 
     # ---------- what the server calls ----------
     def start(self):
@@ -114,27 +151,50 @@ class Booth:
             self.state = "off"; self.note = "voice.enabled is false"; return
         self.state = "setup"; self.note = "starting"
         threading.Thread(target=self._run, daemon=True).start()
+        if type(self) is Booth:
+            self.lane = CloneBooth(); self.lane.start()
 
     def status(self):
-        return {"state": self.state, "note": self.note, "queue": self.q.qsize(), "made": self.made, "failed": self.failed}
+        return {"state": self.state, "note": self.note, "queue": self.q.qsize(), "made": self.made, "failed": self.failed, "late": round(self.late, 1), "lane": self.lane.status() if self.lane else None}
 
-    def want(self, role, text, prio=5, make=True):
+    def want(self, role, text, prio=5, make=True, main=True):
         """The id of this line. Queues it for the worker unless it is already on disk (or make is False)."""
-        h = line_id(role, text)
+        if self.lane and self.lane.state == "ready" and clone(role):
+            return self.lane.want(role, text, prio, make, main)
+        h = self._id(role, text)
         if os.path.exists(wav_path(h)) or not make or self.state != "ready":
             return h
         with self.lock:
-            if h in self.pending or self.q.qsize() > 60:
+            if h in self.pending or self.q.qsize() > (24 if main else 2):
                 return h
-            self.pending[h] = threading.Event(); self.seq += 1
-            self.q.put((prio, self.seq, h, role, text))
+            self.pending[h] = threading.Event(); self.seq += 1        # the newest request first: what is on air now matters more than what was planned a minute ago
+            self.q.put((prio + (0 if main else 10), -int(time.time() / 2), self.seq, h, role, text, time.time()))
         return h
+
+    def can_serve(self, h):
+        return os.path.exists(wav_path(h)) or h in self.pending or bool(self.lane and h in self.lane.pending)
+
+    def _id(self, role, text):
+        return line_id(role, text)
+
+    def _job(self, role, text):
+        return cast(role)
+
+    def _args(self):
+        return [venv_py(), os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice_worker.py"),
+                os.path.join(model_dir(), FILES[0][0]), os.path.join(model_dir(), FILES[1][0]), str(int(conf().get("threads", 4)))]
 
     def wait(self, h, timeout=8.0):
         """True once /voice/<h>.wav can be served. Waits for a line that is queued or being made."""
         p = wav_path(h)
         if os.path.exists(p):
+            try:
+                os.utime(p, None)                              # touch mtime for true LRU cache pruning
+            except OSError:
+                pass
             return True
+        if self.lane and h in self.lane.pending:
+            return self.lane.wait(h, timeout)
         ev = self.pending.get(h)
         if ev is None or self.state != "ready":
             return False
@@ -200,11 +260,11 @@ class Booth:
 
     def _spawn(self):
         self._stop()
-        args = [venv_py(), os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice_worker.py"),
-                os.path.join(model_dir(), FILES[0][0]), os.path.join(model_dir(), FILES[1][0]), str(int(conf().get("threads", 4)))]
-        self.replies = queue.Queue()
-        self.proc = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=open(os.path.join(vdir(), "worker.log"), "a"),
-                                     text=True, encoding="utf-8", bufsize=1, cwd=ROOT, creationflags=NOWIN)
+        args = self._args()
+        self.replies = queue.Queue(); self.worker_jobs = 0
+        with open(os.path.join(vdir(), "worker.log"), "a", encoding="utf-8") as lf:
+            self.proc = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=lf,
+                                         text=True, encoding="utf-8", bufsize=1, cwd=ROOT, creationflags=NOWIN)
         pr, rq = self.proc, self.replies
 
         def reader():
@@ -218,20 +278,42 @@ class Booth:
                 pass
             rq.put({"dead": True})
         threading.Thread(target=reader, daemon=True).start()
-        first = self.replies.get(timeout=300)                 # the model load
-        if not first.get("ready"):
-            raise RuntimeError("voice worker did not start (out\\voice\\worker.log)")
+        try:
+            first = self.replies.get(timeout=300)                 # the model load
+            if not first.get("ready"):
+                raise RuntimeError("voice worker did not start (out\\voice\\worker.log)")
+        except Exception:
+            self._stop()
+            raise
+
+    def close(self):
+        for b in (self.lane, self):
+            if b:
+                b._stop()
 
     def _stop(self):
         pr, self.proc = self.proc, None
-        if pr and pr.poll() is None:
+        if pr:
             try:
-                pr.kill()
+                if pr.stdin:
+                    pr.stdin.close()
+            except Exception:
+                pass
+            if pr.poll() is None:
+                try:
+                    pr.kill()
+                    pr.wait(timeout=3)
+                except Exception:
+                    pass
+            try:
+                if pr.stdout:
+                    pr.stdout.close()
             except Exception:
                 pass
 
     def _prune(self):
         cap = int(conf().get("cache_mb", 400)) * 2 ** 20
+        cutoff = time.time() - 120                            # never evict a WAV that was just served or queued
         try:
             fs = [(e.stat().st_mtime, e.stat().st_size, e.path) for e in os.scandir(vdir()) if e.name.endswith(".wav")]
         except OSError:
@@ -239,12 +321,14 @@ class Booth:
         tot = sum(s for _, s, _ in fs)
         if tot <= cap:
             return
-        for _, s, p in sorted(fs):
+        for mt, s, p in sorted(fs):
+            if mt >= cutoff:
+                continue
             try:
                 os.remove(p); tot -= s
             except OSError:
                 pass
-            if tot <= cap * 0.75:
+            if tot <= cap * 0.78:
                 break
 
     def _run(self):
@@ -254,6 +338,7 @@ class Booth:
                 self.state = "ready"; self.note = ""; self._log("voice booth ready")
                 break
             except Exception as e:
+                self._stop()
                 self.state = "error"; self.note = str(e)[:160]; self._log("setup failed: " + str(e)[:300])
                 with self.lock:                               # nothing can be made: let the waiters go
                     for ev in self.pending.values():
@@ -267,13 +352,15 @@ class Booth:
                 time.sleep(1800)
         self._prune(); fails = 0
         while True:
-            prio, _, h, role, text = self.q.get()
-            ev = self.pending.get(h); ok = os.path.exists(wav_path(h))
-            if not ok:
+            *_, h, role, text, asked = self.q.get()
+            ev = self.pending.get(h); existed = os.path.exists(wav_path(h)); ok = existed
+            if not ok and time.time() - asked > 45:               # nobody waits for it any more
+                pass
+            elif not ok:
                 try:
-                    if self.proc is None or self.proc.poll() is not None:
+                    if self.proc is None or self.proc.poll() is not None or self.worker_jobs >= 2000:
                         self._spawn()
-                    self.jid += 1; job = dict(cast(role), id=self.jid, text=text, out=wav_path(h))
+                    self.jid += 1; job = dict(self._job(role, text), id=self.jid, text=text, out=wav_path(h))
                     self.proc.stdin.write(json.dumps(job) + "\n"); self.proc.stdin.flush()
                     while True:
                         ans = self.replies.get(timeout=90)
@@ -284,15 +371,45 @@ class Booth:
                     ok = bool(ans.get("ok"))
                     if not ok:
                         self._log(f"line failed ({role}): {ans.get('err')}", "worker.log")
+                    else:
+                        self.worker_jobs += 1; self.new_made += 1
                     fails = 0
                 except Exception as e:
                     self._log(f"worker problem: {str(e)[:200]}", "worker.log"); self._stop(); fails += 1
                     if fails >= 3:
-                        self.note = "worker keeps failing (out\\voice\\worker.log)"; time.sleep(120); fails = 0
-            self.made += ok; self.failed += (not ok)
+                        self.note = "worker keeps failing (out\\voice\\worker.log)"
+                        with self.lock:
+                            for pev in self.pending.values():
+                                pev.set()
+                            self.pending.clear()
+                        st0 = self.state
+                        if type(self) is not Booth:
+                            self.state = "error"                  # Kokoro takes over for two minutes
+                        time.sleep(120); fails = 0; self.state = st0
+            self.made += ok; self.failed += (not ok); self.late = time.time() - asked
             with self.lock:
                 self.pending.pop(h, None)
             if ev:
                 ev.set()
-            if self.made and self.made % 300 == 0:
+            if self.new_made and self.new_made % 50 == 0 and not existed:
                 self._prune()
+
+
+class CloneBooth(Booth):
+    """The second worker: Vic and Penny through Chatterbox Nano. Not ready or broken means the first one speaks for them."""
+    def _id(self, role, text):
+        return clone_id(clone(role), text)
+
+    def _job(self, role, text):
+        return clone(role)
+
+    def _args(self):
+        py, md = clone_paths()
+        return [py, os.path.join(os.path.dirname(os.path.abspath(__file__)), "clone_worker.py"), md, str(int(conf().get("clone_threads", 5)))]
+
+    def _setup(self):
+        py, md = clone_paths()
+        if not (os.path.exists(py) and os.path.exists(os.path.join(md, "t3_nano_v1.safetensors")) and os.path.exists(os.path.join(md, "s3gen_meanflow.safetensors"))):
+            raise RuntimeError("no .venv-voice2 or models/chatterbox-nano: Kokoro speaks for Vic and Penny")
+        if not any(clone(r) for r in CLONE):
+            raise RuntimeError("no clips in data\voices, or voice.clone is false: Kokoro speaks for Vic and Penny")
