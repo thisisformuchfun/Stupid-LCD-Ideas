@@ -1,111 +1,111 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-177,4422,Bill payment folder,Bills due this week,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,6,5,6,74.4,4.0,16.99,68,2.5,4,22,77,41.2
-182,4430,Passport sleeve,Expiry countdown and 6-month travel rule,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,6,5,6,74.4,4.0,16.99,68,2.5,4,22,77,41.2
-235,154,Cardboard shipping box,"Contents, handling temp and drop/shock log",Mail and paper goods,Mail and paper,original,Daily,Handheld,Dry indoor,6,7,5,7,8,6,7,7,72.9,7.0,28.99,67,3.0,7,18,84,20.7
-279,184,Shipping label,Live tracking status on the label,Mail and paper goods,Mail and paper,original,Daily,Pocket,Dry indoor,6,7,5,7,8,6,6,7,71.8,5.0,20.99,68,3.6,7,11,84,28.6
-297,191,Bill envelope,Due date countdown,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,6,7,6,7,7,5,7,7,71.3,4.5,18.99,68,3.1,6,22,78,31.6
-304,192,Doorstep package,Delivered-at time and porch-temp for perishables,Mail and paper goods,Mail and paper,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,6,6,7,71.3,9.0,35.99,66,5.7,8,14,78,16.7
-411,247,Library card,Items out and due dates,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,6,7,6,6,7,6,6,7,69.3,4.5,17.99,66,3.1,6,22,78,33.4
-480,4495,Cash envelope (budget),Budget left this week,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
-538,289,Paper boarding pass,Gate changes and boarding time,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,6,7,6,7,7,4,6,6,67.8,4.5,18.99,68,3.1,6,22,78,31.6
-657,4488,Boarding pass sleeve,Boarding time,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,4,6,66.7,4.5,18.99,68,3.1,6,22,72,31.6
-808,4466,Appointment card,Days until appointment,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,4,5,65.3,4.5,18.99,68,3.1,6,22,72,31.6
-917,4436,Lease folder,Lease end countdown,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,22,66,33.4
-923,4427,Tax document box,Forms received vs expected,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,22,66,33.4
-974,407,Event ticket,"Seat, countdown and gate info",Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,6,7,7,4,6,6,63.8,4.5,17.99,66,3.1,6,22,73,27.8
-994,416,Paper receipt,Return-by date countdown,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,5,7,8,4,6,7,63.6,5.0,19.99,66,3.6,7,22,79,25.0
-1019,4473,Day planner,Tasks done today,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1049,4421,Mail sorter tray,"Bills, junk, keep counts",Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
-1092,4474,To-do pad,Items done,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1137,434,Tax folder,Filing deadline countdown,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,5,6,6,5,6,7,62.7,5.0,19.99,66,3.6,7,22,67,25.0
-1235,450,Padded mailer,Shock and temp log in transit,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,4,6,7,6,6,7,62.2,5.5,20.99,65,4.1,8,22,73,23.8
-1326,4452,Birthday card list,Next birthday to mail,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
-1447,489,Loyalty punch card,Punches left to a free item,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,4,5,6,7,8,4,6,7,61.1,4.5,16.99,64,3.1,6,22,74,23.5
-1533,4423,Check book,Checks left and balance,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1540,4442,Gift card wallet,Balances and expiry,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1546,4429,Important papers folder,Docs expiring,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1549,4434,Insurance policy folder,Renewal dates,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1551,4492,Invoice book,Invoices unpaid,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1555,4438,Medical bills folder,Unpaid and appealed,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1567,4445,Return label,Return-by countdown,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1731,4459,Jury summons,Report date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
-1738,4490,Paper ticket (train),Departure countdown,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,6,5,4,5,59.3,4.5,17.99,66,3.1,6,22,67,27.8
-1750,4464,School form folder,Forms to sign,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
-1757,4487,Travel itinerary folder,Next leg countdown,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,6,5,4,5,59.3,4.5,17.99,66,3.1,6,22,67,27.8
-1829,4489,Visa document sleeve,Visa expiry,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-1899,4475,Bullet journal,Habit streaks,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-2357,4470,Flash card ring,Cards mastered,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2427,4472,Paper calendar (desk),Today's appointments,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2435,4497,Piggy bank slot,Coins saved toward goal,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-2497,4454,Thank-you note box,Notes owed,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-2538,625,Paper calendar page,Today highlighted automatically,Mail and paper goods,Mail and paper,original,Daily,Handheld,Dry indoor,4,5,5,6,6,3,5,6,56.0,7.0,25.99,64,3.0,7,18,62,15.4
-2768,4441,Coupon organizer,Coupons expiring this week,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,5,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
-2784,4437,Utility bill folder,Due date and usage trend,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,5,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
-3071,4457,Event ticket envelope,Event countdown,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3072,4426,Expense folder,Receipts not yet filed,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3106,4461,Library due slip,Due date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3118,4446,Package tracking slip,Expected delivery day,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3122,4463,Permission slip,Due date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3124,4494,Petty cash box,Cash left,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3132,4444,Rebate form,Mail-by deadline,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3133,4425,Receipt envelope,Receipts for taxes,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3157,4417,Stamp booklet,Stamps left and rate change,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3175,4439,Warranty card,Expiry,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3180,4455,Wedding invitation,RSVP deadline,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3326,4460,Voter registration card,Election date countdown,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3515,723,Paper map,You-are-here dot,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,4,6,5,6,8,3,5,4,52.7,5.0,19.99,66,3.6,7,22,79,20.0
-3547,4433,Will envelope,Last updated date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
-3670,750,Newspaper,Updated headline strip,Mail and paper goods,Mail and paper,original,Daily,Handheld,Dry indoor,3,5,4,6,8,2,6,6,51.8,7.5,27.99,64,3.5,8,18,74,10.7
-3707,4476,Diary lock,Days written,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3790,763,Coupon,Expires-in countdown,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,5,6,8,3,5,6,51.3,5.0,18.99,64,3.6,7,22,74,15.8
-4101,807,Envelope,Return-by date and contents summary on a flex strip,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,6,49.8,5.5,20.99,65,4.1,8,22,74,14.3
-4109,808,Greeting card (plain),Days until the occasion,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,4,6,7,3,5,6,49.8,5.5,20.99,65,4.1,8,22,68,14.3
-4141,4496,Allowance envelope,Kid money saved,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4320,4453,Holiday card list,Sent vs received,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4461,4456,Save-the-date magnet,Days until event,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4735,842,Gift tag,Open-on countdown,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,4,6,48.7,5.5,20.99,65,4.1,8,22,74,14.3
-4829,4432,Vital records box,Records present,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4872,854,Address book,Birthdays this week,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,3,5,6,47.8,7.5,27.99,64,3.5,8,36,62,10.7
-4885,863,Recipe card,Step timer,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,3,5,4,5,7,3,5,6,47.8,7.5,27.99,64,3.5,8,36,68,10.7
-4929,4467,Business card stack,Cards collected and follow-up,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-4937,4435,Car title envelope,Present check,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5044,4451,Greeting card box,Cards left by occasion,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5071,4469,Index card stack,Cards studied,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5094,4483,Magazine subscription card,Issues left,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5104,4465,Medical form clipboard,Forms done,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5123,4493,Paper ledger,Balance,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5171,4462,Report card envelope,Sign and return by,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5203,4428,Shred bin,Fill level and shred day,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5235,4443,Store credit slip,Expiry,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-7824,933,Magazine,Issue countdown,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,2,4,4,5,7,2,5,6,42.7,7.5,26.99,62,3.5,8,36,63,7.4
-7899,4480,Junk mail tray,Days to recycle,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-8098,953,Photo album,Years ago today,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,2,4,4,5,6,2,4,6,41.6,7.5,26.99,62,3.5,8,36,57,7.4
-8111,962,Sticky label maker tape,Label text update,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,2,4,6,41.6,5.5,19.99,63,4.1,8,22,57,10.0
-8217,4448,Bubble wrap roll,Feet left,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8257,4481,Catalog stack,Catalogs and unsubscribe reminder,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8280,4484,Comic subscription box,Issues waiting,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8487,4420,Letter opener,Letters opened,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8529,4482,Newspaper delivery bag,Days held,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8550,4486,Paper atlas,Trips planned,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8596,4450,Postcard stack,Cards to send,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8618,4458,Raffle ticket stub,Drawing date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8623,4491,Receipt spike,Receipts,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8760,4479,Wax seal kit (mail),Letters sealed,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8789,982,Gift bag,Gift-for name and occasion,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,5,40.2,5.5,19.99,63,4.1,8,22,69,10.0
-8792,985,Postcard,Days in transit,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,5,40.2,5.5,19.99,63,4.1,8,22,69,10.0
-8991,4431,Birth certificate folder,Copies,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9110,4498,Coin wrapper,Rolls filled,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9166,4424,Deposit slip book,Slips left,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9211,4419,Envelope box,Envelopes left,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9212,4478,Envelope moistener,Envelopes sealed,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9429,4477,Letter paper pad,Sheets left,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9444,4449,Mailing tube,Posters shipped,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9449,4440,Manual drawer,Manuals and model numbers,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9450,4485,Map folder,Maps,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9469,4499,Money order sleeve,Mailed date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9619,4418,Return address labels,Labels left,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9627,4468,Rolodex card,Contacts,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9670,4447,Shipping box (saved),Boxes saved by size,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9726,4471,Sticky tabs,Tabs used,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9853,1014,Gift wrap roll,Feet left,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,3,4,5,8,2,3,5,37.8,5.5,18.99,61,4.1,8,22,64,10.5
-9975,1044,Scrapbook,Event date,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,1,3,3,5,6,1,3,6,33.8,6.0,20.99,61,4.7,9,22,52,4.8
+177,4422,Bill payment folder,Bills due this week with amounts and the next due date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,6,5,6,74.4,4.0,16.99,68,2.5,4,22,77,41.2
+182,4430,Passport sleeve,Days until expiry and whether it meets the six-month rule for the trip,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,6,5,6,74.4,4.0,16.99,68,2.5,4,22,77,41.2
+235,154,Cardboard shipping box,"Contents, handling temperature range and the largest shock recorded in transit",Mail and paper goods,Mail and paper,original,Daily,Handheld,Dry indoor,6,7,5,7,8,6,7,7,72.9,7.0,28.99,67,3.0,7,18,84,20.7
+279,184,Shipping label,Current tracking status and expected delivery day,Mail and paper goods,Mail and paper,original,Daily,Pocket,Dry indoor,6,7,5,7,8,6,6,7,71.8,5.0,20.99,68,3.6,7,11,84,28.6
+297,191,Bill envelope,"Amount due, due date and days remaining",Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,6,7,6,7,7,5,7,7,71.3,4.5,18.99,68,3.1,6,22,78,31.6
+304,192,Doorstep package,Time delivered and package temperature for perishables,Mail and paper goods,Mail and paper,original,Daily,Handheld,Outdoor / UV,6,7,6,6,7,6,6,7,71.3,9.0,35.99,66,5.7,8,14,78,16.7
+411,247,Library card,"Items checked out, the next due date and holds ready for pickup",Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,6,7,6,6,7,6,6,7,69.3,4.5,17.99,66,3.1,6,22,78,33.4
+480,4495,Cash envelope (budget),Cash left in this category and days until the budget resets,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+538,289,Paper boarding pass,"Gate, boarding time and any change since the pass was printed",Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,6,7,6,7,7,4,6,6,67.8,4.5,18.99,68,3.1,6,22,78,31.6
+657,4488,Boarding pass sleeve,"Seat number and zone, readable without unfolding the pass",Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,4,6,66.7,4.5,18.99,68,3.1,6,22,72,31.6
+808,4466,Appointment card,Days and hours until the appointment and the clinic address,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,4,5,65.3,4.5,18.99,68,3.1,6,22,72,31.6
+917,4436,Lease folder,Days until the lease ends and the notice-to-vacate deadline,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,22,66,33.4
+923,4427,Tax document box,Forms received out of those expected this tax year,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,22,66,33.4
+974,407,Event ticket,"Seat, entry gate and time until doors open",Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,6,7,7,4,6,6,63.8,4.5,17.99,66,3.1,6,22,73,27.8
+994,416,Paper receipt,Days remaining to return the purchase,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,5,7,8,4,6,7,63.6,5.0,19.99,66,3.6,7,22,79,25.0
+1023,4473,Day planner,Tasks completed today out of those planned,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1053,4421,Mail sorter tray,"Items in the bills, keep and recycle slots",Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1094,4474,To-do pad,Items checked off out of the list on the page,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1137,434,Tax folder,Days until the filing deadline and documents still missing,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,5,6,6,5,6,7,62.7,5.0,19.99,66,3.6,7,22,67,25.0
+1235,450,Padded mailer,Peak shock and temperature range recorded in transit,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,5,6,4,6,7,6,6,7,62.2,5.5,20.99,65,4.1,8,22,73,23.8
+1326,4452,Birthday card list,Next birthday card to mail and its send-by date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1448,489,Loyalty punch card,Punches earned and punches remaining to the free item,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,4,5,6,7,8,4,6,7,61.1,4.5,16.99,64,3.1,6,22,74,23.5
+1535,4423,Check book,Checks remaining and the number of the next check,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1542,4442,Gift card wallet,Balance and expiry date of each card inside,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1548,4429,Important papers folder,Documents inside that expire within a year and the nearest date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1550,4434,Insurance policy folder,Renewal date of each policy and the next premium due,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1552,4492,Invoice book,"Invoices issued, unpaid count and the oldest unpaid date",Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1556,4438,Medical bills folder,"Bills unpaid, bills under appeal and the next due date",Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1566,4445,Return label,Days remaining to send the return and the carrier drop-off deadline,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1732,4459,Jury summons,"Report date, time and courtroom",Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1739,4490,Paper train ticket,Minutes until departure and the platform,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,6,5,4,5,59.3,4.5,17.99,66,3.1,6,22,67,27.8
+1749,4464,School form folder,Forms awaiting a signature and the nearest return date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1756,4487,Travel itinerary folder,"Next leg, its departure time and confirmation code",Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,6,6,6,5,4,5,59.3,4.5,17.99,66,3.1,6,22,67,27.8
+1829,4489,Visa document sleeve,Visa expiry date and entries remaining,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1899,4475,Bullet journal,Habits checked off today and the longest current streak,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2360,4470,Flash card ring,Cards mastered out of the ring,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2430,4472,Paper desk calendar,Today's appointments and the next one,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2437,4497,Piggy bank slot,Coins saved and amount remaining to the goal,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2499,4454,Thank-you note box,Notes still to write and to whom,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2538,625,Paper calendar page,Today's date highlighted and the day's entries,Mail and paper goods,Mail and paper,original,Daily,Handheld,Dry indoor,4,5,5,6,6,3,5,6,56.0,7.0,25.99,64,3.0,7,18,62,15.4
+2768,4441,Coupon organizer,Coupons expiring this week and their total value,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,5,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
+2784,4437,Utility bill folder,Due date of the latest bill and usage against last month,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,5,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
+3071,4457,Event ticket envelope,Days until the event and the tickets inside,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3072,4426,Expense folder,Receipts not yet filed and their total,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3104,4461,Library due slip,Due date for each item on the slip,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3116,4446,Package tracking slip,Expected delivery day and last tracking event,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3120,4463,Permission slip,Signature returned or not and the return-by date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3122,4494,Petty cash box,Cash remaining and the last withdrawal,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3129,4444,Rebate form,Mail-by deadline and rebate amount,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3130,4425,Receipt envelope,Receipts filed this tax year and deductible total,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3155,4417,Stamp booklet,Stamps remaining and the current letter rate,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3172,4439,Warranty card,Warranty expiry date and the support phone number,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3177,4455,Wedding invitation,Reply-by date and the wedding date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3327,4460,Voter registration card,"Election date, days remaining and polling place",Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3518,723,Paper map,You-are-here position on the printed map,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,4,6,5,6,8,3,5,4,52.7,5.0,19.99,66,3.6,7,22,79,20.0
+3549,4433,Will envelope,Date last updated and where the original is kept,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3669,750,Newspaper,Latest headline in a strip above the masthead,Mail and paper goods,Mail and paper,original,Daily,Handheld,Dry indoor,3,5,4,6,8,2,6,6,51.8,7.5,27.99,64,3.5,8,18,74,10.7
+3704,4476,Diary lock,Locked or unlocked and days with an entry this month,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3789,763,Coupon,Days until the coupon expires and its value,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,5,6,8,3,5,6,51.3,5.0,18.99,64,3.6,7,22,74,15.8
+4104,807,Envelope,Contents summary and reply-by date on a flexible strip,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,6,49.8,5.5,20.99,65,4.1,8,22,74,14.3
+4110,808,Greeting card (plain),Days until the occasion and the recipient,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,4,6,7,3,5,6,49.8,5.5,20.99,65,4.1,8,22,68,14.3
+4143,4496,Allowance envelope,Amount inside and weeks saved in a row,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4320,4453,Holiday card list,Cards sent out of the list and cards received,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4463,4456,Save-the-date magnet,Days until the event and reply status,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4731,842,Gift tag,Recipient and the date it may be opened,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,4,6,48.7,5.5,20.99,65,4.1,8,22,74,14.3
+4828,4432,Vital records box,Records present by type and date last checked,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4872,854,Address book,Birthdays this week from the entries,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,3,5,6,47.8,7.5,27.99,64,3.5,8,36,62,10.7
+4885,863,Recipe card,Step in progress and its timer,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,3,5,4,5,7,3,5,6,47.8,7.5,27.99,64,3.5,8,36,68,10.7
+4931,4467,Business card stack,Cards collected and follow-ups still to send,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4938,4435,Car title envelope,Title in the envelope or out and where it is,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5039,4451,Greeting card box,Cards remaining by occasion,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5066,4469,Index card stack,Cards studied out of the stack,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5091,4483,Magazine subscription card,Issues remaining and the renewal date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5101,4465,Medical form clipboard,Forms completed out of those required,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5121,4493,Paper ledger,Balance at the last entry and entries this month,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5166,4462,Report card envelope,Signed or unsigned and the return-by date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5198,4428,Shred bin,Fill level and the next shredding day,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5229,4443,Store credit slip,Credit balance and expiry date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+7824,933,Magazine,Issue date and days until the next issue,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,2,4,4,5,7,2,5,6,42.7,7.5,26.99,62,3.5,8,36,63,7.4
+7892,4480,Junk mail tray,Items in the tray and the recycling day,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8098,953,Photo album,Photos taken on this date in past years,Mail and paper goods,Mail and paper,original,Weekly,Handheld,Dry indoor,2,4,4,5,6,2,4,6,41.6,7.5,26.99,62,3.5,8,36,57,7.4
+8111,962,Sticky label maker tape,Tape left and next label text,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,2,4,6,41.6,5.5,19.99,63,4.1,8,22,57,10.0
+8217,4448,Bubble wrap roll,Meters of wrap left on the roll,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8257,4481,Catalog stack,Catalogs in the stack and ones to cancel,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8280,4484,Comic subscription box,Issues waiting and next release date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8485,4420,Letter opener,Letters opened today,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8527,4482,Newspaper delivery bag,Papers held and vacation hold end date,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8548,4486,Paper atlas,Route marked and pages flagged,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8596,4450,Postcard stack,Cards left to write and cards addressed,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8618,4458,Raffle ticket stub,Ticket number and drawing date,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8623,4491,Receipt spike,Receipts on the spike today,Mail and paper goods,Desk,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8758,4479,Wax seal kit (mail),Letters sealed and wax sticks left,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8789,982,Gift bag,Recipient name and occasion,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,5,40.2,5.5,19.99,63,4.1,8,22,69,10.0
+8792,985,Postcard,Date mailed and days in transit,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,5,40.2,5.5,19.99,63,4.1,8,22,69,10.0
+8990,4431,Birth certificate folder,Certified copies inside and whose,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9108,4498,Coin wrapper,Coins in the roll of the count needed,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9164,4424,Deposit slip book,Slips left in the book,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9210,4419,Envelope box,Envelopes left by size,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9211,4478,Envelope moistener,Water level and envelopes sealed today,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9428,4477,Letter paper pad,Letter sheets left and envelopes to match,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9443,4449,Mailing tube,Contents and destination,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9448,4440,Manual drawer,Manuals inside by appliance and model,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9449,4485,Map folder,Maps inside by region,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9467,4499,Money order sleeve,Date mailed and recipient,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9618,4418,Return address labels,Labels left on the roll,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9631,4468,Rotary contact card,Contact name and date last updated,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9669,4447,Shipping box (saved),Boxes saved by size,Mail and paper goods,Desk,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9725,4471,Sticky tabs,Tabs left by color,Mail and paper goods,Desk,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9853,1014,Gift wrap roll,Meters of wrap left and pattern,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,2,3,4,5,8,2,3,5,37.8,5.5,18.99,61,4.1,8,22,64,10.5
+9975,1044,Scrapbook,Event and date on the open page,Mail and paper goods,Mail and paper,original,Weekly,Pocket,Dry indoor,1,3,3,5,6,1,3,6,33.8,6.0,20.99,61,4.7,9,22,52,4.8

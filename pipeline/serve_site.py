@@ -26,8 +26,12 @@ class H(SimpleHTTPRequestHandler):
             return super().send_head()
         size = os.path.getsize(path); a = int(m.group(1)); b = int(m.group(2)) if m.group(2) else size - 1
         b = min(b, size - 1)
+        self._left = None
         if a > b:
-            self.send_error(416); return None
+            self.send_response(416)
+            self.send_header("Content-Range", f"bytes */{size}")
+            self.end_headers()
+            return None
         f = open(path, "rb"); f.seek(a)
         self.send_response(206)
         self.send_header("Content-Type", self.guess_type(path))
@@ -39,18 +43,21 @@ class H(SimpleHTTPRequestHandler):
 
     def copyfile(self, src, dst):
         left = getattr(self, "_left", None)
-        if left is None:
-            return super().copyfile(src, dst)
-        while left > 0:
-            buf = src.read(min(1 << 16, left))
-            if not buf:
-                break
-            dst.write(buf); left -= len(buf)
         self._left = None
+        try:
+            if left is None:
+                return super().copyfile(src, dst)
+            while left > 0:
+                buf = src.read(min(1 << 16, left))
+                if not buf:
+                    break
+                dst.write(buf); left -= len(buf)
+        except ConnectionError:
+            return
 
 
 def main():
-    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8765
+    port = int(sys.argv[1]) if len(sys.argv) > 1 else 8766
     if not os.path.exists(os.path.join(SITE, "index.html")):
         print("out/site is not built yet. It is built at the start of each run, or now with: python run.py site"); return
     srv = ThreadingHTTPServer(("127.0.0.1", port), partial(H, directory=SITE))

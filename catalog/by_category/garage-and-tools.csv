@@ -1,221 +1,221 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-73,60,Ratchet strap,Strap tension in lbs and loose alert,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,7,8,6,7,7,8,7,7,78.7,9.0,37.99,68,5.7,8,29,83,18.4
-159,105,Pencil tire gauge,Exact PSI readout and recommended PSI,Garage and tools,Garage,original,Weekly,Pocket,Outdoor / UV,7,8,8,8,6,6,6,3,75.1,6.0,25.99,69,5.1,5,17,77,26.9
-179,119,Combination wrench,Torque readout on the handle,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,5,6,6,74.4,4.0,16.99,68,2.5,4,22,77,41.2
-213,141,Tape measure,"Digital readout, memory and photo-free notes",Garage and tools,Garage,original,Daily,Pocket,Dry indoor,7,7,8,8,5,4,6,3,73.6,3.5,14.99,68,2.0,3,11,66,46.7
-233,153,Click torque wrench,Final torque logged per bolt,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,7,8,6,7,6,5,6,6,72.9,6.5,26.99,67,2.5,6,36,77,25.9
-243,161,Jack stands,Load on each stand and lock-pin check,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,7,7,5,6,7,8,7,6,72.4,9.5,37.99,66,6.2,9,29,78,18.4
-267,180,Extension ladder,Angle check and rung load warning,Garage and tools,Garage,original,Weekly,Large,Outdoor / UV,7,7,6,6,6,8,5,6,71.8,13.0,51.99,66,5.7,8,58,72,13.5
-351,219,Paint can,"Color code, room painted and amount left",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,7,7,5,6,7,70.2,6.5,26.99,67,2.5,6,36,78,22.2
-354,221,Screwdriver,Torque applied and strip warning,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,6,7,6,7,7,5,6,7,70.2,4.5,18.99,68,3.1,6,22,78,31.6
-397,242,Adjustable wrench,Jaw width readout in mm and inches,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,6,7,7,7,7,4,6,6,69.3,4.0,16.99,68,2.5,4,22,78,35.3
-407,245,Gas can,"Gallons left, fuel age, stabilizer due",Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,7,7,5,7,69.3,9.0,35.99,66,5.7,8,29,78,16.7
-467,269,Car jack,Load and lift height safety,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,7,8,6,6,68.7,9.5,37.99,66,6.2,9,29,78,15.8
-484,2893,Garage door spring,Cycles and break-risk warning,Garage and tools,Garage,original,Daily,Large,Dry indoor,6,7,5,6,5,7,5,6,68.4,11.0,43.99,66,3.0,7,36,66,13.6
-630,309,Toolbox,Missing tools since last close,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,4,6,7,67.1,6.5,25.99,66,2.5,6,36,78,23.1
-664,320,Floor bike pump,Precise PSI and target by tire size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,7,7,6,4,6,4,66.7,6.0,24.99,68,1.9,4,36,72,24.0
-667,323,Spirit level,Angle readout to 0.1 degree,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,7,7,5,4,6,4,66.7,6.0,24.99,68,1.9,4,36,66,24.0
-696,324,Magnetic stud finder,Depth readout and stud edges,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,4,6,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
-757,2884,Storage bin lid,Contents list and last opened,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,7,7,6,4,4,5,65.8,6.0,24.99,68,1.9,4,36,72,24.0
-790,2851,Ladder foot,Angle check for 75 degrees,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,5,7,4,5,65.6,6.5,25.99,66,2.5,6,36,66,23.1
-860,2857,Respirator cartridge,Hours used and replace,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,5,5,65.1,7.0,27.99,66,3.0,7,36,66,21.4
-921,2838,Paint can lid,Paint left and color match code,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,5,5,5,5,64.4,6.5,25.99,66,2.5,6,36,66,23.1
-924,2863,Tool chest drawer,Tools missing from foam outline,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,5,5,5,5,64.4,6.5,25.99,66,2.5,6,36,66,23.1
-956,2935,Chain hoist hook,Load and limit warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,4,5,64.0,7.0,27.99,66,3.0,7,36,66,21.4
-958,2850,Ladder rung,Climber weight and over-limit warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,4,5,64.0,7.0,27.99,66,3.0,7,36,66,21.4
-1273,463,Socket set case,Missing sockets and size lookup,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,4,6,6,61.8,6.5,24.99,65,2.5,6,36,73,20.0
-1297,465,Bar clamp,Clamp pressure and glue set timer,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,4,6,7,61.6,7.0,26.99,65,3.0,7,36,73,18.5
-1347,475,Dust mask,Particle exposure and replace alert,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,5,6,5,6,6,7,4,6,61.3,5.0,19.99,66,3.6,7,22,67,25.0
-1426,483,Tire iron,Lug torque and sequence,Garage and tools,Garage,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,7,5,6,6,61.3,7.5,28.99,65,6.8,9,17,73,17.2
-1535,2802,Drill bit index,Bits missing and dull ones flagged,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,5,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
-1559,500,Pegboard,Tool outline shows what is missing,Garage and tools,Garage,original,Weekly,Large,Dry indoor,5,6,5,6,7,3,6,7,60.4,11.0,41.99,65,3.0,7,72,73,11.9
-1568,502,Screw bin,Count and size by weight,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,3,6,7,60.4,7.0,26.99,65,3.0,7,36,73,18.5
-1601,512,Wheelbarrow,Load weight and tip warning,Garage and tools,Garage,original,Weekly,Large,Outdoor / UV,5,6,5,6,7,5,5,6,60.2,13.5,51.99,65,6.2,9,58,73,9.6
-1629,2854,Hard hat suspension,Age and replace date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
-1634,2855,Safety glasses case,Glasses present before power tools,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
-1635,2853,Scaffold plank,Load and plank age,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
-1638,2877,Shop rag bin,Oily rag fire-risk warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
-1640,2852,Step ladder top cap,Do-not-stand-here warning and tools on top,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
-1667,2895,Garage side door,Locked check,Garage and tools,Garage,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
-1710,533,Utility knife,Blade dullness and swap reminder,Garage and tools,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,7,5,5,7,59.6,5.0,18.99,64,3.6,7,11,68,21.1
-1756,2867,Tool bag,Tools in vs out after a job,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,4,5,59.3,6.5,24.99,65,2.5,6,36,61,20.0
-1771,542,Oil drain pan,Quarts drained and oil change log,Garage and tools,Garage,original,Weekly,Handheld,High heat,5,6,5,6,7,4,5,6,59.1,10.5,39.99,65,8.6,10,22,73,12.5
-1772,543,Paint roller,Coverage area and paint left on the roller,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,4,5,6,59.1,7.0,26.99,65,3.0,7,36,73,18.5
-1831,2860,Welding helmet,Arc hours,Garage and tools,Garage,original,Weekly,Handheld,High heat,5,6,5,6,5,6,4,5,58.9,10.5,39.99,65,8.6,10,22,61,12.5
-1878,2832,Epoxy syringe,Working time countdown after mixing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
-1879,2883,Garage shelf,Bins stored and what is where,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
-1885,2840,Painter's tape roll,Tape left and remove-before-dry timer,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
-1889,2885,Tote label clip,Contents and season,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
-1890,2814,Whetstone,Strokes per side and angle coach,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
-1994,571,Claw hammer,Strike count and swing force,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,6,5,6,8,3,5,8,58.0,7.0,26.99,65,3.0,7,36,79,14.8
-2063,2938,Mower gas can spout,Fuel age and mix ratio,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,5,4,5,57.8,7.0,26.99,65,3.0,7,36,61,18.5
-2177,2828,Mortar tub,Mix age and set-time countdown,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,4,4,5,56.7,7.0,26.99,65,3.0,7,36,61,18.5
-2178,2836,Varnish can,Coats applied and recoat time,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,4,4,5,56.7,7.0,26.99,65,3.0,7,36,61,18.5
-2180,2835,Wood stain can,Dry time and recoat countdown,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,4,4,5,56.7,7.0,26.99,65,3.0,7,36,61,18.5
-2800,652,Tool belt,Tools carried and weight,Garage and tools,Garage,original,Daily,Handheld,Worn / skin,4,5,5,5,7,3,6,6,55.1,8.0,28.99,63,4.6,8,16,68,13.8
-2810,2856,Ear defenders hook,Loud minutes protected,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,6,4,5,54.9,7.0,25.99,64,3.0,7,36,56,15.4
-2814,2862,Fire blanket hook,Present and expiry,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,6,4,5,54.9,7.0,25.99,64,3.0,7,36,56,15.4
-2827,2945,Roof rake,Snow load warning on roof,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,6,4,5,54.9,8.0,29.99,64,4.6,8,25,56,13.3
-3059,2830,Caulk tube,Caulk left and open-tube cure warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3084,2831,Glue bottle (wood),Clamp time remaining,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3113,2804,Nail bin,Nails left by size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3142,2842,Sandpaper pack,Sheets left by grit,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3144,2803,Screw jar,Screws left by size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3151,2845,Spackle tub,Dry time and sand-ready signal,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3176,2805,Washer and nut organizer,Sizes running low,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3192,677,Caulk gun,Bead length and tube left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,3,5,6,54.0,7.0,25.99,64,3.0,7,36,68,15.4
-3200,685,Paint brush,Paint load and dry-time countdown,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,3,5,6,54.0,7.0,25.99,64,3.0,7,36,68,15.4
-3210,2873,Antifreeze jug,Mix ratio and freeze point,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
-3260,2942,Ice melt bucket,Bags left and pet-safe check,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
-3271,2929,Lifting straps,Load and form check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
-3313,2948,Sump pump discharge cap,Discharge events,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
-3333,2880,Wheel chock (garage),Chocked check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
-3398,713,Workbench,Project timer and tool-out list,Garage and tools,Garage,original,Weekly,Large,Dry indoor,4,5,5,5,6,3,6,6,53.1,11.0,39.99,63,3.0,7,72,62,10.0
-3476,2813,Chisel guard,Edge sharpness and last honed date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3484,2872,Drain plug,Torque and washer replace,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3486,2912,Drill chuck key,Chuck key present check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3490,2936,Fuel stabilizer bottle,Doses left and fuel age,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3491,2949,Garage pegboard hook,Tool outline missing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3496,2848,Joint compound bucket,Open-bucket dry-out warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3497,2950,Key cabinet (garage),Keys present,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3501,2937,Lawn mower blade,Hours since sharpened,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3503,2903,Lumber rack,Boards in stock by size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3510,2874,Motor oil jug,Quarts left and grade,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3512,2870,Oil filter wrench,Filter changed date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3516,2869,Parts tray (magnetic),Parts held and order taken off,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3519,2899,Pipe clamp,Clamp time left for glue cure,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3525,725,Rope,Load on the line,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,4,5,4,5,7,5,5,6,52.7,10.0,36.99,64,6.8,10,29,68,10.8
-3527,2816,Saw blade guard,Teeth sharpness and cuts since sharpened,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3535,2865,Socket rail,Sockets present check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3536,2819,Speed square,Angle and rafter math helper,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3543,2881,Tire pressure chart plate,Target pressures per tire,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3544,2827,Trowel (masonry),Mortar open time remaining,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3554,2864,Wrench roll,Wrenches present check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3570,728,C-clamp,Clamp force readout,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,4,5,4,6,7,3,5,6,52.4,5.5,20.99,65,4.1,8,22,68,19.1
-3640,737,Carpenter's square,Angle error readout,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,4,5,5,5,6,3,5,6,52.0,5.0,18.99,64,3.6,7,22,62,21.1
-3910,772,Work gloves,Hours worn and grip wear,Garage and tools,Garage,original,Daily,Pocket,Worn / skin,3,5,4,5,7,4,5,6,50.9,6.5,23.99,63,5.8,9,10,68,12.5
-4026,780,Allen key set,Size lookup and torque,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,4,5,4,5,7,3,5,6,50.4,5.5,19.99,63,4.1,8,22,68,20.0
-4028,782,Grease gun,Shots pumped per fitting,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,4,5,7,3,5,6,50.4,7.5,27.99,64,3.5,8,36,68,14.3
-4126,812,Shovel,Dig depth and scoop count,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,4,6,49.8,10.0,36.99,64,6.8,10,29,74,8.1
-4128,2878,Spill kit,Absorbent left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,5,4,5,49.8,7.0,24.99,62,3.0,7,36,51,12.0
-4132,2861,Welding gloves,Hours and burn wear,Garage and tools,Garage,original,Weekly,Handheld,High heat,3,4,5,6,5,5,4,5,49.8,10.5,37.99,63,8.6,10,22,51,7.9
-4623,2876,WD-40 can,Sprays left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,2.5,6,36,51,12.5
-4625,2809,Zip tie bag,Ties left by length,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,2.5,6,36,51,12.5
-4640,829,Bungee cord,Stretch tension,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,8,5,4,6,48.9,5.5,19.99,63,4.1,8,22,74,15.0
-4651,834,Sawhorse,Load on each horse,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,5,4,5,7,4,5,6,48.9,7.5,27.99,64,3.5,8,36,68,10.7
-4668,2887,Bike wall hook,Bike hung and tire pressure,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4699,2947,Downspout extension,Water flow away from foundation check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4705,2858,Dust mask box,Masks left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4728,2894,Garage door track,Lube date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4729,2892,Garage door weatherstrip,Gap and draft check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4730,2891,Garage drain grate,Clog warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4732,2889,Garden tool rack,Tools present,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4739,2946,Gutter scoop,Gutters cleaned date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4758,7479,Ladder stabilizer,Uses,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4788,2943,Rock salt bag,Bags left,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
-4794,2866,Screwdriver rack,Drivers present check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4804,2941,Snow blower shear pin bag,Pins left,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
-4817,2868,Tool tote handle,Weight and tools missing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4873,855,Bench vise,Jaw pressure,Garage and tools,Garage,original,Weekly,Large,Dry indoor,3,5,4,5,6,3,5,6,47.8,11.5,41.99,63,3.5,8,72,62,7.1
-4928,2931,Bungee net,Load secured,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4934,2918,Caliper (vernier),Measurement held,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4956,2898,Clamp rack,Clamps out vs in,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4966,2920,Combination square,Angle and depth,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4994,2913,Drill index tray,Bits present,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4996,2847,Drywall screw bin,Screws left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5003,2808,Electrical tape roll,Tape left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5025,2871,Funnel (automotive),Fluid type last used,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5026,2927,Furniture dolly,Load,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5028,7491,Garage wall bumper,Door dings prevented,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5042,2875,Grease cartridge,Pumps left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5048,2826,Grout float,Square feet floated,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5049,2812,Hand plane,Strokes and blade sharpness,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5065,2815,Honing guide,Angle set,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5074,2911,Jigsaw blade pack,Blades left by type,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5105,2818,Miter box,Angle set and cut count,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5121,2837,Paint stir stick,Stir time and color code,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5140,2810,Pipe wrench,Pipe size and torque,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5143,2910,Planer blade box,Blade hours,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5149,2904,Plywood sheet cart,Sheets left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5157,2934,Pulley block,Load and mechanical advantage,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5180,2932,Rope coil,Length and wear,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5181,2909,Router bit box,Bits present and dull,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5212,2921,Sliding T-bevel,Angle locked,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5229,2834,Spray adhesive can,Tack time countdown,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5243,2833,Super glue tube,Clogged-nozzle risk,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5254,2916,Tap and die set,Thread sizes,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5256,2930,Tarp,Uses and tear check,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5261,2917,Thread pitch card,Thread size identified,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5285,2806,Wire stripper,Strip length set and gauge guide,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5286,2844,Wood filler tub,Dry time,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5289,2896,Workbench vise jaw,Clamp force,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5318,2924,Story stick,Measurements stored,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,7,4,3,3,4,47.1,7.0,25.99,64,3.0,7,36,44,11.5
-5508,879,Locking pliers,Clamp force,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,4,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
-5510,880,Pliers,Grip force readout,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,4,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
-5511,881,Sanding block,Grit level and surface flatness,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,4,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
-5514,883,Wood chisel,Edge sharpness,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,6,3,4,6,46.7,5.5,19.99,63,4.1,8,22,62,15.0
-5532,886,Handsaw,Stroke count and cut depth,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,4,5,7,3,5,6,46.4,7.5,26.99,62,3.5,8,36,63,11.1
-6633,918,Knee pads,Kneeling time,Garage and tools,Garage,original,Weekly,Pocket,Worn / skin,2,4,4,5,7,4,4,6,43.8,6.5,22.99,62,5.8,9,19,63,8.7
-7816,932,Hacksaw,Blade wear and cut time,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
-7825,934,Mechanic's creeper,Time under the car,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,4,4,5,9,3,4,6,42.7,7.5,26.99,62,3.5,8,36,75,7.4
-7950,940,Duct tape roll,Feet left,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,4,6,8,2,4,5,42.2,5.5,19.99,63,4.1,8,22,69,10.0
-8110,961,Sledgehammer,Swing force,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,4,4,5,9,2,4,6,41.6,7.5,26.99,62,3.5,8,36,75,7.4
-8476,2933,Knot guide tag,Knot of the day,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8793,986,Putty knife,Spackle dry timer,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,5,40.2,5.5,19.99,63,4.1,8,22,63,10.0
-8810,990,Crowbar,Pry force,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,3,5,8,2,4,6,40.0,6.0,20.99,61,4.7,9,22,69,9.5
-8844,2811,Plumber's tape roll,Wraps left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
-8851,2905,Scrap wood bin,Pieces kept and fire-safety purge reminder,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
-8862,2926,Tape dispenser (packing),Tape left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
-8870,2807,Wire nut bag,Count left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
-8890,993,Fire bucket of sand,Last checked date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,3,5,6,5,3,5,39.6,8.0,26.99,60,4.1,9,36,52,7.4
-8909,1003,Paint tray,Paint level,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,5,7,2,4,5,38.9,7.5,25.99,61,3.5,8,36,58,7.7
-8929,2882,Air hose reel,Hose out length,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-8979,2897,Bench dog,Holes used,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9042,2908,Cabinet pull jar,Pulls left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9121,2925,Contour profile tool,Profile captured,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9124,2817,Coping saw,Blade tension,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9134,2901,Corner clamp,Clamp time,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9138,2914,Countersink bit,Holes,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9144,2879,Creeper,Time under car,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9185,2906,Dowel jar,Dowels left by size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9190,2841,Drop cloth,Uses and paint dry check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9191,7485,Drop cloth clip,Uses,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9193,2846,Drywall saw,Cuts,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9204,2940,Edger blade,Hours,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9218,7478,Extension ladder hook,Ladder present,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9276,2928,Furniture sliders,Uses,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9278,7492,Garage ceiling rack,Bins stored,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9279,2890,Garage floor mat,Snowmelt puddle level,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9280,7490,Garage floor tile,Tiles,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9281,2886,Garage hook,Item hung and missing check,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9358,2907,Hinge bin,Hinges left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9361,2915,Hole saw case,Saws present,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9410,2888,Ladder hook,Ladder present,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9445,2822,Mallet,Strikes,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9453,2923,Marking knife,Lines scored,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9477,2939,Mower deck,Grass caked level,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9484,2823,Nail set,Nails set,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9509,7480,Paint brush comb,Brushes cleaned,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9512,7481,Paint can opener,Cans opened,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9514,7482,Paint pour spout,Pours,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9515,7484,Paint tray clip,Trays,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9516,2839,Paint tray liner,Uses,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9532,7488,Pegboard bin,Parts,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9534,2922,Pencil (carpenter),Sharpens left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9595,2821,Pry bar,Force estimate,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9610,2829,Rebar tie tool,Ties made,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9626,7483,Roller cover pack,Covers left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9650,2902,Sawhorse bracket,Load,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9669,2919,Shim stack,Gap reading,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9675,2859,Shop apron,Shop hours,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9700,2944,Snow shovel blade,Shovelings this season,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,25,39,6.9
-9705,7486,Spackle knife (wide),Patches,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9714,2900,Spring clamp,Clamp time,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9722,2824,Star drill,Strikes,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9725,2843,Steel wool pad,Pads left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9734,2820,Stud punch,Holes punched,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9735,7487,Stud wall hook,Items hung,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9747,2849,Taping knife,Coats applied,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9761,2825,Tile nipper,Cuts,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9767,7489,Tool hanger strip,Tools hung,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9858,1019,Shop broom,Floor coverage,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,5,7,2,3,5,37.8,7.5,25.99,61,3.5,8,36,58,7.7
+73,60,Ratchet strap,Strap tension in pounds and an alert if it loosens in transit,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,7,8,6,7,7,8,7,7,78.7,9.0,37.99,68,5.7,8,29,83,18.4
+159,105,Pencil tire gauge,Measured pressure to 0.5 PSI and the recommended value for the vehicle,Garage and tools,Garage,original,Weekly,Pocket,Outdoor / UV,7,8,8,8,6,6,6,3,75.1,6.0,25.99,69,5.1,5,17,77,26.9
+179,119,Combination wrench,Applied torque in real time with a tone at the target value,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,7,8,7,7,6,5,6,6,74.4,4.0,16.99,68,2.5,4,22,77,41.2
+213,141,Tape measure,"Length to the millimeter, last three measurements and inside-outside mode",Garage and tools,Garage,original,Daily,Pocket,Dry indoor,7,7,8,8,5,4,6,3,73.6,3.5,14.99,68,2.0,3,11,66,46.7
+233,153,Click torque wrench,Peak torque reached on each fastener and count of bolts completed,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,7,8,6,7,6,5,6,6,72.9,6.5,26.99,67,2.5,6,36,77,25.9
+243,161,Jack stands,Load carried by the stand in pounds and locking-pin engaged check,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,7,7,5,6,7,8,7,6,72.4,9.5,37.99,66,6.2,9,29,78,18.4
+267,180,Extension ladder,Ladder angle against the 75-degree target and load on the rails,Garage and tools,Garage,original,Weekly,Large,Outdoor / UV,7,7,6,6,6,8,5,6,71.8,13.0,51.99,66,5.7,8,58,72,13.5
+351,219,Paint can,"Color name and code, room it was used in and volume left",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,7,7,5,6,7,70.2,6.5,26.99,67,2.5,6,36,78,22.2
+354,221,Screwdriver,Torque applied in newton-meters and a cam-out warning,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,6,7,6,7,7,5,6,7,70.2,4.5,18.99,68,3.1,6,22,78,31.6
+397,242,Adjustable wrench,Jaw opening in millimeters and inches,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,6,7,7,7,7,4,6,6,69.3,4.0,16.99,68,2.5,4,22,78,35.3
+407,245,Gas can,"Gallons left, date filled and whether stabilizer was added",Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,7,7,5,7,69.3,9.0,35.99,66,5.7,8,29,78,16.7
+467,269,Car jack,"Load on the saddle and lift height, with a place-stands reminder",Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,6,7,5,6,7,8,6,6,68.7,9.5,37.99,66,6.2,9,29,78,15.8
+484,2893,Garage door spring,Open-close cycles counted against the rated life of the spring,Garage and tools,Garage,original,Daily,Large,Dry indoor,6,7,5,6,5,7,5,6,68.4,11.0,43.99,66,3.0,7,36,66,13.6
+630,309,Toolbox,Tools missing from their slots when the lid closes,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,4,6,7,67.1,6.5,25.99,66,2.5,6,36,78,23.1
+664,320,Floor bike pump,Pressure in PSI to one decimal and the target for the selected tire,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,7,7,6,4,6,4,66.7,6.0,24.99,68,1.9,4,36,72,24.0
+667,323,Spirit level,Angle to 0.1 degree and a tone at level and plumb,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,7,7,5,4,6,4,66.7,6.0,24.99,68,1.9,4,36,66,24.0
+695,324,Magnetic stud finder,"Stud edges, center mark and depth of the detected fastener",Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,4,6,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
+757,2884,Storage bin lid,Contents list for the bin and date it was last opened,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,7,7,6,4,4,5,65.8,6.0,24.99,68,1.9,4,36,72,24.0
+791,2851,Ladder foot,Ladder angle with a pass mark at 75 degrees,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,5,7,4,5,65.6,6.5,25.99,66,2.5,6,36,66,23.1
+861,2857,Respirator cartridge,Hours of use and hours remaining before replacement,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,5,5,65.1,7.0,27.99,66,3.0,7,36,66,21.4
+921,2838,Paint can lid,"Paint remaining, color code and the room it was used in",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,5,5,5,5,64.4,6.5,25.99,66,2.5,6,36,66,23.1
+924,2863,Tool chest drawer,"Tools missing from their foam cutouts, by count",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,6,6,5,5,5,5,64.4,6.5,25.99,66,2.5,6,36,66,23.1
+956,2935,Chain hoist hook,Load on the hook against the working load limit,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,4,5,64.0,7.0,27.99,66,3.0,7,36,66,21.4
+958,2850,Ladder rung,Weight on the ladder against its duty rating,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,6,7,5,6,5,7,4,5,64.0,7.0,27.99,66,3.0,7,36,66,21.4
+1273,463,Socket set case,"Sockets missing from the case, by size",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,4,6,6,61.8,6.5,24.99,65,2.5,6,36,73,20.0
+1297,465,Bar clamp,Clamping force and minutes until the glue sets,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,4,6,7,61.6,7.0,26.99,65,3.0,7,36,73,18.5
+1347,475,Dust mask,Hours of use and a replace indicator from breathing resistance,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,5,6,5,6,6,7,4,6,61.3,5.0,19.99,66,3.6,7,22,67,25.0
+1424,483,Tire iron,Torque applied and the star-pattern order of the next nut,Garage and tools,Garage,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,7,5,6,6,61.3,7.5,28.99,65,6.8,9,17,73,17.2
+1537,2802,Drill bit index,"Bits missing from the index, by size",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,5,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
+1559,500,Pegboard,"Tools missing from their outlines, by name",Garage and tools,Garage,original,Weekly,Large,Dry indoor,5,6,5,6,7,3,6,7,60.4,11.0,41.99,65,3.0,7,72,73,11.9
+1567,502,Screw bin,Count remaining by weight and the screw size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,3,6,7,60.4,7.0,26.99,65,3.0,7,36,73,18.5
+1601,512,Wheelbarrow,Load weight and side-to-side balance,Garage and tools,Garage,original,Weekly,Large,Outdoor / UV,5,6,5,6,7,5,5,6,60.2,13.5,51.99,65,6.2,9,58,73,9.6
+1627,2854,Hard hat suspension,Months in service against the 12-month replacement,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1633,2855,Safety glasses case,Glasses in the case or in use and the lens check date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1634,2853,Scaffold plank,Load on the plank against its rating and deflection,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1637,2877,Shop rag bin,Lid closed or open and days since the bin was emptied,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1639,2852,Step ladder top cap,Weight on the top cap and a do-not-stand warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,7,4,5,60.0,7.0,26.99,65,3.0,7,36,61,18.5
+1665,2895,Garage side door,Locked or unlocked at night and whether it is fully closed,Garage and tools,Garage,original,Daily,Pocket,Dry indoor,5,6,5,6,5,5,4,5,59.8,5.0,19.99,66,3.6,7,11,61,25.0
+1710,533,Utility knife,Cutting force as a blade dullness gauge,Garage and tools,Garage,original,Daily,Pocket,Dry indoor,4,5,5,6,7,5,5,7,59.6,5.0,18.99,64,3.6,7,11,68,21.1
+1755,2867,Tool bag,Tools returned to the bag after the job out of those taken out,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,4,5,59.3,6.5,24.99,65,2.5,6,36,61,20.0
+1771,542,Oil drain pan,Liters drained and date of this oil change,Garage and tools,Garage,original,Weekly,Handheld,High heat,5,6,5,6,7,4,5,6,59.1,10.5,39.99,65,8.6,10,22,73,12.5
+1772,543,Paint roller,Area covered in square meters since loading,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,7,4,5,6,59.1,7.0,26.99,65,3.0,7,36,73,18.5
+1831,2860,Welding helmet,Arc-on hours today and lens shade setting,Garage and tools,Garage,original,Weekly,Handheld,High heat,5,6,5,6,5,6,4,5,58.9,10.5,39.99,65,8.6,10,22,61,12.5
+1878,2832,Epoxy syringe,Working minutes remaining since mixing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
+1879,2883,Garage shelf,"Bins on the shelf and the label of each, by position",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
+1885,2840,Painter's tape roll,Meters remaining and hours since the tape was applied,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
+1889,2885,Tote label clip,Contents and the season the tote is for,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
+1890,2814,Whetstone,Blade angle against the target and strokes per side,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,4,4,5,58.2,6.5,24.99,65,2.5,6,36,61,20.0
+1994,571,Claw hammer,Strikes counted and force of the last strike,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,6,5,6,8,3,5,8,58.0,7.0,26.99,65,3.0,7,36,79,14.8
+2063,2938,Mower gas can spout,Months since the fuel was bought and the oil mix ratio,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,5,4,5,57.8,7.0,26.99,65,3.0,7,36,61,18.5
+2177,2828,Mortar tub,Minutes since mixing and working time remaining,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,4,4,5,56.7,7.0,26.99,65,3.0,7,36,61,18.5
+2178,2836,Varnish can,Coats applied and hours until the next coat,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,4,4,5,56.7,7.0,26.99,65,3.0,7,36,61,18.5
+2180,2835,Wood stain can,Hours since application and a ready-to-recoat indicator,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,5,6,5,6,5,4,4,5,56.7,7.0,26.99,65,3.0,7,36,61,18.5
+2801,652,Tool belt,Tools carried by pouch and total belt weight,Garage and tools,Garage,original,Daily,Handheld,Worn / skin,4,5,5,5,7,3,6,6,55.1,8.0,28.99,63,4.6,8,16,68,13.8
+2811,2856,Ear defenders hook,Minutes of loud noise today and defenders on the hook or worn,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,6,4,5,54.9,7.0,25.99,64,3.0,7,36,56,15.4
+2815,2862,Fire blanket hook,Blanket present in the pouch and inspection date,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,6,4,5,54.9,7.0,25.99,64,3.0,7,36,56,15.4
+2828,2945,Roof rake,Roof snow depth at the eave and a clear-it-now threshold,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,6,4,5,54.9,8.0,29.99,64,4.6,8,25,56,13.3
+3060,2830,Caulk tube,Caulk remaining and days since the tube was opened,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3111,2804,Nail bin,"Nails remaining by size, by weight",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3139,2842,Sandpaper pack,Sheets remaining by grit,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3141,2803,Screw jar,Screws remaining by size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3149,2845,Spackle tub,Minutes of drying remaining and a ready-to-sand indicator,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3173,2805,Washer and nut organizer,Sizes running low in the organizer,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3182,2831,Wood glue bottle,Clamp minutes remaining for the last joint glued,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3192,677,Caulk gun,Bead length laid and sealant remaining in the tube,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,3,5,6,54.0,7.0,25.99,64,3.0,7,36,68,15.4
+3200,685,Paint brush,Minutes since the brush was loaded and a wash-now warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,3,5,6,54.0,7.0,25.99,64,3.0,7,36,68,15.4
+3211,2873,Antifreeze jug,Mix ratio and the freeze point it gives,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
+3250,2880,Garage wheel chock,Chock against the tire or missing while the car is on the lift,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
+3262,2942,Ice melt bucket,Ice melt remaining in kilograms and pet-safe formula or not,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,25,56,13.3
+3273,2929,Lifting straps,Load on the straps against their rating,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
+3314,2948,Sump pump discharge cap,Discharge events today and flow confirmed at the outlet,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,5,4,5,53.8,7.0,25.99,64,3.0,7,36,56,15.4
+3398,713,Workbench,Project time elapsed and tools not yet returned,Garage and tools,Garage,original,Weekly,Large,Dry indoor,4,5,5,5,6,3,6,6,53.1,11.0,39.99,63,3.0,7,72,62,10.0
+3477,2813,Chisel guard,Date last honed and guard on or off,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3485,2872,Drain plug,Torque applied and washer replaced or reused,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3487,2912,Drill chuck key,Key in its holder or left in the chuck,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3492,2936,Fuel stabilizer bottle,Doses remaining and months since the fuel was treated,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3493,2950,Garage key cabinet,Keys present out of the set and which are out,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3494,2949,Garage pegboard hook,Hook empty or holding its tool,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3500,2848,Joint compound bucket,Days since the bucket was opened and lid sealed or not,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3504,2937,Lawn mower blade,Mowing hours since sharpening,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3505,2903,Lumber rack,Boards in stock by dimension,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3508,2827,Masonry trowel,Minutes of mortar open time remaining,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3513,2874,Motor oil jug,Liters remaining and the viscosity grade,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3515,2870,Oil filter wrench,Date and odometer of the last filter change,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3519,2869,Parts tray (magnetic),Fasteners held and the order they came off,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3522,2899,Pipe clamp,Clamp minutes remaining for the adhesive to cure,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3529,725,Rope,Tension on the rope in kilograms,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,4,5,4,5,7,5,5,6,52.7,10.0,36.99,64,6.8,10,29,68,10.8
+3531,2816,Saw blade guard,Cuts since sharpening and guard in place,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3539,2865,Socket rail,Sockets present on the rail and sizes missing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3540,2819,Speed square,Angle set and the rafter cut it corresponds to,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3546,2881,Tire pressure chart plate,Target front and rear pressures for the vehicles in this garage,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3554,2864,Wrench roll,Wrenches present in the roll and sizes missing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3570,728,C-clamp,Clamping force in newtons,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,4,5,4,6,7,3,5,6,52.4,5.5,20.99,65,4.1,8,22,68,19.1
+3640,737,Carpenter's square,Deviation from 90 degrees,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,4,5,5,5,6,3,5,6,52.0,5.0,18.99,64,3.6,7,22,62,21.1
+3910,772,Work gloves,Hours worn and palm wear remaining,Garage and tools,Garage,original,Daily,Pocket,Worn / skin,3,5,4,5,7,4,5,6,50.9,6.5,23.99,63,5.8,9,10,68,12.5
+4026,780,Allen key set,Key size selected in millimeters and keys missing from the set,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,4,5,4,5,7,3,5,6,50.4,5.5,19.99,63,4.1,8,22,68,20.0
+4028,782,Grease gun,Shots pumped at this fitting,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,4,5,4,5,7,3,5,6,50.4,7.5,27.99,64,3.5,8,36,68,14.3
+4126,812,Shovel,Depth dug in centimeters,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,4,6,49.8,10.0,36.99,64,6.8,10,29,74,8.1
+4128,2878,Spill kit,Absorbent remaining and kit sealed or opened,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,5,4,5,49.8,7.0,24.99,62,3.0,7,36,51,12.0
+4132,2861,Welding gloves,Hours used and wear at the palm,Garage and tools,Garage,original,Weekly,Handheld,High heat,3,4,5,6,5,5,4,5,49.8,10.5,37.99,63,8.6,10,22,51,7.9
+4611,2876,Penetrating oil can,"Sprays remaining in the can, by weight",Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,2.5,6,36,51,12.5
+4625,2809,Zip tie bag,Ties remaining by length,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,6,6,5,3,4,5,49.1,6.5,23.99,63,2.5,6,36,51,12.5
+4640,829,Bungee cord,Stretch tension against the cord's limit,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,8,5,4,6,48.9,5.5,19.99,63,4.1,8,22,74,15.0
+4651,834,Sawhorse,Load on each horse against its rating,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,5,4,5,7,4,5,6,48.9,7.5,27.99,64,3.5,8,36,68,10.7
+4668,2887,Bike wall hook,Bike on the hook or out and tire pressure of the hung wheel,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4699,2947,Downspout extension,Water discharging away from the foundation or pooling,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4704,2858,Dust mask box,Masks remaining in the box,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4724,2894,Garage door track,Date the track was last lubricated and roller drag,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4725,2892,Garage door weatherstrip,Gap under the strip and draft detected,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4726,2891,Garage drain grate,Water standing over the grate and a blockage warning,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4728,2889,Garden tool rack,Tools on the rack out of the set,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4733,2946,Gutter scoop,Date the gutters were last cleaned,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4756,7479,Ladder stabilizer,Stabilizer arms locked and contact on both sides,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4788,2943,Rock salt bag,Bags of salt remaining,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
+4793,2866,Screwdriver rack,Screwdrivers present and sizes missing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4801,2941,Snow blower shear pin bag,Shear pins remaining in the bag,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,25,51,10.3
+4815,2868,Tool tote handle,Tote weight and tools missing from it,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4873,855,Bench vise,Jaw pressure on the workpiece,Garage and tools,Garage,original,Weekly,Large,Dry indoor,3,5,4,5,6,3,5,6,47.8,11.5,41.99,63,3.5,8,72,62,7.1
+4896,2871,Automotive funnel,Fluid type last poured through it,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4930,2931,Bungee net,Net hooked at all points and load covered,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4958,2898,Clamp rack,Clamps out on a job and clamps on the rack,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4966,2920,Combination square,Angle and depth set,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4992,2913,Drill index tray,Bits present in the tray and sizes missing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4994,2847,Drywall screw bin,Screws remaining by length,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4999,2808,Electrical tape roll,Meters of tape remaining,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5023,2927,Furniture dolly,Load on the dolly against its rating,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5025,7491,Garage wall bumper,Impacts on the bumper and distance to the door now,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5036,2875,Grease cartridge,Pumps remaining in the cartridge,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5043,2826,Grout float,Square meters floated and minutes since the grout was mixed,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5044,2812,Hand plane,Strokes this session and blade sharpness,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5061,2815,Honing guide,Angle set and blade projection,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5071,2911,Jigsaw blade pack,Blades remaining by type,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5102,2818,Miter box,Angle set and cuts made,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5119,2837,Paint stir stick,Seconds stirred and the color code of the can,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5134,2810,Pipe wrench,Pipe size gripped and torque applied,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5137,2910,Planer blade box,Hours on the current blades and spares in the box,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5142,2904,Plywood sheet cart,Sheets remaining on the cart by thickness,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5152,2934,Pulley block,Load on the block and the mechanical advantage rigged,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5175,2932,Rope coil,Rope length and wear at the worst section,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5176,2909,Router bit box,Bits present and those marked dull,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5205,2921,Sliding T-bevel,Angle locked in degrees,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5223,2834,Spray adhesive can,Seconds until tack and minutes of working time,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5237,2833,Super glue tube,Uses remaining and nozzle clear or clogged,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5247,2916,Tap and die set,Tap size selected and thread pitch,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5249,2930,Tarp,Uses and tears detected,Garage and tools,Garage,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5254,2917,Thread pitch card,Thread pitch identified,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5268,2918,Vernier caliper,Measurement held in millimeters,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5285,2806,Wire stripper,Strip length set and wire gauge selected,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5286,2844,Wood filler tub,Minutes until the filler is dry enough to sand,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5289,2896,Workbench vise jaw,Clamp force at the jaws,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5318,2924,Story stick,Measurements stored on the stick and the one selected,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,5,7,4,3,3,4,47.1,7.0,25.99,64,3.0,7,36,44,11.5
+5508,879,Locking pliers,Clamp force held,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,4,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
+5510,880,Pliers,Grip force applied,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,4,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
+5511,881,Sanding block,Grit fitted and strokes on this sheet,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,4,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
+5514,883,Wood chisel,Edge sharpness and date last honed,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,3,5,4,5,6,3,4,6,46.7,5.5,19.99,63,4.1,8,22,62,15.0
+5532,886,Handsaw,Strokes and depth of the cut,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,3,4,4,5,7,3,5,6,46.4,7.5,26.99,62,3.5,8,36,63,11.1
+6634,918,Knee pads,Minutes kneeling today and pad wear,Garage and tools,Garage,original,Weekly,Pocket,Worn / skin,2,4,4,5,7,4,4,6,43.8,6.5,22.99,62,5.8,9,19,63,8.7
+7816,932,Hacksaw,Blade wear and strokes this cut,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
+7825,934,Mechanic's creeper,Minutes under the car,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,4,4,5,9,3,4,6,42.7,7.5,26.99,62,3.5,8,36,75,7.4
+7950,940,Duct tape roll,Meters of duct tape left and tape width,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,4,6,8,2,4,5,42.2,5.5,19.99,63,4.1,8,22,69,10.0
+8110,961,Sledgehammer,Impact force of the last swing and swings today,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,4,4,5,9,2,4,6,41.6,7.5,26.99,62,3.5,8,36,75,7.4
+8474,2933,Knot guide tag,Knot shown and steps to tie it,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8793,986,Putty knife,Minutes until the spackle is dry,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,5,40.2,5.5,19.99,63,4.1,8,22,63,10.0
+8810,990,Crowbar,Peak pry force on the bar,Garage and tools,Garage,original,Weekly,Pocket,Dry indoor,2,4,3,5,8,2,4,6,40.0,6.0,20.99,61,4.7,9,22,69,9.5
+8844,2811,Plumber's tape roll,Wraps left on the roll,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
+8851,2905,Scrap wood bin,Pieces in the bin and date last cleared,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
+8862,2926,Tape dispenser (packing),Meters of packing tape left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
+8870,2807,Wire nut bag,Nuts left by size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,5,6,4,2,3,4,40.0,7.0,23.99,61,3.0,7,36,39,8.3
+8890,993,Fire bucket of sand,Sand level and date last checked,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,3,5,6,5,3,5,39.6,8.0,26.99,60,4.1,9,36,52,7.4
+8909,1003,Paint tray,Paint level and minutes since poured,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,5,7,2,4,5,38.9,7.5,25.99,61,3.5,8,36,58,7.7
+8928,2882,Air hose reel,Hose length pulled out,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+8978,2897,Bench dog,Dog raised or flush and hole position,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9040,2908,Cabinet pull jar,Pulls left in the jar,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9119,2925,Contour profile tool,Profile captured and pins locked,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9122,2817,Coping saw,Blade tension and blade direction,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9132,2901,Corner clamp,Clamp time elapsed and squareness,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9136,2914,Countersink bit,Holes cut and depth stop setting,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9142,2879,Creeper,Minutes under the car this job,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9183,2906,Dowel jar,Dowels left by diameter,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9188,2841,Drop cloth,Uses and paint wet or dry,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9189,7485,Drop cloth clip,Clips holding and cloth secured,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9191,2846,Drywall saw,Cuts today and tooth wear,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9202,2940,Edger blade,Hours of use and wear left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9217,7478,Extension ladder hook,Ladder on the hooks or out,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9275,2928,Furniture sliders,Sliders present and load moved,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9277,7492,Garage ceiling rack,Bins stored and rack load,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9278,2890,Garage floor mat,Meltwater depth held by the mat,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9279,7490,Garage floor tile,Tile load and oil spot detected,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9280,2886,Garage hook,Item assigned to the hook and present or missing,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9357,2907,Hinge bin,Hinges left by size,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9360,2915,Hole saw case,Saws present by diameter,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9409,2888,Ladder hook,Ladder hung or missing and hook load,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9444,2822,Mallet,Strikes today and head tight,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9452,2923,Marking knife,Lines scored and edge sharpness,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9475,2939,Mower deck,Grass buildup under the deck and date cleaned,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9482,2823,Nail set,Tip size and nails set,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9507,7480,Paint brush comb,Brushes combed clean today,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9510,7481,Paint can opener,Cans opened this job,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9512,7482,Paint pour spout,Pours and spout wiped,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9513,7484,Paint tray clip,Tray clipped to the ladder and load,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9514,2839,Paint tray liner,Uses and color last poured,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9530,7488,Pegboard bin,Part name and count in the bin,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9532,2922,Pencil (carpenter),Length left and sharpenings,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9593,2821,Pry bar,Force applied on this pull,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9609,2829,Rebar tie tool,Ties made and wire left,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9625,7483,Roller cover pack,Covers left and nap length,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9649,2902,Sawhorse bracket,Load on the horse and limit,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9668,2919,Shim stack,Gap filled in millimeters,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9674,2859,Shop apron,Hours worn in the shop this week,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9699,2944,Snow shovel blade,Clearings this season and edge wear,Garage and tools,Garage,original,Weekly,Handheld,Cold / fridge,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,25,39,6.9
+9704,7486,Spackle knife (wide),Patches skimmed and blade clean,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9713,2900,Spring clamp,Minutes clamped and glue set time,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9721,2824,Star drill,Strikes and hole depth,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9724,2843,Steel wool pad,Pads left by grade,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9733,2820,Stud punch,Holes punched and studs done,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9734,7487,Stud wall hook,Item hung and load on the hook,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9747,2849,Taping knife,Coats applied and drying minutes,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9761,2825,Tile nipper,Nips this tile and jaw wear,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9767,7489,Tool hanger strip,Tools hung and empty spots,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9858,1019,Shop broom,Floor area swept today,Garage and tools,Garage,original,Weekly,Handheld,Dry indoor,2,3,4,5,7,2,3,5,37.8,7.5,25.99,61,3.5,8,36,58,7.7

@@ -2,7 +2,7 @@
 Limits come from the environment (LCD_TMAX, LCD_TTARGET), set by the pipeline from config.yaml thermal.*"""
 import os, subprocess, time
 
-_C = {"t": 0.0, "temp": None, "power": None, "nvml": None}
+_C = {"t": 0.0, "temp": None, "power": None, "nvml": None, "errs": 0}
 
 
 def _nvml():
@@ -11,6 +11,7 @@ def _nvml():
         try:
             import pynvml
             pynvml.nvmlInit(); _C["nvml"] = (pynvml, pynvml.nvmlDeviceGetHandleByIndex(0))
+            _C["errs"] = 0
         except Exception:
             _C["nvml"] = False
     return _C["nvml"] or None
@@ -25,10 +26,12 @@ def read():
         try:
             nv, h = n
             _C["temp"] = float(nv.nvmlDeviceGetTemperature(h, 0)); _C["power"] = nv.nvmlDeviceGetPowerUsage(h) / 1000.0
-            _C["t"] = time.time()
+            _C["t"] = time.time(); _C["errs"] = 0
             return _C["temp"], _C["power"]
         except Exception:
-            _C["nvml"] = False
+            _C["errs"] = _C.get("errs", 0) + 1
+            if _C["errs"] >= 5:
+                _C["nvml"] = False
     if time.time() - _C["t"] < 1.5:
         return _C["temp"], _C["power"]
     _C["t"] = time.time()
@@ -43,7 +46,7 @@ def read():
 
 
 def limits():
-    return float(os.environ.get("LCD_TMAX", 75)), float(os.environ.get("LCD_TTARGET", 71))
+    return float(os.environ.get("LCD_TMAX", 75)), float(os.environ.get("LCD_TTARGET", 69))
 
 
 def wait_cool(max_wait=180):

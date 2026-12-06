@@ -1,16 +1,38 @@
 <header class="band">
-  <div class="wrap hero">
-    <div>
-      <h1 id="h1">Dumb objects that need a screen</h1>
-      <p class="lede">Things people touch every day or every week with no power and no electronics, each scored for what a cheap LCD would do to it. The smart plunger is the benchmark: it ranks <b id="plungeRank">#</b> overall. <span id="mediaTxt"></span></p>
-      <div class="figs" id="figs"></div>
-      <div id="movies" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px"></div>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand-pill"><span class="brand-dot" aria-hidden="true"></span>Meatbag Labs // LCDs On Everything</div>
+      <div class="top-acts">
+        <button class="tbtn hot" id="randBtn" type="button">Surprise Me</button>
+        <button class="tbtn" id="themeBtn" type="button" title="Switch light / backlit dark theme">Backlit: Auto</button>
+        <a class="tbtn" href="https://github.com/thisisformuchfun/Stupid-LCD-Ideas" target="_blank" rel="noopener">GitHub &amp; Files</a>
+      </div>
     </div>
-    <div>
-      <div class="module" aria-label="LCD module showing the top ideas">
-        <div class="pins" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="bezel"><div class="screen" id="lcd"></div></div>
-        <div class="mod-cap"><span>20x4 character LCD</span><span id="lcdIdx"></span></div>
+    <div class="hero">
+      <div>
+        <h1 id="h1">Dumb objects that need a screen</h1>
+        <p class="lede">Things people touch every day or every week with no power and no electronics, each scored for what a cheap LCD would do to it. The smart plunger is the benchmark: it ranks <b id="plungeRank">#</b> overall. <span id="mediaTxt"></span></p>
+        <div class="figs" id="figs"></div>
+        <div id="movies" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px"></div>
+      </div>
+      <div>
+        <div class="module" aria-label="LCD module showing the top ideas">
+          <span class="screw s1" aria-hidden="true"></span><span class="screw s2" aria-hidden="true"></span>
+          <span class="screw s3" aria-hidden="true"></span><span class="screw s4" aria-hidden="true"></span>
+          <div class="pcb-top">
+            <div class="pins" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="silk">HD44780 // REV 2.4</span>
+          </div>
+          <div class="bezel" id="lcdBezel" title="Click to inspect this item"><div class="screen" id="lcd"></div></div>
+          <div class="mod-cap">
+            <span>20x4 LCD &middot; <span id="lcdIdx"></span></span>
+            <div class="mod-btns">
+              <button type="button" id="lcdPrev" aria-label="Previous featured item">&lsaquo;</button>
+              <button type="button" id="lcdNext" aria-label="Next featured item">&rsaquo;</button>
+              <button type="button" id="lcdOpen">OPEN</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -26,8 +48,9 @@
       <select id="fFreq" aria-label="How often"><option value="">Any frequency</option><option value="H">Many times a day</option><option value="D">Daily</option><option value="W">Weekly</option></select>
       <select id="fEnv" aria-label="Environment"><option value="">Any environment</option></select>
       <select id="fHas" aria-label="What it has"><option value="">Has anything</option></select>
-      <input id="q" type="search" placeholder="Search" aria-label="Search">
+      <input id="q" type="search" placeholder="Search 10,000 objects, screens, rooms..." aria-label="Search">
       <button class="rev" id="dir" aria-label="Reverse order">Reverse</button>
+      <button class="rev" id="clrBtn" hidden>Reset</button>
       <span class="fbtools" id="fbTools"><button id="fbSel" aria-pressed="false" title="Pick cards to tag or comment on">Select</button><button id="fbGen" title="A note about the whole site">Note</button></span>
       <span class="count" id="count"></span>
     </div>
@@ -88,14 +111,27 @@ const SORTS=[
 ];
 const COLS=[["rank","#"],["name","Object",1],["cat","Category",1],["freqLabel","How often",1],["score","Score"],["U","Use"],["W","Wow"],["F","Build"],["M","Mkt"],["A","Plunger"],["S","Safety"],["R","Recur"],["N","Novel"],["bom","BOM"],["retail","Retail"],["margin","Margin"],["proto","Proto wk"],["diff","Env diff"],["viral","Viral"],["battery","Batt mo"]];
 const st={sort:"score",dir:-1,scope:"top",view:"cards",cat:"",freq:"",env:"",has:"",q:"",page:0};
-/* what an item has so far: a render, a motion clip, a 3D model, CAD */
 const HAS={img:it=>it.b>=0,clip:it=>!!it.c,"3d":it=>!!it.g,cad:it=>!!it.k,all:it=>it.b>=0&&!!it.c&&!!it.g&&!!it.k,none:it=>!(it.b>=0)};
 try{Object.assign(st,JSON.parse(localStorage.getItem("lcdst2")||"{}"),{page:0})}catch(e){}
-let DATA=[],BY={},META={},PG=300,SCOPES=[];
+let DATA=[],BY={},META={},PG=300,SCOPES=[],CUR_LIST=[],OPEN_ID=null;
 const save=()=>{try{localStorage.setItem("lcdst2",JSON.stringify({sort:st.sort,dir:st.dir,scope:st.scope,view:st.view}))}catch(e){}};
 const sortDef=()=>SORTS.find(s=>s.k===st.sort)||SORTS[0];
 const val=(it,s)=>{const v=it[s.k];return s.f?s.f(v):v};
 const pad3=n=>String(n).padStart(3,"0");
+
+/* ---- theme switcher ---- */
+const THEMES=["auto","dark","light"];
+let themeI=0;
+try{const t=localStorage.getItem("lcdtheme");if(t&&THEMES.includes(t))themeI=THEMES.indexOf(t)}catch(e){}
+function applyTheme(){
+  const t=THEMES[themeI];
+  if(t==="auto")document.documentElement.removeAttribute("data-theme");
+  else document.documentElement.setAttribute("data-theme",t);
+  $("#themeBtn").textContent=t==="dark"?"Backlit: Dark":t==="light"?"Backlit: Olive":"Backlit: Auto";
+  try{localStorage.setItem("lcdtheme",t)}catch(e){}
+}
+applyTheme();
+$("#themeBtn").onclick=()=>{themeI=(themeI+1)%THEMES.length;applyTheme()};
 
 function pad(s){s=(s||"").toUpperCase();return (s+" ".repeat(20)).slice(0,20)}
 function wrap20(t,n){const w=t.toUpperCase().split(/\s+/),out=[];let cur="";for(const x of w){if((cur+" "+x).trim().length>20){out.push(cur);cur=x.slice(0,20)}else cur=(cur+" "+x).trim()}out.push(cur);return out.slice(0,n)}
@@ -108,27 +144,33 @@ function list(){
   const a=DATA.filter(it=>inScope(it)&&(!st.cat||it.cat===st.cat)&&(!st.freq||it.freq===st.freq)&&(!st.env||it.env===st.env)&&(!st.has||HAS[st.has](it))&&(!q||it._q.includes(q)));
   const d=st.dir;
   a.sort((x,y)=>{const A=x[s.k],B=y[s.k];const c=s.s?String(A).localeCompare(String(B)):(A-B);if(c===0)return s.k==="score"?(x.rank-y.rank)*-d:(x.rank-y.rank);return c*d});
+  CUR_LIST=a;
   return a;
 }
-/* image sheets: META.cols x META.rows tiles each, named atlas/aNNN.webp */
 function tileStyle(it){const C=META.cols,R=META.rows,c=it.t%C,r=Math.floor(it.t/C);return "background-size:"+C*100+"% "+R*100+"%;background-position:"+(c*100/(C-1)).toFixed(4)+"% "+(r*100/(R-1)).toFixed(4)+"%"}
 const atlas=it=>"atlas/a"+pad3(it.b)+".webp";
 const IMC={};function loadImg(src){return IMC[src]||(IMC[src]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=()=>{delete IMC[src];no()};im.src=src}))}
 function tileCanvas(it){return loadImg(atlas(it)).then(im=>{const T=im.naturalWidth/META.cols,cv=document.createElement("canvas");cv.width=cv.height=T;cv.getContext("2d").drawImage(im,(it.t%META.cols)*T,Math.floor(it.t/META.cols)*T,T,T,0,0,T,T);return cv})}
-/* only fetch a sheet when a card using it comes near the screen: sorted by anything but score, a page can touch many sheets */
 const IO="IntersectionObserver" in window?new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const el=e.target;el.style.backgroundImage="url("+el.dataset.bg+")";IO.unobserve(el)}},{rootMargin:"600px 0px"}):null;
 function pic(it,big){
   const r='<span class="rank'+(it.top?" top":"")+'">#'+it.rank+"</span>";
   const mini='<div class="mini"><div class="bezel"><div class="screen">'+esc(it.concept)+"</div></div></div>";
-  const has=[it.c?"clip":"",it.g?"3D":"",it.k?"CAD":""].filter(Boolean);   /* every extra the item has, not just the best one */
-  const tag=big?"":has.length?'<span class="tag">'+has.join(" + ")+"</span>":it.batch==="crazy"?'<span class="tag">crazy</span>':"";
-  if(it.b>=0)return '<div class="pic">'+mini+'<div class="atl" role="img" aria-label="Concept render: '+esc(it.name)+'" data-bg="'+atlas(it)+'" style="'+tileStyle(it)+(IO?"":";background-image:url("+atlas(it)+")")+'"></div>'+r+tag+"</div>";
-  return '<div class="pic">'+mini+r+tag+"</div>";
+  let badges="";
+  if(!big){
+    const bs=[];
+    if(it.g)bs.push('<span class="bdg b3d">3D</span>');
+    if(it.k)bs.push('<span class="bdg bcad">CAD</span>');
+    if(it.c&&!it.g&&!it.k)bs.push('<span class="bdg">CLIP</span>');
+    if(it.batch==="crazy")bs.push('<span class="bdg bcz">CRAZY</span>');
+    if(bs.length)badges='<div class="badges">'+bs.join("")+"</div>";
+  }
+  if(it.b>=0)return '<div class="pic">'+mini+'<div class="atl" role="img" aria-label="Concept render: '+esc(it.name)+'" data-bg="'+atlas(it)+'" style="'+tileStyle(it)+(IO?"":";background-image:url("+atlas(it)+")")+'"></div>'+r+badges+"</div>";
+  return '<div class="pic">'+mini+r+badges+"</div>";
 }
 function card(it,s){
   const showV=!["name","cat","room","rnd"].includes(s.k);
   const right=showV?'<span class="read">'+esc(val(it,s))+"<em>"+esc(s.u)+"</em></span>":'<span class="read">'+it.score.toFixed(1)+"<em>score</em></span>";
-  return '<button class="card'+(FB.sel.has(it.id)?" sel":"")+'" data-id="'+it.id+'"'+(FB.on&&FB.selmode?' aria-pressed="'+FB.sel.has(it.id)+'"':"")+'>'+pic(it).replace(/<\/div>$/,'<span class="chk" aria-hidden="true"></span>'+fbMark(it)+"</div>")+'<div class="body"><h3>'+esc(it.name)+"</h3><p>"+esc(it.concept)+'</p><div class="meta"><small>'+esc(it.cat)+"<br>"+esc(it.freqLabel)+"</small>"+right+"</div></div></button>";
+  return '<button class="card'+(FB.sel.has(it.id)?" sel":"")+'" data-id="'+it.id+'"'+(FB.on&&FB.selmode?' aria-pressed="'+FB.sel.has(it.id)+'"':"")+'>'+pic(it).replace(/<\/div>$/,'<span class="chk" aria-hidden="true"></span>'+fbMark(it)+"</div>")+'<div class="body"><h3>'+esc(it.name)+"</h3><p>"+esc(it.concept)+'</p><div class="meta"><small>'+esc(it.cat)+"<br>"+esc(it.freqLabel)+"</small>"+right+'</div></div><div class="cmeter"><i style="width:'+Math.min(100,Math.max(4,it.score))+'%"></i></div></button>';
 }
 function pager(np,n,p0,len){
   if(np<2)return "";
@@ -139,6 +181,7 @@ function pager(np,n,p0,len){
 function render(){
   const a=list(),s=sortDef(),o=$("#out");
   $("#count").textContent=a.length.toLocaleString()+" shown";
+  $("#clrBtn").hidden=!(st.cat||st.freq||st.env||st.has||st.q);
   const np=Math.max(1,Math.ceil(a.length/PG));st.page=Math.min(Math.max(0,st.page|0),np-1);const p0=st.page*PG,pa=a.slice(p0,p0+PG),pg=pager(np,a.length,p0,pa.length);
   document.querySelectorAll("#sorts button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===st.sort));
   document.querySelectorAll("#scopes button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.sc===st.scope));
@@ -153,84 +196,121 @@ function render(){
   }
   save();
 }
-/* ---- 3D: GLBs are packed several per file; fetch one byte range, parse in memory ---- */
-let V3=null;
-function stop3d(){if(V3){V3.alive=false;try{V3.ro.disconnect();V3.ctl.dispose();V3.r.dispose();V3.scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)[].concat(o.material).forEach(m=>{for(const k in m)if(m[k]&&m[k].isTexture)m[k].dispose();m.dispose()})})}catch(e){}V3=null}}
+
+/* ---- 3D / CAD viewer & client-side file downloads ---- */
+let V3=null,stageGen=0;
+function stop3d(){stageGen++;if(V3){V3.alive=false;try{V3.ro.disconnect();V3.ctl.dispose();V3.r.dispose();V3.scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)[].concat(o.material).forEach(m=>{for(const k in m)if(m[k]&&m[k].isTexture)m[k].dispose();m.dispose()})})}catch(e){}V3=null}}
 let LIB=null;
 function lib(){return LIB||(LIB=Promise.all([import("three"),import("three/addons/loaders/GLTFLoader.js"),import("three/addons/controls/OrbitControls.js"),import("three/addons/libs/meshopt_decoder.module.js")]).then(([T,G,O,M])=>({T,GLTFLoader:G.GLTFLoader,OrbitControls:O.OrbitControls,Meshopt:M.MeshoptDecoder})).catch(e=>{LIB=null;throw e}))}
 function rangeBytes(url,off,len){return fetch(url,{headers:{Range:"bytes="+off+"-"+(off+len-1)}}).then(r=>{if(!r.ok)throw new Error("http "+r.status);return r.arrayBuffer().then(b=>r.status===206?b:b.slice(off,off+len))})}
 const pk=n=>String(n).padStart(2,"0");
 function glbBytes(it,cad){return cad?rangeBytes("cad/c"+pk(it.k[0])+".bin",it.k[1],it.k[2]):rangeBytes("glb/m"+pk(it.g[0])+".bin",it.g[1],it.g[2])}
 function cadCode(it){return rangeBytes("cad/c"+pk(it.k[0])+".bin",it.k[3],it.k[4]).then(b=>new TextDecoder().decode(b))}
+function slug(s){return String(s||"item").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,48)||"item"}
+function saveBlob(buf,name,type){const u=URL.createObjectURL(new Blob([buf],{type}));const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+
 function show3d(stage,it,cad){
-  stage.innerHTML='<span class="hint">Loading '+(cad?"CAD":"3D")+' model</span>';
+  const gen=++stageGen;
+  stage.classList.toggle("cadstage",!!cad);
+  stage.innerHTML='<span class="hint">Loading '+(cad?"CAD":"3D")+' model...</span>';
   Promise.all([lib(),glbBytes(it,cad)]).then(([L,buf])=>{
-    if(!stage.isConnected)return;
+    if(gen!==stageGen||!stage.isConnected)return;
     const {T}=L,W=stage.clientWidth,H=stage.clientHeight;
     const r=new T.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.setSize(W,H);r.outputColorSpace=T.SRGBColorSpace;r.toneMapping=T.ACESFilmicToneMapping;
     const scene=new T.Scene(),cam=new T.PerspectiveCamera(35,W/H,.01,100);
-    scene.add(new T.HemisphereLight(0xffffff,0x445533,2.2));const dl=new T.DirectionalLight(0xffffff,2.4);dl.position.set(2,3,2);scene.add(dl);const dl2=new T.DirectionalLight(0xffffff,.8);dl2.position.set(-2,1,-2);scene.add(dl2);
+    scene.add(new T.HemisphereLight(0xffffff,cad?0x223355:0x445533,2.2));
+    const dl=new T.DirectionalLight(0xffffff,2.4);dl.position.set(2,3,2);scene.add(dl);
+    const dl2=new T.DirectionalLight(0xaad4ff,.9);dl2.position.set(-2,1,-2);scene.add(dl2);
     const ld=new L.GLTFLoader();ld.setMeshoptDecoder(L.Meshopt);
-    /* textures must load from blob: images, not fetch(): hide createImageBitmap while the parser is built */
-    const cib=window.createImageBitmap;try{window.createImageBitmap=undefined}catch(e){}
-    ld.parse(buf,"",g=>{
-      const o=g.scene;
-      if(cad)o.traverse(n=>{if(n.isMesh){n.material=new T.MeshStandardMaterial({color:0xb4bec8,metalness:.15,roughness:.55,flatShading:true});const e=new T.LineSegments(new T.EdgesGeometry(n.geometry,25),new T.LineBasicMaterial({color:0x26323c}));n.add(e)}});
-      const box=new T.Box3().setFromObject(o),sz=box.getSize(new T.Vector3()),c=box.getCenter(new T.Vector3()),R=Math.max(sz.x,sz.y,sz.z)||1;
-      o.position.sub(c);scene.add(o);cam.position.set(R*1.45,R*.95,R*2.5);cam.lookAt(0,0,0);
-      const ctl=new L.OrbitControls(cam,r.domElement);ctl.enableDamping=true;ctl.autoRotate=!matchMedia("(prefers-reduced-motion: reduce)").matches;ctl.autoRotateSpeed=1.6;ctl.minDistance=R*.4;ctl.maxDistance=R*6;
-      stage.innerHTML="";stage.appendChild(r.domElement);stage.insertAdjacentHTML("beforeend",'<span class="hint">Drag to turn, scroll or pinch to zoom</span>');
-      const ro=new ResizeObserver(()=>{const w=stage.clientWidth,h=stage.clientHeight;if(w&&h){r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()}});ro.observe(stage);
-      const s3={alive:true,r,scene,ctl,ro};V3=s3;
-      const loop=()=>{if(!s3.alive||!stage.isConnected)return;ctl.update();r.render(scene,cam);requestAnimationFrame(loop)};loop();
-    },e=>{stage.innerHTML='<span class="hint">3D model could not load</span>'});
-    try{window.createImageBitmap=cib}catch(e){}
-  }).catch(()=>{stage.innerHTML='<span class="hint">3D model could not load</span>'});
+    const cib=window.createImageBitmap;
+    try{
+      try{window.createImageBitmap=undefined}catch(e){}
+      ld.parse(buf,"",g=>{
+        if(gen!==stageGen||!stage.isConnected){try{r.dispose()}catch(e){}return}
+        const o=g.scene;
+        if(cad)o.traverse(n=>{if(n.isMesh){n.material=new T.MeshStandardMaterial({color:0xb8c8dc,metalness:.2,roughness:.48,flatShading:true});const e=new T.LineSegments(new T.EdgesGeometry(n.geometry,25),new T.LineBasicMaterial({color:0x1b2b44}));n.add(e)}});
+        const box=new T.Box3().setFromObject(o),sz=box.getSize(new T.Vector3()),c=box.getCenter(new T.Vector3()),R=Math.max(sz.x,sz.y,sz.z)||1;
+        o.position.sub(c);scene.add(o);
+        if(cad){const gh=new T.GridHelper(R*2.4,12,0x5a8cd8,0x274575);gh.position.y=-sz.y/2-.01*R;scene.add(gh)}
+        cam.position.set(R*1.45,R*.95,R*2.5);cam.lookAt(0,0,0);
+        const ctl=new L.OrbitControls(cam,r.domElement);ctl.enableDamping=true;ctl.autoRotate=!matchMedia("(prefers-reduced-motion: reduce)").matches;ctl.autoRotateSpeed=1.6;ctl.minDistance=R*.4;ctl.maxDistance=R*6;
+        stage.innerHTML="";stage.appendChild(r.domElement);
+        stage.insertAdjacentHTML("beforeend",'<span class="hint">Drag to rotate &middot; Scroll to zoom</span><button type="button" class="spin-btn">'+(ctl.autoRotate?"Pause spin":"Spin")+"</button>");
+        const sb=stage.querySelector(".spin-btn");sb.onclick=()=>{ctl.autoRotate=!ctl.autoRotate;sb.textContent=ctl.autoRotate?"Pause spin":"Spin"};
+        const ro=new ResizeObserver(()=>{const w=stage.clientWidth,h=stage.clientHeight;if(w&&h){r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()}});ro.observe(stage);
+        const s3={alive:true,r,scene,ctl,ro};V3=s3;
+        const loop=()=>{if(!s3.alive||!stage.isConnected)return;ctl.update();r.render(scene,cam);requestAnimationFrame(loop)};loop();
+      },e=>{try{r.dispose()}catch(ex){}if(gen===stageGen&&stage.isConnected)stage.innerHTML='<span class="hint">3D model could not load</span>'});
+    }finally{
+      try{window.createImageBitmap=cib}catch(e){}
+    }
+  }).catch(()=>{if(gen===stageGen&&stage.isConnected)stage.innerHTML='<span class="hint">3D model could not load</span>'});
 }
 function codePanel(it,on){
   const info=document.querySelector("#dlg .info");if(!info)return;const old=info.querySelector(".code");if(old)old.remove();
   if(!on)return;
-  info.insertAdjacentHTML("beforeend",'<details class="code" open><summary>CadQuery code</summary><pre>Loading</pre><button type="button" disabled>Copy code</button></details>');
+  info.insertAdjacentHTML("beforeend",'<details class="code" open><summary>CadQuery source (.py)</summary><pre>Loading...</pre><button type="button" disabled>Copy code</button></details>');
   const box=info.querySelector(".code"),pre=box.querySelector("pre"),btn=box.querySelector("button");
-  cadCode(it).then(t=>{pre.textContent=t;btn.disabled=false;btn.onclick=()=>{try{navigator.clipboard.writeText(t).then(()=>{btn.textContent="Copied"},()=>{btn.textContent="Select the text to copy"})}catch(e){btn.textContent="Select the text to copy"}}}).catch(()=>{pre.textContent="Could not load the code."});
+  cadCode(it).then(t=>{pre.textContent=t;btn.disabled=false;btn.onclick=()=>{try{navigator.clipboard.writeText(t).then(()=>{btn.textContent="Copied!"},()=>{btn.textContent="Select text to copy"})}catch(e){btn.textContent="Select text to copy"}}}).catch(()=>{pre.textContent="Could not load the code."});
 }
 function show(stage,it,mode){
-  stop3d();codePanel(it,mode==="cad");
+  stop3d();stage.classList.remove("cadstage");codePanel(it,mode==="cad");
   if(mode==="3d")return show3d(stage,it,false);
   if(mode==="cad")return show3d(stage,it,true);
   if(mode==="clip"&&it.c){
-    const [cb,ci]=it.c,S=META.clipSecs||6,a=ci*S,b=a+S-.08;
+    const gen=stageGen,[cb,ci]=it.c,S=META.clipSecs||6,a=ci*S,b=a+S-.14;
     stage.innerHTML='<video src="clips/v'+String(cb).padStart(2,"0")+'.mp4#t='+a+'" autoplay muted playsinline preload="auto" aria-label="Motion clip: '+esc(it.name)+'"></video>';
     const v=stage.querySelector("video");
+    const chk=()=>{if(gen!==stageGen||!v.isConnected)return;if(v.currentTime>=b||v.currentTime<a-.5)v.currentTime=a;if(!v.paused)requestAnimationFrame(chk)};
     v.addEventListener("loadedmetadata",()=>{v.currentTime=a;v.play().catch(()=>{})});
+    v.addEventListener("play",()=>requestAnimationFrame(chk));
     v.addEventListener("timeupdate",()=>{if(v.currentTime>=b||v.currentTime<a-.5)v.currentTime=a});
     v.addEventListener("ended",()=>{v.currentTime=a;v.play().catch(()=>{})});
     return}
   if(it.hi){stage.innerHTML='<img src="img/'+it.id+'.webp" alt="Concept render: '+esc(it.name)+'">';return}
-  stage.innerHTML="";tileCanvas(it).then(cv=>{if(stage.isConnected){cv.setAttribute("role","img");cv.setAttribute("aria-label","Concept render: "+it.name);stage.appendChild(cv)}}).catch(()=>{});
+  stage.innerHTML="";const gen=stageGen;tileCanvas(it).then(cv=>{if(gen===stageGen&&stage.isConnected){cv.setAttribute("role","img");cv.setAttribute("aria-label","Concept render: "+it.name);stage.appendChild(cv)}}).catch(()=>{});
+}
+function stepOpen(delta){
+  if(OPEN_ID==null||!CUR_LIST.length)return;
+  const idx=CUR_LIST.findIndex(x=>x.id===OPEN_ID);
+  if(idx<0)return;
+  const nxt=CUR_LIST[(idx+delta+CUR_LIST.length)%CUR_LIST.length];
+  if(nxt)open(nxt.id);
 }
 function open(id){
   const it=BY[id];if(!it)return;
-  stop3d();
-  const m=[["Overall score",it.score.toFixed(1)],["Overall rank","#"+it.rank],["Usefulness",it.U+"/9"],["Wow factor",it.W+"/9"],["Feasibility",it.F+"/9"],["Market size",it.M+"/9"],["Smart-plunger factor",it.A+"/9"],["Safety impact",it.S+"/9"],["Recurring revenue",it.R+"/9"],["Novelty",it.N+"/9"],["Uses per week",it.upw],["Est. BOM","$"+it.bom.toFixed(2)],["Est. retail","$"+it.retail.toFixed(2)],["Gross margin",it.margin+"%"],["Prototype",it.proto+" weeks"],["Env difficulty",it.diff+"/10"],["Viral potential",it.viral+"/100"],["Battery (coin cell)",it.battery+" months"],["Useful per $100",it.value],["Size",it.sizeLabel]];
-  const modes=it.b>=0?[...(it.c?[["clip","Clip"]]:[]),["render","Render"],...(it.g?[["3d","3D model"]]:[]),...(it.k?[["cad","CAD"]]:[])]:[];
+  OPEN_ID=id;stop3d();
+  const dims=[["Usefulness",it.U],["Wow factor",it.W],["Feasibility",it.F],["Market size",it.M],["Plunger factor",it.A],["Safety",it.S],["Recurring",it.R],["Novelty",it.N]];
+  const kpis=[["Est. BOM","$"+it.bom.toFixed(2),0],["Est. Retail","$"+it.retail.toFixed(2),1],["Margin",it.margin+"%",0],["Battery",it.battery+" mo",0],["Prototype",it.proto+" wk",0],["Viral",it.viral+"/100",0]];
+  const extra=[["Overall rank","#"+it.rank+" / "+DATA.length.toLocaleString()],["Overall score",it.score.toFixed(1)+" / 100"],["Uses / week",it.upw],["Env difficulty",it.diff+" / 10"],["Useful / $100",it.value],["Form factor",it.sizeLabel]];
+  const modes=it.b>=0?[...(it.g?[["3d","3D model"]]:[]),...(it.k?[["cad","CAD"]]:[]),...(it.c?[["clip","Clip"]]:[]),["render","Render"]]:[];
   const d=$("#dlg");
   const media=modes.length?'<div class="stage" id="stage"></div>':pic(it,1);
   const tabs=modes.length>1?'<div class="tabs" role="group" aria-label="View">'+modes.map(([k,l],n)=>'<button data-m="'+k+'" aria-pressed="'+(n===0)+'">'+l+"</button>").join("")+"</div>":"";
+  const dls='<div class="dl-row">'+(it.g?'<button type="button" class="dl-btn pri" id="dl3d">Download 3D (.glb)</button>':"")+(it.k?'<button type="button" class="dl-btn" id="dlCad">Download CAD (.py)</button>':"")+'<button type="button" class="dl-btn" id="dlShare">Copy link</button></div>';
   d.className="";
-  d.innerHTML='<div class="dlg">'+media+'<div class="info">'+tabs+"<h2>"+esc(it.name)+'</h2><p style="margin:0;font-size:17px"><b>The screen shows:</b> '+esc(it.concept)+'</p><p style="margin:0;color:var(--muted);font-size:14px">'+esc(it.cat)+", "+esc(it.room)+", "+esc(it.freqLabel.toLowerCase())+", "+esc(it.envLabel.toLowerCase())+(it.gen==="llm"?", idea #"+it.id+" from the local model":"")+'</p><div class="meter" title="Overall score"><i style="width:'+it.score+'%"></i></div><div class="mets">'+m.map(([k,v])=>"<div><span>"+k+"</span><b>"+esc(v)+"</b></div>").join("")+'</div></div></div><button class="x" aria-label="Close">&times;</button>';
+  d.innerHTML='<div class="dlg">'+media+'<div class="info"><div class="dlg-head">'+tabs+'<div class="dlg-nav"><button type="button" id="mPrev" title="Previous (Left arrow)">&lsaquo; Prev</button><button type="button" id="mNext" title="Next (Right arrow)">Next &rsaquo;</button></div></div>'
+    +"<h2>#"+it.rank+" "+esc(it.name)+'</h2><div class="concept-box"><small>On the screen</small>'+esc(it.concept)+'</div><p style="margin:0;color:var(--muted);font-size:13.5px">'+esc(it.cat)+" &middot; "+esc(it.room)+" &middot; "+esc(it.freqLabel.toLowerCase())+" &middot; "+esc(it.envLabel.toLowerCase())+(it.gen==="llm"?" &middot; AI idea #"+it.id:"")+'</p>'
+    +'<div class="kpis">'+kpis.map(([l,v,h])=>'<div class="kpi'+(h?" hot":"")+'"><small>'+l+"</small><b>"+esc(v)+"</b></div>").join("")+"</div>"
+    +'<div class="dbars">'+dims.map(([l,v])=>'<div class="drow"><span>'+l+'</span><div class="tr"><i style="width:'+(100*v/9).toFixed(1)+'%"></i></div><b>'+v+"</b></div>").join("")+"</div>"
+    +dls+'<div class="mets">'+extra.map(([k,v])=>"<div><span>"+k+"</span><b>"+esc(v)+"</b></div>").join("")+'</div></div></div><button class="x" aria-label="Close">&times;</button>';
   d.querySelector(".x").onclick=()=>d.close();
+  d.querySelector("#mPrev").onclick=()=>stepOpen(-1);
+  d.querySelector("#mNext").onclick=()=>stepOpen(1);
+  const b3=d.querySelector("#dl3d");if(b3)b3.onclick=()=>{b3.disabled=true;glbBytes(it,false).then(b=>{saveBlob(b,slug(it.name)+"_3d.glb","model/gltf-binary");toast("Downloaded 3D GLB")}).catch(()=>toast("Download failed")).finally(()=>{b3.disabled=false})};
+  const bc=d.querySelector("#dlCad");if(bc)bc.onclick=()=>{bc.disabled=true;cadCode(it).then(t=>{saveBlob(t,slug(it.name)+"_cad.py","text/x-python");toast("Downloaded CadQuery script")}).catch(()=>toast("Download failed")).finally(()=>{bc.disabled=false})};
+  d.querySelector("#dlShare").onclick=()=>{const u=location.origin+location.pathname+"#item-"+it.id;try{navigator.clipboard.writeText(u).then(()=>toast("Link copied: #item-"+it.id),()=>toast(u))}catch(e){toast(u)}};
   if(FB.on)fbBox(d.querySelector(".info"),it);
-  d.showModal();
+  if(!d.open)d.showModal();
   if(modes.length){
     const stage=d.querySelector("#stage");show(stage,it,modes[0][0]);
     const tb=d.querySelector(".tabs");if(tb)tb.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tb.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));show(stage,it,b.dataset.m)});
   }
 }
 function playMovie(name,cap){
-  stop3d();const d=$("#dlg");d.className="movie";
+  OPEN_ID=null;stop3d();const d=$("#dlg");d.className="movie";
   d.innerHTML='<video src="movie/'+name+'.mp4" controls autoplay muted playsinline aria-label="Countdown movie"></video><div class="cap"><span>'+esc(cap)+'</span><button class="x" aria-label="Close" style="position:static;flex:none">&times;</button></div>';
-  d.querySelector(".x").onclick=()=>d.close();d.showModal();
+  d.querySelector(".x").onclick=()=>d.close();if(!d.open)d.showModal();
 }
 function setScope(sc){st.scope=sc;st.page=0;if(sc==="bot100"||sc==="bot200"){st.sort="score";st.dir=1}render()}
 function boot(J){
@@ -247,31 +327,41 @@ function boot(J){
   {const cnt=k=>DATA.filter(HAS[k]).length,o=(k,l)=>'<option value="'+k+'">'+l+" ("+cnt(k).toLocaleString()+")</option>";
    $("#fHas").insertAdjacentHTML("beforeend",o("img","Has a render")+o("clip","Has a clip")+o("3d","Has a 3D model")+o("cad","Has CAD")+(cnt("all")?o("all","Has all four"):"")+(cnt("none")?o("none","No render yet"):""))}
   $("#h1").textContent=N.toLocaleString()+" dumb objects that need a screen";
-  $("#mediaTxt").textContent=(nImg>=N?"Every object has a render":"Renders for "+nImg.toLocaleString())+(nClip?", the top "+nClip.toLocaleString()+" have motion clips":"")+(n3?", "+n3.toLocaleString()+" have 3D models":"")+(nCad?" and "+nCad.toLocaleString()+" have parametric CAD":"")+".";
+  $("#mediaTxt").textContent=(nImg>=N?"Every object has a concept render":"Renders for "+nImg.toLocaleString())+(nClip?", "+nClip.toLocaleString()+" have motion clips":"")+(n3?", "+n3.toLocaleString()+" have 3D models":"")+(nCad?" and "+nCad.toLocaleString()+" have parametric CAD":"")+".";
   const pl=DATA.find(i=>i.name==="Toilet plunger");$("#plungeRank").textContent="#"+(pl?pl.rank:"?");
-  $("#figs").innerHTML=[[N.toLocaleString(),"objects"],[cats.length,"categories"],[nImg.toLocaleString(),"with renders"],nCad?[nCad.toLocaleString(),"CAD models"]:n3?[n3.toLocaleString(),"3D models"]:["20","ways to sort"]].map(([b,s])=>"<div><b>"+esc(b)+"</b><span>"+s+"</span></div>").join("");
-  $("#movies").innerHTML=(META.movies||[]).map((m,n)=>'<button class="play" data-mv="'+n+'"'+(n?' style="background:var(--ink);color:var(--bg)"':"")+">"+esc(m.label)+' <span style="font-weight:500;opacity:.85">'+esc(m.len)+"</span></button>").join("");
+  const figs=[[N.toLocaleString(),"objects scored",100],[nImg.toLocaleString(),"concept renders",100*nImg/N],[n3.toLocaleString(),"3D meshes (.glb)",100*n3/N],[nCad.toLocaleString(),"parametric CAD",100*nCad/N]];
+  $("#figs").innerHTML=figs.map(([b,s,p])=>"<div><b>"+esc(b)+"</b><span>"+s+'</span><div class="fbar"><i style="width:'+Math.max(p>0?3:0,Math.min(100,p)).toFixed(1)+'%"></i></div></div>').join("");
+  $("#movies").innerHTML=(META.movies||[]).map((m,n)=>'<button class="play" data-mv="'+n+'"'+(n?' style="background:var(--ink);color:var(--bg);box-shadow:none"':"")+">"+esc(m.label)+' <span style="font-weight:500;opacity:.85">'+esc(m.len)+"</span></button>").join("");
   $("#movies").onclick=e=>{const b=e.target.closest("[data-mv]");if(b){const m=META.movies[+b.dataset.mv];playMovie(m.file,m.cap)}};
   $("#ftIdeas").textContent=META.ideasText||"";$("#ftMedia").textContent=META.mediaText||"";
   $("#sorts").innerHTML=SORTS.map(s=>'<button data-k="'+s.k+'">'+s.l+"</button>").join("");
   const top=DATA.filter(i=>i.top).sort((a,b)=>a.rank-b.rank).slice(0,12);let li=0;
-  const tick=()=>{drawLCD(lcdRows(top[li]));$("#lcdIdx").textContent=(li+1)+" of "+top.length;li=(li+1)%top.length};
-  tick();if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(tick,3200);
+  const showLcd=()=>{const cur=top[li];if(!cur)return;drawLCD(lcdRows(cur));$("#lcdIdx").textContent=(li+1)+"/"+top.length};
+  showLcd();
+  let lcdIv=null;
+  if(!matchMedia("(prefers-reduced-motion: reduce)").matches)lcdIv=setInterval(()=>{li=(li+1)%top.length;showLcd()},3600);
+  const bumpLcd=d=>{li=(li+d+top.length)%top.length;showLcd()};
+  $("#lcdPrev").onclick=()=>bumpLcd(-1);
+  $("#lcdNext").onclick=()=>bumpLcd(1);
+  $("#lcdOpen").onclick=()=>{if(top[li])open(top[li].id)};
+  $("#lcdBezel").onclick=()=>{if(top[li])open(top[li].id)};
+  $("#randBtn").onclick=()=>{const pool=DATA.filter(i=>i.g||i.k);const src=pool.length?pool:DATA;const pick=src[Math.floor(Math.random()*src.length)];if(pick)open(pick.id)};
   render();
   openFromHash();
 }
-/* links straight to one item: #item-<id> opens its card (the README gallery on GitHub links this way) */
 function openFromHash(){const m=/^#item-(\d+)$/.exec(location.hash||"");if(m&&BY[+m[1]])open(+m[1])}
 addEventListener("hashchange",openFromHash);
+addEventListener("keydown",e=>{if(!$("#dlg").open)return;if(e.key==="ArrowLeft")stepOpen(-1);else if(e.key==="ArrowRight")stepOpen(1)});
 $("#sorts").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const s=SORTS.find(x=>x.k===b.dataset.k);if(s.k==="rnd"){DATA.forEach(i=>i.rnd=Math.random());st.scope="all";st.cat="";st.freq="";st.env="";st.has="";st.q="";$("#fHas").value="";$("#fCat").value="";$("#fFreq").value="";$("#fEnv").value="";$("#q").value=""}st.dir=(st.sort===s.k&&s.k!=="rnd")?-st.dir:s.d;st.sort=s.k;st.page=0;render()});
 $("#dir").onclick=()=>{st.dir=-st.dir;render()};
+$("#clrBtn").onclick=()=>{st.cat="";st.freq="";st.env="";st.has="";st.q="";$("#fCat").value="";$("#fFreq").value="";$("#fEnv").value="";$("#fHas").value="";$("#q").value="";st.page=0;render()};
 $("#scopes").addEventListener("click",e=>{const b=e.target.closest("[data-sc]");if(b)setScope(b.dataset.sc)});
 $("#vCards").onclick=()=>{st.view="cards";render()};
 $("#vTable").onclick=()=>{st.view="table";render()};
 $("#fCat").onchange=e=>{st.cat=e.target.value;st.page=0;render()};
 $("#fFreq").onchange=e=>{st.freq=e.target.value;st.page=0;render()};
 $("#fEnv").onchange=e=>{st.env=e.target.value;st.page=0;render()};
-$("#fHas").onchange=e=>{st.has=e.target.value;if(st.has&&(st.scope==="top"||st.scope==="top200"))st.scope="all";st.page=0;render()};   /* an asset filter looks across the whole catalog */
+$("#fHas").onchange=e=>{st.has=e.target.value;if(st.has&&(st.scope==="top"||st.scope==="top200"))st.scope="all";st.page=0;render()};
 let qt;$("#q").oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{st.q=e.target.value;st.page=0;render()},150)};
 $("#out").addEventListener("click",e=>{
   const pgb=e.target.closest("[data-pg]");if(pgb){if(pgb.disabled)return;st.page=+pgb.dataset.pg;render();$("#out").scrollIntoView({block:"start"});return}
@@ -281,10 +371,8 @@ $("#out").addEventListener("click",e=>{
   open(+c.dataset.id);
 });
 $("#dlg").addEventListener("click",e=>{if(e.target.id==="dlg")e.target.close()});
-$("#dlg").addEventListener("close",()=>{stop3d();$("#dlg").innerHTML=""});
-/* ---- Feedback for Claude (owner and editors only; public visitors never get the controls) ----
-   Each Save posts one comment thread on this artifact and sends it to Claude, who reads it later, acts, and replies in the thread.
-   Marks on cards are kept in this browser only. */
+$("#dlg").addEventListener("close",()=>{OPEN_ID=null;stop3d();$("#dlg").innerHTML=""});
+/* ---- Feedback for Claude (owner and editors only; public visitors never get the controls) ---- */
 const FB={on:false,cm:null,map:{},sel:new Set(),selmode:false,last:null,tags:new Set(),plain:false};
 const FBTAGS=["Go deeper","Love it","Re-render","Wrong object","Screen looks fake","Better screen text","Rescore","Fix 3D","Fix CAD","Cut it"];
 const FBKEY="lcdfb1";
@@ -325,7 +413,6 @@ function fbToggle(id,range){
 const enc=new TextEncoder(),bytes=t=>enc.encode(t).length,MAXB=3900;
 const clean=t=>String(t).replace(/[\u0000-\u0008\u000b-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g," ");
 function viewLine(){return "View: scope "+st.scope+", sort "+st.sort+(st.dir<0?" high first":" low first")+(st.q?', search "'+st.q+'"':"")+(st.cat?", category "+st.cat:"")+", page "+(st.page+1)}
-/* One message per Save. Very large selections split into parts so each stays under the 4 KiB comment limit. */
 function fbMessages(ids,tags,note){
   const head=n=>"[LCD feedback] "+n.toLocaleString()+(n===1?" item":" items")+(tags.length?". Tags: "+tags.join(", "):"")+"\n"+(note?"Note: "+note+"\n":"");
   const out=[];let i=0;
@@ -340,7 +427,6 @@ function fbMessages(ids,tags,note){
   }
   return out.length>1?out.map((m,k)=>m.replace("[LCD feedback]","[LCD feedback, part "+(k+1)+"/"+out.length+"]")):out;
 }
-/* Send text to Claude as a comment thread; fall back to a plain comment when Claude cannot take it. Returns "sent", "posted" or null. */
 async function fbPost(text){
   const cm=FB.cm,anchor=await cm.anchorFor($("#fbTools"));
   if(!FB.plain){
@@ -402,7 +488,7 @@ async function fbGeneral(){
       if(!how){e.target.disabled=false;e.target.textContent="Post as comment";return}
       FB.plain=false;toast(DONE[how],5000);d.close()}
     catch(err){fbErr(err);e.target.disabled=false}};
-  d.showModal();d.querySelector("textarea").focus();
+  if(!d.open)d.showModal();d.querySelector("textarea").focus();
 }
 async function fbInit(){
   try{

@@ -1,92 +1,92 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-216,5933,Fume hood sash,Sash height and safe-height warning,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,7,8,5,6,5,8,6,5,73.3,5.0,20.99,68,3.6,7,11,71,33.3
-268,5946,Liquid nitrogen dewar,Level and refill day,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,7,8,6,6,5,7,6,5,71.8,5.5,22.99,68,4.7,7,15,71,30.4
-492,5929,Lab notebook (bound),Experiment day and page,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
-544,5975,Animal cage card,Animal ID and protocol,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-553,5925,Culture flask,Passage number and split day,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-556,5945,Dry ice cooler,Pounds left and sublimation time,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,67.6,5.5,21.99,66,4.7,7,8,66,27.3
-619,5934,Biosafety cabinet sash,Work time and UV cycle done,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
-685,5935,Eyewash bottle station,Expiry and weekly check,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,6,66.4,5.0,19.99,66,3.6,7,22,66,30.0
-776,5918,Chemical label,Hazard class and prepared by,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-777,5938,Chemical waste jug,Fill level and pickup date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-778,5921,Cryo box,"Samples, positions and freezer rack",Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,65.6,5.5,21.99,66,4.7,7,15,66,27.3
-799,5917,Reagent bottle,Opened date and expiry,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-800,5920,Stock solution tube,Concentration and freeze-thaw cycles,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,65.6,5.5,21.99,66,4.7,7,15,66,27.3
-1043,5943,Lab timer cube (manual),Incubation minutes left,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1143,5914,Beaker (lab),"Contents, volume and time poured",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1157,5915,Erlenmeyer flask,Contents and culture start time,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1184,5924,Petri dish stack,Plated date and incubation hours,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1185,5913,Pipette stand,Pipettes present and calibration due,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1186,5912,Pipette tip box,Tips left and racks to reorder,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1190,5922,Sample tube rack,Sample IDs and time in rack,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1259,5992,Lab door sign,Hazards inside and contact,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,5,5,62.0,5.0,19.99,66,3.6,7,11,61,25.0
-1363,5944,Ice bucket (lab),Ice left and samples on ice,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,8,61,23.8
-1464,5939,Biohazard bag,Fill level,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1472,5981,Field sample cooler,Temp hold and hours,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,5,6,5,6,5,5,5,5,60.9,6.0,22.99,65,5.2,8,8,61,21.7
-1486,5993,Lab occupancy card,Who is in the lab now,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1499,5940,Sharps tub (lab),Fill level,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1523,5972,Antibody tube,Dilution and expiry,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,5,6,6,6,5,5,5,5,60.4,5.5,20.99,65,4.7,7,15,61,23.8
-1538,5971,Enzyme box,Units left and freezer time,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,5,6,6,6,5,5,5,5,60.4,5.5,20.99,65,4.7,7,15,61,23.8
-1554,5973,Media bottle,Made date and supplement added,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,5,6,6,6,5,5,5,5,60.4,5.5,20.99,65,4.7,7,15,61,23.8
-1719,5919,Buffer bottle,pH and made date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
-1790,5990,Calibration weight set,Calibration due,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-1819,5936,Safety shower tag,Tested date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-1821,5937,Spill kit (lab),Absorbent and neutralizer left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-1830,5979,Water sample bottle,"Site, time and hold limit",Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-2135,5932,Glove box (lab),Boxes left by size,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,6,6,5,5,4,5,57.3,4.5,16.99,64,3.1,6,11,56,23.5
-2365,5916,Graduated cylinder,Volume and solution name,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2514,5966,Vial rack (chromatography),Vials queued,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2613,5942,Autoclave bag,Cycle date,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2635,5949,Cold storage log card (lab),Temp checks,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,55.8,6.0,22.99,65,5.2,8,8,56,17.4
-2668,5948,Incubator log card,Temp checks,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2672,5991,Lab key cabinet,Keys out,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2704,5931,Safety goggles hook,Goggles present,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2779,5974,Serum bottle,Thaw date,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,55.3,5.5,20.99,65,4.7,7,15,56,19.1
-2871,5980,Field notebook,Sites visited,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-2873,5976,Fly vial,Cross date and flip day,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-2874,5968,Gel tray,Gel poured time,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-2896,5977,Plant growth tray (lab),Days after sowing,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-3078,5995,Freezer box map card,Box locations,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,54.2,5.5,20.99,65,4.7,7,15,56,19.1
-3101,5994,Lab supply drawer,Items low,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3677,6001,Student lab goggles bin,Sanitized check,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,3,4,5,6,5,5,4,5,51.8,5.0,17.99,62,3.6,7,11,51,16.7
-3983,5923,Microcentrifuge tube rack,Tubes labeled check,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-4107,5947,Glove for cryo,Uses,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,5,4,5,49.8,6.0,21.99,63,5.2,8,15,51,13.6
-4465,6002,Science kit (kids),Experiments done,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4677,5956,Burette,Volume dispensed,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4686,5985,Core sample box,Depth intervals,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4691,5970,DNA ladder tube,Aliquots left,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
-4766,5928,Microscope cover,Last cleaned and next service,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4786,5989,Rain sampler bottle,Collected volume,Laboratory and science,Lab,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
-4802,5927,Slide box (pathology),Slides and stain,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4807,5978,Soil sample bag,Site and date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4808,5982,Specimen jar,Specimen and preservative date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4814,5957,Titration flask,Endpoint drops,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4957,6000,Classroom lab kit,Pieces present,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5295,5958,pH paper vial,Strips left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-8381,5969,Gel comb,Wells,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8384,5998,Glassware drying rack,Items dry,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8477,5999,Lab cart,Load and destination,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8478,5997,Lab sink,Glassware soaking,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8678,5951,Spatula (lab),Uses and clean status,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8686,5987,Star atlas (observatory),Objects observed,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8765,5950,Weigh boat stack,Boats left,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8944,5941,Autoclave tape roll,Rolls left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9029,5954,Buchner funnel,Filtrations,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9083,5926,Cell counting slide box,Slides left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9103,5963,Clamp (lab),Holds,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9149,5961,Crucible tongs,Uses,Laboratory and science,Lab,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9239,5953,Filter paper box,Sheets left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9274,5952,Funnel (lab),Filtrations,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9357,5983,Herbarium sheet,Species and collector,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9406,5996,Lab benchtop paper,Changed date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9407,5930,Lab coat hook,Coat wash day,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9434,5959,Litmus paper book,Strips left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9623,5962,Ring stand,Setups,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9625,5984,Rock sample bag,Location and date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9660,5955,Separatory funnel,Extractions,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9661,5965,Septa box,Septa left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9742,5967,TLC plate box,Plates left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9752,5986,Telescope eyepiece box (lab),Eyepieces present,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9758,5960,Test tube holder,Tubes heated,Laboratory and science,Lab,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
-9789,5964,Tubing (lab),Length and age,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9809,5988,Weather balloon box,Launch date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+216,5933,Fume hood sash,Sash height against the safe working line and face velocity,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,7,8,5,6,5,8,6,5,73.3,5.0,20.99,68,3.6,7,11,71,33.3
+268,5946,Liquid nitrogen dewar,Liquid nitrogen level in centimeters and days until refill,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,7,8,6,6,5,7,6,5,71.8,5.5,22.99,68,4.7,7,15,71,30.4
+492,5929,Lab notebook (bound),"Experiment number, date and next blank page, shown on the cover",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,5,5,68.4,4.5,18.99,68,3.1,6,11,72,31.6
+544,5975,Animal cage card,"Animal ID, protocol number, date of birth and cage-change date",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+553,5925,Culture flask,"Cell line, passage number and next split date",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+556,5945,Dry ice cooler,Dry ice remaining by weight and hours until it is gone,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,67.6,5.5,21.99,66,4.7,7,8,66,27.3
+619,5934,Biosafety cabinet sash,"Sash at working height, airflow OK and minutes since UV decontamination",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
+706,5935,Safety shower pull handle,Date of the last weekly flush test and flow confirmed,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,6,66.4,5.0,19.99,66,3.6,7,22,66,30.0
+776,5918,Chemical label,"Hazard class, concentration and the person who prepared it",Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+777,5938,Chemical waste jug,Fill level in percent and the scheduled pickup date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+778,5921,Cryo box,Freezer rack and shelf position and count of occupied wells,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,65.6,5.5,21.99,66,4.7,7,15,66,27.3
+799,5917,Reagent bottle,Date opened and days until expiry after opening,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+800,5920,Stock solution tube,Concentration and freeze-thaw cycles so far,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,65.6,5.5,21.99,66,4.7,7,15,66,27.3
+1047,5943,Lab timer cube (manual),Incubation minutes remaining and the sample it belongs to,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1143,5914,Beaker (lab),"Contents, volume in milliliters and time poured",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1158,5915,Erlenmeyer flask,Culture name and hours since inoculation,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1186,5924,Petri dish stack,Date plated and incubation hours so far,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1187,5913,Pipette stand,Pipettes on the stand and the calibration due date of each,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1188,5912,Pipette tip box,Tips remaining and a reorder flag,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1191,5922,Sample tube rack,Sample IDs by position and minutes at room temperature,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1258,5992,Lab door sign,Hazards inside and the emergency contact,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,5,5,62.0,5.0,19.99,66,3.6,7,11,61,25.0
+1372,5944,Lab ice bucket,Ice remaining and minutes samples have been on ice,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,8,61,23.8
+1464,5939,Biohazard bag,Fill level and the date the bag was opened,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1473,5981,Field sample cooler,Internal temperature and hours within range since packing,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,5,6,5,6,5,5,5,5,60.9,6.0,22.99,65,5.2,8,8,61,21.7
+1485,5993,Lab occupancy card,Names of people in the lab now and the last one out,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1486,5940,Lab sharps tub,"Fill level and the date opened, for the lab's disposal limit",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1524,5972,Antibody tube,Working dilution and expiry date,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,5,6,6,6,5,5,5,5,60.4,5.5,20.99,65,4.7,7,15,61,23.8
+1540,5971,Enzyme box,Units remaining and minutes out of the freezer,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,5,6,6,6,5,5,5,5,60.4,5.5,20.99,65,4.7,7,15,61,23.8
+1555,5973,Media bottle,Date made and supplements added,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,5,6,6,6,5,5,5,5,60.4,5.5,20.99,65,4.7,7,15,61,23.8
+1720,5919,Buffer bottle,pH and the date the buffer was made,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1789,5990,Calibration weight set,Calibration due date and weights present in the case,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1810,5937,Lab spill kit,Absorbent and neutralizer remaining and seal intact or broken,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1819,5936,Safety shower tag,Weekly test dates for the past month and the tester's initials,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1830,5979,Water sample bottle,"Site, collection time and hours left in the holding limit",Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,5,5,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+2141,5932,Lab glove box,Boxes remaining of each size,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,6,6,5,5,4,5,57.3,4.5,16.99,64,3.1,6,11,56,23.5
+2321,5966,Chromatography vial rack,Vials queued and position of the one being injected,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2367,5916,Graduated cylinder,Volume at the meniscus in milliliters and the solution name,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2614,5942,Autoclave bag,"Autoclave cycle date, load number and indicator passed",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2660,5948,Incubator log card,Incubator temperature and CO2 at each check today,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2665,5949,Lab cold storage log card,Temperature at each check today and excursions,Laboratory and science,Lab,original,Daily,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,55.8,6.0,22.99,65,5.2,8,8,56,17.4
+2666,5991,Lab key cabinet,"Keys out, who has each and since when",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2699,5931,Safety goggles hook,"Goggles on the hook or in use, by person",Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2779,5974,Serum bottle,Date thawed and days of use remaining at 4 C,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,55.3,5.5,20.99,65,4.7,7,15,56,19.1
+2872,5980,Field notebook,Sites visited this trip and entries today,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2874,5976,Fly vial,Date of the cross and the flip-by date,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2875,5968,Gel tray,Minutes since the gel was poured and set or not,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+2884,5977,Lab plant growth tray,Days after sowing and the treatment group,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3078,5995,Freezer box map card,"Box positions by rack and shelf, with the date last updated",Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,4,5,6,6,5,4,4,5,54.2,5.5,20.99,65,4.7,7,15,56,19.1
+3099,5994,Lab supply drawer,Items below the reorder level in the drawer,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3677,6001,Student lab goggles bin,Goggles sanitized since last use and pairs in the bin,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,3,4,5,6,5,5,4,5,51.8,5.0,17.99,62,3.6,7,11,51,16.7
+3979,5923,Microcentrifuge tube rack,Tubes in the rack and those missing a label,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4098,5947,Cryo glove,Uses and insulation integrity check date,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,5,4,5,49.8,6.0,21.99,63,5.2,8,15,51,13.6
+4346,6002,Kids science kit,Experiments completed out of the kit,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4678,5956,Burette,Volume dispensed in milliliters,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4687,5985,Core sample box,Depth interval for each section of core,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4692,5970,DNA ladder tube,Aliquots remaining and freeze-thaw cycles,Laboratory and science,Lab,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
+4767,5928,Microscope cover,Date last cleaned and next service due,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4775,5927,Pathology slide box,Slides inside and the stain used,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4786,5989,Rain sampler bottle,Volume collected and hours since the sampler was set,Laboratory and science,Lab,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,4,4,5,48.7,7.5,26.99,62,6.8,9,17,51,11.1
+4804,5978,Soil sample bag,"Site, depth and date of the sample",Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4805,5982,Specimen jar,Specimen name and date the preservative was changed,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4812,5957,Titration flask,Titrant added in drops and endpoint reached or not,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4959,6000,Classroom lab kit,Pieces present in the kit out of the list,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5295,5958,pH paper vial,Strips remaining in the vial,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+8379,5969,Gel comb,Well count and gel thickness it suits,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8382,5998,Glassware drying rack,Items drying and ones ready,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8475,5999,Lab cart,Load on the cart and destination lab,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8476,5997,Lab sink,Glassware soaking and hours in the bath,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8677,5951,Spatula (lab),Uses and clean or contaminated,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8684,5987,Star atlas (observatory),Objects observed and chart page for tonight,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8763,5950,Weigh boat stack,Weigh boats left in the stack,Laboratory and science,Lab,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8943,5941,Autoclave tape roll,Meters left and stripes turned or not,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9028,5954,Buchner funnel,Filtrations today and vacuum level,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9081,5926,Cell counting slide box,Counting slides left,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9101,5963,Clamp (lab),Clamp force and item held,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9147,5961,Crucible tongs,Tip temperature and safe to set down,Laboratory and science,Lab,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9238,5953,Filter paper box,Sheets left and pore size,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9273,5952,Funnel (lab),Filtrations today and flow rate,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9356,5983,Herbarium sheet,"Species, collector and date collected",Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9405,5996,Lab benchtop paper,Date changed and spill detected,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9406,5930,Lab coat hook,Coat owner and wash day,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9433,5959,Litmus paper book,Strips left in the book,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9622,5962,Ring stand,Clamp height and load,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9624,5984,Rock sample bag,"Location, depth and date collected",Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9659,5955,Separatory funnel,Extractions done and stopcock closed,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9660,5965,Septa box,Septa left in the box,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9741,5967,TLC plate box,Plates left in the box,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9752,5986,Telescope eyepiece box (lab),Eyepieces present by focal length,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9758,5960,Test tube holder,Tube temperature and tubes heated today,Laboratory and science,Lab,original,Weekly,Pocket,High heat,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,9.8,11,13,39,6.5
+9789,5964,Tubing (lab),Length left and date installed,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9809,5988,Weather balloon box,Balloons left and next launch date,Laboratory and science,Lab,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

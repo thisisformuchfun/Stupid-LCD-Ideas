@@ -1,98 +1,98 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-46,5391,Shopping cart handle,Running total and budget left,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,7,8,7,8,6,6,5,6,80.4,4.0,16.99,68,2.5,4,5,77,41.2
-236,5399,Price tag (paper),Price history and sale end,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,6,5,6,72.9,4.5,18.99,68,3.1,6,5,72,31.6
-409,7273,Grocery list clipboard (cart),Items left and aisle order,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
-568,5439,Meat case label,Packed date and sell-by,Shopping and retail,Store,original,Daily,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,67.6,5.5,21.99,66,4.7,7,8,66,27.3
-833,5437,Deli counter ticket,Now serving,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,7,6,5,4,5,65.3,4.5,17.99,66,3.1,6,5,67,27.8
-845,5401,Shelf talker,Unit price comparison,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,7,5,5,4,5,65.3,4.5,17.99,66,3.1,6,5,61,27.8
-935,5403,Peg hook (store),Items left on the peg,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,5,61,27.8
-938,5402,Shelf divider,Facings and out-of-stock,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,5,61,27.8
-1031,5444,Garden center plant tag,Sun and water needs and price,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
-1070,5420,Pickup shelf tag,Order name and days waiting,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
-1124,5392,Shopping cart child seat,Belted check,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,5,6,5,6,4,5,62.9,5.0,19.99,66,3.6,7,5,61,25.0
-1173,5397,Loyalty card (plastic),Points and next reward,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,5,6,6,7,5,5,5,5,62.4,6.5,25.99,66,2.5,6,36,61,19.2
-1199,5423,Stock room box,Contents and shelf location,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1377,5451,Mattress tag (store),Firmness and trial days left,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
-1399,5443,Pharmacy pickup bag,Waiting days,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1415,5395,Shopping list notepad,Items checked off,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,5,6,6,7,5,5,4,5,61.3,6.5,25.99,66,2.5,6,36,61,19.2
-1566,5398,Receipt holder (wallet),Return window days left,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,5,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
-1606,7276,Express lane sign,Items allowed and count in your basket,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,7,5,4,4,5,60.2,4.5,16.99,64,3.1,6,5,56,23.5
-1689,7287,Mall shopping bag,Total spent today,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,5,6,8,5,3,4,9,59.8,4.5,17.99,66,3.1,6,22,56,16.7
-1898,5434,Bulk bin lid,Price per pound and fill level,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
-1908,5400,Clearance tag,Days on clearance and next markdown,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1909,5407,Clothing rack (store),Sizes left,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
-1923,5405,Fitting room hook,Items in room count,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
-1924,5406,Fitting room number tag,Items taken in,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
-1925,7281,Flower sleeve (store),Cut date and vase life,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1929,5393,Hand basket handle,Items and weight,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
-1950,7282,Plant pot tag (store),Care level and water day,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1952,5433,Produce bin,Pounds left,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
-1963,5452,Thrift store tag,Days on shelf and price drop,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1976,5441,Wine shelf tag,Rating and pairing,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-2074,5440,Freezer door handle (store),Door open time,Shopping and retail,Store,original,Many times a day,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,57.8,6.0,22.99,65,5.2,8,4,56,17.4
-2147,5438,Seafood ice tray,Ice and catch date,Shopping and retail,Store,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,57.3,5.5,20.99,65,4.7,7,8,56,19.1
-2288,5424,Backroom shelf,Overstock count,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2290,5436,Bakery shelf (store),Baked time,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2317,5414,Cash tray,Count at open and close,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2331,5453,Consignment tag,Your cut and days left,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-2376,5445,Hardware bin,Count and size,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2453,5421,Return bin (store),Returns to restock,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2482,5427,Store door sign,Hours and closing countdown,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2670,5412,Jewelry case lock,Locked and items out,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2767,5396,Coupon binder,Coupons expiring this week,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,5,5,55.3,6.5,23.99,63,2.5,6,36,56,16.7
-2773,5456,Pawn ticket,Redeem-by date,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,5,4,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
-2872,7280,Florist bucket,Stems and days in water,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
-3053,5461,Bottle return bin,Bottles returned and refund,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3082,5450,Furniture tag,Delivery wait time,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3104,5418,Layaway tag,Payments left and pickup date,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3116,7290,Online return bag,Return-by and refund status,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3125,7288,Pharmacy receipt bag,Refills and pickup,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3152,5419,Special order slip,Arrival date,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3701,5415,Checkout counter divider,Items in your order,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
-3711,5435,Egg aisle crate,Cartons left,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
-3737,5409,Mannequin stand,Outfit price total,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3758,5410,Shoe box (store),Size and pair available,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
-3760,5408,Size divider ring,Sizes on rack,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
-3978,5442,Liquor shelf lock,Locked check,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-4015,5413,Store key ring,Keys out,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-4201,7277,Butcher counter ticket,Order weight and price,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4266,5404,End cap sign,Promo end date,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4291,5454,Flea market tag,Haggle floor price,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4300,5455,Garage sale sticker,Price and sold,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4365,5448,Lumber tag,Board feet and price,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4400,5446,Paint chip,Color code and rooms used,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4455,5428,Sale banner,Sale days left,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4497,5426,Store entry mat,Shoppers today estimate,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4944,7274,Cart coin token,Cart returned for your coin,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-4948,7279,Cheese shop wax paper,Cheese and cut date,Shopping and retail,Store,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
-4963,7286,"Clothing hanger (shop, take-home)",Returns window,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5034,7294,Gift registry card,Items bought off the list,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5174,5394,Reusable shopping bag,Uses and wash,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5201,7285,Shoe store bag,Return window,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5283,5430,Window riser stand,Items and prices,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-6609,5458,Gumball bowl,Gumballs left,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
-7846,5416,Bagging carousel,Bags filled,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,2,3,4,6,4,2,3,4,42.4,5.5,18.99,61,4.1,8,5,39,10.5
-7866,5459,Change jar (store),Change donations,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7889,5417,Gift wrap station,Gifts wrapped today,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7901,5464,Kids rocking ride (store),Rides,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7907,5457,Lottery counter pencil,Tickets filled,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7922,5431,Sample tray (store),Samples left,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7924,7275,Self-checkout bag hook,Bags filled,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,2,3,4,6,4,2,3,4,42.4,5.5,18.99,61,4.1,8,5,39,10.5
-7926,5463,Shopping mall bag hook,Bags carried,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-8207,7283,Bookstore bag,Books bought this year,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8329,5460,Donation bin (store),Items donated,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8390,5429,Grand opening ribbon,Days open,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8405,5425,Hand truck (store),Loads to floor,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8607,5422,Price gun label roll,Labels left,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8608,7291,Price match card,Competitor price,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8658,5411,Shoe try-on stool,Pairs tried,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8714,5432,Tasting cup,Samples taken,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8741,7284,Toy store bag,Gift for whom,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8777,7278,Wine shop tasting card,Wines tasted,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8951,5462,Bag recycling bin,Bags in,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9349,7289,Hardware store bag,Parts and project,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9394,5447,Key cutting tag,Key type,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9540,7295,Personal shopper bag,Items to try on,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9608,7292,Rain check card (store),Valid until,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9639,5449,Rug sample,Size and price,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9727,7293,Store gift box,Gift wrapped date,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+46,5391,Shopping cart handle,Running total of scanned items and amount left in the shopping budget,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,7,8,7,8,6,6,5,6,80.4,4.0,16.99,68,2.5,4,5,77,41.2
+236,5399,Clearance price tag,"Markdown schedule: current price, next reduction date and final price",Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,6,5,6,72.9,4.5,18.99,68,3.1,6,5,72,31.6
+409,7273,Grocery list clipboard (cart),Items left on the list in aisle order for this store,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,6,7,6,7,6,5,4,5,69.3,4.5,18.99,68,3.1,6,5,72,31.6
+568,5439,Meat case label,"Date packed, sell-by date and price per pound",Shopping and retail,Store,original,Daily,Pocket,Cold / fridge,6,7,6,6,5,6,5,5,67.6,5.5,21.99,66,4.7,7,8,66,27.3
+834,5437,Deli counter ticket,"Order status for this ticket: received, slicing or ready",Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,7,6,5,4,5,65.3,4.5,17.99,66,3.1,6,5,67,27.8
+845,5401,Shelf talker,Unit price per 100 grams against the neighboring product,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,7,5,5,4,5,65.3,4.5,17.99,66,3.1,6,5,61,27.8
+937,5402,Shelf divider,Facings in this lane and an out-of-stock flag,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,5,61,27.8
+939,5403,Store peg hook,Items left on the peg and a restock flag at two,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,6,6,5,5,5,5,64.4,4.5,17.99,66,3.1,6,5,61,27.8
+1035,5444,Garden center plant tag,"Sun and water needs, mature size and price",Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1073,5420,Pickup shelf tag,Order name and days it has waited for pickup,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,7,5,5,4,5,63.3,4.5,17.99,66,3.1,6,11,61,27.8
+1124,5392,Shopping cart child seat,Seat belt buckled or not and the weight limit,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,5,6,5,6,5,6,4,5,62.9,5.0,19.99,66,3.6,7,5,61,25.0
+1175,5397,Loyalty card,Points balance and points needed for the next reward,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,5,6,6,7,5,5,5,5,62.4,6.5,25.99,66,2.5,6,36,61,19.2
+1200,5423,Stock room box,"Contents, quantity and shelf location",Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1393,5443,Pharmacy pickup bag,Days the prescription has waited and the return-to-stock date,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1412,5395,Shopping list notepad,Items checked off out of the list,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,5,6,6,7,5,5,4,5,61.3,6.5,25.99,66,2.5,6,36,61,19.2
+1417,5451,Store mattress tag,Firmness rating and trial nights offered,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1576,5398,Wallet receipt holder,Receipts inside with return windows closing this week,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,5,6,6,6,5,5,5,5,60.4,6.5,24.99,65,2.5,6,36,61,20.0
+1607,7276,Express lane sign,Item limit for this lane and customers waiting,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,7,5,4,4,5,60.2,4.5,16.99,64,3.1,6,5,56,23.5
+1692,7287,Mall shopping bag,Total spent today against the set budget,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,5,6,8,5,3,4,9,59.8,4.5,17.99,66,3.1,6,22,56,16.7
+1898,5434,Bulk bin lid,Price per kilogram and fill level of the bin,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+1909,5400,Clearance tag,Days on clearance and the date of the next markdown,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1924,5405,Fitting room hook,Items hanging on the hook against the fitting room limit,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+1925,5406,Fitting room number tag,Number of items taken into the room,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+1929,5393,Hand basket handle,Items in the basket and their total weight,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+1947,5433,Produce bin,Kilograms remaining and date the produce was put out,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+1960,5407,Store clothing rack,"Sizes remaining on the rack, by count",Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,4,5,6,6,5,4,4,5,58.2,4.5,16.99,64,3.1,6,5,56,23.5
+1961,7281,Store flower sleeve,Date cut and expected vase life in days,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1962,7282,Store plant pot tag,Care difficulty and watering interval in days,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1964,5452,Thrift store tag,Days on the shelf and the date the price drops,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1976,5441,Wine shelf tag,Critic score and suggested food pairing,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2085,5440,Store freezer door handle,Seconds the door has been open and case temperature,Shopping and retail,Store,original,Many times a day,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,57.8,6.0,22.99,65,5.2,8,4,56,17.4
+2148,5438,Seafood ice tray,Ice depth and the catch date of the fish on it,Shopping and retail,Store,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,57.3,5.5,20.99,65,4.7,7,8,56,19.1
+2288,5424,Backroom shelf,Overstock cartons on the shelf and their sales-floor location,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2317,5414,Cash tray,"Count at opening, count now and the difference",Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2334,5453,Consignment tag,Consignor's share at the current price and days left in the term,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2377,5445,Hardware bin,Count remaining and fastener size in the bin,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2485,5436,Store bakery shelf,Loaves on the shelf and hours since the last bake,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2486,5427,Store door sign,Opening hours today and minutes until closing,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2487,5421,Store return bin,Returned items waiting to be restocked,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2662,5412,Jewelry case lock,Case locked or open and trays currently out,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2767,5396,Coupon binder,Coupons by aisle for this trip and those expiring this week,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,5,5,55.3,6.5,23.99,63,2.5,6,36,56,16.7
+2772,5456,Pawn ticket,Redeem-by date and amount due,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,5,4,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
+2873,7280,Florist bucket,Stems in the bucket and days in water,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,4,5,5,6,5,4,4,5,54.7,5.0,18.99,64,3.6,7,11,56,21.1
+3053,5461,Bottle return bin,Bottles returned and refund owed,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3082,5450,Furniture tag,Delivery lead time in weeks and in-stock quantity,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3102,5418,Layaway tag,Payments remaining and the pickup-by date,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3114,7290,Online return bag,Return-by date and refund issued or pending,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3123,7288,Pharmacy receipt bag,Refills remaining on the prescription and the next pickup date,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3150,5419,Special order slip,Expected arrival date and order status,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3699,5415,Checkout counter divider,Items scanned in this order and running total,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
+3708,5435,Egg aisle crate,Cartons remaining in the crate and the oldest pack date,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
+3739,5409,Mannequin stand,Total price of the outfit shown and sizes in stock,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3762,5408,Size divider ring,"Sizes on the rack behind this divider, by count",Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
+3767,5410,Store shoe box,Size in the box and other sizes in stock,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,3,4,5,6,5,3,4,5,51.6,5.0,17.99,62,3.6,7,5,51,16.7
+3973,5442,Liquor shelf lock,Shelf locked or unlocked and staff call status,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4013,5413,Store key ring,Keys out and who signed for them,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4207,7277,Butcher counter ticket,Order weight and price,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4268,5404,End cap sign,Promotion end date and units sold today,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4291,5454,Flea market tag,Asking price and whether the seller accepts offers,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4298,5455,Garage sale sticker,Price and sold or still available,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4372,5448,Lumber tag,"Board dimensions, grade and price",Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4406,5446,Paint chip,Color code and the rooms it was used in,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4459,5428,Sale banner,Days remaining in the sale,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4498,5426,Store entry mat,Shoppers through the door today,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4945,7274,Cart coin token,Token in the cart or returned to the holder,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+4950,7279,Cheese shop wax paper,Cheese name and the date it was cut,Shopping and retail,Store,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,47.6,6.0,21.99,63,5.2,8,15,51,13.6
+5028,7294,Gift registry card,Items bought off the registry out of the list,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5169,5394,Reusable shopping bag,Uses since washing and trips this month,Shopping and retail,Store,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5192,7285,Shoe store bag,Days left in the return window for the shoes inside,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5196,7286,Shop take-home hanger,Days left in the returns window,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5281,5430,Window riser stand,Items displayed on the riser and their prices,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+6607,5458,Gumball bowl,Gumballs remaining in the bowl,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
+7846,5416,Bagging carousel,Bags filled this shift,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,2,3,4,6,4,2,3,4,42.4,5.5,18.99,61,4.1,8,5,39,10.5
+7883,5417,Gift wrap station,Gifts wrapped today and paper remaining,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7894,5464,Kids rocking ride (store),Rides given today and coins in the box,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7902,5457,Order form counter pencil,Forms filled today and pencil length left,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7919,5431,Sample tray (store),Samples remaining and minutes since set out,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7921,7275,Self-checkout bag hook,Bags loaded and weight on the hook,Shopping and retail,Store,original,Many times a day,Pocket,Dry indoor,2,3,4,6,4,2,3,4,42.4,5.5,18.99,61,4.1,8,5,39,10.5
+7924,5463,Shopping mall bag hook,Bags on the hook and left-behind alert,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7935,5459,Store change jar,Donations today and the cause,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8207,7283,Bookstore bag,Titles in the bag and books bought this year,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8328,5460,Donation bin (store),Items donated today and bin fill level,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8388,5429,Grand opening ribbon,Opening date and days open,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8403,5425,Hand truck (store),Loads moved to the floor and current weight,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8607,5422,Price gun label roll,Labels left and price set,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8608,7291,Price match card,Competitor price and matched price,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8658,5411,Shoe try-on stool,Pairs tried at this stool today,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8712,5432,Tasting cup,Product in the cup and samples taken today,Shopping and retail,Store,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8739,7284,Toy store bag,Who the gift is for and gift receipt inside,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8776,7278,Wine shop tasting card,Wines tasted of the flight and favorites marked,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8950,5462,Bag recycling bin,Bags collected and fill level,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9348,7289,Hardware store bag,Parts inside and the project they are for,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9393,5447,Key cutting tag,Key blank type and copies to cut,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9538,7295,Personal shopper bag,Items to try on and sizes,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9606,7292,Rain check card (store),Item reserved and valid until date,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9638,5449,Rug sample,Size options and price,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9726,7293,Store gift box,Date wrapped and recipient,Shopping and retail,Store,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

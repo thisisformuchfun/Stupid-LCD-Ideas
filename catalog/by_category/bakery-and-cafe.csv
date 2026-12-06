@@ -1,50 +1,50 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-593,6299,Cake order clipboard,Orders due today,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,6,7,6,7,6,5,4,5,67.3,6.5,26.99,67,6.2,8,10,72,22.2
-597,6292,Dough tub,Bulk ferment time and rise,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,6,7,6,7,6,5,4,5,67.3,6.5,26.99,67,6.2,8,10,72,22.2
-840,6329,Order ticket rail (cafe),Drinks queued,Bakery and cafe,Cafe,original,Many times a day,Pocket,Food contact,5,6,6,7,5,5,4,5,65.3,6.5,25.99,66,6.2,8,5,61,19.2
-1078,6291,Proofing basket (bakery),Proof time left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
-1086,6290,Sourdough starter crock,Feed time and rise percent,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
-1337,6317,Coffee bean hopper lid,Roast date and level,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,6.2,8,10,61,20.0
-1381,6319,Milk jug (cafe),Opened time,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,8,61,23.8
-1396,6316,Pastry case tag (cafe),Baked time and allergens,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,6.2,8,10,61,20.0
-1900,6334,Cafe menu board,Specials and sold out,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,6.2,8,10,56,16.0
-1940,6331,Loyalty stamp card (cafe),Stamps to free drink,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,6.2,8,10,56,16.0
-2130,6326,Cold brew tap,Brew date and gallons,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,57.3,5.5,20.99,65,4.7,7,8,56,19.1
-2138,6327,Iced tea dispenser,Brew time and freshness,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,57.3,5.5,20.99,65,4.7,7,8,56,19.1
-2302,6294,Bread bag (bakery),Baked time,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2303,6293,Bread rack (bakery),Loaves baked and sold,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2310,6298,Cake board,Order name and pickup,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2358,6307,Flour bin (bakery),Pounds left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2440,6325,Pour-over stand (cafe),Brew timer,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
-2863,6315,Cooling rack (bakery),Cool time left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,6.8,9,10,56,15.4
-2864,6296,Croissant tray,Lamination fold count and proof,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,6.8,9,10,56,15.4
-2902,6314,Sheet pan rack,Pans in rack and bake times,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,6.8,9,10,56,15.4
-3757,6337,Sandwich board (cafe),Daily special,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
-3911,6330,Name marker cup,Name spelled right,Bakery and cafe,Cafe,original,Many times a day,Pocket,Food contact,2,4,6,8,4,2,3,4,50.9,6.5,23.99,63,6.2,8,5,44,8.3
-3916,6295,Bagel board,Boil-to-bake timing,Bakery and cafe,Cafe,original,Daily,Pocket,High heat,3,4,5,6,5,4,4,5,50.7,8.5,30.99,63,9.2,10,6,51,9.7
-4202,6309,Butter block (bakery),Days in cooler,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-4205,6332,Cafe table number,Order delivery,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4242,6321,Cup stack (cafe),Cups left by size,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4259,6304,Donut screen,Glaze set time,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4265,6310,Egg crate (bakery),Eggs left,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-4407,6297,Pastry box (cafe),Pastries left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4419,6301,Pie tin (bakery),Bake date,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4501,6308,Sugar bin (bakery),Pounds left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4507,6320,Syrup pump (cafe),Pumps left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
-4558,6311,Yeast tub (bakery),Days open,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
-7872,6302,Cookie tray (cafe),Cookies left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
-7939,6328,Tip jar (cafe),Tips today,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
-8183,6312,Bench scraper (bakery),Batches,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8213,6336,Bread knife (cafe),Loaves sliced,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8227,6333,Cafe outdoor chair,Seat taken,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8228,6338,Cafe trash bin,Fill level,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8300,6300,Cupcake carrier,Cupcakes left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8340,6318,Espresso knock box,Pucks and empty,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8454,6305,Icing bag (bakery),Icing left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8489,6322,Lid stack (cafe),Lids left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8520,6303,Muffin tin (bakery),Batches,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8555,6335,Pastry tongs,Uses,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8634,6313,Rolling pin (bakery),Batches,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8670,6323,Sleeve stack (cafe),Sleeves left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8683,6306,Sprinkle shaker (bakery),Uses,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
-8719,6324,Tea canister (cafe),Bags left,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+593,6299,Cake order clipboard,Orders due today with pickup times and decoration status,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,6,7,6,7,6,5,4,5,67.3,6.5,26.99,67,6.2,8,10,72,22.2
+596,6292,Dough tub,"Hours of bulk fermentation, dough temperature and volume increase",Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,6,7,6,7,6,5,4,5,67.3,6.5,26.99,67,6.2,8,10,72,22.2
+830,6329,Cafe order ticket rail,Drinks in the queue and minutes the oldest ticket has waited,Bakery and cafe,Cafe,original,Many times a day,Pocket,Food contact,5,6,6,7,5,5,4,5,65.3,6.5,25.99,66,6.2,8,5,61,19.2
+1005,6291,Bakery proofing basket,Minutes of proof remaining and dough temperature,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
+1089,6290,Sourdough starter crock,Hours since feeding and rise in percent,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,7,5,5,4,5,63.3,6.5,25.99,66,6.2,8,10,61,19.2
+1331,6319,Cafe milk jug,Time opened and temperature of the milk,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,5,6,6,6,5,5,4,5,61.3,5.5,20.99,65,4.7,7,8,61,23.8
+1332,6316,Cafe pastry case tag,Time baked and allergens in the item,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,6.2,8,10,61,20.0
+1339,6317,Coffee bean hopper lid,Roast date and beans remaining in the hopper,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,5,6,6,6,5,5,4,5,61.3,6.5,24.99,65,6.2,8,10,61,20.0
+1900,6331,Cafe loyalty stamp card,Stamps earned and stamps remaining to a free drink,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,6.2,8,10,56,16.0
+1901,6334,Cafe menu board,"Drinks of the day, prices and items sold out",Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,6.2,8,10,56,16.0
+2131,6326,Cold brew tap,Brew date and liters remaining in the keg,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,57.3,5.5,20.99,65,4.7,7,8,56,19.1
+2139,6327,Iced tea dispenser,Hours since brewing and liters remaining,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,4,5,6,6,5,5,4,5,57.3,5.5,20.99,65,4.7,7,8,56,19.1
+2290,6294,Bakery bread bag,Time baked and best-by day,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2291,6307,Bakery flour bin,Kilograms remaining and days of baking they cover,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2292,6293,Bakery loaf shelf,Loaves baked today and loaves sold,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2308,6325,Cafe pour-over stand,Brew seconds elapsed and grams poured,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2310,6298,Cake board,Order name and pickup time,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,6,6,5,4,4,5,56.2,6.5,23.99,63,6.2,8,10,56,16.7
+2864,6315,Cooling rack (bakery),Minutes of cooling remaining before packing,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,6.8,9,10,56,15.4
+2865,6296,Croissant tray,Folds completed and minutes of proof remaining,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,6.8,9,10,56,15.4
+2900,6314,Sheet pan rack,Pans in the rack and minutes each has been out of the oven,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,4,5,5,6,5,4,4,5,54.7,7.0,25.99,64,6.8,9,10,56,15.4
+3692,6337,Cafe sandwich board,Daily special and price,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,7,5,3,4,5,51.6,7.0,25.99,64,6.8,9,10,51,11.5
+3911,6330,Name marker cup,Customer name and order number,Bakery and cafe,Cafe,original,Many times a day,Pocket,Food contact,2,4,6,8,4,2,3,4,50.9,6.5,23.99,63,6.2,8,5,44,8.3
+3917,6295,Bagel board,Seconds boiled and minutes until the oven,Bakery and cafe,Cafe,original,Daily,Pocket,High heat,3,4,5,6,5,4,4,5,50.7,8.5,30.99,63,9.2,10,6,51,9.7
+4155,6309,Bakery butter block,Days in the cooler and block temperature,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4157,6310,Bakery egg crate,Eggs remaining and pack date,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4158,6301,Bakery pie tin,Date baked and tin due back to the bakery,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4159,6308,Bakery sugar bin,Kilograms remaining and reorder point,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4160,6311,Bakery yeast tub,Days since opening and storage temperature,Bakery and cafe,Cafe,original,Daily,Pocket,Cold / fridge,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,8,51,13.6
+4209,6321,Cafe cup stack,Cups remaining by size,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4210,6297,Cafe pastry box,Pastries remaining and time baked,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4211,6320,Cafe syrup pump,Pumps remaining in the bottle,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4212,6332,Cafe table number,Table number and order delivered or pending,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+4262,6304,Donut screen,Minutes until the glaze sets,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,3,4,5,6,5,3,4,5,49.6,7.0,24.99,62,6.8,9,10,51,12.0
+7856,6302,Cafe cookie tray,Cookies remaining and time baked,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
+7939,6328,Tip jar (cafe),Tips today and split per staff member,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,7,4,2,3,4,42.4,7.5,26.99,62,7.3,10,10,39,7.4
+8183,6312,Bench scraper (bakery),Dough pieces cut and target weight,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8213,6336,Bread knife (cafe),Loaves sliced today and slice thickness,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8227,6333,Cafe outdoor chair,Table number and minutes the seat has been taken,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8228,6338,Cafe trash bin,Fill level and time last emptied,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8300,6300,Cupcake carrier,Cupcakes inside and carrier level or tilted,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8338,6318,Espresso knock box,Pucks in the box and empty now flag,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8452,6305,Icing bag (bakery),Icing left in the bag and tip size,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8487,6322,Lid stack (cafe),Lids left and size on this stack,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8518,6303,Muffin tin (bakery),Batches baked today and tin temperature,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8553,6335,Pastry tongs,Items served and time the tongs were washed,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8634,6313,Rolling pin (bakery),Dough thickness and batches rolled,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8669,6323,Sleeve stack (cafe),Cup sleeves left in the stack,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8681,6306,Sprinkle shaker (bakery),Grams left and color mix,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7
+8717,6324,Tea canister (cafe),Tea bags left and blend name,Bakery and cafe,Cafe,original,Daily,Pocket,Food contact,2,3,4,6,4,2,3,4,40.4,7.5,25.99,61,7.3,10,10,39,7.7

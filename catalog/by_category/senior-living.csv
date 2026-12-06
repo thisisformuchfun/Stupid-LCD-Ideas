@@ -1,56 +1,56 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-60,6235,"Pill dispenser (weekly, large print)",Today's doses taken,Senior living,Home,original,Daily,Pocket,Dry indoor,7,8,7,8,7,7,5,6,79.6,4.0,16.99,68,2.5,4,11,83,41.2
-118,6252,Hydration cup (senior),Cups today vs goal,Senior living,Home,original,Daily,Pocket,Dry indoor,7,8,7,7,7,6,5,6,76.4,4.0,16.99,68,2.5,4,11,83,41.2
-383,6284,Care plan binder,Today's care tasks,Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,5,5,69.6,4.5,18.99,68,3.1,6,11,72,31.6
-389,6247,Large print calendar,Today's day and appointments,Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,5,5,69.6,4.5,18.99,68,3.1,6,11,72,31.6
-392,6251,Meal delivery box,Delivered time and eat-by,Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,5,5,69.6,4.5,18.99,68,3.1,6,11,72,31.6
-595,6248,Day-of-week board,Today is,Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
-703,6287,Pharmacy refill card,Next refill,Senior living,Home,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
-793,6285,Medication list (wallet),Meds and doses,Senior living,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-1040,6258,Key holder (senior),Keys home check,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1097,6250,Visitor log (home),Who visited and when,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
-1150,6282,Call board (facility),Residents needing help,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1345,6286,Doctor visit card (senior),Next appointment,Senior living,Home,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
-1358,6261,Hearing aid case (senior),Hours worn,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1397,6279,Pet bowl (senior),Pet fed check,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1460,6238,Bed assist rail,Uses,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1477,6236,Grab bar (hallway),Uses today,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1481,6242,Hip protector shorts,Hours worn,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1528,6255,Bill reminder folder,Bills due,Senior living,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1624,6289,Emergency info vial,Info updated date,Senior living,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
-1892,6280,Activity calendar (facility),Today's activities,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1921,6273,Exercise band (senior),Reps today,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1971,6272,Walking route card,Laps of the hallway,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-2172,6237,Night path stake,Steps at night,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,6,4,5,56.9,5.0,18.99,64,3.6,7,11,56,21.1
-2354,6283,Family photo board,Who called this week,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-2517,6259,Wallet (senior),ID and cards present,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2618,6266,Bath mat (senior),Slip check,Senior living,Home,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
-2646,6257,Door chain (senior),Chain on check,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2676,6239,Lift chair arm,Stand-ups today,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2684,6243,Non-slip socks,Wears,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2688,6288,Oxygen tubing clip,Tubing age,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2707,6264,Shower chair (senior),Uses,Senior living,Home,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
-2719,6265,Toilet safety frame,Uses,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2884,6249,Memory box (photos),Names of people in photos,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,5,7,5,4,4,5,54.7,5.0,18.99,64,3.6,7,22,56,21.1
-3269,6245,Large print contact card,Family numbers,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3302,6256,Scam warning card,Common scams this month,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3692,6277,"Bird feeder (window, senior)",Birds visited,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3700,6274,Chair yoga card,Poses done,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3717,6278,"Garden box (raised, senior)",Watering due,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3748,6275,Puzzle book (large print),Puzzles done,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3918,6267,Bedside commode,Uses,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3934,6241,Cane holder clip,Cane parked check,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3940,6263,Compression sock aid,Uses,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3949,6281,Dining room seat card,Meal time and table,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-3998,6244,Reacher (senior),Grabs,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-4249,6262,Denture cup (senior),Overnight soak,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4305,6260,Glasses chain (senior),Glasses present,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4367,6254,Mail basket (senior),Mail opened,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4387,6271,Mobility scooter key tag,Charge-free range hint,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4481,6253,Snack drawer (senior),Snacks left,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4540,6240,Walker basket,Items carried,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-7902,6276,Knitting basket (senior),Rows today,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-8178,6268,Bed rail pocket,Items in pocket,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8503,6246,Magnifier sheet,Pages read,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8770,6269,Wheelchair bag,Items present,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8772,6270,Wheelchair glove,Pushes,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+60,6235,"Pill dispenser (weekly, large print)","Today's doses taken or pending, in large high-contrast type",Senior living,Home,original,Daily,Pocket,Dry indoor,7,8,7,8,7,7,5,6,79.6,4.0,16.99,68,2.5,4,11,83,41.2
+118,6252,Hydration cup (senior),"Cups drunk today against the daily goal, in large type",Senior living,Home,original,Daily,Pocket,Dry indoor,7,8,7,7,7,6,5,6,76.4,4.0,16.99,68,2.5,4,11,83,41.2
+383,6284,Care plan binder,Care tasks due today and which have been completed,Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,5,5,69.6,4.5,18.99,68,3.1,6,11,72,31.6
+389,6247,Large print calendar,"Day, date and today's appointments in large type",Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,5,5,69.6,4.5,18.99,68,3.1,6,11,72,31.6
+392,6251,Meal delivery box,"Time delivered, box temperature and eat-by time",Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,6,5,5,69.6,4.5,18.99,68,3.1,6,11,72,31.6
+594,6248,Day-of-week board,"Day of the week, date and part of the day in large type",Senior living,Home,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,4,5,67.3,4.5,18.99,68,3.1,6,11,72,31.6
+702,6287,Pharmacy refill card,Refill due date and refills remaining on the prescription,Senior living,Home,original,Weekly,Pocket,Dry indoor,6,7,6,7,6,5,5,5,66.4,4.5,18.99,68,3.1,6,22,72,31.6
+802,6285,Wallet medication list,"Medication names and doses for emergency responders, with the prescriber's phone",Senior living,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+1044,6258,Key holder (senior),"Keys on the hook or out, and the time they were last taken",Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1099,6250,Visitor log (home),Last visitor's name and time of the visit,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,7,6,5,4,5,63.3,4.5,17.99,66,3.1,6,11,67,27.8
+1150,6282,Call board (facility),Residents with an open call and minutes each has waited,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,6,5,6,4,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1407,6286,Senior doctor visit card,"Next appointment, doctor and transport booked or not",Senior living,Home,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,4,5,61.3,4.5,17.99,66,3.1,6,22,67,27.8
+1408,6261,Senior hearing aid case,Hours worn today and aids in the case or not,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1409,6279,Senior pet bowl,"Pet fed this morning and this evening, yes or no",Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1460,6238,Bed assist rail,Times used tonight and force applied,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1477,6236,Hallway grab bar,Grips today and time of the last one,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1479,6242,Hip protector shorts,Hours worn today and an impact-detected flag,Senior living,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1530,6255,Bill reminder folder,Bills due this week and whether each has been paid,Senior living,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1623,6289,Emergency info vial,Date the information inside was last updated,Senior living,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1922,6280,Facility activity calendar,Today's activities with times and rooms,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1954,6273,Senior exercise band,Repetitions done today out of the prescribed number,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1971,6272,Walking route card,Hallway laps walked today and the weekly total,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2172,6237,Night path stake,Night trips past the stake and the path lit or dark,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,6,4,5,56.9,5.0,18.99,64,3.6,7,11,56,21.1
+2357,6283,Family photo board,Family members who called or visited this week,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+2470,6259,Senior wallet,"ID, insurance card and bank card present or missing",Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2670,6239,Lift chair arm,Stand-ups today and seconds taken to rise,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2680,6243,Non-slip socks,Days worn since washing and grip tread remaining,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2684,6288,Oxygen tubing clip,Days since the tubing was replaced and kink detected,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2702,6266,Senior bath mat,Mat flat and gripping or lifted at an edge,Senior living,Home,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2703,6257,Senior door chain,Chain on or off and the last time the door was opened,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2704,6264,Senior shower chair,Legs level and minutes seated this shower,Senior living,Home,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2717,6265,Toilet safety frame,Frame secure or loose and uses today,Senior living,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2892,6249,Photo memory box,Names of the people in the photo placed on the lid,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,5,7,5,4,4,5,54.7,5.0,18.99,64,3.6,7,22,56,21.1
+3271,6245,Large print contact card,Family phone numbers in large digits,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3303,6256,Scam warning card,Current scam alert for the area and the bank's real phone number,Senior living,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3698,6274,Chair yoga card,Poses completed today out of the routine,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3732,6275,Large print puzzle book,Puzzles finished and the current page,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3759,6278,Senior raised garden box,Soil moisture and days since watering,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3760,6277,Senior window bird feeder,Birds visiting today and the last species seen,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3919,6267,Bedside commode,Uses overnight and bucket emptied or not,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3931,6241,Cane holder clip,Cane clipped in the holder or away,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3937,6263,Compression sock aid,Uses this week and sock size set,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+3946,6281,Dining room seat card,"Meal time, table and dietary notes for the resident",Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4003,6244,Senior reacher,Grip strength applied and uses today,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4391,6271,Mobility scooter key tag,Kilometers of range remaining and charger connected or not,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4470,6262,Senior denture cup,Dentures in the cup overnight or not,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4471,6260,Senior glasses chain,Glasses on the chain or set down somewhere,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4472,6254,Senior mail basket,Unopened items and the oldest date,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4473,6253,Senior snack drawer,Snacks remaining and openings today,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4541,6240,Walker basket,Weight in the basket against its limit,Senior living,Home,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+7895,6276,Knitting basket (senior),Rows knitted today and yarn left,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8178,6268,Bed rail pocket,Items in the pocket and call button present,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8501,6246,Magnifier sheet,Magnification and pages read today,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8769,6269,Wheelchair bag,Items present of the daily list,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8771,6270,Wheelchair glove,Pushes today and palm wear,Senior living,Home,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5

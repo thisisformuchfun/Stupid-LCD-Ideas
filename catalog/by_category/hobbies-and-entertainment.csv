@@ -1,297 +1,297 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-41,36,Knitting needles,Row counter and stitch count,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,7,8,7,8,7,6,6,7,80.9,6.0,25.99,69,1.9,4,18,83,26.9
-253,169,Crochet hook,Stitch counter,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,6,7,6,7,7,5,6,7,72.2,6.5,26.99,67,2.5,6,18,78,22.2
-715,325,Violin,Tuning and practice minutes,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,6,7,6,6,6,4,6,5,66.4,6.5,25.99,66,2.5,6,18,72,23.1
-846,368,Trading card sleeve,Card price today,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,5,6,6,6,9,5,7,7,65.3,4.5,17.99,66,3.1,6,22,85,27.8
-858,6470,Oil finish rag bin,Fire risk: lay flat to dry,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,5,65.1,5.0,19.99,66,3.6,7,22,66,30.0
-1108,423,Manual telescope,Object you are pointing at and sky chart,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Outdoor / UV,6,7,5,5,6,5,7,5,63.1,9.5,36.99,65,6.2,9,29,72,16.2
-1122,3805,Library book bag,Due dates and late fees avoided,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,5,6,7,7,5,5,4,5,62.9,6.0,23.99,66,1.9,4,36,61,20.8
-1156,439,Drumsticks,Hit count and tempo,Hobbies and entertainment,Hobby room,original,Daily,Pocket,Dry indoor,5,6,6,6,7,4,6,5,62.4,4.5,17.99,66,3.1,6,11,73,27.8
-1193,3854,Season pass card holder,Days used vs cost per visit,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,5,5,62.4,4.5,17.99,66,3.1,6,22,67,27.8
-1217,3826,Bonsai pot,Water need and trim date,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
-1260,455,Puzzle cube,Solve timer and move count,Hobbies and entertainment,Hobby room,original,Daily,Pocket,Dry indoor,5,6,6,7,8,3,6,4,62.0,4.5,17.99,66,3.1,6,11,79,27.8
-1266,458,Wind-up metronome,Exact BPM readout,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,5,6,6,7,6,4,5,4,62.0,6.5,25.99,66,2.5,6,18,67,19.2
-1333,6423,Call sheet,Call time and location,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1379,6412,Memory card case,Cards full vs empty,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
-1761,6449,Wedding shot checklist,Shots captured,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
-1906,6421,Clapperboard,Scene and take number,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-1920,3742,Drawing pad,Pages left and daily sketch streak,Hobbies and entertainment,Den,original,Daily,Handheld,Dry indoor,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,2.5,6,18,56,16.0
-1987,565,Cigar humidor,Humidity and temp exact readout,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,5,6,6,6,6,4,5,4,58.0,6.5,24.99,65,2.5,6,36,67,20.0
-2050,575,Acoustic drum,Tempo and practice log,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,5,6,5,5,6,4,5,5,57.8,7.0,26.99,65,3.0,7,18,67,18.5
-2098,582,Coin collection holder,Total value today,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,4,6,7,57.6,5.0,18.99,64,3.6,7,22,68,21.1
-2164,603,Binoculars,Distance to target and bird ID tag,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Outdoor / UV,5,6,5,5,6,4,6,5,56.9,9.5,35.99,64,6.2,9,29,67,13.9
-2299,3783,Board game insert,Pieces missing,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
-2301,3807,Book club folder,Meeting date and chapters left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
-2359,3748,Fountain pen,Ink left and nib flush reminder,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2361,3788,Game master shield,Initiative order,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
-2434,6411,Photo gear bag,Gear present checklist,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2442,6437,Prop table,Props present,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2465,3789,Score pad,Scores and leaders,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
-2466,6424,Script binder,Pages shot today,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2470,6422,Shot list clipboard,Shots done,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2507,3775,Trading card binder,Cards collected of set and value,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
-2771,3816,Hunting license holder,Tags left and season dates,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,5,4,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
-3099,3725,Knitting bag,Project rows done and pattern row,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
-3182,6454,Wood glue bottle (shop),Clamp cure time left,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3191,676,Camera tripod,Level and shot count,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,3,5,6,54.0,7.0,25.99,64,3.0,7,36,68,15.4
-3201,686,Poker chip case,Chip totals per player,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,3,5,6,54.0,5.0,18.99,64,3.6,7,22,68,21.1
-3204,689,Yarn ball,Yards left,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,3,5,6,54.0,5.0,18.99,64,3.6,7,22,68,21.1
-3481,6479,Cut list clipboard,Pieces cut,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
-3522,3757,Resin cup,Cure countdown,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
-3552,6469,Wood finish can (shop),Coats and dry time,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
-3630,735,Crossword book,Time per puzzle and streak,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,3,5,5,6,7,2,5,6,52.2,7.0,25.99,64,3.0,7,18,68,11.5
-3705,3802,Crossword pencil,Puzzles finished streak,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3728,3832,Juggling balls,Catches and drops,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3730,3833,Kendama,Tricks and streak,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3734,6408,Lens cap,Shots taken with the cap on (zero hopefully),Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3767,3803,Sudoku book,Puzzles done,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3788,762,Comic book bag,Issue value and condition,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,4,6,7,51.3,5.5,19.99,63,4.1,8,22,68,15.0
-3834,3784,Card game deck box,Cards counted and missing card,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
-3840,3785,Dice tower,Rolls and luck stats,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
-3844,3855,Fan scarf,Games attended and wins,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
-3857,3797,Jigsaw puzzle tray,Pieces placed percent,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
-3870,3790,Poker chip rack,Chips per player,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
-3871,3849,Poker night card table,Hands and buy-ins,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
-3941,6438,Continuity binder,Notes,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
-4027,781,Embroidery hoop,Stitch count and pattern step,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,4,5,6,3,5,6,50.4,5.5,19.99,63,4.1,8,22,62,20.0
-4029,783,Guitar capo,Key and tuning reference,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,4,5,7,3,5,6,50.4,5.5,19.99,63,4.1,8,22,68,20.0
-4052,789,Fly fishing reel,Line out and drag setting,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Outdoor / UV,4,5,4,5,6,4,5,5,50.2,10.0,36.99,64,6.8,10,29,62,10.8
-4122,6481,Push stick,Uses,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
-4174,3810,Bird watching log,Species seen this year,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
-4192,3846,Bowling ball bag,Games and average,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4204,3830,Butterfly habitat,Days to emerge,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4227,3845,Chess tournament scorebook,Rating and games,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4232,3774,Coin collection album,Coins collected of set,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4233,3777,Comic longbox,Issues and value,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4245,3847,Darts case,Flights and average,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4280,6413,Film canister (crazy),Exposures left,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4342,3835,Kite string winder,Line out and wind speed,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
-4345,3838,LEGO-style build bin,Pieces sorted,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4366,3792,Mahjong rack,Tiles and scores,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4388,3836,Model rocket launch pad,Launches and recovery,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
-4399,3736,Paint by number board,Areas painted percent,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4409,3840,Pen pal letter box,Letters waiting reply,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4450,6517,Row counter (stitch),Rows,Hobbies and entertainment,Craft room,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4451,3800,Rubik's-style cube stand,Solve time record,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4495,3812,Star chart,Tonight's visible planets,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
-4509,3819,Target face,Shots and score,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4537,3779,Vinyl record crate,Records and last played,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4679,6529,Candle making pot,Wax temp,Hobbies and entertainment,Craft room,original,Weekly,Pocket,High heat,3,4,5,6,5,4,4,5,48.7,8.5,30.99,63,9.2,10,13,51,9.7
-4692,6441,Developer jug,Mix date and rolls developed,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4719,6442,Fixer jug,Exhaustion estimate,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4747,3768,Hobby knife,Blade cuts and swap,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
-4768,6448,Model release folder,Releases signed,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4792,6420,Sandbag (studio),Stands weighted,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4824,6416,Tripod leg lock,Locked check,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4878,858,Model kit box,Build step and glue dry timer,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,5,6,47.8,5.5,19.99,63,4.1,8,22,68,15.0
-4879,859,Paint canvas,Paint dry-time countdown,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,3,5,6,47.8,7.5,27.99,64,3.5,8,36,62,10.7
-4882,861,Pottery clay bag,Clay moisture,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,3,5,6,47.8,7.5,27.99,64,3.5,8,36,62,10.7
-4891,3739,Acrylic paint pot,Drying-out warning,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4894,3818,Archery quiver,Arrows left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4936,3737,Canvas board,Layers and dry time,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4955,6455,"Clamp (bar, shop)",Clamped time,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-4975,3728,Crochet project bag,Rounds done,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4978,3732,Cross-stitch chart holder,Stitches done and color next,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-4993,6508,Dress form,Fittings,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5010,6495,Fabric bolt,Yards left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5050,6456,Hand plane (shop),Shavings and blade sharpness,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5093,6468,Lumber drying stack,Months drying,Hobbies and entertainment,Shop,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5098,3744,Marker set case,Markers drying out,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5116,3738,Oil paint tube,Paint left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5128,6518,Pattern binder (knit),Pattern step,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5156,6478,Project plan board,Steps done,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5158,3730,Quilt block stack,Blocks done of total,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5159,6497,Quilt top,Blocks sewn,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5166,3809,Reading journal,Books logged,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5172,6531,Resin mold,Cure time,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5194,6494,Sewing pattern envelope,Pieces cut and steps done,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5195,6473,Sharpening stone (shop),Edges honed,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5220,6530,Soap mold,Cure days,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5234,3726,Stitch marker,Rows since marker,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5249,3787,Tabletop miniature case,Minis painted,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5265,6475,Tool chest (hand tools),Tools present,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5287,6467,Wood seasoning card,Seasoning months,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5288,6485,Wood stash shelf,Board feet by species,Hobbies and entertainment,Shop,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5292,3727,Yarn bowl,Yarn left in ball,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-5293,6514,Yarn stash bin,Skeins by weight,Hobbies and entertainment,Craft room,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
-5500,875,Chess clock (mechanical),Digital readout on a mechanical clock,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,4,5,5,5,5,3,5,2,46.7,7.0,25.99,64,3.0,7,36,56,15.4
-5513,882,Vinyl record sleeve,Plays count and track timer,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,2,5,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
-6598,3856,Bobblehead,Nods,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,8,4,2,3,4,44.0,7.0,24.99,62,3.0,7,36,39,8.0
-6625,3834,Yo-yo string,Tricks and string wear,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
-6638,919,Stamp album,Collection count and value,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,3,5,6,43.8,5.5,19.99,63,4.1,8,22,57,10.0
-7877,6434,Director's chair,Takes called,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7945,3804,Word search book,Puzzles done,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-7951,941,Incense holder,Burn time left,Hobbies and entertainment,Hobby room,original,Daily,Pocket,High heat,2,4,4,5,7,2,4,5,42.2,9.0,31.99,62,9.8,11,6,63,6.3
-7959,3778,Action figure case,Figures and missing accessories,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-7961,3857,Autograph book,Signatures collected,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-7964,3794,Backgammon board,Games and wins,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-7991,3851,Concert ticket stub frame,Shows attended,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-8007,3850,Karaoke binder,Songs sung,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-8020,3820,Metal detecting pouch,Finds today,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
-8022,3852,Movie night popcorn bowl,Bowls this year,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-8026,3842,Origami paper pack,Sheets left and fold of the day,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-8041,3772,Sticker book,Stickers placed,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
-8104,957,Record crate,Collection count and last played,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,2,4,4,5,6,2,4,6,41.6,7.5,26.99,62,3.5,8,36,57,7.4
-8107,959,Sewing pattern,Size and next step,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,2,4,6,41.6,5.5,19.99,63,4.1,8,22,57,10.0
-8118,964,Bird call whistle,Species identified,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Outdoor / UV,2,4,4,5,7,2,5,5,41.3,8.0,27.99,61,7.3,10,17,63,7.1
-8146,3829,Ant farm lid,Colony days,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8204,3806,Book stand,Pages read,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8206,3808,Bookshelf ladder,Books read this year,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8208,6431,Boom pole,Takes held,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8211,3801,Brain teaser box,Solved status,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8231,3841,Calligraphy practice pad,Pages done,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8287,6436,Costume rack (set),Changes,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8349,3811,Field guide,Species ticked,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
-8374,6425,Gaffer tape roll,Feet left,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8385,6523,Glitter jar,Glitter escape rate,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8485,6409,Lens cleaning pen,Cleans,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8486,6451,Lens hood,Flare prevented,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8502,3831,Magic set case,Tricks mastered,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8504,6435,Makeup chair (set),Touch-ups,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8516,3765,Model railroad track,Track feet laid,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8517,3764,Model ship kit,Steps done,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8568,6450,Photo booth props bin,Props present,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8570,6410,Photo shoulder strap,Shoots,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8606,3825,Pressed flower book,Flowers pressed and days to dry,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8651,3824,Seashell collection jar,Shells and beaches,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8659,6480,Shop pencil (crazy),Pencils lost,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8668,6433,Slate marker,Ink left,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8725,3853,Theater playbill,Shows seen,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8761,3750,Wax seal stamp,Seals made,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8775,6432,Wind muff (mic),Takes,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8788,981,Board game timer (sand),Digital countdown,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,5,5,7,3,4,3,40.2,5.0,17.99,62,3.6,7,22,63,11.1
-8790,983,Harmonica,Key and notes played,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,5,40.2,5.5,19.99,63,4.1,8,22,63,10.0
-8934,6428,Apple box,Uses,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-8935,3828,Aquascape tank lid,Plant trim day,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-8949,6419,Backdrop roll,Feet left,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-8968,3759,Bead tray,Beads left by color,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-8980,6463,Bench hook,Cuts,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-8993,3754,Bisque shelf,Pieces ready to fire,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-8997,6519,Blocking mat,Pieces blocking and dry time,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9005,6502,Bobbin box,Bobbins wound,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9020,6487,Bowl blank,Weight loss drying,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9038,6510,Button box (crafts),Buttons by size,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9039,6429,C-stand arm,Setups,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9063,6457,Card scraper,Scrapes and burr check,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9064,3791,Card shuffler (manual),Shuffles,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9066,3776,Card storage box,Cards inside,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9073,3763,Carving block,Hours carved,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9074,6488,Carving gouge,Cuts,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9075,3782,Cassette case,Tapes,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9090,3745,Charcoal pencil box,Pieces left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9095,3795,Chess bag,Pieces present,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9098,6477,Chisel roll,Chisels present,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9114,3743,Colored pencil tin,Pencils short,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9120,6443,Contact sheet,Frames picked,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9142,6522,Craft paint bottle,Paint left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9143,6525,Craft punch,Punches,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9147,6516,Crochet hook roll,Hooks present,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9157,3769,Cutting mat,Cuts,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9161,6440,Darkroom tongs,Prints,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9165,3817,Decoy bag,Decoys set,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9168,3786,Dice bag,Dice present,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9169,3749,Dip pen holder,Dips,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9177,3837,Dollhouse furniture box,Pieces present,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9178,6430,Dolly track,Feet laid,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9179,3793,Domino box,Pieces present,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9184,6461,Dovetail saw,Joints cut,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9187,6459,Drawknife,Strokes,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9199,6483,Dust bin (shop),Fill level,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9203,3741,Easel tray,Session minutes,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9208,6512,Elastic roll,Yards left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9209,3733,Embroidery floss box,Colors low,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9210,6520,Embroidery hoop (crafts),Stitches,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9219,6505,Fabric marker,Marks,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9220,3731,Fabric stash bin,Yards in stash,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9223,6496,Fat quarter stack,Pieces,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9226,6482,Featherboard,Uses,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9228,6521,Felt sheet pack,Sheets left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9232,3844,Fencing foil,Bouts,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9237,6439,Film can,Footage and date,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9238,6414,Film changing bag,Rolls loaded,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9252,3814,Fishing tackle tray,Lures by type,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9253,6427,Flag (film),Setups,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9263,3815,Fly tying vise,Flies tied,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9266,3823,Fossil box,Fossils,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9305,3822,Gem collection box,Specimens,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9309,3755,Glaze test tile,Glaze results,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9313,3770,Glue stick bin,Sticks left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9314,3796,Go bowl,Stones count,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9354,6509,Hem gauge,Hems,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9378,6528,Ink pad (crafts),Ink left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9379,3747,Ink well,Ink level,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9380,6513,Interfacing roll,Yards left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9385,3758,Jewelry pliers,Pieces made,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9387,6491,Jig (custom),Uses,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9393,3843,Kendo bogu bag,Practices,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9403,6515,Knitting needle case,Sizes present,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9427,3761,Leather punch,Holes,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9428,3762,Leather stitching pony,Stitches,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9430,6426,Light gel pack,Gels left,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9431,6417,Light stand,Setups,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9441,6532,Macrame cord,Feet left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9446,6489,Mallet (wood),Strikes,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9452,6462,Marking gauge,Lines,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9466,3766,Model car kit,Parts left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9467,3767,Model paint rack,Colors low,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9471,6460,Mortise chisel,Mortises cut,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9481,6453,ND filter case,Stops,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9487,6500,Needle book,Needles by size,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9488,3734,Needle threader,Uses,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9489,6444,Negative sleeve,Rolls stored,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9510,3740,Paint brush washer jar,Water dirty level,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9522,3746,Pastel set,Sticks left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9528,3735,Pattern weight,Pieces cut,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9547,6447,Photo album (studio),Clients,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9548,6446,Photo mat board,Mats cut,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9554,6499,Pin tin,Pins left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9570,6452,Polarizer filter case,Filters present,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9571,3756,Polymer clay block,Blocks left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9574,3848,Pool cue case,Tip wear and chalk,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9587,3753,Pottery trimming tool,Pots trimmed,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9588,3752,Pottery wheel splash pan,Throwing time,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9591,6506,Pressing ham,Seams pressed,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9592,6445,Print drying line,Prints drying,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9600,3799,Puzzle glue bottle,Puzzles framed,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9601,3798,Puzzle sorting tray,Pieces sorted,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9602,6498,Quilt binding clip,Clips placed,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9612,3780,Record cleaning brush,Records cleaned,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9613,3781,Record weight,Spins,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9614,6418,Reflector disc,Uses,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9622,6524,Ribbon spool,Yards left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9624,3821,Rock polishing jar,Weeks tumbled,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9633,6490,Router table fence,Setups,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9649,6476,Saw till,Saws present,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9651,6484,Scrap bin (shop),Pieces saved,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9653,6526,Scrapbook album,Pages done,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9654,3771,Scrapbook paper pad,Sheets left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9655,3751,Sealing wax stick,Seals left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9656,6503,Seam gauge,Measurements,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9668,6471,Shellac jar,Mix date,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9674,6464,Shooting board,Edges trued,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9676,6493,Shop apron (wood),Projects,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9690,6507,Sleeve board,Sleeves,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9713,6458,Spokeshave,Strokes,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9720,6527,Stamp block,Stamps,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9721,3773,Stamp collection tongs,Stamps mounted,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9733,6474,Strop,Strokes,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9745,6504,Tailor chalk,Lines,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9753,3813,Telescope eyepiece case,Eyepiece in use,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9754,6492,Template (shop),Copies made,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9757,3827,Terrarium spray bottle,Mist days,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9759,6501,Thread rack,Colors low,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9774,3839,Train set box,Pieces present,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9782,3729,Travel sewing pouch,Stitches and needle count,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9788,6415,Tripod head,Shots,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9790,6486,Turning blank,Days drying,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9808,6472,Wax tin (shop),Coats,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9815,6465,Winding sticks,Twist found,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9828,3760,Wire spool (craft),Feet left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9835,6466,Workbench top,Flatness check date,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9839,6511,Zipper drawer,Zippers by length,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9903,1030,CD case,Plays and track list,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,6,1,4,6,36.4,5.5,18.99,61,4.1,8,22,52,5.3
-9904,1031,DVD case,Due-back date and runtime,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,6,1,4,6,36.4,5.5,18.99,61,4.1,8,22,52,5.3
-9934,1036,Magic trick deck,Card count,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,9,1,4,5,35.1,5.5,18.99,61,4.1,8,22,70,5.3
-9947,1043,Easel clip,Session timer,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,6,1,3,5,34.0,5.5,18.99,61,4.1,8,22,52,5.3
-9995,1048,Guitar pick tin,Picks left,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,3,5,7,1,3,5,32.4,6.0,20.99,61,4.7,9,22,58,4.8
-9996,1049,Jar of buttons,Count,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,5,32.4,6.0,20.99,61,4.7,9,22,64,4.8
+41,36,Knitting needles,"Row count, stitches per row and position in the pattern repeat",Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,7,8,7,8,7,6,6,7,80.9,6.0,25.99,69,1.9,4,18,83,26.9
+253,169,Crochet hook,Stitches in the current row and rows completed in the pattern,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,6,7,6,7,7,5,6,7,72.2,6.5,26.99,67,2.5,6,18,78,22.2
+715,325,Violin,Pitch of each string as played and minutes practiced this week,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,6,7,6,6,6,4,6,5,66.4,6.5,25.99,66,2.5,6,18,72,23.1
+846,368,Trading card sleeve,Current market price of the card and the change this month,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,5,6,6,6,9,5,7,7,65.3,4.5,17.99,66,3.1,6,22,85,27.8
+858,6470,Oil finish rag bin,Bin temperature and a spontaneous-combustion warning for oily rags,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,5,65.1,5.0,19.99,66,3.6,7,22,66,30.0
+1108,423,Manual telescope,Name of the object in view and its altitude and azimuth,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Outdoor / UV,6,7,5,5,6,5,7,5,63.1,9.5,36.99,65,6.2,9,29,72,16.2
+1122,3805,Library book bag,Books inside and the earliest due date,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,5,6,7,7,5,5,4,5,62.9,6.0,23.99,66,1.9,4,36,61,20.8
+1157,439,Drumsticks,Strokes per minute and tempo drift against the click,Hobbies and entertainment,Hobby room,original,Daily,Pocket,Dry indoor,5,6,6,6,7,4,6,5,62.4,4.5,17.99,66,3.1,6,11,73,27.8
+1194,3854,Season pass card holder,Days used this season and the resulting cost per visit,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,5,6,6,7,6,5,5,5,62.4,4.5,17.99,66,3.1,6,22,67,27.8
+1217,3826,Bonsai pot,Soil moisture and date of the last trim,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,5,6,6,7,5,4,4,5,62.2,4.5,17.99,66,3.1,6,11,61,27.8
+1260,455,Puzzle cube,Solve time and move count,Hobbies and entertainment,Hobby room,original,Daily,Pocket,Dry indoor,5,6,6,7,8,3,6,4,62.0,4.5,17.99,66,3.1,6,11,79,27.8
+1266,458,Wind-up metronome,Exact beats per minute at the current weight position,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,5,6,6,7,6,4,5,4,62.0,6.5,25.99,66,2.5,6,18,67,19.2
+1335,6423,Call sheet,"Call time, location and the scene being shot now",Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1378,6412,Memory card case,"Cards full, cards empty and gigabytes free",Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,4,5,61.3,4.5,17.99,66,3.1,6,11,61,27.8
+1761,6449,Wedding shot checklist,Required shots captured out of the list,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,4,5,59.3,4.5,17.99,66,3.1,6,22,61,27.8
+1907,6421,Clapperboard,"Scene, shot and take number with timecode",Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+1921,3742,Drawing pad,Pages remaining and the date of the last drawing,Hobbies and entertainment,Den,original,Daily,Handheld,Dry indoor,4,5,6,7,5,4,4,5,58.2,6.5,24.99,65,2.5,6,18,56,16.0
+1987,565,Cigar humidor,Humidity and temperature inside to one decimal,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,5,6,6,6,6,4,5,4,58.0,6.5,24.99,65,2.5,6,36,67,20.0
+2050,575,Acoustic drum,Tempo of playing in beats per minute and minutes practiced,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,5,6,5,5,6,4,5,5,57.8,7.0,26.99,65,3.0,7,18,67,18.5
+2098,582,Coin collection holder,Coins present out of the set and the collection's catalog value,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,4,6,7,57.6,5.0,18.99,64,3.6,7,22,68,21.1
+2164,603,Binoculars,Distance to the object in view and compass bearing,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Outdoor / UV,5,6,5,5,6,4,6,5,56.9,9.5,35.99,64,6.2,9,29,67,13.9
+2299,3783,Board game insert,"Pieces missing from the insert, by type",Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2301,3807,Book club folder,Next meeting date and chapters left to read,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2361,3748,Fountain pen,Ink remaining and days since the nib was flushed,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2363,3788,Game master shield,Initiative order and the current turn,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2436,6411,Photo gear bag,"Bodies, lenses and batteries present or missing",Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2444,6437,Prop table,Props present on the table out of the scene list,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2466,3789,Score pad,Scores by player and the current leader,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2467,6424,Script binder,Pages shot today and pages remaining in the schedule,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2472,6422,Shot list clipboard,Shots completed out of the day's list,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2509,3775,Trading card binder,Cards collected out of the set and cards still missing,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,7,5,4,4,5,56.2,6.5,24.99,65,2.5,6,36,56,16.0
+2770,3816,Hunting license holder,Tags remaining and the season dates,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,5,4,5,55.3,4.5,16.99,64,3.1,6,22,56,23.5
+3097,3725,Knitting bag,Rows completed on the project and the pattern row in progress,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,6,6,5,4,4,5,54.2,6.5,23.99,63,2.5,6,36,56,16.7
+3145,6454,Shop wood glue bottle,Glue remaining and bottle storage temperature,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3191,676,Camera tripod,Head level in both axes and shots taken,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,3,5,6,54.0,7.0,25.99,64,3.0,7,36,68,15.4
+3201,686,Poker chip case,Chip count per player,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,3,5,6,54.0,5.0,18.99,64,3.6,7,22,68,21.1
+3204,689,Yarn ball,Meters remaining on the ball,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,5,6,7,3,5,6,54.0,5.0,18.99,64,3.6,7,22,68,21.1
+3482,6479,Cut list clipboard,Pieces cut out of the cut list,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3526,3757,Resin cup,Minutes since mixing and cure hours remaining,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,4,5,5,6,5,4,4,5,52.7,7.0,25.99,64,3.0,7,36,56,15.4
+3534,6469,Shop wood finish can,Coats applied and hours until the next,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,4,4,5,52.7,5.0,18.99,64,3.6,7,22,56,21.1
+3630,735,Crossword book,Minutes on the current puzzle and puzzles finished,Hobbies and entertainment,Hobby room,original,Daily,Handheld,Dry indoor,3,5,5,6,7,2,5,6,52.2,7.0,25.99,64,3.0,7,18,68,11.5
+3702,3802,Crossword pencil,Puzzles finished this week and days in a row,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3726,3832,Juggling balls,Catches in a row and the session record,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3727,3833,Kendama,Tricks landed in a row,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3733,6408,Lens cap,Cap on or off and the date the front element was cleaned,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3769,3803,Sudoku book,Puzzles completed out of the book and time on the current one,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3787,762,Comic book bag,"Issue grade, storage humidity and catalog value",Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,4,6,7,51.3,5.5,19.99,63,4.1,8,22,68,15.0
+3833,3784,Card game deck box,Cards counted in the box out of the full deck,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
+3842,3785,Dice tower,Rolls this game and the distribution of results,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
+3846,3855,Fan scarf,Matches attended this season and the next fixture,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
+3859,3797,Jigsaw puzzle tray,Pieces sorted on the tray by edge and color,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
+3873,3790,Poker chip rack,Chips in the rack by color,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
+3874,3849,Poker night card table,Hands dealt tonight and the blind level,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,6,7,5,3,4,5,51.1,6.5,23.99,63,2.5,6,36,51,12.5
+3938,6438,Continuity binder,"Scene number, take and continuity notes for the shot",Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,3,4,5,6,5,4,4,5,50.7,5.0,17.99,62,3.6,7,11,51,16.7
+4027,781,Embroidery hoop,Stitches completed and the pattern row,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,4,5,6,3,5,6,50.4,5.5,19.99,63,4.1,8,22,62,20.0
+4029,783,Guitar capo,Fret position and the key it gives,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,4,5,4,5,7,3,5,6,50.4,5.5,19.99,63,4.1,8,22,68,20.0
+4052,789,Fly fishing reel,Line out in meters and drag setting,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Outdoor / UV,4,5,4,5,6,4,5,5,50.2,10.0,36.99,64,6.8,10,29,62,10.8
+4123,6481,Push stick,"Push stick in hand at the blade or not, per cut",Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4136,6413,35mm film tub,"Film speed, exposures and date loaded",Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4181,3810,Bird watching log,Species seen this year and the latest entry,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4196,3846,Bowling ball bag,Games bowled this season and average score,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4200,3838,Building brick sorting bin,Pieces sorted by color and by size,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4208,3830,Butterfly habitat,Days until the butterflies are expected to emerge,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4232,3845,Chess tournament scorebook,Games recorded and result of each round,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4237,3774,Coin collection album,Coins collected out of the set,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4238,3777,Comic longbox,Issues in the box and humidity inside,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4249,3847,Darts case,Flights and tips in the case and three-dart average,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4351,3835,Kite string winder,Line out in meters and pull on the line,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4373,3792,Mahjong rack,Tiles on the rack and score for the hand,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4392,3836,Model rocket launch pad,Launches from this pad and wind speed for launch,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4405,3736,Paint by number board,Numbered areas painted in percent,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4413,3840,Pen pal letter box,Letters awaiting a reply and the oldest date,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4435,3800,Puzzle cube stand,Best solve time and solves today,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4496,3812,Star chart,Planets visible tonight and where to look,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4497,6517,Stitch row counter,Rows counted and the repeat number,Hobbies and entertainment,Craft room,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4510,3819,Target face,Arrows scored and total for the end,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4539,3779,Vinyl record crate,Records in the crate and the date each was last played,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4679,6529,Candle making pot,Wax temperature against the pouring point,Hobbies and entertainment,Craft room,original,Weekly,Pocket,High heat,3,4,5,6,5,4,4,5,48.7,8.5,30.99,63,9.2,10,13,51,9.7
+4693,6441,Developer jug,Date mixed and rolls developed in this batch,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4716,6442,Fixer jug,Rolls fixed and capacity remaining,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4741,3768,Hobby knife,Cuts on this blade and a change-blade indicator,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,4,4,5,48.7,7.0,24.99,62,3.0,7,36,51,12.0
+4769,6448,Model release folder,Releases signed out of the people photographed,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4808,6420,Studio sandbag,Stand it is weighting and its weight,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4823,6416,Tripod leg lock,Leg locks closed or open on each section,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4878,858,Model kit box,Build step in progress and glue minutes remaining,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,3,5,6,47.8,5.5,19.99,63,4.1,8,22,68,15.0
+4879,859,Paint canvas,Minutes until the layer is touch dry,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,3,5,6,47.8,7.5,27.99,64,3.5,8,36,62,10.7
+4882,861,Pottery clay bag,Clay moisture in percent and bag sealed or open,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,3,5,4,5,6,3,5,6,47.8,7.5,27.99,64,3.5,8,36,62,10.7
+4891,3739,Acrylic paint pot,Paint remaining and lid sealed or drying out,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4894,3818,Archery quiver,Arrows remaining in the quiver,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4937,3737,Canvas board,Layers applied and minutes until dry,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4975,3728,Crochet project bag,Rounds completed on the project,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4978,3732,Cross-stitch chart holder,Stitches completed and the next thread color,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+4991,6508,Dress form,Fittings done and measurements set on the form,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5006,6495,Fabric bolt,Meters remaining on the bolt,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5045,6475,Hand tool chest,Tools present by drawer and those missing,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5074,6518,Knitting pattern binder,Pattern row and repeat in progress,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5090,6468,Lumber drying stack,Months drying and moisture content,Hobbies and entertainment,Shop,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5095,3744,Marker set case,Markers present and those drying out,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5113,3738,Oil paint tube,Paint remaining in the tube,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5151,6478,Project plan board,Steps completed on the project plan,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5155,3730,Quilt block stack,Blocks finished out of the total,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5156,6497,Quilt top,Blocks sewn together and rows joined,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5161,3809,Reading journal,Books logged this year and the current one,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5167,6531,Resin mold,Cure hours remaining in the mold,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5187,6494,Sewing pattern envelope,Pattern pieces cut and steps completed,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5193,6455,Shop bar clamp,Minutes clamped and pressure held,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5194,6456,Shop hand plane,Shaving thickness and blade sharpness,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5195,6473,Shop sharpening stone,Edges honed today and stone flatness,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5213,6530,Soap mold,Days curing and days remaining,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5228,3726,Stitch marker,Rows knitted since the marker was placed,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5242,3787,Tabletop miniature case,Miniatures in the case and painted out of the set,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5287,6467,Wood seasoning card,Months the wood has seasoned and its moisture content,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5288,6485,Wood stash shelf,Boards in stock by species,Hobbies and entertainment,Shop,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5292,3727,Yarn bowl,Meters of yarn remaining in the ball,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+5293,6514,Yarn stash bin,Skeins in the bin by yarn weight,Hobbies and entertainment,Craft room,original,Weekly,Handheld,Dry indoor,3,4,5,6,5,3,4,5,47.6,7.0,24.99,62,3.0,7,36,51,12.0
+5500,875,Mechanical chess clock,Time remaining for each side,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,4,5,5,5,5,3,5,2,46.7,7.0,25.99,64,3.0,7,36,56,15.4
+5513,882,Vinyl record sleeve,Plays of this record and date last cleaned,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,2,5,6,46.7,5.5,19.99,63,4.1,8,22,68,15.0
+6597,3856,Bobblehead,Figure name and year issued,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,8,4,2,3,4,44.0,7.0,24.99,62,3.0,7,36,39,8.0
+6625,3834,Yo-yo string,Throws on this string and wear,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,2,3,5,7,4,2,3,4,44.0,5.0,17.99,62,3.6,7,11,39,11.1
+6638,919,Stamp album,Stamps in the album and catalog value,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,3,5,6,43.8,5.5,19.99,63,4.1,8,22,57,10.0
+7871,6434,Director's chair,Scene and take being shot,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7945,3804,Word search book,Puzzles finished of the total,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+7951,941,Incense holder,Minutes of burn remaining on the stick,Hobbies and entertainment,Hobby room,original,Daily,Pocket,High heat,2,4,4,5,7,2,4,5,42.2,9.0,31.99,62,9.8,11,6,63,6.3
+7959,3778,Action figure case,Figures stored and accessories missing,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+7961,3857,Autograph book,Signatures collected and date of the latest,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+7964,3794,Backgammon board,Games played and wins per player,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+7992,3851,Concert ticket stub frame,Shows attended and date of each stub,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+8008,3850,Karaoke binder,Songs sung tonight and page of the next,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+8021,3820,Metal detecting pouch,Finds today and weight collected,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8023,3852,Movie night popcorn bowl,Film tonight and bowls served this year,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+8027,3842,Origami paper pack,Sheets remaining and model of the day,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+8041,3772,Sticker book,Stickers placed of the full set,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,5,7,4,2,3,4,42.0,7.0,24.99,62,3.0,7,36,39,8.0
+8104,957,Record crate,Records in the crate and last one played,Hobbies and entertainment,Hobby room,original,Weekly,Handheld,Dry indoor,2,4,4,5,6,2,4,6,41.6,7.5,26.99,62,3.5,8,36,57,7.4
+8107,959,Sewing pattern,Size being cut and next step,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,4,5,6,2,4,6,41.6,5.5,19.99,63,4.1,8,22,57,10.0
+8118,964,Bird call whistle,Species called and responses heard,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Outdoor / UV,2,4,4,5,7,2,5,5,41.3,8.0,27.99,61,7.3,10,17,63,7.1
+8146,3829,Ant farm lid,Colony age in days and feeding due,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8204,3806,Book stand,Page number and pages read this sitting,Hobbies and entertainment,Den,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8206,3808,Bookshelf ladder,Rung load and locked or rolling,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8208,6431,Boom pole,Pole length set and take number,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8211,3801,Brain teaser box,Solved or unsolved and best time,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8231,3841,Calligraphy practice pad,Pages filled and stroke of the lesson,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8287,6436,Costume rack (set),Costumes on the rack by scene and changes today,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8347,3811,Field guide,Species checked off of the total,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8372,6425,Gaffer tape roll,Meters of gaffer tape left on the roll,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8383,6523,Glitter jar,Grams of glitter left and color name,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8483,6409,Lens cleaning pen,Cleanings done and tip replacement due,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8484,6451,Lens hood,Focal length it fits and mounted or reversed,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8500,3831,Magic set case,Props in the case and tricks learned,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8502,6435,Makeup chair (set),Actor in the chair and touch-ups today,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8514,3765,Model railroad track,Track length laid and section powered,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8515,3764,Model ship kit,Build step now and steps remaining,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8566,6450,Photo booth props bin,Props in the bin of the full set,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8568,6410,Photo shoulder strap,Camera weight carried and shoots this month,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8606,3825,Pressed flower book,Flowers pressing and days until dry,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8651,3824,Seashell collection jar,Shell count and beach each came from,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8667,6433,Slate marker,Ink left and cap on or off,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8723,3853,Theater playbill,"Show, date and cast tonight",Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8759,3750,Wax seal stamp,Seals made and wax temperature,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8774,6432,Wind muff (mic),Wind speed at the microphone and takes today,Hobbies and entertainment,Studio,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8781,6480,Workshop pencil tether,Pencil attached or missing and length left,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8788,981,Board game timer (sand),Countdown for the round and rounds played,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,5,5,7,3,4,3,40.2,5.0,17.99,62,3.6,7,22,63,11.1
+8790,983,Harmonica,Key of the harp and note being played,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,5,40.2,5.5,19.99,63,4.1,8,22,63,10.0
+8933,6428,Apple box,Box size and setups today,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+8934,3828,Aquascape tank lid,Next plant trim day and water change due,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+8948,6419,Backdrop roll,Meters of backdrop left and color,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+8967,3759,Bead tray,Beads left by color,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+8979,6463,Bench hook,Cuts made and stop square check,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+8992,3754,Bisque shelf,Pieces ready to fire and kiln date,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+8996,6519,Blocking mat,Pieces pinned and hours until dry,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9004,6502,Bobbin box,Bobbins wound by thread color,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9019,6487,Bowl blank,Weight now and percent lost in drying,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9036,6510,Button box (crafts),Buttons by size and color,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9037,6429,C-stand arm,Arm angle and knuckle locked,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9061,6457,Card scraper,Passes since burnishing the burr,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9062,3791,Card shuffler (manual),Shuffles this game and deck count,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9064,3776,Card storage box,Cards inside and set name,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9071,3763,Carving block,Hours carved and depth removed,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9072,6488,Carving gouge,Sweep number and cuts since honing,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9073,3782,Cassette case,Tape title and side,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9088,3745,Charcoal pencil box,Sticks left by hardness,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9093,3795,Chess bag,Pieces present of 32,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9096,6477,Chisel roll,Chisels present by width,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9112,3743,Colored pencil tin,Pencils present and ones worn short,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9118,6443,Contact sheet,Frames selected of the roll,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9140,6522,Craft paint bottle,Paint left and color number,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9141,6525,Craft punch,Punches made and shape,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9145,6516,Crochet hook roll,Hooks present by size,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9155,3769,Cutting mat,Cuts this project and blade change due,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9159,6440,Darkroom tongs,Tray each tong is for and prints today,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9163,3817,Decoy bag,Decoys out and decoys back in the bag,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9166,3786,Dice bag,Dice present by type,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9167,3749,Dip pen holder,Dips this page and nib in use,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9175,3837,Dollhouse furniture box,Pieces present by room,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9176,6430,Dolly track,Meters of track laid and level check,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9177,3793,Domino box,Tiles present of 28,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9182,6461,Dovetail saw,Joints cut and teeth sharp check,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9185,6459,Drawknife,Strokes this session and edge sharpness,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9197,6483,Dust bin (shop),Fill level and filter clog,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9201,3741,Easel tray,Brushes on the tray and session minutes,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9207,6512,Elastic roll,Meters of elastic left and width,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9208,3733,Embroidery floss box,Colors running low,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9209,6520,Embroidery hoop (crafts),Stitches this session and fabric tension,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9218,6505,Fabric marker,Ink left and hours until marks fade,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9219,3731,Fabric stash bin,Meters of fabric in the bin,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9222,6496,Fat quarter stack,Pieces in the stack and colors,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9225,6482,Featherboard,Pressure on the stock and locked,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9227,6521,Felt sheet pack,Sheets left by color,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9231,3844,Fencing foil,Bouts fenced and touches scored,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9236,6439,Film can,"Footage length, title and date",Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9237,6414,Film changing bag,Rolls loaded and bag light-tight check,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9251,3814,Fishing tackle tray,Lures by type in each slot,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9252,6427,Flag (film),Flag size and setups today,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9262,3815,Fly tying vise,Flies tied and pattern in the jaws,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9265,3823,Fossil box,Specimens and where each was found,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9304,3822,Gem collection box,Specimens and mineral names,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9308,3755,Glaze test tile,Glaze recipe and firing cone,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9312,3770,Glue stick bin,Sticks left in the bin,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9313,3796,Go bowl,Stones in the bowl and captures,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9353,6509,Hem gauge,Hem depth set and hems marked,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9377,6528,Ink pad (crafts),Ink left and lid closed,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9378,3747,Ink well,Ink level and lid open or shut,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9379,6513,Interfacing roll,Meters of interfacing left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9384,3758,Jewelry pliers,Pieces made this month,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9386,6491,Jig (custom),Part it fits and uses to date,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9392,3843,Kendo bogu bag,Gear pieces present and practices this month,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9402,6515,Knitting needle case,Needle sizes present,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9426,3761,Leather punch,Hole size and holes punched,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9427,3762,Leather stitching pony,Stitches this seam and clamp pressure,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9429,6426,Light gel pack,Gels left by color,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9430,6417,Light stand,Height set and legs locked,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9440,6532,Macrame cord,Meters of cord left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9445,6489,Mallet (wood),Strikes this session and face wear,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9451,6462,Marking gauge,Distance set and lines scribed,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9464,3766,Model car kit,Parts left on the sprues,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9465,3767,Model paint rack,Colors present and ones running low,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9469,6460,Mortise chisel,Mortises cut and depth reached,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9479,6453,ND filter case,Filter strengths present in stops,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9485,6500,Needle book,Needles by size on each page,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9486,3734,Needle threader,Threadings and wire intact,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9487,6444,Negative sleeve,Roll number and date shot,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9508,3740,Paint brush washer jar,Water turbidity and change due,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9520,3746,Pastel set,Sticks left and colors used up,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9526,3735,Pattern weight,Weights on the pattern and pieces cut,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9545,6447,Photo album (studio),Client name and session date,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9546,6446,Photo mat board,Mats cut and window size,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9552,6499,Pin tin,Pins left by weight,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9568,6452,Polarizer filter case,Filters present by thread size,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9569,3756,Polymer clay block,Blocks left by color,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9572,3848,Pool cue case,Cues inside and tip wear,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9585,3753,Pottery trimming tool,Pots trimmed and edge sharpness,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9586,3752,Pottery wheel splash pan,Slip level and throwing minutes,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9589,6506,Pressing ham,Seams pressed and surface temperature,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9590,6445,Print drying line,Prints hanging and minutes until dry,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9598,3799,Puzzle glue bottle,Glue left and puzzles sealed,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9599,3798,Puzzle sorting tray,Pieces sorted by color in each tray,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9600,6498,Quilt binding clip,Clips placed and left in the tin,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9611,3780,Record cleaning brush,Records cleaned and fibers clean,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9612,3781,Record weight,Weight in grams and sides played,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9613,6418,Reflector disc,Surface color in use and setups today,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9621,6524,Ribbon spool,Meters of ribbon left,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9623,3821,Rock polishing jar,Grit stage and days tumbled,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9632,6490,Router table fence,Fence offset and locked,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9648,6476,Saw till,Saws present in their slots,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9650,6484,Scrap bin (shop),Offcuts kept by species,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9652,6526,Scrapbook album,Pages finished of the album,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9653,3771,Scrapbook paper pad,Sheets left by pattern,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9654,3751,Sealing wax stick,Seals left in the stick,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9655,6503,Seam gauge,Measurement set on the slider,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9667,6471,Shellac jar,Mix date and cut strength,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9673,6464,Shooting board,Edges trued and fence square,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9675,6493,Shop apron (wood),Projects worn for and pocket contents,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9689,6507,Sleeve board,Sleeves pressed this load,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9712,6458,Spokeshave,Strokes this session and blade depth,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9719,6527,Stamp block,Impressions made and design name,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9720,3773,Stamp collection tongs,Stamps mounted this session,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9732,6474,Strop,Strokes per side and compound date,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9745,6504,Tailor chalk,Chalk left and color,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9753,3813,Telescope eyepiece case,Eyepiece in use and magnification,Hobbies and entertainment,Den,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9754,6492,Template (shop),Part name and copies made,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9757,3827,Terrarium spray bottle,Days since misting and water left,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9759,6501,Thread rack,Spools present and colors low,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9774,3839,Train set box,Pieces present of the train set,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9782,3729,Travel sewing pouch,Needles and thread colors inside,Hobbies and entertainment,Den,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9788,6415,Tripod head,Pan and tilt angles and plate locked,Hobbies and entertainment,Studio,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9790,6486,Turning blank,Days drying and moisture content,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9808,6472,Wax tin (shop),Coats applied and wax left,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9815,6465,Winding sticks,Twist measured along the board,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9828,3760,Wire spool (craft),Meters of wire left and gauge,Hobbies and entertainment,Den,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9835,6466,Workbench top,Flatness check date and deviation,Hobbies and entertainment,Shop,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9839,6511,Zipper drawer,Zippers by length and color,Hobbies and entertainment,Craft room,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9903,1030,CD case,Track list and times played,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,6,1,4,6,36.4,5.5,18.99,61,4.1,8,22,52,5.3
+9904,1031,DVD case,Runtime and due-back date,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,6,1,4,6,36.4,5.5,18.99,61,4.1,8,22,52,5.3
+9934,1036,Magic trick deck,Cards present of the deck,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,9,1,4,5,35.1,5.5,18.99,61,4.1,8,22,70,5.3
+9947,1043,Easel clip,Session minutes and paper clipped,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,4,5,6,1,3,5,34.0,5.5,18.99,61,4.1,8,22,52,5.3
+9995,1048,Guitar pick tin,Picks left by thickness,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,3,5,7,1,3,5,32.4,6.0,20.99,61,4.7,9,22,58,4.8
+9996,1049,Jar of buttons,Button count in the jar,Hobbies and entertainment,Hobby room,original,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,5,32.4,6.0,20.99,61,4.7,9,22,64,4.8

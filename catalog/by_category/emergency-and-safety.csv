@@ -1,80 +1,80 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-569,6149,Medicine lockbox,Locked check and count,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
-632,6150,Trigger lock case,Locked check,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
-659,6144,CPR instruction card,Steps and compression rate,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,7,5,5,66.7,4.5,17.99,66,3.1,6,22,66,33.4
-670,6121,Tornado shelter door,Supplies inside and last checked,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,7,5,5,66.7,4.5,17.99,66,3.1,6,22,66,33.4
-771,6178,Baby emergency kit,Formula and diapers days,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-774,6126,Bug-out bag tag,Days since packed and expired items,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-782,6114,Emergency contact magnet card,Contacts and meeting place,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-783,6108,Emergency food bucket,Servings left and expiry year,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-785,6125,Evacuation route card,Route and fuel needed,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-786,6116,Fire drill chart,Last home fire drill date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-792,6179,Medication go-pouch,Days of meds packed,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-797,6147,Poison control card,Number and steps,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
-852,6115,Fire escape ladder box,Room and last practice date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,5,65.1,5.0,19.99,66,3.6,7,22,66,30.0
-853,6132,Fire extinguisher (car),Gauge check and expiry,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,5,65.1,5.0,19.99,66,3.6,7,22,66,30.0
-865,6142,Throw ring (pool),Mounted check,Emergency and safety,Home,original,Weekly,Pocket,Wet / splash,6,7,5,6,5,7,5,5,65.1,6.5,25.99,66,6.8,9,19,66,23.1
-1298,6127,Car emergency kit tag,Items expiring,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
-1301,6109,Emergency water pouch box,Pouches left and expiry,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
-1311,6122,Storm shelter kit bin,Items expiring,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
-1313,6110,Water storage barrel cap,Fill date and rotate-by,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
-1468,6148,Chemical storage lock,Locked check,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
-1478,6157,Grease fire lid,Lid nearby check,Emergency and safety,Home,original,Daily,Pocket,High heat,5,6,5,6,5,6,4,5,60.9,8.5,32.99,65,9.2,10,6,61,15.2
-1503,6156,Stove guard,Pot handles turned in,Emergency and safety,Home,original,Daily,Pocket,High heat,5,6,5,6,5,6,4,5,60.9,8.5,32.99,65,9.2,10,6,61,15.2
-1534,6176,Document dry bag,Docs inside,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1537,6175,Emergency cash envelope,Cash on hand,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1560,6177,Pet emergency kit,Food days and meds,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,4,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
-1628,6118,Gas wrench hook,Wrench present at the meter,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
-1632,6135,Life hammer,Mounted check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
-1633,6143,Pool safety hook,Mounted check,Emergency and safety,Home,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,7,4,5,60.0,6.5,24.99,65,6.8,9,19,61,20.0
-1636,6134,Seat belt cutter,Mounted check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
-1645,6133,Window punch tool,Mounted within reach check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
-1785,6163,Air quality card,Mask and windows advice by color,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-1794,6145,Choking poster frame,Steps,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-1796,6162,Cold snap card,Pipe drip and pet in reminder,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,5,6,5,6,5,6,4,5,58.9,6.0,22.99,65,5.2,8,15,61,21.7
-1799,6117,Earthquake strap,Strapped items check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
-1807,6161,Heat wave card,Hydration and shade schedule,Emergency and safety,Home,original,Weekly,Pocket,High heat,5,6,5,6,5,6,4,5,58.9,8.5,32.99,65,9.2,10,13,61,15.2
-2167,6155,Candle snuffer (safety),Candles out check before bed,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,6,4,5,56.9,5.0,18.99,64,3.6,7,11,56,21.1
-2671,6151,Knife block lock,Locked check,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
-2806,6139,Avalanche probe case,Probe present,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,6,4,5,54.9,6.0,22.99,65,5.2,8,15,56,17.4
-2817,6154,Heater clearance mat,Keep 3 feet clear,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,6,4,5,54.9,5.0,18.99,64,3.6,7,22,56,21.1
-3234,6153,Electrical panel clearance tag,Clear 3 feet check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3235,6185,Emergency meeting point sign,Family meeting point,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3243,6146,First aid manual,Page for burns and cuts,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3245,6119,Flood barrier panel,Installed check,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3258,6123,Hurricane shutter clip,Installed check,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3268,6152,Ladder safety card,Angle and three points of contact,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3272,6160,Lightning safety card,Thunder count and stay-in time,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
-3274,6164,Mask box (N95),Masks left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3291,6130,Reflective triangle case,Present check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3292,6141,Rescue rope bag,Rope present and age,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3295,6131,Road flare tube,Flares left and expiry,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3305,6174,Shutoff valve wrench,Present,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-3306,6137,Snow survival kit,Items present,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,53.8,6.0,22.99,65,5.2,8,15,56,17.4
-3320,6129,Tire repair kit,Sealant expiry,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
-4093,6159,Chimney fire card,Steps,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
-4104,6158,Fire bucket (home),Filled check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
-4669,6183,Block captain card,Neighbors checked in,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4687,6107,Crank torch dock,Crank charge state hint,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4710,6136,Emergency blanket (car),Present check,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
-4711,6111,Emergency candle tin,Burn hours left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4712,6113,Emergency whistle (home),Present on the kit,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4736,6181,Glasses backup case,Spare present,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4738,6167,Glow stick pack (emergency),Sticks left and expiry,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4743,6166,Hand crank torch,Cranks needed,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4745,6180,Hearing aid backup case,Spare present,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4752,6138,Ice cleats,Pairs present,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
-4755,6128,Jumper cable pouch,Cables present,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4798,6140,Signal panel,Panel present,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4831,6112,Waterproof match case,Matches left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4835,6124,Window board marker,Window number for plywood,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-5187,6165,Sanitizer jug (emergency),Squirts left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
-9117,6184,Community warning bell,Rings,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9148,6173,Crowbar (emergency),Present,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9195,6169,Duct tape (emergency),Feet left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9490,6182,Neighborhood lookout sign,Meeting date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9565,6170,Plastic sheeting roll,Feet left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9640,6168,Safety pin card,Pins left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9648,6120,Sandbag tie,Bags tied,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9748,6171,Tarp (emergency),Present check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9834,6172,Work gloves (emergency),Pairs,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+569,6149,Medicine lockbox,"Locked status, time last opened and count of items inside",Emergency and safety,Home,original,Daily,Pocket,Dry indoor,6,7,6,6,5,6,5,5,67.6,4.5,17.99,66,3.1,6,11,66,33.4
+632,6150,Trigger lock case,Lock engaged confirmation and time last opened,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,6,7,5,6,5,7,5,5,67.1,5.0,19.99,66,3.6,7,11,66,30.0
+659,6144,CPR instruction card,Compression rate metronome at 110 per minute and cycle count,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,7,5,5,66.7,4.5,17.99,66,3.1,6,22,66,33.4
+670,6121,Tornado shelter door,Date supplies were last checked and number of people the stock covers,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,7,5,5,66.7,4.5,17.99,66,3.1,6,22,66,33.4
+771,6178,Baby emergency kit,Days of formula and diapers packed at the current use rate,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+774,6126,Bug-out bag tag,Days since the bag was repacked and count of expired items inside,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+782,6114,Emergency contact magnet card,Two emergency contacts and the family meeting place,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+783,6108,Emergency food bucket,Servings remaining and the expiry year,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+785,6125,Evacuation route card,Assigned evacuation route and fuel needed to reach the shelter,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+787,6116,Fire drill chart,Date of the last home fire drill and the exit time achieved,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+793,6179,Medication go-pouch,Days of each medication packed and the earliest expiry,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+796,6147,Poison control card,Poison control number and first steps by exposure type,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,6,6,5,6,5,5,65.6,4.5,17.99,66,3.1,6,22,66,33.4
+854,6115,Fire escape ladder box,Window it serves and the date the household last practiced with it,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,5,65.1,5.0,19.99,66,3.6,7,22,66,30.0
+860,6142,Pool throw ring,"Ring on its hook or missing, and length of rope attached",Emergency and safety,Home,original,Weekly,Pocket,Wet / splash,6,7,5,6,5,7,5,5,65.1,6.5,25.99,66,6.8,9,19,66,23.1
+867,6132,Vehicle extinguisher bracket,Extinguisher present in its bracket and pressure in the green band,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,6,7,5,6,5,7,5,5,65.1,5.0,19.99,66,3.6,7,22,66,30.0
+1298,6127,Car emergency kit tag,Date the kit was last checked and the season it is stocked for,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
+1301,6109,Emergency water pouch box,Pouches remaining and the expiry date of the box,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
+1311,6122,Storm shelter kit bin,Items in the bin expiring this year and the date of the last check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
+1313,6110,Water storage barrel cap,Date filled and the rotate-by date six months later,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,5,5,61.6,4.5,17.99,66,3.1,6,22,61,27.8
+1470,6148,Chemical storage lock,Locked or unlocked and the time it was last opened,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,5,6,5,6,5,6,4,5,60.9,5.0,19.99,66,3.6,7,11,61,25.0
+1476,6157,Grease fire lid,Lid on its hook beside the stove or missing,Emergency and safety,Home,original,Daily,Pocket,High heat,5,6,5,6,5,6,4,5,60.9,8.5,32.99,65,9.2,10,6,61,15.2
+1506,6156,Stove guard,Burners on and a pot-handle-past-the-edge warning,Emergency and safety,Home,original,Daily,Pocket,High heat,5,6,5,6,5,6,4,5,60.9,8.5,32.99,65,9.2,10,6,61,15.2
+1536,6176,Document dry bag,Documents inside by checklist and the date last updated,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1539,6175,Emergency cash envelope,Notes inside by count and the date last checked,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,5,5,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1560,6177,Pet emergency kit,Days of food packed and medication expiry for the pet,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,6,6,5,6,4,5,60.4,4.5,17.99,66,3.1,6,22,61,27.8
+1626,6118,Gas wrench hook,Wrench on its hook at the meter and shutoff direction arrow,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,5,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1630,6135,Life hammer,In its bracket within reach of the driver or not,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1632,6143,Pool safety hook,Hook on its poolside mount or missing,Emergency and safety,Home,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,7,4,5,60.0,6.5,24.99,65,6.8,9,19,61,20.0
+1635,6134,Seat belt cutter,Cutter present in the visor clip and blade guard intact,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1644,6133,Window punch tool,Tool in its holder and the date its spring was last tested,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,7,4,5,60.0,5.0,19.99,66,3.6,7,22,61,25.0
+1785,6163,Air quality card,Air quality index now and the mask and window advice for it,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1794,6145,Choking poster frame,"First aid steps for choking, shown one step at a time",Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1796,6162,Cold snap card,Forecast low and the freeze precautions still to do,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,5,6,5,6,5,6,4,5,58.9,6.0,22.99,65,5.2,8,15,61,21.7
+1799,6117,Earthquake strap,Strap tension and furniture secured or loose,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,5,6,5,6,5,6,4,5,58.9,5.0,19.99,66,3.6,7,22,61,25.0
+1806,6161,Heat wave card,Heat index now and the next hydration time,Emergency and safety,Home,original,Weekly,Pocket,High heat,5,6,5,6,5,6,4,5,58.9,8.5,32.99,65,9.2,10,13,61,15.2
+2174,6155,Safety candle snuffer,"Candles still lit in the house, checked at bedtime",Emergency and safety,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,6,4,5,56.9,5.0,18.99,64,3.6,7,11,56,21.1
+2664,6151,Knife block lock,Lock engaged or released and knives present out of the set,Emergency and safety,Home,original,Daily,Pocket,Dry indoor,4,5,5,6,5,5,4,5,55.8,5.0,18.99,64,3.6,7,11,56,21.1
+2806,6139,Avalanche probe case,Probe in its case or missing and the date of the last practice,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,6,4,5,54.9,6.0,22.99,65,5.2,8,15,56,17.4
+2818,6154,Heater clearance mat,Objects inside the 1-meter clearance zone warning,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,6,4,5,54.9,5.0,18.99,64,3.6,7,22,56,21.1
+3234,6153,Electrical panel clearance tag,Objects within the 1-meter working clearance,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3235,6185,Emergency meeting point sign,Meeting point name and who has checked in,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3243,6146,First aid manual,Page number for the selected injury,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3245,6119,Flood barrier panel,Panel installed and sealed or not and water level outside,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3260,6123,Hurricane shutter clip,Clips installed out of the total for this window,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3270,6152,Ladder safety card,Ladder angle and contact points check before climbing,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3274,6160,Lightning safety card,Seconds between flash and thunder and minutes until safe to go out,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,4,5,5,6,5,5,4,5,53.8,7.5,27.99,64,6.8,9,17,56,14.3
+3280,6164,N95 mask box,Masks remaining and fit-test size,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3292,6130,Reflective triangle case,Triangles in the case out of three,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3293,6141,Rescue rope bag,"Rope present, length and years in service",Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3296,6131,Road flare tube,Flares in the tube and their expiry date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3306,6174,Shutoff valve wrench,Wrench on its hook at the valve and valve location,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+3307,6137,Snow survival kit,Items present in the kit out of the winter list,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,4,5,5,6,5,5,4,5,53.8,6.0,22.99,65,5.2,8,15,56,17.4
+3321,6129,Tire repair kit,Sealant expiry date and compressor tested date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,4,5,5,6,5,5,4,5,53.8,5.0,18.99,64,3.6,7,22,56,21.1
+4093,6159,Chimney fire card,Chimney fire steps in order and the emergency number,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4113,6158,Home fire bucket,"Bucket filled with sand or water, or empty",Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,5,4,5,49.8,5.0,17.99,62,3.6,7,22,51,16.7
+4669,6183,Block captain card,Households checked in after the event out of the block,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4682,6136,Car emergency blanket,Blanket in the car and sealed or used,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
+4688,6107,Crank torch dock,Torch on the dock and charge level by crank turns stored,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4708,6111,Emergency candle tin,Burn hours remaining in the tin,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4709,6167,Emergency glow stick pack,Sticks remaining and expiry date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4732,6181,Glasses backup case,Spare glasses in the case and prescription date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4737,6166,Hand crank torch,Cranks needed for ten minutes of light,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4739,6180,Hearing aid backup case,Spare hearing aid and batteries present,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4742,6113,Home emergency whistle,Whistle attached to the kit or missing,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4747,6138,Ice cleats,Pairs present by size,Emergency and safety,Home,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
+4753,6128,Jumper cable pouch,Cables in the pouch and clamp condition,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4796,6140,Signal panel,Signal panel packed and its color side,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4830,6112,Waterproof match case,Matches remaining in the case,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4835,6124,Window board marker,Window number and the plywood panel cut for it,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+5001,6165,Emergency sanitizer jug,Liters remaining and expiry date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,3,4,5,47.6,5.0,17.99,62,3.6,7,22,51,16.7
+9115,6184,Community warning bell,Last rung and test due date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9146,6173,Crowbar (emergency),Present in its bracket and last check,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9193,6169,Duct tape (emergency),Meters left and kit check date,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9488,6182,Neighborhood lookout sign,Next meeting date and contact,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9563,6170,Plastic sheeting roll,Square meters of sheeting left,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9639,6168,Safety pin card,Pins left on the card,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9647,6120,Sandbag tie,Bags tied and ties left,Emergency and safety,Home,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9748,6171,Tarp (emergency),Present in the kit and size,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9834,6172,Work gloves (emergency),Pairs in the kit by size,Emergency and safety,Home,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

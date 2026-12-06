@@ -11,9 +11,10 @@ import json, os, re, subprocess, sys, threading, time
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs
 from .util import cfg, out, data, jload, ROOT
+from . import tokens, grade, energy
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = 10                   # bump when this file changes in a way an already-running server must pick up
+VERSION = 15                   # bump when this file changes in a way an already-running server must pick up
 STAGES = ["ideas", "specs", "images", "qa", "clips", "3d", "cad", "site"]
 
 
@@ -59,7 +60,8 @@ def fine_print():
 
 def share_state():
     try:
-        return json.load(open(out("share.json")))
+        with open(out("share.json"), encoding="utf-8") as f:
+            return json.load(f)
     except Exception:
         return {}
 
@@ -88,17 +90,23 @@ def share_start():
         os.replace(tmp, exe)
     logp = out("share.log")
     flags = 0x00000008 | 0x00000200 | 0x08000000 if os.name == "nt" else 0
-    pr = subprocess.Popen([exe, "tunnel", "--no-autoupdate", "--url", f"http://127.0.0.1:{port()}"], cwd=ROOT, creationflags=flags,
-                          stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=open(logp, "w"), close_fds=True)
+    with open(logp, "w", encoding="utf-8") as lf:
+        pr = subprocess.Popen([exe, "tunnel", "--no-autoupdate", "--url", f"http://127.0.0.1:{port()}"], cwd=ROOT, creationflags=flags,
+                              stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=lf, close_fds=True)
     url = None
     for _ in range(90):
         time.sleep(1)
         if pr.poll() is not None:
             break
-        m = re.search(r"https://[a-z0-9-]+\.trycloudflare\.com", open(logp, encoding="utf-8", errors="replace").read())
+        try:
+            with open(logp, encoding="utf-8", errors="replace") as rf:
+                m = re.search(r"https://[a-z0-9-]+\.trycloudflare\.com", rf.read())
+        except OSError:
+            m = None
         if m:
             url = m.group(0); break
-    json.dump({"pid": pr.pid, "url": url, "started": time.strftime("%Y-%m-%d %H:%M:%S")}, open(out("share.json"), "w"))
+    with open(out("share.json"), "w", encoding="utf-8") as sf:
+        json.dump({"pid": pr.pid, "url": url, "started": time.strftime("%Y-%m-%d %H:%M:%S")}, sf)
 
 
 def share_stop():
@@ -122,11 +130,14 @@ def owner_key():
     import secrets
     p = out("owner.key")
     try:
-        k = open(p).read().strip()
+        with open(p, encoding="utf-8") as f:
+            k = f.read().strip()
     except OSError:
         k = ""
     if len(k) < 16:
-        k = secrets.token_urlsafe(12); open(p, "w").write(k)
+        k = secrets.token_urlsafe(12)
+        with open(p, "w", encoding="utf-8") as f:
+            f.write(k)
     return k
 
 
@@ -151,24 +162,36 @@ class Audience:
     """Who is watching: one record per browser (a random id the page keeps), never an IP address.
     Country comes from Cloudflare for people on the shared link; home Wi-Fi and this PC say so instead."""
     def __init__(self):
-        self.p = out("visitors.json"); self.lock = threading.Lock(); self.saved = 0
+        self.p = out("visitors.json"); self.lock = threading.Lock(); self.saved = 0.0
         try:
-            d = json.load(open(self.p))
+            with open(self.p, encoding="utf-8") as f:
+                d = json.load(f)
         except Exception:
             d = {}
         self.v = d.get("visitors", {}); self.loads = d.get("loads", {}); self.bytes = d.get("bytes", {"online": 0, "home": 0})
 
     def save(self, force=False):
-        if not force and time.time() - self.saved < 60:
-            return
-        self.saved = time.time()
+        now = time.time()
+        with self.lock:
+            min_gap = 5.0 if force else 60.0
+            if now - self.saved < min_gap:
+                return
+            self.saved = now
+            snap = {"visitors": {k: dict(v) for k, v in self.v.items()}, "loads": dict(self.loads), "bytes": dict(self.bytes)}
         try:
-            tmp = self.p + ".tmp"; json.dump({"visitors": self.v, "loads": self.loads, "bytes": self.bytes}, open(tmp, "w")); os.replace(tmp, self.p)
+            tmp = f"{self.p}.{threading.get_ident()}.tmp"
+            with open(tmp, "w", encoding="utf-8") as f:
+                json.dump(snap, f)
+            os.replace(tmp, self.p)
         except Exception:
-            pass
+            try:
+                if os.path.exists(tmp):
+                    os.remove(tmp)
+            except OSError:
+                pass
 
     def seen(self, vid, via, ua, country):
-        if not vid or not re.match(r"^[A-Za-z0-9]{8,40}$", vid):
+        if not vid or not re.match(r"^[A-Za-z0-9]{8,40}\Z", vid):
             return
         now = time.time()
         with self.lock:
@@ -181,10 +204,12 @@ class Audience:
 
     def hello(self, vid, name):
         name = NAME_OK.sub("", name or "").strip()[:20]
+        changed = False
         with self.lock:
-            if vid in self.v:
-                self.v[vid]["name"] = name
-        self.save(force=True)
+            if vid in self.v and self.v[vid].get("name") != name:
+                self.v[vid]["name"] = name; changed = True
+        if changed:
+            self.save(force=True)
         return name
 
     def load(self, online):
@@ -195,7 +220,9 @@ class Audience:
                 self.loads.pop(k, None)
 
     def sent(self, n, online):
-        self.bytes["online" if online else "home"] = self.bytes.get("online" if online else "home", 0) + n
+        k = "online" if online else "home"
+        with self.lock:
+            self.bytes[k] = self.bytes.get(k, 0) + n
 
     def watching(self):
         now = time.time()
@@ -246,26 +273,43 @@ def pid_alive(pid):
 
 
 class Cache:
-    """Re-read a file only when its mtime changes."""
-    def __init__(self, path, fn, default):
-        self.path, self.fn, self.default, self.m, self.v = path, fn, default, None, default
+    """Thread-safe cache that re-reads a file (or set of files) only when mtime changes."""
+    def __init__(self, path, fn, default, extra_paths=()):
+        self.path, self.fn, self.default, self.extra = path, fn, default, tuple(extra_paths)
+        self.m, self.v, self.lock = None, default, threading.Lock()
+
+    def _sig(self):
+        m = os.path.getmtime(self.path)
+        if not self.extra:
+            return m
+        xs = [m]
+        for ep in self.extra:
+            try:
+                xs.append(os.path.getmtime(ep))
+            except OSError:
+                xs.append(None)
+        return tuple(xs)
 
     def get(self):
         try:
-            m = os.path.getmtime(self.path)
+            m = self._sig()
         except OSError:
             return self.default
         if m != self.m:
-            try:
-                self.v = self.fn(self.path); self.m = m
-            except Exception:
-                pass                                   # half-written file: keep the last good value
+            with self.lock:
+                try:
+                    m2 = self._sig()
+                    if m2 != self.m:
+                        self.v = self.fn(self.path); self.m = m2
+                except Exception:
+                    pass                                   # half-written file: keep the last good value
         return self.v
 
 
 def _images(p):
     import random
-    st = json.load(open(p, encoding="utf-8"))
+    with open(p, encoding="utf-8") as f:
+        st = json.load(f)
     c = dict(items=0, final=0, live=0, pending=0, passed=0, failed=0, retired=0, need=0)
     seen = 0; rp = []; rnd = random.Random(int(os.path.getmtime(p)))
     for k, e in st.items():
@@ -280,12 +324,11 @@ def _images(p):
                      "rgb": q.get("rgb_screen"), "problem": str(q.get("problem") or "")[:80]}
             else:
                 continue
-            if True:
-                seen += 1
-                if len(rp) < 60:
-                    rp.append(r)
-                elif rnd.random() < 60 / seen:
-                    rp[rnd.randrange(60)] = r
+            seen += 1
+            if len(rp) < 60:
+                rp.append(r)
+            elif rnd.random() < 60 / seen:
+                rp[rnd.randrange(60)] = r
         c["items"] += 1
         att = e.get("att", []); live = [a for a in att if not a.get("retired")]
         c["final"] += bool(e.get("final") or e.get("kept"))
@@ -299,12 +342,66 @@ def _images(p):
 
 
 def _okcount(p):
-    d = json.load(open(p, encoding="utf-8"))
+    with open(p, encoding="utf-8") as f:
+        d = json.load(f)
     return {"ok": sum(1 for v in d.values() if isinstance(v, dict) and v.get("ok")), "all": len(d)}
 
 
+def _qalias():
+    try:
+        from . import qwen
+        return qwen.alias()
+    except Exception:
+        return "Qwen4-35B-A3B"
+
+
+def _qwen_brief():
+    try:
+        from . import qwen
+        return qwen.public()
+    except Exception:
+        return None
+
+
+def _build():
+    """The live build every ten approved ideas (forge/showcase.py)."""
+    try:
+        from . import showcase
+        return showcase.public()
+    except Exception:
+        return None
+
+
+def _ideas_brief():
+    """How far Qwen 4 is with judging the ideas as text (forge/ideajudge.py)."""
+    try:
+        from . import ideajudge
+        return ideajudge.counts()
+    except Exception:
+        return None
+
+
+def _cadcount(p):
+    """CAD models by what they achieved (grade.py): ok = runs, match = the screen is on the body, design = Qwen 4 says it reads as the product."""
+    with open(p, encoding="utf-8") as f:
+        d = json.load(f)
+    rv = jload(out("review.json"), {}) or {}
+    c = {"ok": 0, "all": len(d), "match": 0, "design": 0, "scored": 0, "reviewed": 0, "sheets": 0}
+    for k, v in d.items():
+        if not isinstance(v, dict) or not v.get("ok"):
+            continue
+        r = rv.get(k)
+        g = grade.grade(v, r, cfg())
+        c["ok"] += 1; c["scored"] += g.get("score") is not None; c["match"] += bool(g["match"]); c["design"] += g["level"] >= 3
+        c["reviewed"] += g["design"] is not None
+        if isinstance(r, dict) and r.get("sheet") == 2 and grade.same_cad(v, r):
+            c["sheets"] += 1
+    return c
+
+
 def _clips(p):
-    d = json.load(open(p, encoding="utf-8"))
+    with open(p, encoding="utf-8") as f:
+        d = json.load(f)
     return {"done": len(d), "rgb": sum(1 for v in d.values() if isinstance(v, list) and len(v) > 2 and v[2] == "rgb1")}
 
 
@@ -368,25 +465,32 @@ class Events:
 
 class Gpu:
     def __init__(self):
-        self.t = 0; self.v = None
+        self.t = 0.0; self.ok_t = 0.0; self.v = None; self.lock = threading.Lock()
 
     def get(self):
-        if time.time() - self.t < 2:
+        now = time.time()
+        if now - self.t < 2:
             return self.v
-        self.t = time.time()
-        try:
-            r = subprocess.run(["nvidia-smi", "--query-gpu=name,utilization.gpu,memory.used,memory.total,temperature.gpu,power.draw,power.limit",
-                                "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=4,
-                               creationflags=0x08000000 if os.name == "nt" else 0)
-            p = [x.strip() for x in r.stdout.strip().splitlines()[0].split(",")]
-            f = lambda x: float(x) if re.match(r"^[\d.]+$", x) else None
-            self.v = {"name": p[0], "util": f(p[1]), "mem": f(p[2]), "memTotal": f(p[3]), "temp": f(p[4]), "power": f(p[5]), "powerMax": f(p[6])}
-        except Exception:
-            self.v = None
-        return self.v
+        with self.lock:
+            now = time.time()
+            if now - self.t < 2:
+                return self.v
+            self.t = now
+            try:
+                r = subprocess.run(["nvidia-smi", "--query-gpu=name,utilization.gpu,memory.used,memory.total,temperature.gpu,power.draw,power.limit",
+                                    "--format=csv,noheader,nounits"], capture_output=True, text=True, timeout=4,
+                                   creationflags=0x08000000 if os.name == "nt" else 0)
+                p = [x.strip() for x in r.stdout.strip().splitlines()[0].split(",")]
+                f = lambda x: float(x) if re.match(r"^[\d.]+$", x) else None
+                self.v = {"name": p[0], "util": f(p[1]), "mem": f(p[2]), "memTotal": f(p[3]), "temp": f(p[4]), "power": f(p[5]), "powerMax": f(p[6])}
+                self.ok_t = now
+            except Exception:
+                if now - self.ok_t > 12:
+                    self.v = None
+            return self.v
 
 
-PROG = re.compile(r"^\d\d:\d\d:\d\d\s+(images|qa|clips|3d|specs|cad|ideas)\s+(\d+)/(\d+)(.*)$")
+PROG = re.compile(r"^\d\d:\d\d:\d\d\s+(images|qa|clips|3d|specs|cad|ideas|review)\s+(\d+)/(\d+)(.*)$")
 
 
 def parse_log(lines):
@@ -426,14 +530,16 @@ def bc_health(h):
 
 def _power():
     try:
-        return json.load(open(out("power_guard.json")))
+        with open(out("power_guard.json"), encoding="utf-8") as f:
+            return json.load(f)
     except Exception:
         return None
 
 
 def _thermal():
     try:
-        d = json.load(open(out("thermal.json")))
+        with open(out("thermal.json"), encoding="utf-8") as f:
+            d = json.load(f)
         return d if time.time() - d.get("t", 0) < 120 else None
     except Exception:
         return None
@@ -453,18 +559,25 @@ class State:
         self.ev = Events(); self.gpu = Gpu()
         self.img = Cache(out("images.json"), _images, None)
         self.glb = Cache(out("glb.json"), _okcount, {"ok": 0, "all": 0})
-        self.cad = Cache(out("cad.json"), _okcount, {"ok": 0, "all": 0})
+        self.cad = Cache(out("cad.json"), _cadcount, {"ok": 0, "all": 0, "match": 0, "design": 0, "scored": 0, "reviewed": 0, "sheets": 0},
+                         extra_paths=(out("review.json"),))
         self.clp = Cache(out("clips.json"), _clips, {"done": 0, "rgb": 0})
-        self.newest = (0, [])
-        self.names = None
+        self.newest = (0.0, []); self.newest_lock = threading.Lock()
+        self.names = None; self.names_m = 0.0; self.names_lock = threading.Lock()
 
     def item_names(self):
-        if self.names is None:
-            try:
-                from . import build
-                self.names = {it["id"]: (it["name"], it["rank"]) for it in build.items()}
-            except Exception:
-                self.names = {}
+        try:
+            m = os.path.getmtime(out("items.json"))            # the list changes while Qwen 4 judges the ideas
+        except OSError:
+            m = 0.0
+        if self.names is None or m != self.names_m:
+            with self.names_lock:
+                if self.names is None or m != self.names_m:
+                    try:
+                        from . import show
+                        self.names = {i: (it["name"], it["rank"]) for i, it in show.items().items()}; self.names_m = m
+                    except Exception:
+                        self.names = self.names or {}
         return self.names
 
     def run_stats(self):
@@ -478,7 +591,7 @@ class State:
             qa_sec = round(gaps[len(gaps) // 2], 1) if gaps else None
         im = self.img.get() or {}
         return {"renderSec": round(sorted(secs)[len(secs) // 2], 1) if secs else None, "qaSec": qa_sec,
-                "judge": (lane[-1].get("m") if lane and lane[-1].get("m") else cfg()["ollama"]["vlm_model"]), "fallback": cfg()["ollama"].get("vlm_fallback"),
+                "judge": (lane[-1].get("m") if lane and lane[-1].get("m") else _qalias()), "fallback": None,
                 "pendingQA": im.get("pending"), "toDraw": im.get("need"), "retired": im.get("retired")}
 
     def replays(self):
@@ -489,32 +602,38 @@ class State:
         return res
 
     def newest_renders(self, n=14):
-        """Newest files in out/img/att, for runs that predate events.jsonl (rescanned at most every 15 s)."""
-        if time.time() - self.newest[0] < 15:
+        """Newest files in out/img/att (locked and cached 120 s when no renders are landing, avoiding 21k-file scan storms)."""
+        im = self.img.get() or {}
+        ttl = 300 if not im.get("need") and not im.get("pending") else 30
+        if time.time() - self.newest[0] < ttl and self.newest[1]:
             return self.newest[1]
-        d = out("img", "att"); best = []
-        try:
-            with os.scandir(d) as it:
-                for e in it:
-                    if e.name.endswith(".webp"):
-                        best.append((e.stat().st_mtime, e.name))
-        except OSError:
-            pass
-        best = sorted(best)[-n:]
-        names = self.item_names(); res = []
-        for t, f in best:
-            m = re.match(r"^(\d+)_(\d+)\.webp$", f)
-            if m:
-                i = int(m.group(1)); nm, rk = names.get(i, (f"#{i}", 0))
-                res.append({"t": round(t, 2), "k": "render", "id": i, "file": f, "name": nm, "rank": rk, "old": True})
-        self.newest = (time.time(), res)
-        return res
+        with self.newest_lock:
+            if time.time() - self.newest[0] < ttl and self.newest[1]:
+                return self.newest[1]
+            d = out("img", "att"); best = []
+            try:
+                with os.scandir(d) as it:
+                    for e in it:
+                        if e.name.endswith(".webp"):
+                            best.append((e.stat().st_mtime, e.name))
+            except OSError:
+                pass
+            best = sorted(best)[-n:]
+            names = self.item_names(); res = []
+            for t, f in best:
+                m = re.match(r"^(\d+)_(\d+)\.webp\Z", f)
+                if m:
+                    i = int(m.group(1)); nm, rk = names.get(i, (f"#{i}", 0))
+                    res.append({"t": round(t, 2), "k": "render", "id": i, "file": f, "name": nm, "rank": rk, "old": True})
+            self.newest = (time.time(), res)
+            return res
 
     def snapshot(self, since):
         self.ev.poll()
         lock = out("run.lock"); pid = 0
         try:
-            pid = int(open(lock).read().strip() or 0)
+            with open(lock, encoding="utf-8") as f:
+                pid = int(f.read().strip() or 0)
         except Exception:
             pass
         running = pid_alive(pid)
@@ -537,21 +656,88 @@ class State:
         renders = self.ev.last("render", 14)
         if not renders or time.time() - renders[-1].get("t", 0) > 900:
             renders = self.newest_renders()
+        with self.ev.lock:
+            today = dict(self.ev.today)
+        cd = self.cad.get()
+        c_all = cfg()
         return {
-            "thermal": _thermal(), "power": _power(), "v": VERSION, "hv": int(os.path.getmtime(os.path.join(HERE, "_dash.html"))), "now": time.time(), "running": running, "streaming": streaming, "phoneUrl": phone_url(), "shareUrl": share_url(), "pid": pid if running else None, "phase": phase, "night": night, "slice": jload(out("slice.json"), None) if running else None,
+            "build": _build(), "thermal": _thermal(), "power": _power(), "v": VERSION, "hv": int(os.path.getmtime(os.path.join(HERE, "_dash.html"))), "now": time.time(), "running": running, "streaming": streaming, "phoneUrl": phone_url(), "shareUrl": share_url(), "pid": pid if running else None, "phase": phase, "night": night, "slice": jload(out("slice.json"), None) if running else None,
             "nightStart": ns, "nightEnd": ne, "idleMin": sc.get("idle_minutes", 15),
             "log": lines[-40:], "progress": lg, "events": evs, "renders": renders, "qa": self.ev.last("qa", 10),
-            "today": dict(self.ev.today), "rates": {"render": self.ev.rate("render"), "qa": self.ev.rate("qa"), "clip": self.ev.rate("clip"),
-                                                    "mesh": self.ev.rate("mesh", 30), "cad": self.ev.rate("cad", 30)},
-            "replays": self.replays(), "images": {k: v for k, v in (self.img.get() or {}).items() if k != "replays"}, "glb": self.glb.get(), "cad": self.cad.get(), "clips": self.clp.get(),
-            "target": int(cfg().get("ideas", {}).get("target_total", 10000)), "gpu": self.gpu.get(),
+            "today": today, "rates": {"idea": self.ev.rate("idea"), "render": self.ev.rate("render"), "qa": self.ev.rate("qa"), "clip": self.ev.rate("clip"),
+                                      "mesh": self.ev.rate("mesh", 30), "cad": self.ev.rate("cad", 30)},
+            "replays": self.replays(), "images": {k: v for k, v in (self.img.get() or {}).items() if k != "replays"}, "glb": self.glb.get(), "cad": cd, "clips": self.clp.get(),
+            "target": int(c_all.get("ideas", {}).get("target_total", 10000)),
+            "top3d": int(c_all.get("model3d", {}).get("top_n", 1000)),
+            "hasReviewer": bool(cd.get("reviewed")),
+            "gpu": self.gpu.get(), "tokens": _tokens(), "energy": energy.total(), "bench": _bench_brief(), "qwen": _qwen_brief(), "ideas": _ideas_brief(),
         }
 
 
-SAFE_GLB = re.compile(r"^\d+\.glb$")
-SAFE_ATT = re.compile(r"^\d+_\d+\.webp$"); SAFE_IMG = re.compile(r"^\d+\.webp$"); SAFE_FONT = re.compile(r"^[\w]+\.ttf$")
-SAFE_JUDGE = re.compile(r"^[a-z0-9-]+_(stance|attack|cheer|hurt)\.webp$|^arena_[a-z0-9-]+\.webp$")
-SAFE_VOICE = re.compile(r"^[0-9a-f]{20}\.wav$")
+def construction():
+    """out/construction.json while the system is being rebuilt: every view gets the construction page (/?live=1 skips it)."""
+    try:
+        with open(out("construction.json"), encoding="utf-8") as f:
+            c = json.load(f)
+        return dict(c, on=True) if c.get("on", True) else None
+    except Exception:
+        return None
+
+
+def _bench_brief():
+    """Is a SteveBench design on air (forge/stevebench.py)? Cheap: one stat of out/bench/live.json."""
+    try:
+        from . import stevebench
+        return stevebench.brief()
+    except Exception:
+        return None
+
+
+_TOK = {"t": 0.0, "v": None}
+_TOK_LOCK = threading.Lock()
+
+
+def _tokens():
+    """Token counter for the stream (forge/tokens.py), reread at most every 2 s."""
+    now = time.time()
+    if now - _TOK["t"] > 2 or _TOK["v"] is None:
+        with _TOK_LOCK:
+            now = time.time()
+            if now - _TOK["t"] > 2 or _TOK["v"] is None:
+                try:
+                    v = tokens.total(); v.pop("by", None)
+                except Exception:
+                    v = _TOK["v"] or {"n": 0}
+                _TOK.update(t=now, v=v)
+    return _TOK["v"]
+
+
+SAFE_MP4 = re.compile(r"^\d+\.mp4\Z")
+SAFE_GLB = re.compile(r"^\d+\.glb\Z")
+SAFE_VIEW = re.compile(r"^/cadview/(\d{1,6})/(\d)\.jpg\Z")
+SAFE_ATT = re.compile(r"^\d+_\d+\.webp\Z"); SAFE_IMG = re.compile(r"^\d+\.webp\Z"); SAFE_FONT = re.compile(r"^[\w]+\.ttf\Z")
+SAFE_JUDGE = re.compile(r"^[a-z0-9-]+_(stance|attack|cheer|hurt)\.webp\Z|^arena_[a-z0-9-]+\.webp\Z")
+SAFE_VOICE = re.compile(r"^[0-9a-f]{20}\.wav\Z")
+
+
+def music():
+    """{scene: [files]} of the stream's own music (data/music, made with ACE-Step 1.5, see README)."""
+    d = {}
+    try:
+        for fn in sorted(os.listdir(os.path.join(ROOT, "data", "music"))):
+            m = re.match(r"^([a-z]+)_\d{1,2}\.ogg\Z", fn)
+            if m:
+                d.setdefault(m.group(1), []).append("/music/" + fn + "?v=%d" % os.path.getmtime(os.path.join(ROOT, "data", "music", fn)))
+    except OSError:
+        pass
+    try:                                                   # the radio: song names for the page, and how the day is split
+        from . import music as _mus
+        r = _mus.radio(); mc = cfg().get("music") or {}
+        r["block"] = int(mc.get("radio_block", 2)); r["score_min"] = float(mc.get("score_min", 6))
+        d["_radio"] = r
+    except Exception:
+        pass
+    return d
 
 
 AUD = None
@@ -572,7 +758,10 @@ def booth_start():
             pass
 
 
-def beat_json(q, make):
+OBS_T = [0.0]
+
+
+def beat_json(q, make, ua=""):
     """One segment's lines for the show page: the caption text, and where each spoken line will be (/voice/<id>.wav).
     make: only this PC and the home network may have new lines voiced; anyone else gets captions and what is already cached."""
     from . import show
@@ -580,14 +769,16 @@ def beat_json(q, make):
     if b is None:
         return None
     now = (q.get("now") or [""])[0] == "1"
+    if "OBS/" in ua:
+        OBS_T[0] = time.time()
+    main = "OBS/" in ua or time.time() - OBS_T[0] > 60     # other open pages must not take the voices' time away from the stream
     for k, ln in enumerate(b["lines"]):
         spoken = ln["t"]; ln["t"] = ln.pop("c", None) or show.caption(spoken); ln["ms"] = int(min(11000, max(1300, 420 + len(spoken) * 62)))
         ln["u"] = None
         if BOOTH is not None and BOOTH.state in ("ready", "setup"):
             try:
-                h = BOOTH.want(ln["r"], spoken, prio=(1 if now else 5), make=make)
-                from . import voice
-                if BOOTH.state == "ready" and (make or os.path.exists(voice.wav_path(h))):
+                h = BOOTH.want(ln["r"], spoken, prio=(1 if now else 5), make=make, main=main)
+                if BOOTH.state == "ready" and BOOTH.can_serve(h):
                     ln["u"] = "/voice/" + h + ".wav"
             except Exception:
                 pass
@@ -597,13 +788,39 @@ def beat_json(q, make):
 def serve(open_browser=False):
     global AUD
     S = State(); AUD = Audience(); owner_key(); booth_start()
+    my_lan = lan_ip()
 
     class H(BaseHTTPRequestHandler):
+        def setup(self):
+            super().setup()
+            try:
+                self.request.settimeout(15.0)
+            except Exception:
+                pass
+
         def log_message(self, *a):
             pass
 
         def online(self):
             return bool(self.headers.get("Cf-Ray") or self.headers.get("Cf-Connecting-Ip"))
+
+        def is_local_pc(self):
+            ip = self.client_address[0]
+            return (ip in ("127.0.0.1", "::1") or ip.startswith("127.")) and not self.online()
+
+        def valid_host(self):
+            """Defend against DNS rebinding on localhost/LAN while allowing the Cloudflare tunnel hostname."""
+            h = (self.headers.get("Host") or "").strip().lower()
+            if not h:
+                return True
+            hn = h.split(":")[0] if not h.startswith("[") else h.split("]")[0].lstrip("[")
+            if hn in ("127.0.0.1", "localhost", "::1"):
+                return True
+            if my_lan and hn == my_lan:
+                return True
+            if self.online() and hn.endswith(".trycloudflare.com"):
+                return True
+            return local_client(hn)
 
         def is_owner(self, q):
             if not self.online():
@@ -613,6 +830,7 @@ def serve(open_browser=False):
             return bool(k) and hmac.compare_digest(k, owner_key())
 
         def send(self, code, body, ctype, cache="no-store"):
+            self._headers_sent = True
             try:
                 AUD.sent(len(body), self.online())
             except Exception:
@@ -623,22 +841,134 @@ def serve(open_browser=False):
 
         def file(self, path, ctype):
             try:
-                body = open(path, "rb").read()
+                sz = os.path.getsize(path)
+                f = open(path, "rb")
             except OSError:
                 return self.send(404, b"not found", "text/plain")
-            self.send(200, body, ctype, "max-age=86400")
+            with f:
+                self._headers_sent = True
+                try:
+                    AUD.sent(sz, self.online())
+                except Exception:
+                    pass
+                self.send_response(200); self.send_header("Content-Type", ctype); self.send_header("Content-Length", str(sz))
+                self.send_header("Cache-Control", "max-age=86400"); self.send_header("X-Content-Type-Options", "nosniff"); self.end_headers()
+                while True:
+                    buf = f.read(65536)
+                    if not buf:
+                        break
+                    self.wfile.write(buf)
+
+        def host_get(self, p, q):
+            from . import host
+            if not self.is_local_pc():
+                return self.send(403, b"this PC only", "text/plain")
+            g = lambda k, d="": (q.get(k) or [d])[0]
+            if p == "/host":
+                host.stt().start()                         # first time: sets up speech recognition in the background
+                with open(os.path.join(HERE, "_host.html"), "rb") as f:
+                    return self.send(200, f.read(), "text/html; charset=utf-8")
+            if p == "/host/avatar":
+                for nm, ct in (("avatar.png", "image/png"), ("avatar.jpg", "image/jpeg"), ("avatar.webp", "image/webp")):
+                    ap = os.path.join(ROOT, "data", "host", nm)
+                    if os.path.exists(ap):
+                        return self.file(ap, ct)
+                return self.send(404, b"no avatar", "text/plain")
+            if p == "/api/host/state":
+                return self.send(200, json.dumps(host.public(full=True)).encode(), "application/json")
+            if p == "/api/host/rtc":
+                try:
+                    return self.send(200, json.dumps(host.rtc_get(g("side", "app"), int(g("a", "0") or 0), int(g("gen", "0") or 0))).encode(), "application/json")
+                except ValueError:
+                    return self.send(400, b"bad", "text/plain")
+            if p == "/api/host/find":
+                return self.send(200, json.dumps(host.find(g("q"))).encode(), "application/json")
+            return self.send(404, b"not found", "text/plain")
+
+        def do_POST(self):
+            """Only the chime-in app and the broadcast page on this PC post anything (forge/host.py)."""
+            self._headers_sent = False
+            try:
+                if not self.is_local_pc() or not self.valid_host():
+                    return self.send(403, b"this PC only", "text/plain")
+                origin = (self.headers.get("Origin") or "").lower()
+                if origin and not re.match(r"^https?://(127\.0\.0\.1|localhost|\[::1\])(:\d+)?\Z", origin):
+                    return self.send(403, b"wrong origin", "text/plain")
+                u = urlparse(self.path); p = u.path; q = parse_qs(u.query)
+                try:
+                    n = int(self.headers.get("Content-Length") or 0)
+                except ValueError:
+                    n = 0
+                if not p.startswith("/api/host/") or n > 6_000_000:
+                    return self.send(404, b"not found", "text/plain")
+                raw = self.rfile.read(n) if n else b""
+                from . import host
+                J = lambda d: self.send(200, json.dumps(d).encode(), "application/json")
+                if p == "/api/host/utter":                 # one utterance, 16-bit mono PCM: recognize it, then act on it
+                    try:
+                        rate = int((q.get("rate") or ["16000"])[0])
+                    except ValueError:
+                        rate = 16000
+                    txt = host.stt().hear(raw, rate)
+                    if txt is None:
+                        return J({"ok": False, "stt": host.stt().status()})
+                    return J(dict(host.said(txt, "voice") if len(txt) > 1 else {"ok": False}, text=txt))
+                try:
+                    d = json.loads(raw.decode("utf-8")) if raw else {}
+                except ValueError:
+                    return self.send(400, b"bad json", "text/plain")
+                if p == "/api/host/beat":
+                    return J(host.beat(d))
+                if p == "/api/host/said":
+                    return J(host.said(str(d.get("text") or ""), "typed"))
+                if p == "/api/host/control":
+                    return J(host.set_control(bool(d.get("on"))))
+                if p == "/api/host/decide":
+                    return J({"ok": host.answer(str(d.get("id") or ""), str(d.get("choice") or ""), str(d.get("note") or ""), "button")})
+                if p == "/api/host/feedback":
+                    host.reward(int(d.get("n") or 0), max(-1.0, min(1.0, float(d.get("r") or 0))), str(d.get("why") or "thumb")); return J({"ok": True})
+                if p == "/api/host/over":
+                    host.talked_over(int(d.get("n") or 0)); return J({"ok": True})
+                if p == "/api/host/next":
+                    return J({"next": host.queue_next(int(d.get("id") or 0))})
+                if p == "/api/host/note":
+                    if d.get("drop") is not None:
+                        host.drop_note(str(d.get("kind") or "picture"), int(d["drop"]))
+                    else:
+                        host.add_note(str(d.get("kind") or "picture"), str(d.get("text") or ""))
+                    return J({"ok": True})
+                if p == "/api/host/rtc":
+                    return J(host.rtc_post(str(d.get("side") or "app"), d))
+                return self.send(404, b"not found", "text/plain")
+            except (ConnectionError, TimeoutError, OSError):
+                return
+            except Exception as e:
+                if not getattr(self, "_headers_sent", False):
+                    try:
+                        return self.send(500, str(e)[:300].encode(), "text/plain")
+                    except ConnectionError:
+                        return
 
         def do_GET(self):
+            self._headers_sent = False
             if not local_client(self.client_address[0]):
                 return self.send(403, b"home network only", "text/plain")
+            if not self.valid_host():
+                return self.send(403, b"invalid host", "text/plain")
             u = urlparse(self.path); p = u.path; q = parse_qs(u.query)
             try:
                 if p in ("/", "/index.html"):
                     if "broadcast" not in u.query:     # the OBS capture is not a visitor
                         AUD.load(self.online())
-                    return self.send(200, open(os.path.join(HERE, "_dash.html"), "rb").read(), "text/html; charset=utf-8")
+                    page = "_construction.html" if construction() and "live=1" not in u.query else "_dash.html"
+                    with open(os.path.join(HERE, page), "rb") as f:
+                        html_bytes = f.read()
+                    return self.send(200, html_bytes, "text/html; charset=utf-8")
                 if p == "/api/state":
-                    since = float((q.get("since") or ["0"])[0] or 0)
+                    try:
+                        since = float((q.get("since") or ["0"])[0] or 0)
+                    except ValueError:
+                        return self.send(400, b"bad since", "text/plain")
                     bc = (q.get("bc") or [""])[0] == "1"       # the broadcast view: always the friends' show, never counted as a viewer
                     on = self.online(); own = self.is_owner(q) and not bc
                     ip = self.client_address[0]
@@ -647,15 +977,28 @@ def serve(open_browser=False):
                                  self.headers.get("User-Agent", ""), self.headers.get("Cf-Ipcountry", "") if on else "home")
                     snap = dict(S.snapshot(since), watching=AUD.watching(), catalog=CATALOG, owner=own)
                     if own:
-                        snap.update(audience=AUD.summary(), runStats=S.run_stats(), ownerUrl=owner_url())
+                        snap.update(audience=AUD.summary(), runStats=S.run_stats())
+                        if self.is_local_pc() or on:           # never leak owner.key to arbitrary LAN devices
+                            snap["ownerUrl"] = owner_url()
                     else:                              # a friend on the shared link: the show, not the log
                         snap = dict(snap, public=True, log=[], pid=None, phoneUrl=None, shareUrl=None,
                                     progress={k: v for k, v in (snap.get("progress") or {}).items() if k not in ("line", "headline")})
-                    snap["voice"] = (lambda v: {"state": v["state"], "note": v["note"] if own else ""})(BOOTH.status()) if BOOTH is not None else {"state": "off", "note": ""}
+                    snap["voice"] = (lambda v: {"state": v["state"], "note": v["note"] if own else "", **({k: v[k] for k in ("queue", "late", "lane")} if own else {})})(BOOTH.status()) if BOOTH is not None else {"state": "off", "note": ""}
+                    try:                               # the host from the chime-in app (forge/host.py)
+                        from . import host
+                        snap["host"] = host.public()
+                        snap["hostrx"] = bool(bc and self.is_local_pc())      # only the page OBS shows receives his camera and mic
+                    except Exception:
+                        snap["host"] = None
                     if bc:                             # no viewer names on YouTube
                         snap.update(bc=True, fine=fine_print(), watching={"n": 0, "names": []})
                         h = (q.get("h") or [""])[0]
-                        if h and (ip.startswith("127.") or ip == "::1") and not self.headers.get("Cf-Ray"):   # OBS on this PC, not the tunnel
+                        if h and self.is_local_pc():   # OBS on this PC, not the tunnel
+                            try:                       # which browser sent it (OBS says "OBS/" in its user agent)
+                                ua = self.headers.get("User-Agent") or ""
+                                hd = json.loads(h[:2000]); hd["ua"] = "obs" if "OBS/" in ua else ("chrome" if "Chrome/" in ua else ua[:20]); h = json.dumps(hd)
+                            except Exception:
+                                pass
                             bc_health(h)               # the OBS page's own health line (out/broadcast_health.log)
                     return self.send(200, json.dumps(snap).encode(), "application/json")
                 if p == "/api/hello":
@@ -665,36 +1008,153 @@ def serve(open_browser=False):
                     return self.file(out("img", "att", p[5:]), "image/webp")
                 if p.startswith("/img/") and SAFE_IMG.match(p[5:]):
                     return self.file(out("img", p[5:]), "image/webp")
+                if p.startswith("/ref/") and SAFE_IMG.match(p[5:]):     # the original of a product: the plain object, no screen (images.draw_ref)
+                    return self.file(out("img", "ref", p[5:]), "image/webp")
                 if p.startswith("/glb/") and SAFE_GLB.match(p[5:]):
                     return self.file(out("glb", p[5:]), "model/gltf-binary")
                 if p.startswith("/cadglb/") and SAFE_GLB.match(p[8:]):
                     return self.file(out("cad", "glb", p[8:]), "model/gltf-binary")
+                vm = SAFE_VIEW.match(p)
+                if vm:                                 # Qwen 4's four views of its own CAD, one sheet per round
+                    i, r = vm.group(1), vm.group(2)
+                    f = os.path.join(out("cad"), i, "views.jpg") if r == "0" else os.path.join(out("cad"), i, f"r{r}", "views.jpg")
+                    return self.file(f, "image/jpeg")
                 if p.startswith("/fonts/") and SAFE_FONT.match(p[7:]):
                     return self.file(data("fonts", p[7:]), "font/ttf")
                 if p.startswith("/judges/") and SAFE_JUDGE.match(p[8:]):
                     return self.file(out("judges", p[8:]), "image/webp")
+                if p.startswith("/review/") and SAFE_IMG.match(p[8:]):
+                    return self.file(out("review", p[8:]), "image/webp")
+                if p == "/api/reviewtest" and self.is_local_pc():
+                    # strictly this PC only (never through Cloudflare tunnel or LAN): run design reviewer on one sheet
+                    from . import review, show, llm, qa
+                    from PIL import Image
+                    g = S.gpu.get() or {}
+                    if (q.get("force") or [""])[0] != "1" and (g.get("mem") or 0) > 6500:
+                        return self.send(409, json.dumps({"err": f"GPU busy ({g.get('mem')} MiB in use); retry between turns or pass &force=1"}).encode(), "application/json")
+                    try:
+                        i = int((q.get("id") or ["0"])[0]); model = (q.get("model") or [""])[0] or qa.judge_model()
+                        it = show.items().get(i); sp = (jload(out("specs.json"), {}) or {}).get(str(i))
+                        with Image.open(out("review", f"{i}.webp")) as im0:
+                            a = review.ask(it, sp, im0.convert("RGB"), model)
+                        if (q.get("unload") or [""])[0] == "1":
+                            llm.unload(model)
+                        return self.send(200, json.dumps(dict(a, id=i, model=model)).encode(), "application/json")
+                    except Exception as e:
+                        return self.send(500, json.dumps({"err": str(e)[:300]}).encode(), "application/json")
+                if p == "/api/reviewcheck" and self.is_local_pc():
+                    from . import review                  # strictly this PC only (never through Cloudflare tunnel or LAN)
+                    g = S.gpu.get() or {}
+                    if (q.get("force") or [""])[0] != "1" and (g.get("mem") or 0) > 6500:
+                        return self.send(409, json.dumps({"err": f"GPU busy ({g.get('mem')} MiB in use); retry between turns or pass &force=1"}).encode(), "application/json")
+                    hold = out("gpu_hold.flag")
+                    try:
+                        with open(hold, "w", encoding="utf-8") as hf:
+                            hf.write(str(os.getpid()))
+                        return self.send(200, json.dumps(review.check((q.get("model") or [""])[0] or _qalias())).encode(), "application/json")
+                    except Exception as e:
+                        return self.send(500, json.dumps({"err": str(e)[:300]}).encode(), "application/json")
+                    finally:
+                        try:
+                            if os.path.exists(hold):
+                                os.remove(hold)
+                        except OSError:
+                            pass
+                if p.startswith("/clip/") and SAFE_MP4.match(p[6:]):
+                    return self.file(out("clips", p[6:]), "video/mp4")
+                if p == "/host" or p.startswith("/api/host/") or p == "/host/avatar":      # the chime-in app: this PC only, never the tunnel or the LAN
+                    return self.host_get(p, q)
+                m = re.match(r"^/cadpy/(\d{1,6})\Z", p)
+                if m:                                      # the build123d program of an item, for the code panel next to its model
+                    return self.file(os.path.join(out("cad"), m.group(1), "best.py"), "text/plain; charset=utf-8")
+                if p == "/api/build":                      # the live build (forge/showcase.py)
+                    from . import showcase
+                    return self.send(200, json.dumps(showcase.full()).encode(), "application/json")
                 if p == "/api/beat":
-                    b = beat_json(q, make=not self.online())
+                    b = beat_json(q, make=not self.online(), ua=self.headers.get("User-Agent") or "")
                     return self.send(200 if b else 404, json.dumps(b or {}).encode(), "application/json")
+                if p == "/api/construction":
+                    c = construction() or {"on": False}
+                    return self.send(200, json.dumps(c).encode(), "application/json")
+                if p == "/api/bench":
+                    from . import stevebench
+                    return self.send(200, json.dumps(stevebench.public()).encode(), "application/json")
+                if p == "/api/benchfile":
+                    from . import stevebench
+                    cid = (q.get("case") or [""])[0]
+                    if not re.match(r"^[a-z]{2,20}\Z", cid):
+                        return self.send(400, b"bad case", "text/plain")
+                    txt = stevebench.artifact(cid)
+                    return self.send(200 if txt is not None else 404, json.dumps({"text": txt}).encode(), "application/json")
+                if p == "/api/qwen":                       # what Qwen 4 is doing right now, with the code it is writing
+                    d = jload(out("qwen", "live.json"), None) or {}
+                    return self.send(200, json.dumps(d).encode(), "application/json")
+                if p == "/api/ideas":                      # the newest text verdicts, for the hearing on the stream
+                    from . import ideajudge
+                    return self.send(200, json.dumps({"counts": ideajudge.counts(), "recent": ideajudge.recent(40)}).encode(), "application/json")
+                if p == "/api/cadrounds":
+                    try:
+                        cid = int((q.get("id") or ["0"])[0] or 0)
+                    except ValueError:
+                        return self.send(400, b"bad id", "text/plain")
+                    rr = jload(os.path.join(out("cad"), str(cid), "rounds.json"), None) or []
+                    keep = [{k: r.get(k) for k in ("round", "ok", "err", "checks", "look", "dims", "tok", "s", "views_url")} for r in rr]
+                    return self.send(200, json.dumps(keep).encode(), "application/json")
                 if p == "/api/vault":
                     from . import show
                     return self.send(200, json.dumps(show.vault()).encode(), "application/json")
                 if p == "/api/cad":
                     from . import show
-                    ci = show.cad_info(int((q.get("id") or ["0"])[0] or 0))
+                    try:
+                        cid = int((q.get("id") or ["0"])[0] or 0)
+                    except ValueError:
+                        return self.send(400, b"bad id", "text/plain")
+                    ci = show.cad_info(cid)
                     return self.send(200 if ci else 404, json.dumps(ci or {}).encode(), "application/json")
                 if p.startswith("/voice/") and SAFE_VOICE.match(p[7:]):
                     from . import voice
                     if BOOTH is not None and BOOTH.wait(p[7:-4], 10.0):
                         return self.file(voice.wav_path(p[7:-4]), "audio/wav")
                     return self.send(404, b"not voiced", "text/plain")
+                if p == "/api/music":                      # the tracks in data/music: scene_number.ogg (forge/_dash.html picks by scene)
+                    return self.send(200, json.dumps(music()).encode(), "application/json")
+                if p == "/api/dj":                         # what the station says before a radio song (Kokoro, voice "dj")
+                    from . import music as _mus
+                    fn = (q.get("f") or [""])[0]
+                    try:
+                        line = _mus.dj_line(fn, int((q.get("n") or ["0"])[0] or 0)) if re.match(r"^radio_\d{1,2}\.ogg\Z", fn) else None
+                    except ValueError:
+                        line = None
+                    u = None
+                    if line and BOOTH is not None and BOOTH.state == "ready":
+                        try:
+                            h = BOOTH.want("dj", line, prio=5, make=not self.online(), main=True)
+                            if BOOTH.can_serve(h):
+                                u = "/voice/" + h + ".wav"
+                        except Exception:
+                            pass
+                    return self.send(200, json.dumps({"t": line, "u": u}).encode(), "application/json")
+                if p.startswith("/music/") and re.match(r"^[a-z]+_\d{1,2}\.ogg\Z", p[7:]):
+                    return self.file(os.path.join(ROOT, "data", "music", p[7:]), "audio/ogg")
                 if p == "/api/judges":
                     from . import judges
                     return self.send(200, json.dumps(judges.catalog()).encode(), "application/json")
-            except (BrokenPipeError, ConnectionResetError):
+            except (ConnectionError, TimeoutError, OSError) as e:
+                if isinstance(e, (ConnectionError, TimeoutError)) or getattr(e, "winerror", None) in (10053, 10054, 10058):
+                    return
+                if not getattr(self, "_headers_sent", False):
+                    try:
+                        return self.send(500, str(e)[:300].encode(), "text/plain")
+                    except ConnectionError:
+                        return
                 return
             except Exception as e:
-                return self.send(500, str(e)[:300].encode(), "text/plain")
+                if not getattr(self, "_headers_sent", False):
+                    try:
+                        return self.send(500, str(e)[:300].encode(), "text/plain")
+                    except ConnectionError:
+                        return
+                return
             self.send(404, b"not found", "text/plain")
 
     try:
@@ -706,15 +1166,15 @@ def serve(open_browser=False):
         return
     print(f"dashboard at {url()}" + (f"  phone: {phone_url()}" if phone_url() else "") + "  (Ctrl+C to stop)")
     try:
-        json.dump({"pid": os.getpid(), "v": VERSION, "started": time.strftime("%Y-%m-%d %H:%M:%S"), "url": url(), "phone": phone_url()},
-                  open(out("dash.json"), "w"))
+        with open(out("dash.json"), "w", encoding="utf-8") as f:
+            json.dump({"pid": os.getpid(), "v": VERSION, "started": time.strftime("%Y-%m-%d %H:%M:%S"), "url": url(), "phone": phone_url()}, f)
     except Exception:
         pass
 
     reload = threading.Event()
 
     def watch_code():                                  # new code on disk: hand over to a fresh server
-        files = [os.path.join(HERE, f) for f in ("dash.py", "judges.py", "sheets.py", "util.py", "sched.py", "voice.py", "voice_worker.py", "show.py")] + [os.path.join(ROOT, "config.yaml")]
+        files = [os.path.join(HERE, f) for f in ("dash.py", "judges.py", "sheets.py", "util.py", "sched.py", "voice.py", "voice_worker.py", "show.py", "showcase.py", "music.py", "booth.py", "tokens.py", "grade.py", "review.py", "llm.py", "qwen.py", "stevebench.py", "bench_briefs.py", "energy.py", "ideajudge.py", "host.py", "ideas.py", "_construction.html")] + [os.path.join(ROOT, "config.yaml")]
         files = [f for f in files if os.path.exists(f)]
         m0 = [os.path.getmtime(f) for f in files]
         while True:
@@ -726,6 +1186,7 @@ def serve(open_browser=False):
                 pass
     threading.Thread(target=watch_code, daemon=True).start()
     from . import sched
+    threading.Thread(target=energy.loop, args=(S.gpu.get, sched.run_alive), daemon=True).start()     # the $ counter
     threading.Thread(target=sched.keeper, daemon=True).start()   # OBS open and no run alive: start the scheduled task
     if (cfg().get("dashboard") or {}).get("share"):
         threading.Thread(target=share_keeper, daemon=True).start()
@@ -743,11 +1204,11 @@ def serve(open_browser=False):
     AUD.save(force=True)
     try:
         if BOOTH is not None:
-            BOOTH._stop()
+            BOOTH.close()
     except Exception:
         pass
     if reload.is_set():
-        srv.server_close(); spawn([x for x in sys.argv[1:] if x != "--open"]); os._exit(0)
+        srv.server_close(); spawn([x for x in sys.argv[1:] if x != "--open"]); os.kill(os.getpid(), 15)                  # on Windows: ends at once. os._exit can hang there with the GPU library loaded
 
 
 def open_it():
@@ -795,7 +1256,13 @@ def share_keeper():
 
 def _note_share():
     try:
-        d = json.load(open(out("dash.json"))); d["share"] = share_url(); d["owner"] = owner_url(); json.dump(d, open(out("dash.json"), "w"))
+        with open(out("dash.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        d["share"] = share_url(); d["owner"] = owner_url()
+        tmp = out("dash.json") + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(d, f)
+        os.replace(tmp, out("dash.json"))
     except Exception:
         pass
 
@@ -803,23 +1270,28 @@ def _note_share():
 def server_version():
     import urllib.request
     try:
-        return json.load(urllib.request.urlopen(f"http://127.0.0.1:{port()}/api/state?since=9e12", timeout=8)).get("v")
+        with urllib.request.urlopen(f"http://127.0.0.1:{port()}/api/state?since=9e12", timeout=8) as r:
+            return json.load(r).get("v")
     except Exception:
         return None
 
 
 def kill_old_server():
-    """An older dashboard (no reload support) still holds the port: stop it. Only the process listening on our port,
-    and only after it answered our own /api/state, so it is ours."""
+    """Only stop a dead/hung dashboard whose PID matches our own dash.json."""
     if os.name != "nt":
         return
     try:
-        r = subprocess.run(["netstat", "-ano", "-p", "TCP"], capture_output=True, text=True, timeout=10, creationflags=0x08000000)
-        for ln in r.stdout.splitlines():
-            p = ln.split()
-            if len(p) >= 5 and p[1].endswith(f":{port()}") and p[3] == "LISTENING" and p[4].isdigit() and int(p[4]) != os.getpid():
-                subprocess.run(["taskkill", "/PID", p[4], "/F"], capture_output=True, timeout=10, creationflags=0x08000000)
-        time.sleep(1.5)
+        with open(out("dash.json"), encoding="utf-8") as f:
+            old_pid = int(json.load(f).get("pid") or 0)
+    except Exception:
+        return
+    if not old_pid or old_pid == os.getpid():
+        return
+    try:
+        r = subprocess.run(["tasklist", "/FI", f"PID eq {old_pid}", "/FO", "CSV", "/NH"], capture_output=True, text=True, timeout=10, creationflags=0x08000000)
+        if "python" in (r.stdout or "").lower():
+            subprocess.run(["taskkill", "/PID", str(old_pid), "/F"], capture_output=True, timeout=10, creationflags=0x08000000)
+            time.sleep(1.5)
     except Exception:
         pass
 
@@ -828,10 +1300,13 @@ def ensure(open_browser=False):
     """Start the dashboard server in the background if it is not up (used at the start of every run)."""
     if not (cfg().get("dashboard") or {}).get("enabled", True):
         return
-    if running() and server_version() not in (None, VERSION):
-        pass                                           # a newer-protocol server reloads itself when its code changes
-    elif running() and server_version() is None:
-        kill_old_server()
+    if running():
+        v = server_version()
+        if v is None:
+            time.sleep(2.0)
+            v = server_version()
+            if v is None:
+                kill_old_server()
     if not running():
         spawn()
     if open_browser:
@@ -840,18 +1315,18 @@ def ensure(open_browser=False):
 
 
 def spawn(args=None):
-    if True:
-        flags = 0
-        if os.name == "nt":
-            flags = 0x00000008 | 0x00000200 | 0x08000000    # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP | CREATE_NO_WINDOW
-        py = sys.executable
-        if os.name == "nt" and py.lower().endswith("python.exe") and os.path.exists(py[:-10] + "pythonw.exe"):
-            py = py[:-10] + "pythonw.exe"
-        try:
+    flags = 0
+    if os.name == "nt":
+        flags = 0x00000008 | 0x00000200 | 0x08000000    # DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP | CREATE_NO_WINDOW
+    py = sys.executable
+    if os.name == "nt" and py.lower().endswith("python.exe") and os.path.exists(py[:-10] + "pythonw.exe"):
+        py = py[:-10] + "pythonw.exe"
+    try:
+        with open(out("dash.log"), "a", encoding="utf-8") as lf:
             subprocess.Popen([py, os.path.join(ROOT, "run.py")] + (args or ["dash"]), cwd=ROOT, creationflags=flags, close_fds=True,
-                             stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=open(out("dash.log"), "a"))
-        except Exception:
-            return
+                             stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=lf)
+    except Exception:
+        return
 
 
 def shortcut():

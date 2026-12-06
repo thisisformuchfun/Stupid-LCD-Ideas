@@ -24,8 +24,10 @@ def _post_json(p, obj):
 
 def upload(path, name):
     bnd = uuid.uuid4().hex
+    with open(path, "rb") as f:
+        img_bytes = f.read()
     body = (f"--{bnd}\r\nContent-Disposition: form-data; name=\"image\"; filename=\"{name}\"\r\nContent-Type: image/png\r\n\r\n").encode()
-    body += open(path, "rb").read() + f"\r\n--{bnd}\r\nContent-Disposition: form-data; name=\"overwrite\"\r\n\r\ntrue\r\n--{bnd}--\r\n".encode()
+    body += img_bytes + f"\r\n--{bnd}\r\nContent-Disposition: form-data; name=\"overwrite\"\r\n\r\ntrue\r\n--{bnd}--\r\n".encode()
     req = urllib.request.Request(_url("/upload/image"), data=body, headers={"Content-Type": f"multipart/form-data; boundary={bnd}"}, method="POST")
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read().decode())["name"]
@@ -53,11 +55,14 @@ def setup_models():
     """Download the template's models into ComfyUI/models (about 12 GB once). Uses workflows/trellis2_models.json."""
     import urllib.request
     mc = cfg()["model3d"]
-    lst = json.load(open(os.path.join(ROOT, "workflows", "trellis2_models.json"), encoding="utf-8"))
+    with open(os.path.join(ROOT, "workflows", "trellis2_models.json"), encoding="utf-8") as f:
+        lst = json.load(f)
     base = os.path.join(ROOT, mc.get("comfy_dir", "ComfyUI"), "models")
     if not os.path.isdir(os.path.dirname(base)):
         log(f"3d: ComfyUI folder not found at {os.path.dirname(base)} (run setup with -With3D)"); return False
     for m in lst:
+        if not mc.get("use_trellis2", False) and m["name"].startswith("trellis_2_int8"):
+            continue                                   # the TRELLIS.2 diffusion model (5.3 GB) is only needed when use_trellis2 is on
         dst = os.path.join(base, m["directory"], m["name"])
         if os.path.exists(dst) and os.path.getsize(dst) > 1000:
             continue
@@ -87,7 +92,8 @@ def load_workflow():
     p = os.path.join(ROOT, cfg()["model3d"]["workflow_api"])
     if not os.path.exists(p):
         return None, f"missing {p} (see README, step 3D)"
-    wf = json.load(open(p, encoding="utf-8"))
+    with open(p, encoding="utf-8") as f:
+        wf = json.load(f)
     if "nodes" in wf and "links" in wf:
         return None, "that file is the UI format; in ComfyUI use Workflow > Export (API) instead"
     loads = [k for k, n in wf.items() if n.get("class_type") in ("LoadImage", "LoadImageOutput")]
@@ -97,17 +103,49 @@ def load_workflow():
 
 
 PREVIEWS = {"PreviewImage", "MaskPreview", "Preview3DAdvanced", "Preview3D", "PreviewAny"}
+PASSTHRU_PREV = {"PreviewImage": "images", "MaskPreview": "mask"}
 
 
 def patch(wf, image_name, prefix, seed):
-    """Point the workflow at this item's image, set seed and output name, drop preview-only outputs, apply speed overrides."""
+    """Point the workflow at this item's image, set seed and output name, bypass/drop preview nodes, apply speed overrides."""
     mc = cfg()["model3d"]
     w = copy.deepcopy(wf)
     use_t2 = bool(mc.get("use_trellis2", False))
+    # Bypass pass-through PreviewImage / MaskPreview nodes so ComfyUI does not PNG-encode temp images on every mesh
+    rewire = {}
+    for k, n in list(w.items()):
+        ct = n.get("class_type", "")
+        inp_key = PASSTHRU_PREV.get(ct)
+        if inp_key:
+            src_link = (n.get("inputs") or {}).get(inp_key)
+            if isinstance(src_link, list) and len(src_link) == 2 and isinstance(src_link[1], int):
+                rewire[str(k)] = src_link
+    if rewire:
+        # Resolve chains if any preview feeds another preview
+        for k in list(rewire):
+            cur = rewire[k]
+            seen = {k}
+            while str(cur[0]) in rewire and cur[1] == 0 and str(cur[0]) not in seen:
+                seen.add(str(cur[0])); cur = rewire[str(cur[0])]
+            rewire[k] = cur
+        for n in w.values():
+            ins = n.get("inputs") or {}
+            for ik, v in list(ins.items()):
+                if isinstance(v, list) and len(v) == 2 and v[1] == 0 and str(v[0]) in rewire:
+                    ins[ik] = list(rewire[str(v[0])])
     used = {str(v[0]) for n in w.values() for v in n.get("inputs", {}).values() if isinstance(v, list) and len(v) == 2 and isinstance(v[1], int)}
-    for k in [k for k, n in w.items() if n.get("class_type") in PREVIEWS and k not in used]:   # some previews pass their image on
+    for k in [k for k, n in w.items() if n.get("class_type") in PREVIEWS and k not in used]:
         del w[k]
     overrides = mc.get("set") or {}
+    if not use_t2:
+        # the unused TRELLIS.2 loader sits behind the template's switch and never runs, but ComfyUI still checks that its
+        # file exists: point it at the Pixal3D file so the TRELLIS.2 one does not have to stay on disk
+        unets = {k: n["inputs"].get("unet_name", "") for k, n in w.items() if n.get("class_type") == "UNETLoader"}
+        pix = next((v for v in unets.values() if "pixal3d" in v.lower()), None)
+        if pix:
+            for k, v in unets.items():
+                if v.lower().startswith("trellis_2"):
+                    w[k]["inputs"]["unet_name"] = pix
     for k, n in w.items():
         ins = n.get("inputs", {}); ct = n.get("class_type", ""); title = (n.get("_meta", {}) or {}).get("title", "")
         if ct in ("LoadImage", "LoadImageOutput"):
@@ -141,22 +179,46 @@ def find_files(obj, exts=(".glb", ".gltf")):
 
 
 def shrink(src, dst, max_mb):
-    """Keep GLBs small for the web: gltf-transform (Node) if present, else keep as is when under the cap."""
+    """Keep GLBs small for the web: adaptive gltf-transform (Node) with atomic replace; never leaves oversized orphans."""
     mb = os.path.getsize(src) / 1e6
     npx = shutil.which("npx")
+    tmp = dst + ".tmp.glb"
     if npx:
+        mc = cfg()["model3d"]
+        base_ratio = float(mc.get("simplify_ratio", 0.35))
+        base_tex = int(mc.get("texture_px", 256))
+        ladder = [
+            (base_ratio, base_tex, 0.002),
+            (min(base_ratio, 0.25), base_tex, 0.005),
+            (min(base_ratio, 0.15), base_tex, 0.01),
+            (min(base_ratio, 0.10), min(base_tex, 128), 0.025),
+        ]
+        for ratio, tex, err in ladder:
+            try:
+                if os.path.exists(tmp):
+                    os.remove(tmp)
+                subprocess.run([npx, "--yes", "@gltf-transform/cli", "optimize", src, tmp, "--texture-compress", "webp",
+                                "--texture-size", str(tex), "--simplify-ratio", str(ratio), "--simplify-error", str(err),
+                                "--compress", "meshopt"],
+                               check=True, capture_output=True, timeout=600, creationflags=0x08000000 if os.name == "nt" else 0)
+                if os.path.exists(tmp) and os.path.getsize(tmp) / 1e6 <= max_mb:
+                    os.replace(tmp, dst)
+                    return True
+            except Exception as e:
+                log(f"  gltf-transform failed ({ratio}/{tex}/{err}): {str(e)[:120]}")
+                break
         try:
-            mc = cfg()["model3d"]
-            subprocess.run([npx, "--yes", "@gltf-transform/cli", "optimize", src, dst, "--texture-compress", "webp",
-                            "--texture-size", str(mc.get("texture_px", 512)), "--simplify-ratio", str(mc.get("simplify_ratio", 0.5)),
-                            "--compress", "meshopt"],
-                           check=True, capture_output=True, timeout=600)
-            if os.path.getsize(dst) / 1e6 <= max_mb:
-                return True
-        except Exception as e:
-            log(f"  gltf-transform failed: {str(e)[:120]}")
+            if os.path.exists(tmp):
+                os.remove(tmp)
+        except OSError:
+            pass
     if mb <= max_mb:
-        shutil.copyfile(src, dst); return True
+        shutil.copyfile(src, tmp); os.replace(tmp, dst); return True
+    try:
+        if os.path.exists(dst):
+            os.remove(dst)
+    except OSError:
+        pass
     return False
 
 
@@ -179,10 +241,16 @@ def ensure_server(wait_s=300):
         return False
     port = urllib.parse.urlparse(cfg()["model3d"]["comfy_url"]).port or 8188
     log("3d: starting ComfyUI (first start after a while takes a minute or two)")
-    lf = open(out("comfyui.log"), "a", encoding="utf-8", errors="replace")
+    logp = out("comfyui.log")
+    try:
+        if os.path.exists(logp) and os.path.getsize(logp) > 10 * 2 ** 20:
+            os.replace(logp, out("comfyui.1.log"))
+    except OSError:
+        pass
     flags = 0x08000000 | 0x00000200 if os.name == "nt" else 0        # no window, own process group
-    p = subprocess.Popen([py, main, "--port", str(port), "--listen", "127.0.0.1"], cwd=os.path.join(ROOT, "ComfyUI"),
-                         stdout=lf, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, creationflags=flags)
+    with open(logp, "a", encoding="utf-8", errors="replace") as lf:
+        p = subprocess.Popen([py, main, "--port", str(port), "--listen", "127.0.0.1"], cwd=os.path.join(ROOT, "ComfyUI"),
+                             stdout=lf, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, creationflags=flags)
     jsave(out("comfyui.pid"), {"pid": p.pid, "t": time.time()})
     t0 = time.time()
     while time.time() - t0 < wait_s:
@@ -191,7 +259,8 @@ def ensure_server(wait_s=300):
         if ready():
             log(f"3d: ComfyUI up in {time.time() - t0:.0f}s"); return True
         time.sleep(3)
-    log(f"3d: ComfyUI did not answer within {wait_s}s, see out/comfyui.log")
+    log(f"3d: ComfyUI did not answer within {wait_s}s, stopping hung server; see out/comfyui.log")
+    stop_server()
     return False
 
 
@@ -222,27 +291,40 @@ def run(limit=None, until=None):
     mc = cfg()["model3d"]
     if not mc["enabled"]:
         log("3d: disabled"); return 0
-    if not ensure_server():
-        log(f"3d: ComfyUI not reachable at {mc['comfy_url']}, skipping (start ComfyUI and rerun: python run.py 3d)"); return 0
     wf, err = load_workflow()
     if err:
         log("3d: " + err + ", skipping"); return 0
+    items = sorted(build.items(), key=lambda x: x["rank"])[: int(mc["top_n"])]
+    st = jload(out("glb.json"), {}) or {}
+    todo = [it for it in items if os.path.exists(out("img", f"{it['id']}.webp"))
+            and not st.get(str(it["id"]), {}).get("ok") and st.get(str(it["id"]), {}).get("tries", 0) < 2]
+    if mc.get("require_pass", True):
+        # only renders the image judge passed become meshes: a rejected render (wrong object, screen as a separate gadget)
+        # is the wrong reference for everything after it. Those items stay at the render stage.
+        imgs = jload(out("images.json"), {}) or {}
+        def passed(i):
+            e = imgs.get(str(i)) or {}
+            a = next((a for a in e.get("att", []) if a.get("a") == e.get("best")), None)
+            return a is None or a.get("qa") is None or bool(a.get("pass"))      # unjudged (kept hand-made images) are let through
+        held = [it for it in todo if not passed(it["id"])]
+        if held:
+            log(f"3d: holding back {len(held)} items whose render failed the image judge")
+            todo = [it for it in todo if passed(it["id"])]
+    if limit:
+        todo = todo[:limit]
+    log(f"3d: {len(todo)} to make in this pass")
+    if not todo:
+        return 0
+    if not ensure_server():
+        log(f"3d: ComfyUI not reachable at {mc['comfy_url']}, skipping (start ComfyUI and rerun: python run.py 3d)"); return 0
     if mc.get("auto_models", True) and os.path.exists(os.path.join(ROOT, mc.get("comfy_dir", "ComfyUI"))):
         try:
             setup_models()
         except Exception as e:
             log(f"3d: model download failed: {e}"); return 0
-    items = sorted(build.items(), key=lambda x: x["rank"])[: int(mc["top_n"])]
-    st = jload(out("glb.json"), {}) or {}
-    todo = [it for it in items if os.path.exists(out("img", f"{it['id']}.webp"))
-            and not st.get(str(it["id"]), {}).get("ok") and st.get(str(it["id"]), {}).get("tries", 0) < 2]
-    if limit:
-        todo = todo[:limit]
-    log(f"3d: {len(todo)} to make in this pass")
     event("stage", s="3d", todo=len(todo))
-    if not todo:
-        return 0
     os.makedirs(out("glb", "raw"), exist_ok=True)
+    comfy_root = os.path.join(ROOT, mc.get("comfy_dir", "ComfyUI"))
     cid = uuid.uuid4().hex
     from . import thermal
     made = 0
@@ -252,11 +334,13 @@ def run(limit=None, until=None):
         thermal.gate(long=True)                        # a mesh cannot pause midway: start it cool
         made += 1
         i = it["id"]; t0 = time.time()
+        png = out("glb", "raw", f"{i}.png"); up_name = None
         try:
             from PIL import Image
-            png = out("glb", "raw", f"{i}.png"); Image.open(out("img", f"{i}.webp")).convert("RGB").save(png)
-            name = upload(png, f"lcd_{i}.png")
-            pid = _post_json("/prompt", {"prompt": patch(wf, name, f"lcd3d/{i}", stable_int(i, 2 ** 31)), "client_id": cid})["prompt_id"]
+            with Image.open(out("img", f"{i}.webp")) as im:
+                im.convert("RGB").save(png)
+            up_name = upload(png, f"lcd_{i}.png")
+            pid = _post_json("/prompt", {"prompt": patch(wf, up_name, f"lcd3d/{i}", stable_int(i, 2 ** 31)), "client_id": cid})["prompt_id"]
             h = None
             while time.time() - t0 < mc["timeout_s"]:
                 time.sleep(3)
@@ -266,6 +350,7 @@ def run(limit=None, until=None):
                     if h.get("status", {}).get("completed") or h.get("outputs"):
                         break
             if not h:
+                interrupt()
                 raise RuntimeError("timed out")
             if h.get("status", {}).get("status_str") == "error":
                 raise RuntimeError("ComfyUI reported an error: " + json.dumps(h["status"].get("messages", ""))[:300])
@@ -276,8 +361,17 @@ def run(limit=None, until=None):
             f = (mine or [x for x in fs if x.get("type", "output") == "output"] or fs)[-1]
             q = urllib.parse.urlencode({"filename": f["filename"], "subfolder": f.get("subfolder", ""), "type": f.get("type", "output")})
             raw = out("glb", "raw", f"{i}.glb")
-            with open(raw, "wb") as fo:
+            raw_tmp = raw + ".tmp"
+            with open(raw_tmp, "wb") as fo:
                 fo.write(_get("/view?" + q, 300))
+            os.replace(raw_tmp, raw)
+            # remove ComfyUI's duplicate output copy now that raw is safely stored in out/glb/raw
+            try:
+                co = os.path.join(comfy_root, "output", f.get("subfolder", ""), f["filename"])
+                if os.path.isfile(co):
+                    os.remove(co)
+            except OSError:
+                pass
             # the mesh counts once it is saved (CAD works from the raw file); the small web copy is a bonus for the site
             web = shrink(raw, out("glb", f"{i}.glb"), float(mc["max_glb_mb"]))
             st[str(i)] = {"ok": True, "web": web, "mb": round(os.path.getsize(out("glb", f"{i}.glb")) / 1e6, 2) if web else None,
@@ -286,6 +380,13 @@ def run(limit=None, until=None):
         except Exception as e:
             st[str(i)] = {"ok": False, "err": str(e)[:300], "tries": st.get(str(i), {}).get("tries", 0) + 1}
             log(f"  3d {i} failed: {e}")
+        finally:
+            for tmp_p in (png, os.path.join(comfy_root, "input", up_name) if up_name else None):
+                if tmp_p and os.path.isfile(tmp_p):
+                    try:
+                        os.remove(tmp_p)
+                    except OSError:
+                        pass
         jsave(out("glb.json"), st)
         log(f"  3d {n + 1}/{len(todo)} #{it['rank']} {it['name']}: {'ok' if st[str(i)]['ok'] else 'failed'} in {time.time() - t0:.0f}s")
         event("mesh", id=i, rank=it["rank"], name=it["name"], ok=bool(st[str(i)]["ok"]), s=round(time.time() - t0), n=n + 1, of=len(todo),

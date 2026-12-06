@@ -103,6 +103,8 @@ def _figures(fg):
         xs = np.where((lab == k).any(axis=0))[0]
         parts.append({"m": lab == k, "a": int(area[k]), "x0": int(xs[0]), "x1": int(xs[-1]) + 1})
     parts.sort(key=lambda p: -p["a"])
+    if not parts:
+        return None, "only specks"
     big = parts[0]["a"]
     cores = [p for p in parts if p["a"] >= 0.3 * big][:4]
     rest = parts[len(cores):]                          # parts is sorted by size, so the cores are its head
@@ -113,12 +115,17 @@ def _figures(fg):
             return None, f"{len(cores)} figures, not 4"
         lo, hi = a + int(w * 0.3), a + int(w * 0.7)
         x = lo + int(np.argmin(col[lo:hi]))
-        if col[x] > 0.25 * np.median(col[a:b][col[a:b] > 0]):
+        nz = col[a:b][col[a:b] > 0]
+        if not len(nz) or col[x] > 0.25 * np.median(nz):
             return None, "figures overlap"
         left = c["m"].copy(); left[:, x + 1:] = False
         right = c["m"].copy(); right[:, :x + 1] = False
+        lxs = np.where(left.any(axis=0))[0]; rxs = np.where(right.any(axis=0))[0]
+        if not len(lxs) or not len(rxs):
+            return None, "empty split"
         cores = [p for p in cores if p is not c]
-        cores += [{"m": left, "a": int(left.sum()), "x0": a, "x1": x + 1}, {"m": right, "a": int(right.sum()), "x0": x + 1, "x1": b}]
+        cores += [{"m": left, "a": int(left.sum()), "x0": int(lxs[0]), "x1": int(lxs[-1]) + 1},
+                  {"m": right, "a": int(right.sum()), "x0": int(rxs[0]), "x1": int(rxs[-1]) + 1}]
     cores.sort(key=lambda p: p["x0"] + p["x1"])
     for p in rest:
         cx = (p["x0"] + p["x1"]) / 2
@@ -143,6 +150,8 @@ def cut(path):
     boxes = []
     for m in masks:
         ys = np.where(m.any(axis=1))[0]; xs = np.where(m.any(axis=0))[0]
+        if not len(ys) or not len(xs):
+            return None, "empty figure"
         boxes.append((int(xs[0]), int(ys[0]), int(xs[-1]) + 1, int(ys[-1]) + 1))
     hs = [b[3] - b[1] for b in boxes]
     if min(hs) < 0.45 * max(hs):
@@ -166,7 +175,8 @@ def _jd():
 
 def status():
     try:
-        return json.load(open(os.path.join(_jd(), "sheets.json"), encoding="utf-8"))
+        with open(os.path.join(_jd(), "sheets.json"), encoding="utf-8") as f:
+            return json.load(f)
     except Exception:
         return {}
 
@@ -185,7 +195,10 @@ def process(retry=True, max_attempts=6):
             name = f"sheet_{slug}_{n}"; src = os.path.join(dd, name + ".png")
             if not os.path.exists(src) or name in cur.get("tried", []):
                 continue
-            sprites, why = cut(src)
+            try:
+                sprites, why = cut(src)
+            except Exception as e:
+                sprites, why = None, f"error: {str(e)[:120]}"
             cur.setdefault("tried", []).append(name)
             if sprites is None:
                 log(f"sheets: {name} rejected ({why})")
@@ -203,5 +216,7 @@ def process(retry=True, max_attempts=6):
                 done.append(slug); log(f"sheets: {slug} updated from {name}")
             st[slug] = cur
             tmp = os.path.join(_jd(), "sheets.json.tmp")
-            json.dump(st, open(tmp, "w", encoding="utf-8")); os.replace(tmp, os.path.join(_jd(), "sheets.json"))
+            with open(tmp, "w", encoding="utf-8") as f:
+                json.dump(st, f)
+            os.replace(tmp, os.path.join(_jd(), "sheets.json"))
     return done

@@ -9,13 +9,56 @@ ideas:
   temperature: 0.9
   calibrate_scores: true        # map new scores onto the distribution of the original 2,052 so rankings stay fair
   fuzzy_dupe_ratio: 0.9         # names this similar to an existing name in the same category are dropped
+  rewrite: true                 # Dec 5: lay data/ideas_v4.jsonl over the list (every idea rewritten by hand: a specific, serious job for the screen,
+                                #   no two alike). false = the original 10,000 exactly as written
 
-ollama:
-  url: http://127.0.0.1:11434
-  idea_model: qwen3.8:27b       # writes ideas and render specs (about 16.5 GB at Q4)
-  vlm_model: qwen3-vl:8b-instruct   # the QA judge: looks at each image and rejects bad ones (6.2 GB); answers directly, about 1 s a check
-  vlm_fallback: qwen3-vl:8b     # the thinking build (3-8 s a check); used only while the judge above is still downloading
-  timeout_s: 300
+qwen:                           # the one model the whole show runs on since Dec 4 (forge/qwen.py): render briefs, the image judge,
+                                #   build123d CAD and its design review. Same engine and weights as stevebench: below, its own server.
+  name: Qwen4 35B-A3B
+  alias: Qwen4-35B-A3B
+  ctx: 32768                    # context for the forge's jobs (SteveBench keeps its frozen 131,072)
+  mmproj: mmproj-F16.gguf       # the vision projector (0.9 GB), downloaded next to the weights; Qwen 4 looks at every render
+  load_timeout: 300             # seconds; it loads in about 15 s from a warm disk cache
+
+ideajudge:                      # RETIRED Dec 5 (the list is rewritten by hand now, ideas.rewrite). Was: Qwen 4 judges every idea as text and rewrites it
+  enabled: false
+  gate: each                    # each = an idea is drawn once it is at min_score and repeats no other | all = nothing is drawn until every idea is
+  min_score: 9                  # of 10. Below this Qwen writes a twist or a new idea and judges that, until one gets here
+  viral_pass: 10                # the other way in: a stupid idea that would go this viral (of 10) if somebody really built it is approved whatever its score. 0 = off
+  rewrites: 4                   # tries per hearing; still under the bar, the idea goes back in line (fewest hearings first) and starts from its best version
+  new_share: 0.33               # part of the ideas it turns down that become a whole new object, not a twist (4 of 10 or lower always does)
+  rank_weight: 2.0              # how far Qwen's score moves the overall score (points per point away from 5.5); 0 = ranks ignore it
+  temperature: 0.9
+  moderate: true                # before anything is approved Qwen 4 thinks (thinking on) about whether it belongs on a public stream and in a real product
+  think: low                    # how long it thinks about that: low or high
+
+showcase:                       # THE LINE (forge/showcase.py): one product at a time, start to finish, live: brief, pictures, verdict, clip, CAD, 3D model
+  enabled: true                 # false = the old batch rotation (rotation: images / cad / extras)
+  draws: 3                      # candidates Z-Image draws per round; Qwen 4 judges all of them and the best goes on
+  redraws: 2                    # extra rounds, with a brief rewritten from the review's own notes, when no candidate passes; then the best goes on anyway, marked below the bar
+  ground: true                  # start from the real object: Qwen 4 first writes what the object looks like as sold today, what already exists with a display
+                                #   and what this one does better; Z-Image draws that plain object first ("the original", out\img\ref) and Qwen 4 reviews
+                                #   every candidate next to it. Not the true object, a screen on a working surface, or less real than the original = fail
+  from_original: true           # candidates drawn from the original itself (image to image), so their form is the real one
+  from_original_n: 2            # how many of the candidates of a round are drawn that way; the first always comes from the brief alone
+  from_original_strength: 0.75  # 0.3 to 0.95: how far they may move away from the original (lower = closer to it, but the screen may not appear);
+                                #   each further one gets 0.1 more
+  redo: true                    # second pass: products that went through before the review against the original (or failed its first cut) get
+                                #   their picture made again the new way; the queue is "redo" in out\showcase.json, best ranks first. The clip is
+                                #   remade and the CAD is kept when it still fits the new picture
+  redo_every: 2                 # every 2nd product on the line comes from that queue (1 = the whole queue first, 0 = pause the second pass)
+  redo_redraws: 1               # a second pass gets one extra round, not two; when nothing passes, the best new picture has to beat the first
+                                #   one side by side, else the product keeps its first picture, clip and model
+  refit_keep: 7                 # the old CAD stays when Qwen 4 gives it at least this against the new picture; below that it reworks its program
+  cad_retry: 1                  # one more CAD pass when the rounds gave no valid solid
+
+host:                           # the chime-in app (forge/host.py, chime_in.bat): Steve on the stream with camera and mic, or voice and an avatar
+  enabled: true
+  name: Steve
+  stt_model: base.en            # faster-whisper model for what he says (CPU): tiny.en | base.en | small.en
+  ask_timeout: 150              # seconds the line waits for his decision while he has control; then Qwen 4's suggestion is used
+  learn: true                   # learn from his decisions and reactions (out\host\learn.json): the picture bar, standing notes, how the announcers answer
+
 
 images:
   backend: zimage               # zimage | flux2klein | sdturbo (CPU test only) | mock (no GPU, placeholder images)
@@ -23,10 +66,13 @@ images:
   flux2klein_repo: black-forest-labs/FLUX.2-klein-4B
   size: 768                     # square, pixels; 1024 is sharper but about 1.8x slower
   batch: 2                      # prompts per GPU call; 2 leaves room for a browser on the same GPU (4 is ~10% faster when nothing else runs)
+  keep_parked: true             # between rotation turns the image model waits in system RAM (about 20 GB) instead of being
+                                #   dropped: loading it a second time in one run took 27-31 min every turn (first load: 2 min)
+  keep_parked_min_ram_gb: 48    #   PCs with less RAM than this drop and reload it as before
   split_text_encoder: true      # Z-Image: text encoder waits in RAM between prompt batches so the transformer has the whole GPU
-  interleave: true              # draw a batch, judge it, draw the next (live all the time; about 20 s of model swapping per cycle)
+  interleave: true              # Qwen 4 writes the batch's briefs, Z-Image draws it, Qwen 4 judges it, next (about 30 s of model swapping per cycle)
   interleave_gen: 128           # renders per cycle (about 5 min)
-  keep_top_n: 200               # start ids 1-200 from the hand-prompted SDXL set (data/keep_images); QA checks them like any render and redraws the ones that fail; 0 = redraw all
+  keep_top_n: 0                 # 0 = draw everything fresh (Dec 4 restart); 200 would start ids 1-200 from the hand-prompted SDXL set in data/keep_images
   lcd_styles:                   # every screen is a full-color RGB pixel display (Steve, Nov 29: no segment / character / mono / e-paper screens);
                                 # rotated per item and per attempt so they do not all look the same
     - "full-color RGB LCD screen, like a miniature smartphone display, with a dark interface, colorful icons and large white text"
@@ -38,11 +84,11 @@ images:
 
 qa:
   enabled: true
-  max_attempts: 3               # first try plus up to 2 regenerations; the best-scoring attempt is kept
-  min_score: 3                  # 1-5 from the vision model
+  max_attempts: 3               # (batch rotation only) renders per round
+  min_score: 7                  # of 10, from Qwen 4 looking at the render; the bar moves toward what the host accepts once he has decided a few (host.learn)
   require_rgb: true             # fail any screen that is not a full-color RGB pixel display (segment, character, dot-matrix, one-color backlit, e-paper)
-  interleave_qa: 256            # verdicts per cycle (about 3 min with the instruct judge): the fresh batch first, then the backlog by rank
-  jpeg_side: 512                # image size sent to the vision model
+  interleave_qa: 256            # verdicts per cycle: the fresh batch first, then the backlog by rank (Qwen 4, thinking off, schema-checked JSON)
+  jpeg_side: 640                # image size sent to Qwen 4
 
 clips:
   enabled: true
@@ -53,14 +99,44 @@ clips:
 
 rotation:                       # the all stage takes turns instead of finishing every render first: minutes per turn
   enabled: true
-  images: 18                    # renders + judging
-  3d: 18                        # TRELLIS.2 meshes (ComfyUI)
-  cad: 18                       # CAD-Coder from renders, then CADReasoner + CAD-Coder from meshes
-  extras: 6                     # motion clips, site refresh
+  build: 45                     # the line: products one after the other (showcase.enabled); the four below are the old batch rotation
+  ideas: 20                     # Qwen 4 judges ideas as text (until all are judged, only this and SteveBench take turns)
+  images: 18                    # Qwen 4 briefs + Z-Image renders + Qwen 4 judging (auto-skipped when nothing is left to draw or judge)
+  cad: 18                       # Qwen 4 drafts CAD in build123d for every render that passed, live on the stream (forge/b3d.py)
+  extras: 6                     # motion clips and a site refresh
+  stevebench: 12                # one SteveBench design, live (forge/stevebench.py)
+  music: 6                      # before a turn, while the songbook has tracks not made yet: minutes of making them (forge/music.py); 0 = never
 
-model3d:
-  enabled: true                 # needs ComfyUI running with the TRELLIS.2 / Pixal3D template exported in API format
-  top_n: 10000                  # all of them, best ranks first; runs last and takes about a week of nights
+music:                          # the stream's playlists (data/music/songbook.json, forge/music.py): radio, fights, benchmark, background
+  enabled: true
+  takes: 2                      # takes per track; the steadier one is kept
+  radio_block: 2                # Takeoff FM plays this many songs in a row...
+  score_min: 6                  # ...then the scene music (fights, background) plays for this many minutes, and around again
+
+electricity:                    # the $ counter next to the token counter (forge/energy.py)
+  usd_per_kwh: 0.25
+  other_watts: 0                # watts to add for the rest of the PC; 0 = only what the graphics card measures
+
+stevebench:                     # SteveBench on the stream (forge/stevebench.py): one design brief per turn, live, on Qwen4. 28 briefs in a shuffled deck
+  enabled: true
+  repo: C:/gogogo/qfn/SteveBench                               # the SteveBench checkout: briefs, grader, Pi harness, workspace
+  runtime: C:/gogogo/qfn/runtime/unsloth-b12966-mix-e49c75f     # Unsloth llama.cpp with Qwen4 support (ggml-org#33626)
+  models: C:/gogogo/qfn/models/qwen4
+  hf_repo: unsloth/Qwen4-35B-A3B-GGUF
+  quant: UD-IQ4_XS              # Unsloth's pick for a 24 GB card: 20.5 GB of weights, the 11.5 GB n-gram table stays off the GPU
+  name: Qwen4 35B-A3B
+  alias: Qwen4-35B-A3B
+  harness: pi                   # SteveBench's published comparison harness
+  every: 1                      # a SteveBench turn every rotation round (2 = every other round) ...
+  gap_min: 40                   #   ... and never sooner than this many minutes after the last one
+  fetch_conns: 8                # parallel connections for the model download (one connection was held to about 5 MB/s)
+  load_timeout: 480             # seconds the first load of the 20 GB of weights may take
+
+model3d:                        # RETIRED Dec 4: the 3D model now comes from Qwen 4's CAD solid (GLB). Settings kept for reference.
+  enabled: false                # needed ComfyUI running with the TRELLIS.2 / Pixal3D template exported in API format
+  top_n: 1000                   # the funnel: only the best 1,000 ranks get a mesh (was 10000; 10,000 raw meshes need ~84 GB and
+                                #   three weeks, and CAD cannot keep up with more). Raise it any time, nothing is lost.
+  require_pass: true            # only renders the image judge passed become meshes; rejected ones stay at the render stage
   chunk: 100                    # meshes per pass; CAD and the site catch up after each pass
   comfy_url: http://127.0.0.1:8188
   workflow_api: workflows/trellis2_api.json   # ComfyUI's "Pixal3D & TRELLIS.2: Image to Model" template, converted to API format
@@ -68,36 +144,33 @@ model3d:
   comfy_dir: ComfyUI            # where setup installed ComfyUI; models are downloaded into ComfyUI/models automatically
   auto_models: true
   set:                          # speed overrides: the web copy is 256 px anyway (node title or class . input)
+    Trellis2UpsampleStage.target_resolution: 1024
     Texture Resolution.value: 1024
     BakeTextureFromVoxel.texture_size: 1024
     BakeNormalMapFromMesh.resolution: 1024
     BakeAmbientOcclusion.resolution: 512
     UnwrapMesh.resolution: 1024
-    DecimateMesh.target_face_count: 150000
+    DecimateMesh.target_face_count: 60000
   timeout_s: 900
   texture_px: 256               # web copy texture size (the raw full-quality GLB stays in out/glb/raw)
   simplify_ratio: 0.35          # web copy keeps about this share of triangles
   max_glb_mb: 0.8               # web copies bigger than this are left out of the site (10,000 x ~250 KB is already ~2.5 GB)
 
 cad:
-  enabled: true                 # parametric CAD from each 3D mesh, CADReasoner in .venv-cad
-  model: kulibinai/cadreasoner  # Apache-2.0, Qwen2-VL 2B fine-tuned for CadQuery; reads multi-view renders, refines with feedback
-  iters: 3                      # refinement rounds
-  samples: 3                    # attempts per round (first greedy, rest sampled)
-  top: 2                        # best attempts carried into the next round
-  batch: 16                     # generations per GPU call
-  exec_timeout_s: 30            # a CadQuery program that runs longer is killed
-  chunk: 200                    # meshes per worker run
-  rotation_chunk: 16            # meshes per worker run inside a rotation turn (a CADReasoner run cannot stop midway)
-  coder: true                   # also CAD-Coder 13B (image -> CadQuery): every item's render, then a gray render of its mesh
-  coder_model: CADCODER/CAD-Coder   # LLaVA-1.5 13B fine-tuned on 163k CAD image/code pairs (MIT DeCoDE); converted once to
-  coder_dir: models/cad-coder-hf    # the transformers layout here (27 GB); the original download is then deleted
-  coder_quant: nf4              # nf4 (about 8 GB VRAM) | 8bit (about 14 GB, slower) | none (does not fit 24 GB)
-  coder_batch: 1                # pictures per GPU call; 1 uses the fast 4-bit kernel (2+ dequantizes every layer per token)
-  coder_max_new: 1792           # tokens per program; longer ones are almost always the model repeating layers (kept up to the cut)
-  coder_retries: 2              # sampled retries when the greedy program does not run
-  coder_chunk: 400              # renders per worker run in the image pass
-  mock: false                   # dry runs only
+  enabled: true                 # Qwen 4 writes build123d for every render that passed the judge (forge/b3d.py, worker in .venv-b3d)
+  engine: b3d                   # the only engine since Dec 4 (CADReasoner, CAD-Coder and StepCAD were retired with the v1 system)
+  b3d:
+    rounds: 3                   # write, build, look, fix: at most this many rounds per item; the best round is kept
+    good_score: 8               # of 10: it stops early when its own look gives this; otherwise all rounds, and the best one is kept
+    effort: low                 # Qwen 4 reasoning effort while it writes code: off | low | high
+    max_tokens: 7000            # per round, thinking included
+    exec_timeout_s: 90          # a program that runs longer is stopped
+    side: 768                   # render size Qwen 4 looks at
+  grade:                        # what a CAD model has to show to count (forge/grade.py); "it builds" alone is provisional
+    design_score: 7             #   Qwen 4's own look, out of 10, from here up = keeps the design (with the screen in the right place)
+    strong_score: 9
+  review:
+    trusted: [Qwen4-35B-A3B]    # only these reviewers' verdicts count and reach the stream
 
 schedule:                       # used by the scheduled task (run_all.bat --unattended)
   night_start: 18               # runs freely from 6 PM ...
@@ -134,8 +207,17 @@ thermal:
 voice:                          # the show's voice booth: Kokoro text-to-speech on the CPU (forge/voice.py). First start sets itself up:
   enabled: true                 # makes .venv-voice, installs kokoro-onnx there, downloads the model (340 MB) into models\kokoro
   threads: 4                    # CPU threads Kokoro may use (it runs at below-normal priority)
+  clone: true                   # Vic and Penny through Chatterbox Nano in the voices of data/voices/vic.wav and penny.wav; false = Kokoro says everything
+  clone_threads: 5              # CPU threads it may use
   cache_mb: 400                 # spoken lines kept in out\voice; the oldest go first
 
-show:                           # the show on the broadcast view (forge/show.py): the two booth voices' names on the captions
-  announcer: Vic Voltage        # play-by-play
-  analyst: Penny Pixel          # the numbers
+show:                           # the two announcers (forge/booth.py, forge/show.py): short lines on what is happening and what the agent is working on
+  announcer: Vic                # says what is happening
+  analyst: Penny                # explains it
+
+tiktok:                         # vertical 9:16 shorts + Bayesian engagement mining (forge/tiktok.py, python run.py tiktok)
+  handle: "@meatbaglabs"
+  site_url: github.com/thisisformuchfun/Stupid-LCD-Ideas
+  explore_rate: 0.20            # 80% exploit winning formats/hooks/categories, 20% explore new ones
+  daily_target: 4
+  hashtags: ["#lcdsoneverything", "#hardware", "#3dprinting", "#cad", "#tech", "#engineering", "#meatbaglabs"]

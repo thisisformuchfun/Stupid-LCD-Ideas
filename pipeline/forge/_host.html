@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chime in - LCDs On Everything</title>
+<style>
+:root{--bg:#0d0a1c;--card:#17122e;--line:#2c2550;--tx:#eceaf7;--dim:#9a94b8;--gold:#ffc857;--green:#7dffb4;--red:#ff4d5e;--aqua:#7ef0ff}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.4 Segoe UI,system-ui,sans-serif}
+body{padding:10px;max-width:560px;margin:0 auto}
+h1{font-size:15px;margin:0;letter-spacing:.06em;text-transform:uppercase}h2{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:0 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:10px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.grow{flex:1}
+button{font:600 13px Segoe UI,system-ui,sans-serif;color:var(--tx);background:#241d47;border:1px solid #3a3170;border-radius:8px;padding:9px 12px;cursor:pointer}
+button:hover{border-color:#6a5fd0}button:disabled{opacity:.4;cursor:default}
+button.on{background:#15402c;border-color:var(--green);color:var(--green)}button.big{font-size:15px;padding:13px 14px}
+button.live{background:#4a1220;border-color:var(--red);color:#fff}button.ctl{background:#4a3a10;border-color:var(--gold);color:var(--gold)}
+button.sug{border-color:var(--aqua);box-shadow:0 0 0 2px rgba(126,240,255,.25)}
+#dot{width:10px;height:10px;border-radius:50%;background:#555}#dot.on{background:var(--red);box-shadow:0 0 8px var(--red)}
+#pv{width:150px;height:112px;border-radius:8px;background:#000;object-fit:cover;border:2px solid var(--line)}#pv.talk{border-color:var(--gold)}
+#meter{height:8px;border-radius:4px;background:#241d47;overflow:hidden}#meter i{display:block;height:100%;width:0;background:var(--green);transition:width .08s}
+.small{font-size:12px;color:var(--dim)}.mono{font-family:Consolas,monospace}
+#now img,#now video{width:100%;border-radius:8px;display:block;background:#000}#nowMedia{position:relative}
+#cands{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}#cands .c{position:relative;border:2px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer;background:#000}
+#cands .c img{width:100%;display:block}#cands .c b{position:absolute;left:4px;top:3px;background:rgba(0,0,0,.7);border-radius:5px;padding:1px 6px;font-size:12px}
+#cands .c span{position:absolute;right:4px;top:3px;background:rgba(0,0,0,.7);border-radius:5px;padding:1px 6px;font-size:12px}
+#cands .c.sug{border-color:var(--aqua)}#cands .c.sug::after{content:"QWEN 4";position:absolute;left:0;right:0;bottom:0;background:rgba(126,240,255,.85);color:#000;font:700 10px Segoe UI;text-align:center;padding:1px}
+#ask{border-color:var(--gold)}#ask h2{color:var(--gold)}#bar{height:4px;background:#241d47;border-radius:2px;overflow:hidden;margin-top:8px}#bar i{display:block;height:100%;background:var(--gold);width:100%}
+input[type=text]{flex:1;min-width:0;background:#0f0b22;border:1px solid var(--line);border-radius:8px;color:var(--tx);padding:9px 10px;font:14px Segoe UI,system-ui,sans-serif}
+#log{max-height:230px;overflow:auto;display:flex;flex-direction:column;gap:5px}
+.ln{padding:6px 8px;border-radius:8px;background:#0f0b22;display:flex;gap:6px;align-items:flex-start}.ln.me{background:#1a2a44}.ln b{flex:none;font-size:11px;color:var(--dim);min-width:44px;padding-top:2px;text-transform:uppercase}
+.ln .t{flex:1}.ln .fb{flex:none;display:flex;gap:3px}.ln .fb button{padding:1px 8px;font-size:13px}.ln .fb button.sel{border-color:var(--green);color:var(--green)}
+.note{display:flex;gap:6px;align-items:center;padding:3px 0;border-bottom:1px solid var(--line)}.note span{flex:1}.note button{padding:1px 8px}
+#res .r{display:flex;gap:6px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}#res .r span{flex:1}
+details summary{cursor:pointer;color:var(--dim);font-size:12px}
+kbd{background:#241d47;border:1px solid #3a3170;border-radius:4px;padding:0 5px;font:12px Consolas,monospace}
+</style></head><body>
+<div class="card"><div class="row"><span id="dot"></span><h1 class="grow">Chime in</h1><span id="st" class="small">off air</span></div>
+  <div class="row" style="margin-top:8px">
+    <video id="pv" muted playsinline autoplay></video>
+    <div class="grow">
+      <div class="row"><button id="bLive" class="big">Go on air</button><button id="bCtl" class="big" disabled>Take control</button></div>
+      <div class="row" style="margin-top:6px"><button id="bCam">Camera: off</button><button id="bMic" class="on">Mic: on</button><button id="bPtt">Open mic</button></div>
+      <div id="meter" style="margin-top:8px"><i></i></div>
+      <div id="heard" class="small" style="margin-top:4px">Voice only shows your avatar. Put a picture at data\host\avatar.png to use it.</div>
+    </div>
+  </div>
+</div>
+
+<div class="card" id="ask" hidden><h2 id="askT">Your call</h2><div id="askQ" class="small"></div>
+  <div id="cands"></div>
+  <div class="row" id="askB"></div>
+  <div class="row" style="margin-top:6px"><input type="text" id="askN" placeholder="Note for the redo (optional): what should change"></div>
+  <div id="bar"><i></i></div>
+</div>
+
+<div class="card" id="now"><h2>On the line</h2><div id="nowT">Nothing on air.</div><div id="nowMedia" style="margin-top:6px"></div></div>
+
+<div class="card"><h2>Talk</h2>
+  <div id="log"></div>
+  <div class="row" style="margin-top:8px"><input type="text" id="say" placeholder="Type instead of talking, then Enter"><button id="bSay">Say</button></div>
+  <div class="small" style="margin-top:6px">Say or type: <kbd>take control</kbd> <kbd>back to Qwen</kbd> <kbd>candidate two</kbd> <kbd>draw it again, bigger screen</kbd> <kbd>accept</kbd> <kbd>skip</kbd> <kbd>next do the coffee mug</kbd> <kbd>from now on no hands in the picture</kbd> <kbd>quiet</kbd>. Rate an answer with + or - and they learn how to answer you.</div>
+  <div id="stt" class="small" style="margin-top:4px"></div>
+</div>
+
+<div class="card"><h2>Pick the next product</h2>
+  <div class="row"><input type="text" id="find" placeholder="Search the 10,000 by name"></div><div id="res"></div><div id="queue" class="small" style="margin-top:4px"></div>
+</div>
+
+<div class="card"><h2>What they have learned from you</h2>
+  <div id="learn" class="small"></div>
+  <div style="margin-top:6px"><b class="small">Standing notes for pictures</b><div id="nP"></div><b class="small">Standing notes for CAD</b><div id="nC"></div></div>
+  <div class="row" style="margin-top:6px"><input type="text" id="noteT" placeholder="Add a standing note"><button id="bNP">Pictures</button><button id="bNC">CAD</button></div>
+  <details style="margin-top:6px"><summary>How the announcers answer you (bandit)</summary><div id="arms" class="small mono"></div></details>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const post=(p,d)=>fetch("/api/host/"+p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(d||{})}).then(r=>r.ok?r.json():null).catch(()=>null);
+const get=p=>fetch("/api/host/"+p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+const H={live:false,cam:false,mic:true,ptt:false,control:false,speaking:false,level:0,stream:null,pc:null,gen:0,ice:0,S:null,askId:"",rated:{}};
+
+/* ---------- media ---------- */
+async function media(){
+  if(H.stream)H.stream.getTracks().forEach(t=>t.stop());
+  try{H.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true},video:H.cam?{width:640,height:480,frameRate:24}:false})}
+  catch(e){if(H.cam){H.cam=false;$("#heard").textContent="Camera not available ("+e.name+"). Voice only.";return media()}$("#heard").textContent="No microphone: "+e.name+". Allow it for this window and press Go on air again.";H.stream=null;return false}
+  $("#pv").srcObject=H.cam?H.stream:null;H.stream.getAudioTracks().forEach(t=>t.enabled=H.mic);
+  vadStart();return true}
+/* ---------- WebRTC: this window sends, the broadcast page (in OBS) receives; the dashboard only passes the handshake ---------- */
+async function rtcStart(){
+  rtcStop(false);if(!H.stream)return;
+  const pc=H.pc=new RTCPeerConnection({iceServers:[]});H.ice=0;
+  H.stream.getTracks().forEach(t=>pc.addTrack(t,H.stream));
+  const offer=await pc.createOffer();await pc.setLocalDescription(offer);
+  const r=await post("rtc",{side:"app",offer:{type:offer.type,sdp:offer.sdp}});if(!r){return}H.gen=r.gen;const gen=H.gen;
+  pc.onicecandidate=e=>{if(e.candidate&&H.gen===gen)post("rtc",{side:"app",gen:gen,ice:e.candidate.toJSON()})};
+  pc.onconnectionstatechange=()=>{$("#st").textContent=H.live?("on air"+(pc.connectionState==="connected"?", picture and sound reach the stream":", connecting to the stream page ("+pc.connectionState+")")):"off air"};
+  (async()=>{let answered=false;
+    while(H.pc===pc&&H.gen===gen){const d=await get("rtc?side=app&gen="+gen+"&a="+H.ice);
+      if(d&&d.gen===gen){if(d.answer&&!answered){answered=true;try{await pc.setRemoteDescription(d.answer)}catch(e){}}
+        if(answered)for(const c of d.ice||[]){try{await pc.addIceCandidate(c)}catch(e){}H.ice++}}
+      await sleep(pc.connectionState==="connected"?3000:400)}})()}
+function rtcStop(bye){if(H.pc){try{H.pc.close()}catch(e){}H.pc=null}if(bye)post("rtc",{side:"app",bye:1})}
+
+/* ---------- voice: when you stop talking, the sentence goes to the speech recognizer on this PC ---------- */
+let AC=null,proc=null,src=null,buf=[],pre=[],talking=false,quietMs=0,spokeMs=0,noise=.006,pttDown=false;
+function vadStart(){
+  try{if(proc){proc.disconnect();proc.onaudioprocess=null}if(src)src.disconnect()}catch(e){}
+  if(!H.stream)return;AC=AC||new AudioContext({sampleRate:16000});if(AC.state!=="running")AC.resume();
+  src=AC.createMediaStreamSource(H.stream);proc=AC.createScriptProcessor(2048,1,1);const mute=AC.createGain();mute.gain.value=0;src.connect(proc);proc.connect(mute);mute.connect(AC.destination);
+  proc.onaudioprocess=e=>{const x=e.inputBuffer.getChannelData(0);let s=0;for(let i=0;i<x.length;i++)s+=x[i]*x[i];const rms=Math.sqrt(s/x.length),ms=x.length/16;
+    H.level=Math.min(1,rms*9);$("#meter i").style.width=(H.level*100)+"%";
+    const open=H.live&&H.mic&&(!H.ptt||pttDown),loud=open&&(H.ptt?true:rms>Math.max(.014,noise*3.2));
+    if(!talking){if(!loud)noise=noise*.97+rms*.03;pre.push(new Float32Array(x));if(pre.length>3)pre.shift();
+      if(loud){spokeMs+=ms;if(spokeMs>=120||H.ptt){talking=true;quietMs=0;buf=pre.slice();pre=[];setSpeaking(true)}}else spokeMs=0}
+    else{buf.push(new Float32Array(x));if(loud)quietMs=0;else quietMs+=ms;
+      const len=buf.length*ms;if((!H.ptt&&quietMs>750)||(H.ptt&&!pttDown)||len>18000){talking=false;spokeMs=0;setSpeaking(false);const b=buf;buf=[];if(len-quietMs>350)utter(b)}}}}
+function setSpeaking(on){H.speaking=on;$("#pv").classList.toggle("talk",on);beat()}
+async function utter(chunks){
+  let n=0;for(const c of chunks)n+=c.length;const pcm=new Int16Array(n);let o=0;for(const c of chunks)for(let i=0;i<c.length;i++){const v=Math.max(-1,Math.min(1,c[i]));pcm[o++]=v<0?v*32768:v*32767}
+  $("#heard").textContent="Recognizing...";
+  try{const r=await fetch("/api/host/utter?rate=16000",{method:"POST",headers:{"Content-Type":"application/octet-stream"},body:pcm.buffer});const d=r.ok?await r.json():null;
+    if(!d||d.ok===false&&d.stt){$("#heard").textContent="Speech recognition is not ready yet ("+((d&&d.stt&&d.stt.note)||"starting")+"). Type meanwhile."}
+    else $("#heard").textContent=d.text?"Heard: "+d.text+(d.intent&&d.intent!=="say"&&d.intent!=="ask"?"   ["+d.intent+"]":""):"Heard nothing clear."}catch(e){$("#heard").textContent="Could not send that."}
+  refresh()}
+addEventListener("keydown",e=>{if(e.code==="Space"&&H.ptt&&!/INPUT/.test(document.activeElement.tagName)){pttDown=true;e.preventDefault()}});
+addEventListener("keyup",e=>{if(e.code==="Space"){pttDown=false}});
+
+/* ---------- heartbeat and state ---------- */
+let beatT=0;async function beat(){beatT=Date.now();if(!H.live)return;await post("beat",{on:true,cam:H.cam,mic:H.mic,control:H.control,speaking:H.speaking,level:Math.round(H.level*100)/100})}
+setInterval(()=>{if(H.live&&(Date.now()-beatT>900||H.speaking))beat()},250);
+addEventListener("pagehide",()=>{if(H.live)navigator.sendBeacon("/api/host/beat",new Blob([JSON.stringify({on:false})],{type:"application/json"}))});
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function ui(){
+  $("#dot").classList.toggle("on",H.live);$("#bLive").textContent=H.live?"Leave":"Go on air";$("#bLive").classList.toggle("live",H.live);
+  $("#bCtl").disabled=!H.live;$("#bCtl").textContent=H.control?"Give back to Qwen 4":"Take control";$("#bCtl").classList.toggle("ctl",H.control);
+  $("#bCam").textContent="Camera: "+(H.cam?"on":"off");$("#bCam").classList.toggle("on",H.cam);$("#bMic").textContent="Mic: "+(H.mic?"on":"muted");$("#bMic").classList.toggle("on",H.mic);
+  $("#bPtt").textContent=H.ptt?"Push to talk (Space)":"Open mic";if(!H.live)$("#st").textContent="off air"}
+async function refresh(){
+  const S=await get("state");if(!S)return;H.S=S;
+  if(H.live&&S.control!==H.control){H.control=!!S.control;ui()}      /* voice commands change it too */
+  /* the talk */
+  const log=$("#log"),atEnd=log.scrollTop+log.clientHeight>=log.scrollHeight-8;
+  log.innerHTML=(S.talk||[]).map(x=>x.r==="host"?`<div class="ln me"><b>You</b><div class="t">${esc(x.t)}</div></div>`:
+    `<div class="ln"><b>${x.r==="announcer"?"Vic":x.r==="analyst"?"Penny":"Qwen 4"}</b><div class="t">${esc(x.t)}</div>${x.arm?`<div class="fb"><button data-n="${x.n}" data-r="1" class="${H.rated[x.n]===1?"sel":""}">+</button><button data-n="${x.n}" data-r="-1" class="${H.rated[x.n]===-1?"sel":""}">-</button></div>`:""}</div>`).join("");
+  if(atEnd)log.scrollTop=log.scrollHeight;
+  $("#stt").textContent="Speech recognition: "+(S.stt?S.stt.state+(S.stt.note?" ("+S.stt.note+")":""):"off");
+  /* on the line */
+  const b=S.build;$("#nowT").innerHTML=b?`<b>Product ${b.n}: ${esc(b.name)}</b> <span class="small">rank ${b.rank||"?"}</span><br><span class="small">${esc(b.concept||"")}</span><br>Step: <b>${esc((b.step||"").toUpperCase())}</b>`+(b.qa?` &nbsp; picture ${b.qa.score||"?"}/10`:"")+(b.cad&&b.cad.score?` &nbsp; CAD ${b.cad.score}/10`:""):"Between products.";
+  const m=$("#nowMedia"),want=b&&b.img?b.img:"";if(m.dataset.k!==want){m.dataset.k=want;m.innerHTML=want?`<img src="${esc(want)}" alt="">`:""}
+  /* the decision */
+  const a=S.ask,box=$("#ask");box.hidden=!a;
+  if(a){if(H.askId!==a.id){H.askId=a.id;$("#askN").value="";
+      $("#askT").textContent=a.kind==="picture"?"Your call: which picture goes on?":"Your call: accept this CAD?";
+      const sg=a.suggest||{};$("#askQ").textContent=a.name+". Qwen 4 suggests "+(String(sg.k||"").startsWith("pick:")?"the marked picture":sg.k)+(sg.score?" ("+sg.score+"/10)":"")+(sg.why?". It says: "+sg.why:"");
+      const picks=(a.options||[]).filter(o=>String(o.k).startsWith("pick:")),rest=(a.options||[]).filter(o=>!String(o.k).startsWith("pick:"));
+      $("#cands").innerHTML=picks.map((o,i)=>`<div class="c ${o.k===sg.k?"sug":""}" data-k="${esc(o.k)}"><img src="${esc(o.img)}" alt=""><b>${i+1}</b><span>${o.score||"?"}/10</span></div>`).join("");
+      $("#askB").innerHTML=rest.map(o=>`<button class="big ${o.k===sg.k?"sug":""}" data-k="${esc(o.k)}">${esc(o.label)}</button>`).join("")}
+    const left=Math.max(0,a.until-Date.now()/1000);$("#bar i").style.width=Math.min(100,left/1.5)+"%"}else H.askId="";
+  /* learned */
+  const ag=S.agree||{},f=k=>ag[k]?ag[k][0]+" of "+ag[k][1]:"none yet";
+  $("#learn").innerHTML=`Picture bar right now: <b>${S.bar}/10</b> (moves toward what you accept and send back, once you have decided six).<br>You agreed with Qwen 4 on pictures: ${f("picture")}; on CAD: ${f("cad")}.`;
+  const nl=(k,el)=>{$(el).innerHTML=((S.notes||{})[k]||[]).map((n,i)=>`<div class="note"><span>${esc(n.t)}</span><button data-kind="${k}" data-drop="${i}">x</button></div>`).join("")||'<div class="small">none</div>'};nl("picture","#nP");nl("cad","#nC");
+  $("#arms").innerHTML=Object.entries(S.arms||{}).sort((x,y)=>y[1][0]/(y[1][0]+y[1][1])-x[1][0]/(x[1][0]+x[1][1])).map(([k,v])=>esc(k.padEnd(30))+" liked "+v[0]+"  disliked "+v[1]).join("<br>")||"nothing yet";
+  $("#queue").textContent=(S.next||[]).length?"Queued next: "+S.next.join(", "):""}
+setInterval(refresh,700);refresh();
+
+/* ---------- buttons ---------- */
+$("#bLive").onclick=async()=>{if(!H.live){if(!(await media()))return;H.live=true;await beat();await rtcStart()}else{H.live=false;H.control=false;await post("beat",{on:false});rtcStop(true);if(H.stream)H.stream.getTracks().forEach(t=>t.stop());H.stream=null;$("#pv").srcObject=null}ui()};
+$("#bCam").onclick=async()=>{H.cam=!H.cam;if(H.live){await media();await rtcStart();beat()}ui()};
+$("#bMic").onclick=()=>{H.mic=!H.mic;if(H.stream)H.stream.getAudioTracks().forEach(t=>t.enabled=H.mic);ui();beat()};
+$("#bPtt").onclick=()=>{H.ptt=!H.ptt;ui()};
+$("#bCtl").onclick=async()=>{H.control=!H.control;await post("control",{on:H.control});ui();refresh()};
+const decide=k=>{const a=H.S&&H.S.ask;if(!a)return;post("decide",{id:a.id,choice:k,note:$("#askN").value}).then(refresh)};
+$("#cands").onclick=e=>{const c=e.target.closest(".c");if(c)decide(c.dataset.k)};$("#askB").onclick=e=>{const b=e.target.closest("button");if(b)decide(b.dataset.k)};
+const sayIt=async()=>{const t=$("#say").value.trim();if(!t)return;$("#say").value="";await post("said",{text:t});refresh()};$("#bSay").onclick=sayIt;$("#say").onkeydown=e=>{if(e.key==="Enter")sayIt()};
+$("#log").onclick=e=>{const b=e.target.closest("button[data-n]");if(!b)return;const n=+b.dataset.n,r=+b.dataset.r;H.rated[n]=r;post("feedback",{n:n,r:r,why:r>0?"thumb up":"thumb down"}).then(refresh)};
+let ft=0;$("#find").oninput=()=>{clearTimeout(ft);ft=setTimeout(async()=>{const q=$("#find").value.trim();const R=q.length>1?await get("find?q="+encodeURIComponent(q)):[];
+  $("#res").innerHTML=(R||[]).map(r=>`<div class="r"><span><b>${esc(r.name)}</b> <span class="small">rank ${r.rank}${r.done?", already built":""}<br>${esc(r.concept)}</span></span><button data-id="${r.id}" ${r.done?"disabled":""}>Next</button></div>`).join("")},250)};
+$("#res").onclick=e=>{const b=e.target.closest("button[data-id]");if(b)post("next",{id:+b.dataset.id}).then(refresh)};
+const addNote=k=>{const t=$("#noteT").value.trim();if(!t)return;$("#noteT").value="";post("note",{kind:k,text:t}).then(refresh)};$("#bNP").onclick=()=>addNote("picture");$("#bNC").onclick=()=>addNote("cad");
+document.body.addEventListener("click",e=>{const b=e.target.closest("button[data-drop]");if(b)post("note",{kind:b.dataset.kind,drop:+b.dataset.drop}).then(refresh)});
+ui();
+</script></body></html>

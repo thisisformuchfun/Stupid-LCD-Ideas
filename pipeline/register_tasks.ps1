@@ -15,7 +15,7 @@ try {
   $trig += New-CimInstance -CimClass $cls -ClientOnly
 } catch { Write-Host "Idle trigger not available: $_" -ForegroundColor Yellow }
 $set = New-ScheduledTaskSettingsSet -WakeToRun -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
-        -MultipleInstances IgnoreNew -DontStopOnIdleEnd -ExecutionTimeLimit (New-TimeSpan -Days 3)
+        -MultipleInstances IgnoreNew -DontStopOnIdleEnd -ExecutionTimeLimit (New-TimeSpan -Seconds 0)
 $p = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive -RunLevel Limited
 Register-ScheduledTask -TaskName "lcd-forge" -Action $act -Trigger $trig -Settings $set -Principal $p `
   -Description "lcd-forge: Add an LCD pipeline (ideas, renders, QA, clips, CAD, 3D). Resumes where it stopped." -Force | Out-Null

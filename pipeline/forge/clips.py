@@ -21,7 +21,7 @@ def ffmpeg():
         import imageio_ffmpeg
         return imageio_ffmpeg.get_ffmpeg_exe()
     except Exception:
-        raise SystemExit("ffmpeg not found (install it, or pip install imageio-ffmpeg)")
+        raise RuntimeError("ffmpeg not found (install it, or pip install imageio-ffmpeg)")
 
 
 def font(name, size):
@@ -103,15 +103,22 @@ def render(job):
         im.paste(pan, ((S - pan.width) // 2, S - pan.height - int(S * .025)), pm)
         im.paste(badge, (int(S * .025), int(S * .025)))
         p.stdin.write(im.tobytes())
-    p.stdin.close(); p.wait()
+    p.stdin.close()
+    rc = p.wait()
+    if rc != 0:
+        try:
+            os.remove(dst + ".part.mp4")
+        except OSError:
+            pass
+        raise RuntimeError(f"ffmpeg failed (rc={rc}) for item {it['id']}")
     os.replace(dst + ".part.mp4", dst)
     return it["id"]
 
 
-def run(limit=None, until=None):
+def run(limit=None, until=None, only=None):
     cc = cfg()["clips"]
     if not cc["enabled"]:
-        log("clips: disabled"); return
+        log("clips: disabled"); return 0
     items = sorted(build.items(), key=lambda x: x["rank"])[: int(cc["top_n"])]
     st = jload(out("clips.json"), {}) or {}
     jobs = []
@@ -122,15 +129,28 @@ def run(limit=None, until=None):
         if os.path.exists(dst) and st.get(str(it["id"])) == [it["rank"], os.path.getmtime(src), OVERLAY]:
             continue
         jobs.append((it, src, dst, int(cc["size"]), int(cc["seconds"])))
+    if only is not None:                                   # one clip for the live build (showcase.py), no movies
+        jobs = [j for j in jobs if int(j[0]["id"]) == int(only)]
+        for j in jobs:
+            event("stage", s="clips", todo=1)
+            render(j); st[str(only)] = [j[0]["rank"], os.path.getmtime(j[1]), OVERLAY]; jsave(out("clips.json"), st)
+            event("clip", id=j[0]["id"], rank=j[0]["rank"], name=j[0]["name"], n=1, of=1)
+        return len(jobs)
     if limit:
         jobs = jobs[:limit]
     log(f"clips: {len(jobs)} to render (top {cc['top_n']})")
+    if not jobs:
+        need_movies = any(not os.path.exists(out("site", "movie", f"{nm}.mp4")) for nm in ("top100", "next100"))
+        if need_movies and (not until or time.time() <= until):
+            movies()
+        return 0
     event("stage", s="clips", todo=len(jobs))
+    by_id = {j[0]["id"]: j[0] for j in jobs}
     w = int(cc.get("workers") or 0) or max(1, (os.cpu_count() or 4) - 2)
     done = 0
     with Pool(w) as pool:
         for i in pool.imap_unordered(render, jobs):
-            it = next(j[0] for j in jobs if j[0]["id"] == i)
+            it = by_id[i]
             st[str(i)] = [it["rank"], os.path.getmtime(out("img", f"{i}.webp")), OVERLAY]
             done += 1
             event("clip", id=i, rank=it["rank"], name=it["name"], n=done, of=len(jobs))
@@ -139,7 +159,7 @@ def run(limit=None, until=None):
             if until and time.time() > until:
                 pool.terminate(); break                    # rotation: this slice is over
     jsave(out("clips.json"), st)
-    if not until or time.time() <= until:
+    if (done > 0 or any(not os.path.exists(out("site", "movie", f"{nm}.mp4")) for nm in ("top100", "next100"))) and (not until or time.time() <= until):
         movies()
     return done
 
@@ -157,6 +177,8 @@ def movies():
             for it in seq:
                 f.write(f"file '{os.path.abspath(out('clips', str(it['id']) + '.mp4')).replace(chr(92), '/')}'\noutpoint 3\n")
         dst = out("site", "movie", f"{name}.mp4")
+        tmp = dst + ".part.mp4"
         subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c:v", "libx264", "-preset", "veryfast",
-                        "-crf", "28", "-pix_fmt", "yuv420p", "-movflags", "+faststart", dst], check=True)
+                        "-crf", "28", "-pix_fmt", "yuv420p", "-movflags", "+faststart", tmp], check=True)
+        os.replace(tmp, dst)
         log(f"clips: movie {name} ({len(seq)} items)")

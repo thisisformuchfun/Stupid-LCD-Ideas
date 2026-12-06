@@ -1,50 +1,50 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-1171,6186,Library book spine label,Call number and due date,Library and books,Library,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1172,6187,Library hold shelf slip,Pickup by date,Library and books,Library,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
-1962,6205,Summer reading log,Minutes read,Library and books,Library,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
-2332,6225,Cookbook stand,Page and recipe step,Library and books,Library,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-2449,6204,Reading challenge chart,Books read toward prize,Library and books,Library,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
-2485,6191,Study carrel (library),Reserved until,Library and books,Library,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
-3107,6209,Library of things tag,Item due back,Library and books,Library,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3166,6208,Tool library tag,Tool due back,Library and books,Library,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
-3694,6213,Book stack (nightstand),Books waiting,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3695,6210,Bookmark (library),Page you stopped at,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-3727,6234,Journal (blank),Pages filled,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
-4168,6229,Bible bookmark ribbon,Reading plan day,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4181,6188,Book drop bin,Books returned today,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4182,6195,Book jacket,Times borrowed,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4184,6193,Bookcart (library),Books to shelve,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4185,6212,Bookshelf (home),Books read vs unread ratio,Library and books,Library,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
-4187,6220,Bookstore shelf tag,Staff pick and price,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4228,6201,Children's book bin,Books by level,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
-4467,6207,Seed library drawer,Seed packets left,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
-4661,6197,Archive box (library),Contents and access log,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4674,6206,Book club kit bag,Copies inside and due date,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-4787,6196,Rare book cradle,Pages turned and handling time,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
-7903,6192,Library quiet zone sign,Noise warnings,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
-8202,6222,Book fair table,Books sold,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8203,6223,Book signing pen,Signatures,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8318,6227,Dictionary stand,Words looked up,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8339,6228,Encyclopedia set,Volumes used,Library and books,Library,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
-8488,6190,Library reading table,Seat taken until,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8506,6233,Manga shelf,Volumes read,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8531,6200,Newspaper stick,Days of papers,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8548,6217,Page holder,Pages held,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8604,6231,Prayer book,Prayers marked,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8612,6203,Puppet stage (library),Shows,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8620,6218,Reading glasses case (library),Hours read,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8622,6189,Reading room chair,Reading minutes,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8655,6194,Shelf end sign,Call number range,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
-8693,6202,Story time rug,Kids attended,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
-8942,6226,Atlas stand,Places looked up,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-8943,6224,Author event chair,Seats left,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9008,6214,Book box (moving),Books inside,Library and books,Library,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
-9009,6216,Book cover (fabric),Books protected,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9011,6211,Book plate,Owner and date,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9012,6215,Book repair tape,Repairs,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9013,6219,Bookbinding press,Books bound,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9115,6232,Comic book box (store),Issues sold,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9371,6230,Hymnal rack,Hymn numbers,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9442,6199,Magazine binder,Issues,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9460,6198,Microfilm drawer,Reels,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
-9795,6221,Used bookstore bin,Price per pound,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+1173,6186,Library book spine label,Call number and due date of the current loan,Library and books,Library,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1174,6187,Library hold shelf slip,Pickup-by date and the holder's initials,Library and books,Library,original,Daily,Pocket,Dry indoor,5,6,6,6,5,5,5,5,62.4,4.5,17.99,66,3.1,6,11,61,27.8
+1963,6205,Summer reading log,Minutes read this summer and books finished,Library and books,Library,original,Daily,Pocket,Dry indoor,4,5,6,7,5,4,4,5,58.2,4.5,16.99,64,3.1,6,11,56,23.5
+2335,6225,Cookbook stand,Page held open and quantities scaled to the servings chosen,Library and books,Library,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2404,6191,Library study carrel,Occupied or free and minutes belongings have been left unattended,Library and books,Library,original,Daily,Pocket,Dry indoor,4,5,6,6,5,4,4,5,56.2,4.5,16.99,64,3.1,6,11,56,23.5
+2452,6204,Reading challenge chart,Books read toward the goal and books remaining,Library and books,Library,original,Weekly,Pocket,Dry indoor,4,5,6,7,5,4,4,5,56.2,4.5,16.99,64,3.1,6,22,56,23.5
+3105,6209,Library of things tag,Item borrowed and its due-back date,Library and books,Library,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3164,6208,Tool library tag,Tool due-back date and condition noted at checkout,Library and books,Library,original,Weekly,Pocket,Dry indoor,4,5,6,6,5,4,4,5,54.2,4.5,16.99,64,3.1,6,22,56,23.5
+3725,6234,Journal (blank),Pages filled out of the total and entries this month,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3735,6210,Library bookmark,Page reached and days until the book is due,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+3742,6213,Nightstand book stack,Books waiting to be read and days on the stack,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,7,5,3,4,5,51.6,5.0,18.99,64,3.6,7,11,51,15.8
+4176,6229,Bible bookmark ribbon,"Book, chapter and verse where reading stopped",Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4188,6188,Book drop bin,Books returned today and bin fill level,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4189,6195,Book jacket,Times borrowed and date last returned,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4192,6220,Bookstore shelf tag,Staff pick note and price,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4233,6201,Children's book bin,Reading level of the bin and books inside,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4322,6212,Home bookshelf,Books read out of those on the shelf,Library and books,Library,original,Weekly,Handheld,Dry indoor,3,4,5,7,5,3,4,5,49.6,7.0,25.99,64,3.0,7,36,51,11.5
+4360,6193,Library bookcart,Books to shelve and the aisle they go to,Library and books,Library,original,Daily,Pocket,Dry indoor,3,4,5,6,5,3,4,5,49.6,5.0,17.99,62,3.6,7,11,51,16.7
+4468,6207,Seed library drawer,Seed packets remaining by variety,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,7,5,3,4,5,49.6,5.0,18.99,64,3.6,7,22,51,15.8
+4675,6206,Book club kit bag,Copies in the bag and the due date,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4758,6197,Library archive box,Contents and the access log for this box,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+4787,6196,Rare book cradle,Pages turned this session and minutes handled,Library and books,Library,original,Weekly,Pocket,Dry indoor,3,4,5,6,5,4,4,5,48.7,5.0,17.99,62,3.6,7,22,51,16.7
+7896,6192,Library quiet zone sign,Sound level now and quiet hours,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,7,4,2,3,4,42.4,5.5,19.99,63,4.1,8,11,39,10.0
+8202,6222,Book fair table,Books sold today and stock left on the table,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8203,6223,Book signing pen,Books signed today and ink left,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8318,6227,Dictionary stand,Open page headword and lookups today,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8337,6228,Encyclopedia set,Volumes off the shelf and the last one used,Library and books,Library,original,Weekly,Handheld,Dry indoor,2,3,4,7,4,2,3,4,40.4,7.5,26.99,62,3.5,8,36,39,7.4
+8486,6190,Library reading table,Seats taken and time each is reserved until,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8504,6233,Manga shelf,Series volumes present and ones checked out,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8529,6200,Newspaper stick,Paper title and date of the issue on the stick,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8546,6217,Page holder,Page held open and hours in place,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8604,6231,Prayer book,Marked page and reading for today,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8611,6203,Puppet stage (library),Next show time and seats taken,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8620,6218,Reading glasses case (library),Lens strength and glasses returned or out,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8622,6189,Reading room chair,Minutes read this visit,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8655,6194,Shelf end sign,Call number range on this aisle,Library and books,Library,original,Daily,Pocket,Dry indoor,2,3,4,6,4,2,3,4,40.4,5.5,18.99,61,4.1,8,11,39,10.5
+8691,6202,Story time rug,Children attending and story being read,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,7,4,2,3,4,40.4,5.5,19.99,63,4.1,8,22,39,10.0
+8941,6226,Atlas stand,Map page open and lookups today,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+8942,6224,Author event chair,Seats left for the event,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9007,6214,Book box (moving),Books inside and box weight,Library and books,Library,original,Weekly,Handheld,Dry indoor,2,3,4,6,4,2,3,4,38.4,7.5,25.99,61,3.5,8,36,39,7.7
+9008,6216,Book cover (fabric),Book title inside and page marked,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9010,6211,Book plate,Owner name and date acquired,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9011,6215,Book repair tape,Meters left and repairs made,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9012,6219,Bookbinding press,Press force and hours clamped,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9113,6232,Comic book box (store),Issues in the box and sold today,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9370,6230,Hymnal rack,Hymnals in the rack and missing,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9441,6199,Magazine binder,Issues in the binder and date range,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9459,6198,Microfilm drawer,Reels in the drawer and title range,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5
+9795,6221,Used bookstore bin,Price per book and books in the bin,Library and books,Library,original,Weekly,Pocket,Dry indoor,2,3,4,6,4,2,3,4,38.4,5.5,18.99,61,4.1,8,22,39,10.5

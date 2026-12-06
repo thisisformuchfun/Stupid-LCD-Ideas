@@ -5,7 +5,7 @@
   glb/mNN.bin       GLB models packed together, fetched by byte range
   movie/*.mp4       countdown movies
   items.json        compact rows; labels are rebuilt in the page"""
-import hashlib, json, os, shutil, subprocess, time
+import hashlib, html, json, os, shutil, subprocess, time
 from PIL import Image
 from .util import cfg, log, out, jload, jsave, ROOT
 from . import build, images, clips as clipmod
@@ -17,16 +17,26 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CDN = "https://cdn.jsdelivr.net/npm/three@0.170.0/"
 
 
+def _qn():
+    try:
+        from . import qwen
+        return qwen.name()
+    except Exception:
+        return "Qwen4 35B-A3B"
+
+
 def _h(parts):
     return hashlib.md5(json.dumps(parts).encode()).hexdigest()
 
 
 def page(cdn=CDN):
-    head = open(os.path.join(HERE, "_head.html"), encoding="utf-8").read()
-    body = open(os.path.join(HERE, "_body.html"), encoding="utf-8").read()
+    with open(os.path.join(HERE, "_head.html"), encoding="utf-8") as f:
+        head = f.read()
+    with open(os.path.join(HERE, "_body.html"), encoding="utf-8") as f:
+        body = f.read()
     imap = ('<script type="importmap">{"imports":{"three":"' + cdn + 'build/three.module.js","three/addons/":"' + cdn + 'examples/jsm/"}}</script>\n')
     head = head.replace("<style>", imap + "<style>", 1)
-    head = head.replace("<title>Add an LCD</title>", f"<title>{cfg()['site']['title']}</title>")
+    head = head.replace("<title>Add an LCD</title>", f"<title>{html.escape(str(cfg()['site']['title']))}</title>")
     return head + body
 
 
@@ -38,7 +48,7 @@ def run(cdn=None):
     items = sorted(build.items(), key=lambda x: x["rank"])
     stt = jload(out("site_state.json"), {}) or {}
     ist = images.migrate_rgb(images.state())             # in memory only; the images stage saves it
-    for d in ("atlas", "img", "clips", "glb", "movie"):
+    for d in ("atlas", "img", "clips", "glb", "cad", "movie"):
         os.makedirs(os.path.join(S, d), exist_ok=True)
 
     # the image a card shows: the QA-picked final; until QA has picked one, the best live render (passed > unchecked >
@@ -93,7 +103,10 @@ def run(cdn=None):
         if final(it):
             dst = os.path.join(S, "img", f"{it['id']}.webp"); want.add(os.path.basename(dst))
             if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(final(it)):
-                Image.open(final(it)).convert("RGB").save(dst, "WEBP", quality=86, method=5)
+                tmp = dst + ".tmp"
+                with Image.open(final(it)) as im:
+                    im.convert("RGB").save(tmp, "WEBP", quality=86, method=5)
+                os.replace(tmp, dst)
             it["hi"] = 1
     for f in os.listdir(os.path.join(S, "img")):
         if f not in want:
@@ -119,7 +132,9 @@ def run(cdn=None):
         with open(lst, "w", encoding="utf-8") as f:
             for it in chunk:
                 f.write("file '" + os.path.abspath(out("clips", f"{it['id']}.mp4")).replace("\\", "/") + "'\n")
-        subprocess.run([clipmod.ffmpeg(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", dst], check=True)
+        tmp = dst + ".tmp.mp4"
+        subprocess.run([clipmod.ffmpeg(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", tmp], check=True)
+        os.replace(tmp, dst)
         stt[f"v{cb}"] = key; nb += 1
     log(f"site: {nb} clip files rebuilt")
 
@@ -133,10 +148,11 @@ def run(cdn=None):
             for f in os.listdir(os.path.join(S, kind)):
                 os.remove(os.path.join(S, kind, f))
 
-    def add(kind, prefix, key, parts):
+    def add(kind, prefix, key, sig, loader):
         P = pk.setdefault(kind, {"packs": [], "map": {}, "src": {}})
-        if P["src"].get(key) == parts["sig"]:
+        if P["src"].get(key) == sig and key in P["map"]:
             return P["map"][key]
+        parts = loader()
         blob = b"".join(parts["data"]); n = len(blob)
         if not P["packs"] or P["packs"][-1]["size"] + n > cap:
             P["packs"].append({"file": f"{prefix}{len(P['packs']):02d}.bin", "size": 0})
@@ -146,7 +162,7 @@ def run(cdn=None):
             pad = (-n) % 8; fo.write(b"\0" * pad)
         last["size"] = off + n + pad
         m = [pi, off] + [x for x in parts["lens"]]
-        P["map"][key] = m; P["src"][key] = parts["sig"]
+        P["map"][key] = m; P["src"][key] = sig
         return m
     os.makedirs(os.path.join(S, "cad"), exist_ok=True)
     gst = jload(out("glb.json"), {}) or {}
@@ -156,14 +172,25 @@ def run(cdn=None):
         it["g"] = 0; it["k"] = 0
         key = str(it["id"])
         gp = out("glb", f"{it['id']}.glb")
-        if gst.get(key, {}).get("ok") and os.path.exists(gp):
-            d = open(gp, "rb").read()
-            m = add("glb", "m", key, {"data": [d], "lens": [len(d)], "sig": [len(d), os.path.getmtime(gp)]})
+        ge = gst.get(key) or {}
+        if ge.get("ok") and ge.get("web", True) and os.path.exists(gp):
+            st_g = os.stat(gp)
+            sig = [st_g.st_size, st_g.st_mtime]
+            def _load_glb(p=gp):
+                with open(p, "rb") as f:
+                    d = f.read()
+                return {"data": [d], "lens": [len(d)]}
+            m = add("glb", "m", key, sig, _load_glb)
             it["g"] = [m[0], m[1], m[2]]; n3 += 1
-        cg = out("cad", "glb", f"{it['id']}.glb"); cp = out("cad", key, "best.py")
+        cg = out("cad", "glb", f"{it['id']}.glb"); cp = os.path.join(out("cad"), key, "best.py")      # (out() would make a folder per item)
         if cst.get(key, {}).get("ok") and os.path.exists(cg) and os.path.exists(cp):
-            g = open(cg, "rb").read(); code = open(cp, "rb").read()
-            m = add("cad", "c", key, {"data": [g, code], "lens": [len(g), len(code)], "sig": [len(g), len(code), os.path.getmtime(cg)]})
+            st_cg, st_cp = os.stat(cg), os.stat(cp)
+            sig = [st_cg.st_size, st_cp.st_size, st_cg.st_mtime, st_cp.st_mtime]
+            def _load_cad(pg=cg, pp=cp):
+                with open(pg, "rb") as f1, open(pp, "rb") as f2:
+                    g, code = f1.read(), f2.read()
+                return {"data": [g, code], "lens": [len(g), len(code)]}
+            m = add("cad", "c", key, sig, _load_cad)
             it["k"] = [m[0], m[1], m[2], m[1] + m[2], m[3]]; nc += 1
     jsave(out("packs.json"), pk)
     glbs = n3
@@ -196,15 +223,15 @@ def run(cdn=None):
         a.get("backend") == "sdxl-kept" and a["a"] == e.get("best") for a in e.get("att", [])))
     rej = sum(1 for e in ist.values() if isinstance(e, dict) for a in e.get("att", []) if a.get("retired") or (a.get("qa") and not a.get("pass")))
     ideas_text = (f"The first {seed_n:,} were written and scored by hand ({seed_n - crazy_seed:,} everyday objects, {crazy_seed:,} crazy ones)."
-                  + (f" The other {new_n:,} came from {cfg()['ollama']['idea_model']} running locally on one RTX 4090, scored with the same eight-part rubric, "
+                  + (f" The other {new_n:,} came from {(cfg().get('ollama') or {}).get('idea_model', 'a local model')} running locally on one RTX 4090, scored with the same eight-part rubric, "
                      "then calibrated so their score spread matches the hand-scored set. Near-duplicate names were dropped." if new_n else ""))
     media_text = ((f"{kept:,} {'render is' if kept == 1 else 'renders are'} the hand-prompted SDXL images from the first version. " if kept else "")
                   + f"The rest were rendered locally with {bk}, every screen asked for as a full-color RGB display"
-                  + (f", and {cfg()['ollama']['vlm_model']} checked every image: {rej:,} attempts with the wrong object, no visible screen,"
+                  + (f", and {_qn()} checked every image: {rej:,} attempts with the wrong object, no visible screen,"
                      " or a screen that was not a full-color display were thrown out and redrawn." if rej else ".")
-                  + (f" {n3:,} have 3D models from TRELLIS.2 (ComfyUI), made from each item's render." if n3 else "")
-                  + (f" {nc:,} have parametric CAD (CadQuery code and STEP), made locally by two CAD fine-tuned models: CAD-Coder 13B reads"
-                     " the render, CADReasoner rebuilds the 3D mesh, and the closest result to the mesh is kept (the code says which)." if nc else "")
+                  + (f" {_qn()} wrote every render brief." if bk != "none yet" else "")
+                  + (f" {nc:,} have parametric CAD (build123d code, STEP and a 3D model), drafted locally by {_qn()}: it looks at the render,"
+                     " writes the program, looks at four views of what it built, and fixes it, up to three rounds." if nc else "")
                   + " All of it is concept art: the screens and text are invented by the models.")
 
     rows = []

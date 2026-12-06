@@ -1,182 +1,182 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-1316,8636,Guitar tuning peg,Drift since last tuned,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,3,6,5,8,5,3,4,9,61.6,5.0,19.99,66,3.6,7,11,61,15.0
-1611,8645,Piano lid,Practice minutes vs goal,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,3,5,5,8,5,3,4,9,60.2,5.0,19.99,66,3.6,7,11,56,15.0
-1612,8678,Practice log (music),Minutes this week,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,3,5,5,8,5,3,4,9,60.2,5.0,19.99,66,3.6,7,11,56,15.0
-1706,1886,Sheet music page,Bar you are on and page-turn alert,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,4,6,4,6,8,4,5,8,59.6,7.5,28.99,65,3.5,8,18,79,13.8
-1709,1879,Ukulele,Tuner and chord shape helper,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,4,6,4,6,8,4,5,8,59.6,7.5,28.99,65,3.5,8,18,79,13.8
-1781,1873,Guitar string pack,String age and dead-string alert,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,4,6,5,6,8,4,5,8,59.1,7.0,26.99,65,3.0,7,36,79,14.8
-1782,1895,Knitting row counter (manual),Digital rows count,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,4,6,5,7,6,4,5,5,59.1,7.0,27.99,66,3.0,7,18,67,14.3
-2264,8653,Saxophone reed,Hours played and reed rotation,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2273,8647,Violin bow,Rosin date and hair count left,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2555,8694,Canvas (blank),Days of staring at it,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2561,8641,Cowbell,More cowbell requests,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2757,1912,Piano bench,Practice log and posture,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,4,5,8,55.6,7.5,27.99,64,3.5,8,18,74,10.7
-2962,8638,Bass string,Weeks since changed and dull tone warning,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
-2981,8689,Earplugs (concert),Shows protected,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
-3378,1884,Recorder,Note played for kids practice,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,3,4,8,53.3,7.5,27.99,64,3.5,8,18,80,10.7
-3588,1896,Cross-stitch hoop,Stitches done percentage,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
-3604,1872,Paint tube,Paint left and color code,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
-3789,1887,Conductor baton,Tempo readout,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
-3791,1874,Drum head,Hits and tension,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
-3793,1883,Flute,Note played and breath support,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
-3812,1885,Trumpet mouthpiece,Practice minutes and lip fatigue,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
-4038,1882,Harp,String tuning per string,Music and art,Studio,crazy,Weekly,Large,Dry indoor,3,5,4,5,7,4,4,8,50.4,11.5,41.99,63,3.5,8,72,68,7.1
-4047,1893,Spray paint can,Paint left and nozzle clog,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,8,4,4,8,50.4,7.5,27.99,64,3.5,8,36,74,10.7
-4076,1899,Rotary cutter,Blade dull alert and cuts,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,7,5,5,6,50.0,5.5,19.99,63,4.1,8,22,68,15.0
-4103,1907,Film camera (mechanical),Shots left on the roll,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,7,3,5,6,49.8,5.5,20.99,65,4.1,8,22,68,14.3
-4604,1913,Metronome weight,Tempo readout,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,5,4,49.1,7.5,27.99,64,3.5,8,18,74,10.7
-4657,1903,Woodcarving knife,Edge sharpness,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,7,5,4,6,48.9,5.5,19.99,63,4.1,8,22,68,15.0
-4784,1897,Quilting ruler,Cut length,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,7,3,4,6,48.7,5.5,20.99,65,4.1,8,22,68,14.3
-5305,1875,Cymbal,Crash count and decibels,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,3,4,8,47.3,7.5,26.99,62,3.5,8,18,75,7.4
-5373,8639,Drum stick (cracked),Hits until it snaps,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5388,8635,Guitar pick (lucky),Songs played with it before it vanishes,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5415,8675,Metronome (crazy),Ticks and drift,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5422,8693,Paint palette (crazy),Colors mixed and dried waste,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5427,8644,Piano key (middle C),Times played today,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5438,8656,Recorder (school),Hot Cross Buns played,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5453,8696,Sketchbook (crazy),Pages and abandoned sketches,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5481,8652,Trombone slide,Slide position and oil date,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5482,8651,Trumpet valve,Valve oil days,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5483,8648,Violin chin rest,Practice minutes and neck sore warning,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5485,8702,Water jar (painting),Dirtiness level,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5503,1909,Darkroom tray,Developer temp and time,Music and art,Studio,crazy,Weekly,Pocket,Wet / splash,3,5,4,5,7,3,4,6,46.7,7.0,25.99,64,7.3,10,19,68,11.5
-5635,8732,Art studio stool,Sitting hours,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5658,8707,Calligraphy nib,Letters,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5681,8699,Charcoal (crazy),Smudges on hands,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5683,8654,Clarinet ligature,Reed squeaks,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5732,8640,Drum pedal beater,Kicks per song,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5745,8655,Flute headjoint,Breaths,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5766,8657,Harmonica (blues),Bends,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5775,8705,Ink brush,Characters painted,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5776,8706,Inkstone,Grinds,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5779,8658,Kazoo (crazy),Hums,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5791,8698,Kneaded eraser (crazy),Shapes made from it,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5797,8708,Lettering guide,Lines,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5821,8673,Music stand (crazy),Pages turned,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5827,8674,Page turner clip,Turns,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5828,8691,Paint brush (fan),Trees painted,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5829,8690,Paint brush (fine),Strokes,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5830,8692,Palette knife,Mixes,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5838,8697,Pencil (2B),Sharpens,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6017,8701,Watercolor brush,Washes,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6045,1880,Accordion,Air pressure and note,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,8,45.3,7.5,26.99,62,3.5,8,36,69,7.4
-6091,8662,Bagpipe tenor pipe,Neighbors complaints,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6148,8686,Cassette tape (mixtape),Rewinds with a pencil,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6170,8715,Clay (sculpting),Moisture and crack risk,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6186,9838,Cowbell (crazy),More cowbell,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6217,8737,Film roll,Exposures left,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6249,9857,Glitter (crazy),Places found,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6261,9840,Guitar pick (crazy),Picks lost,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6280,8738,Instant photo,Develop countdown,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6406,8679,Recital program,Days to recital,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6427,8677,Sheet music folder,Pieces learned,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6497,8672,Triangle (crazy),Dings in the whole concert,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6510,8685,Vinyl record (favorite),Spins and scratch count,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6520,9855,Yarn ball (crazy),Cat attacks,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6540,1911,Drum throne,Practice hours,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,3,4,6,44.7,7.5,26.99,62,3.5,8,18,69,7.4
-6541,1908,Film canister,ISO and shots taken,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,6,7,3,4,6,44.7,5.5,19.99,63,4.1,8,22,63,10.0
-6548,1914,Music stand clip,Page turns,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,3,4,6,44.7,7.5,26.99,62,3.5,8,18,69,7.4
-6587,1876,Tambourine,Shake rhythm accuracy,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
-6641,8663,Accordion bellows,Squeezes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6646,9832,Air guitar (prop),Solos,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6669,8717,Armature wire,Bends,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6672,8729,Art portfolio case,Pieces inside,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6673,8733,Artist smock,Paint layers,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6680,9847,Ballet slipper (crazy),Pirouettes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6686,8660,Banjo head,Plucks and twang index,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6713,8684,Bell choir glove,Rings,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6741,8665,Bongo drum,Beats,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6756,8713,Brayer,Rolls,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6776,8687,CD (scratched),Skips,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6793,9841,Capo (crazy),Songs,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6808,8649,Cello endpin,Floor scratches,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6829,8720,Chisel (sculpture),Strikes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6832,8681,Choir robe,Concerts,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6842,9853,Clay pot (crazy),Pots,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6857,8728,Collage glue jar,Pieces glued,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6858,9851,Coloring book (adult),Pages,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6860,8688,Concert t-shirt,Shows attended in it,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6862,9844,Conductor baton (crazy),Downbeats,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6863,8680,Conductor podium,Downbeats,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6886,9850,Crayon (crazy),Drawings,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6895,8643,Cymbal stand,Crashes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6898,8736,Darkroom tray (crazy),Develop time,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6917,8666,Djembe,Drum circle minutes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6926,9839,Drum stick (crazy),Taps on the desk,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6933,8695,Easel (crazy),Masterpieces in progress,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6977,8700,Fixative spray can,Sprays left,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7011,8730,Gallery wall hook,Days on display,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7046,8724,Glaze bucket,Stir date,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7048,9856,Glue gun stick (crazy),Sticks,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7057,8704,Gouache tube,Squeezes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7068,8637,Guitar case latch,Gigs played,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7085,8650,Harp string (red C),Plucks,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7117,8682,Hymn board,Hymn numbers,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7133,8671,Jug (jug band),Toots,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7142,9833,Kazoo (orchestra),Concerts,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7153,8725,Kiln cone,Cone bent check,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7163,9854,Knitting needle (crazy),Stitches,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7197,8712,Linocut block,Prints,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7218,8661,Mandolin case,Gigs,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7219,8735,Mannequin (drawing),Poses,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7222,9837,Maracas (crazy),Shakes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7224,8719,Marble block,Chips removed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7227,8703,Masking fluid jar,Days open,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7244,9831,Mixtape (crazy),Plays,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7246,8734,Model stand,Poses held,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7255,8727,Mosaic tile,Pieces placed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7265,9843,Music stand (orchestra),Pages,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7284,9845,Opera glasses,Arias,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7286,8683,Organ pedal,Pedal notes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7287,9858,Origami (crazy),Folds,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7294,9849,Paint brush (crazy),Strokes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7296,9852,Paint-by-number (crazy),Numbers filled,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7350,8739,Photo booth strip,Faces made,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7351,8646,Piano pitch fork,Tunings checked,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7355,8731,Picture frame (art),Days on the wall,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7374,8718,Plaster bag,Pour set time,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7407,8723,Pottery (bisque),Days to glaze,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7411,8714,Printing press handle,Prints pulled,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7435,8667,Rain stick (music),Rains,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7443,9834,Recorder (crazy),Squeaks,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7485,8711,Screen printing squeegee,Pulls,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7487,8716,Sculpting tool,Strokes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7493,8668,Shaker egg,Shakes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7497,9842,Sheet music (crazy),Notes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7529,8642,Snare wire,Buzz level,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7558,8670,Spoons (instrument),Clacks,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7559,8709,Spray can (graffiti),Psi left,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7562,8726,Stained glass cutter,Cuts,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7564,9860,Stamp (crazy),Stamps,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7568,8710,Stencil,Uses,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7569,9859,Stencil (crazy),Uses,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7595,9836,Tambourine (crazy),Shakes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7596,9848,Tap shoe (crazy),Taps,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7605,9846,Theater ticket (crazy),Shows,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7658,9835,Triangle (orchestra),Dings,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7669,8676,Tuning fork (A440),Strikes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7676,8659,Ukulele strap,Songs on the beach,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7696,8669,Washboard (instrument),Scrapes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7715,8722,Whittling knife (crazy),Shavings,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7732,8721,Wood carving (in progress),Hours carved,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7740,8664,Xylophone mallet,Notes hit,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7772,1889,Sketch pencil,Pencil hardness and length,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
-7801,1900,Calligraphy pen,Ink left and stroke angle,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
-7806,1915,Choir folder,Next song and page,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
-7814,1894,Glaze jar,Glaze color fired vs raw,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
-7815,1910,Guitar strap,Gig time and weight on shoulder,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
-7833,1898,Sewing bobbin,Thread left,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
-7842,1892,Watercolor palette,Wells drying status,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
-7953,1881,Bagpipe bag,Air pressure and neighbor annoyance meter,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,1,5,3,6,9,1,4,8,42.2,8.0,29.99,64,4.1,9,36,80,3.3
-8067,1916,Concert program,Song now playing,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,6,41.6,5.5,19.99,63,4.1,8,22,75,10.0
-8084,1901,Ink bottle,Ink left,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
-8093,1905,Model paint pot,Paint age,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,6,41.6,5.5,19.99,63,4.1,8,22,63,10.0
-8099,1906,Photo album page,Year of the photo,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
-9876,1878,Maracas,Shake tempo,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
-9880,1877,Triangle (instrument),Dings per song,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
-9938,1888,Mixtape case,Track list and runtime,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,4,6,34.9,6.0,20.99,61,4.7,9,22,64,4.8
-9953,1890,Charcoal stick,Length left,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
-9966,1891,Kneaded eraser,Shape memory lol,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
-9983,1902,Stamp pad,Ink wetness,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
-9989,1917,Vinyl record label,Plays count,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,6,33.8,6.0,20.99,61,4.7,9,22,70,4.8
-9990,1904,Whittling block,Shavings removed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+1316,8636,Guitar tuning peg,Cents of drift on this string since it was last tuned,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,3,6,5,8,5,3,4,9,61.6,5.0,19.99,66,3.6,7,11,61,15.0
+1610,8678,Music practice log,Minutes practiced per day this week and pieces worked on,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,3,5,5,8,5,3,4,9,60.2,5.0,19.99,66,3.6,7,11,56,15.0
+1611,8645,Piano lid,Minutes played today against the daily goal,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,3,5,5,8,5,3,4,9,60.2,5.0,19.99,66,3.6,7,11,56,15.0
+1706,1886,Sheet music page,Current bar number and a page-turn cue,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,4,6,4,6,8,4,5,8,59.6,7.5,28.99,65,3.5,8,18,79,13.8
+1709,1879,Ukulele,Pitch of each string against standard tuning,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,4,6,4,6,8,4,5,8,59.6,7.5,28.99,65,3.5,8,18,79,13.8
+1781,1873,Guitar string pack,Date the current set was fitted and hours played on it,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,4,6,5,6,8,4,5,8,59.1,7.0,26.99,65,3.0,7,36,79,14.8
+1783,1895,Manual knitting row counter,Rows completed and stitches per row for this pattern,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,4,6,5,7,6,4,5,5,59.1,7.0,27.99,66,3.0,7,18,67,14.3
+2265,8653,Saxophone reed,Hours played on this reed and its place in the rotation,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2272,8647,Violin bow,Days since rosin was applied and hours played since rehair,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2559,8641,Cowbell,Strikes per minute against the tempo,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2601,8694,Stretched canvas,Canvas tension and humidity,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2757,1912,Piano bench,Minutes practiced today and seat height setting,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,4,5,8,55.6,7.5,27.99,64,3.5,8,18,74,10.7
+2961,8638,Bass string,Weeks since the strings were changed and hours played,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+2978,8689,Concert earplugs,Sound level outside and hours of safe exposure left,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3378,1884,Recorder,Note being played and whether it is in tune,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,3,4,8,53.3,7.5,27.99,64,3.5,8,18,80,10.7
+3588,1896,Cross-stitch hoop,Stitches completed in percent of the pattern,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3604,1872,Paint tube,Paint remaining in the tube and pigment code,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3788,1887,Conductor baton,Tempo conducted in beats per minute,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
+3790,1874,Drum head,Head tension at each lug and hits since tuning,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
+3792,1883,Flute,Note being played and cents sharp or flat,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
+3813,1885,Trumpet mouthpiece,Minutes practiced today and a rest prompt,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,3,4,8,51.3,7.5,27.99,64,3.5,8,18,74,10.7
+4038,1882,Harp,Pitch of each string in cents from true,Music and art,Studio,crazy,Weekly,Large,Dry indoor,3,5,4,5,7,4,4,8,50.4,11.5,41.99,63,3.5,8,72,68,7.1
+4047,1893,Spray paint can,Paint remaining and nozzle clear or clogged,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,8,4,4,8,50.4,7.5,27.99,64,3.5,8,36,74,10.7
+4076,1899,Rotary cutter,Cuts since the blade was changed and guard closed or open,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,7,5,5,6,50.0,5.5,19.99,63,4.1,8,22,68,15.0
+4106,1907,Film camera (mechanical),Frames remaining on the roll and film speed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,7,3,5,6,49.8,5.5,20.99,65,4.1,8,22,68,14.3
+4605,1913,Metronome weight,Tempo at the weight's position in beats per minute,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,3,5,4,49.1,7.5,27.99,64,3.5,8,18,74,10.7
+4657,1903,Woodcarving knife,Edge sharpness and strokes since stropping,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,5,7,5,4,6,48.9,5.5,19.99,63,4.1,8,22,68,15.0
+4784,1897,Quilting ruler,Cut length under the edge in millimeters or inches,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,7,3,4,6,48.7,5.5,20.99,65,4.1,8,22,68,14.3
+5305,1875,Cymbal,Strikes and peak sound level,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,3,4,8,47.3,7.5,26.99,62,3.5,8,18,75,7.4
+5371,8639,Drumstick pair,Strokes on this pair and crack detected,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5415,8702,Painting water jar,Water turbidity and a change-water prompt,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5421,8675,Pendulum metronome,Beats per minute measured against the setting,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5423,8644,Piano tuning log card,Date last tuned and pitch of A4,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5424,8635,Pick holder strip,Picks on the strip and the gauge of each,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5427,8696,Pocket sketchbook,Pages used and the date of the last sketch,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5443,8656,School recorder,Piece being practiced and minutes played,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5461,8693,Stay-wet palette,Sponge moisture and hours the paint has been out,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5475,8652,Trombone slide,Slide position number and days since oiling,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5476,8651,Trumpet valve,Days since the valves were oiled,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5481,8648,Violin chin rest,Minutes practiced today and chin rest height,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5503,1909,Darkroom tray,Developer temperature and seconds remaining in the tray,Music and art,Studio,crazy,Weekly,Pocket,Wet / splash,3,5,4,5,7,3,4,6,46.7,7.0,25.99,64,7.3,10,19,68,11.5
+5636,8732,Art studio stool,Hours seated today and seat height setting,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5646,8657,Blues harmonica,Key of the harp and the note being bent,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5656,8707,Calligraphy nib,Nib size and ink flow dry or wet,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5669,8699,Charcoal stick holder,Stick length remaining and grade,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5672,8654,Clarinet ligature,Ligature tension and reed position,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5709,8697,Drawing pencil,"Grade, length remaining and point sharp or blunt",Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5714,8640,Drum pedal beater,Beats per minute of the kick pattern,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5722,8691,Fan paint brush,Bristle spread and minutes since loading,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5732,8690,Fine paint brush,Tip condition and minutes since washing,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5735,8655,Flute headjoint,Minutes played and moisture in the headjoint,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5736,8673,Folding music stand,Desk angle and height setting,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5770,8705,Ink brush,Brush moisture and strokes this session,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5771,8706,Inkstone,Ink ground in milliliters and grinding minutes,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5798,8708,Lettering guide,Line spacing set in millimeters and lines ruled,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5815,8658,Membrane kazoo,Pitch hummed and membrane intact or torn,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5837,8674,Page turner clip,Page number held and turns this piece,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5839,8692,Palette knife,Mixes made and blade cleaned or not,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5864,8698,Putty eraser case,Graphite load in the eraser and a replace indicator,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6016,8701,Watercolor brush,Water load in the brush and washes laid,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6045,1880,Accordion,Bellows pressure and the note sounding,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,8,45.3,7.5,26.99,62,3.5,8,36,69,7.4
+6076,9838,Agogo bell,Strikes per minute and which bell was struck,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6089,8662,Bagpipe tenor pipe,Pitch of the drone in cents from true,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6132,8686,Cassette tape (mixtape),Side and minutes of tape remaining,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6201,8737,Film roll,Exposures taken and the date the roll was loaded,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6233,9857,Glitter shaker,Grams remaining and lid closed or open,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6249,9840,Guitar pick,Pick thickness and edge wear,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6275,8738,Instant photo,Seconds until the image has developed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6331,8672,Orchestral triangle,Bar count until the next entry,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6388,8679,Recital program,Days until the recital and the performer's slot,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6389,8685,Record weight clamp,Clamp seated and record speed selected,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6413,8715,Sculpting clay,Clay moisture and crack risk,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6421,8677,Sheet music folder,Pieces in the folder and those learned,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6520,9855,Yarn cake holder,Yarn feeding freely or tangled and meters used,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6540,1911,Drum throne,Hours seated at the kit this week,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,3,4,6,44.7,7.5,26.99,62,3.5,8,18,69,7.4
+6541,1908,Film canister,Film speed and shots taken,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,6,7,3,4,6,44.7,5.5,19.99,63,4.1,8,22,63,10.0
+6548,1914,Music stand clip,Page held and turns this session,Music and art,Studio,crazy,Daily,Handheld,Dry indoor,2,4,4,5,8,3,4,6,44.7,7.5,26.99,62,3.5,8,18,69,7.4
+6587,1876,Tambourine,Shakes per minute against the tempo,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
+6640,8676,A440 tuning fork,Strikes and cents from 440 hertz,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6641,8663,Accordion bellows,Bellows pressure and direction changes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6643,9851,Adult coloring book,Pages completed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6671,8717,Armature wire,Wire remaining on the coil,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6673,8731,Art frame label,"Title, artist and days on the wall",Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6674,8729,Art portfolio case,Pieces inside and their sizes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6675,8709,Art spray can,Paint remaining and cap color,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6676,9860,Art stamp block,Impressions and ink coverage,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6679,8733,Artist smock,Days since washing and paint wet or dry on it,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6693,8671,Band jug,Pitch blown and volume of water inside for tuning,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6694,8660,Banjo head,Head tension and tuning of each string,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6713,8684,Bell choir glove,Bells rung this piece,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6726,8723,Bisque shelf tag,Piece owner and days waiting for glaze,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6741,8665,Bongo drum,Beats per minute,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6754,8713,Brayer,Passes rolled and ink on the roller,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6772,8687,CD jewel case,Disc present and track listing,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6796,8649,Cello endpin,Endpin length set and floor grip,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6810,8681,Choir robe,Performances worn and date last cleaned,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6833,8728,Collage glue jar,Glue remaining and lid on or off,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6841,8688,Concert t-shirt,"Tour, city and date of the show",Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6842,8680,Conductor podium,Bar number and rehearsal mark,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6890,8643,Cymbal stand,Stand height and wing nut tight or loose,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6900,9834,Descant recorder case,Parts present and cleaning rod in place,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6919,8666,Djembe,Minutes played in the circle,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6929,8735,Drawing mannequin,Pose number and joint angles,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6950,9837,Egg shaker pair,Shakes this bar and the pattern to play,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6981,8700,Fixative spray can,Sprays remaining and a ventilation reminder,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6999,9858,Folding paper block,Sheets remaining and sheet size,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7022,8730,Gallery wall hook,Days the piece has hung and load on the hook,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7056,8724,Glaze bucket,Date last stirred and glaze density,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7059,9856,Glue stick pack,Sticks remaining by diameter,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7064,8704,Gouache tube,Paint remaining in the tube and cap sealed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7070,8637,Guitar case latch,Latches closed or open before lifting,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7089,8650,Harp string (red C),Pitch of the red C string in cents from true,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7096,9836,Headless tambourine,Jingles intact and shakes this song,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7119,8682,Hymn board,Hymn numbers for today's service,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7135,9850,Jumbo crayon,Length remaining,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7150,8725,Kiln cone,"Cone bent or standing, as firing temperature reached",Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7157,9854,Knitting needle,Needle size and stitches on it,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7175,9842,Lead sheet,"Key, tempo and bars in the tune",Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7180,9859,Lettering stencil,Letter height and letters used,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7188,8712,Linocut block,Prints pulled from this block,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7209,8661,Mandolin case,Case latched and humidity inside,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7210,8719,Marble block,Material removed by weight,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7214,8703,Masking fluid jar,Days since opening and fluid still liquid or gummy,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7233,8734,Model stand,Minutes the pose has been held and minutes to the break,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7241,8727,Mosaic tile,Tiles placed out of the design,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7252,8670,Musical spoons,Beats per minute played,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7268,8667,Ocean drum,Tilt angle and seconds of sound,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7270,9845,Opera glasses,Magnification and seat row,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7273,9843,Orchestra folder,Pieces in program order and the one open,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7274,8683,Organ pedal,Pedal note sounding,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7282,9852,Paint-by-number kit,Paint pots remaining and colors dried out,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7331,8739,Photo booth strip,"Date, place and frames on the strip",Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7345,8718,Plaster bag,Minutes until the pour sets,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7360,9847,Pointe shoe ribbon,Ribbon tied and tension at the ankle,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7381,9853,Pottery wheel bat,Pieces thrown on this bat today,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7384,9839,Practice pad,Strokes per minute and minutes practiced,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7390,8736,Print washing tray,Minutes washing and water changes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7391,8714,Printing press handle,Prints pulled and pressure setting,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7426,9844,Rehearsal baton case,Baton in the case or out,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7455,9849,Round paint brush,Brush size and bristles splayed or true,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7475,8711,Screen printing squeegee,Pulls this run and blade edge wear,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7477,8716,Sculpting tool,Tool shape selected and strokes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7478,8720,Sculpture chisel,Strikes and edge sharpness,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7491,8668,Shaker egg,Shakes per bar,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7522,9833,Slide whistle,Slide position and the note it gives,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7531,8642,Snare wire,Snare tension and strands broken,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7565,9841,Spring capo,Fret clamped and spring tension,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7572,9832,Stage prop tag,"Prop name, scene and returned to the table or not",Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7575,8726,Stained glass cutter,Cuts made and wheel oil remaining,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7578,8710,Stencil,Uses and edges clean or clogged,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7603,8695,Tabletop easel,Canvas angle and height,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7610,9848,Tap plate screw set,Screws tight on each plate,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7612,9831,Tape storage box,Track list and total minutes,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7615,9846,Theater ticket,"Seat, curtain time and minutes until it",Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7664,9835,Triangle beater,Strikes this piece and dynamics marked,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7674,8646,Tuning fork,Pitch in hertz and seconds of ring,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7680,8659,Ukulele strap,Strap locked at both ends and instrument weight,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7700,8669,Washboard (instrument),Scrapes per bar,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7717,8722,Whittling knife,Edge sharpness and blade locked or free,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7732,8721,Wood carving (in progress),Hours carved and the next step,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7738,8664,Xylophone mallet,Notes struck and mallet hardness,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7772,1889,Sketch pencil,Hardness grade and length remaining,Music and art,Studio,crazy,Daily,Pocket,Dry indoor,2,4,4,5,8,2,4,6,43.6,5.5,19.99,63,4.1,8,11,69,10.0
+7801,1900,Calligraphy pen,Ink remaining and nib angle,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
+7806,1915,Choir folder,Next song and its page,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
+7814,1894,Glaze jar,Glaze color raw and after firing,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
+7815,1910,Guitar strap,Minutes worn and weight on the shoulder,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
+7833,1898,Sewing bobbin,Thread remaining on the bobbin,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,3,4,6,42.7,5.5,19.99,63,4.1,8,22,63,10.0
+7842,1892,Watercolor palette,Wells wet or dried,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
+7953,1881,Bagpipe bag,Bag air pressure and steadiness of tone,Music and art,Studio,crazy,Weekly,Handheld,Dry indoor,1,5,3,6,9,1,4,8,42.2,8.0,29.99,64,4.1,9,36,80,3.3
+8067,1916,Concert program,Piece now playing and minutes to intermission,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,6,41.6,5.5,19.99,63,4.1,8,22,75,10.0
+8084,1901,Ink bottle,Milliliters of ink left and color name,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+8093,1905,Model paint pot,Color code and months since opening,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,7,2,4,6,41.6,5.5,19.99,63,4.1,8,22,63,10.0
+8099,1906,Photo album page,Year and place of the photos on the page,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,2,4,6,41.6,5.5,19.99,63,4.1,8,22,69,10.0
+9876,1878,Maracas,Shake tempo in beats per minute,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
+9881,1877,Triangle (instrument),Strikes this piece and ring time,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,1,3,8,37.8,6.0,20.99,61,4.7,9,22,75,4.8
+9938,1888,Mixtape case,Track list and total runtime,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,4,6,34.9,6.0,20.99,61,4.7,9,22,64,4.8
+9953,1890,Charcoal stick,Length left and hardness,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9966,1891,Kneaded eraser,Eraser mass left and date last cleaned,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9983,1902,Stamp pad,Ink wetness and color,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+9989,1917,Vinyl record label,Plays of this record and speed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,9,1,3,6,33.8,6.0,20.99,61,4.7,9,22,70,4.8
+9990,1904,Whittling block,Grams of wood removed,Music and art,Studio,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8

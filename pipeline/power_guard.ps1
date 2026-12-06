@@ -17,18 +17,37 @@ $cfg = Get-Content (Join-Path $root "config.yaml") -Raw
 if ($cfg -match "(?m)^\s*power_cap_w:\s*(\d+)") { $cap = [int]$Matches[1] }
 function SetLimit($w, $why) {
     & $smi -pl $w | Out-Null
+    if ($LASTEXITCODE -ne 0) {
+        Log "power limit $w W FAILED (rc=$LASTEXITCODE, $why)"
+        return $false
+    }
     Log "power limit $w W ($why)"
     $j = '{"limit":' + $w + ',"cap":' + $cap + ',"default":' + $def + ',"state":"' + $why + '","t":"' + (Get-Date -Format o) + '"}'
-    Set-Content -Path (Join-Path $out "power_guard.json") -Value $j
+    $dst = Join-Path $out "power_guard.json"
+    $tmp = "$dst.$PID.tmp"
+    Set-Content -Path $tmp -Value $j -Encoding Ascii
+    Move-Item -Path $tmp -Destination $dst -Force
+    return $true
 }
 function RunAlive {
     $lock = Join-Path $out "run.lock"
     if (-not (Test-Path $lock)) { return $false }
     $p = 0
     if (-not [int]::TryParse(((Get-Content $lock -TotalCount 1) + "").Trim(), [ref]$p)) { return $false }
-    return [bool](Get-Process -Id $p -ErrorAction SilentlyContinue)
+    $proc = Get-Process -Id $p -ErrorAction SilentlyContinue
+    if (-not $proc) { return $false }
+    return ($proc.ProcessName -like "python*")
 }
-if ($Off -or $def -le 0) { if ($def -gt 0) { SetLimit $def "off" }; exit }
+if ($Off -or $def -le 0) {
+    if ($def -gt 0) {
+        if ($Off -and (RunAlive) -and -not (Test-Path (Join-Path $out "power_guard.stop"))) {
+            Log "skip off: a run is active"
+            exit
+        }
+        SetLimit $def "off" | Out-Null
+    }
+    exit
+}
 if ($cap -le 0 -or $cap -ge $def) { SetLimit $def "no cap configured"; exit }
 if (-not (RunAlive)) { SetLimit $def "no run"; exit }
 $stop = Join-Path $out "power_guard.stop"

@@ -1,296 +1,296 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-40,35,Dumbbell,"Rep counter, set timer and weight label",Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,7,8,7,8,6,6,6,7,80.9,4.0,16.99,68,2.5,4,11,77,41.2
-250,3067,Barbell collar,Lock status and weight on bar,Fitness and sports,Gym,original,Many times a day,Pocket,Worn / skin,6,7,7,7,6,5,4,6,72.2,5.0,20.99,68,4.1,5,5,72,28.6
-256,171,Kettlebell,Swing counter and power output,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,6,7,72.2,4.5,18.99,68,3.1,6,11,72,31.6
-258,172,Pull-up bar,Rep counter and personal record,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,6,7,6,7,7,5,6,7,72.2,6.5,26.99,67,2.5,6,18,78,22.2
-284,187,Jump rope,Jump count and calories,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,6,7,7,8,6,6,6,3,71.6,4.0,16.99,68,2.5,4,11,72,35.3
-287,3175,Football helmet,Hits taken and concussion check prompt,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,7,8,5,6,5,8,6,5,71.3,8.0,32.99,67,4.6,8,32,71,21.2
-311,3138,Running shoes,Miles and replace at 400,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,16,72,20.7
-327,204,Yoga mat,Pose timer and balance pressure map,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,6,7,6,7,6,5,6,6,70.9,6.5,26.99,67,2.5,6,18,72,22.2
-349,218,Barbell,"Bar path, rep count and velocity",Fitness and sports,Gym,original,Daily,Large,Dry indoor,6,7,6,6,6,5,6,7,70.2,10.5,41.99,66,2.5,6,36,72,14.3
-375,231,Life jacket,Water entry alert and time in water,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,6,7,5,6,6,9,6,6,69.8,8.5,33.99,66,6.2,9,32,72,17.7
-426,258,Water canteen,Water left and treatment timer,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,6,7,6,6,69.1,9.0,35.99,66,5.7,8,29,72,16.7
-468,270,Carabiner,Load and lock status,Fitness and sports,Gym,original,Weekly,Pocket,Outdoor / UV,6,7,5,6,7,8,6,6,68.7,7.5,29.99,66,6.8,9,17,78,20.0
-472,272,Mouth guard,Impact count and concussion alert,Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,6,7,5,6,7,8,6,6,68.7,5.0,19.99,66,3.6,7,22,78,30.0
-474,273,Tent,"Inside temp, CO and wind warning",Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,6,7,5,6,6,8,6,6,68.7,13.5,53.99,66,6.2,9,58,72,11.1
-498,6798,Running log book,Weekly miles vs plan,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,7.0,28.99,67,6.2,8,9,72,20.7
-507,6799,Training plan card,Today's workout,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,7.0,28.99,67,6.2,8,9,72,20.7
-513,3108,Workout log clipboard,"Sets, reps and personal records",Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,6,7,6,7,6,5,5,5,68.4,5.5,22.99,68,4.7,7,10,72,26.1
-515,277,Basketball,Shot count and arc,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,6,7,6,7,6,5,6,4,68.2,6.5,26.99,67,2.5,6,18,72,22.2
-627,6833,Pool fence gate (crazy),Latched check,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,6,7,5,6,5,7,5,5,67.1,8.5,33.99,66,6.2,9,16,66,17.7
-647,315,Punching bag,"Punch force, count and combos",Fitness and sports,Gym,original,Weekly,Large,Dry indoor,6,7,6,6,6,5,6,6,66.9,10.5,41.99,66,2.5,6,72,72,14.3
-765,351,Protein shaker bottle,Protein total and shake timer,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,5,6,6,7,7,4,6,6,65.8,6.5,25.99,66,2.5,6,18,73,19.2
-767,353,Resistance band,Stretch tension and reps,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,5,6,6,7,7,4,6,6,65.8,4.5,17.99,66,3.1,6,11,73,27.8
-768,354,Weight plate,Total loaded on the bar,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,5,6,6,7,6,4,6,6,65.8,6.5,25.99,66,2.5,6,18,67,19.2
-772,357,Baseball bat,Swing speed and contact point,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,5,6,5,65.6,6.5,25.99,66,2.5,6,36,78,23.1
-787,360,Fishing rod,"Line tension, catch log, bite alert",Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,6,5,6,5,65.6,9.0,35.99,66,5.7,8,29,72,16.7
-804,362,Boxing gloves,Punch count and force,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,7,6,6,7,5,6,7,65.6,6.5,25.99,66,2.5,6,36,78,19.2
-849,3132,Climbing harness,Falls caught and retire date,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,6,7,5,6,5,7,5,5,65.1,8.0,31.99,66,4.6,8,32,66,18.8
-859,6847,Pool drain cover,Inspection date,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,6,7,5,6,5,7,5,5,65.1,6.5,25.99,66,6.8,9,19,66,23.1
-863,3191,Ski bindings,DIN setting and check date,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,6,7,5,6,5,7,5,5,65.1,8.0,31.99,66,4.6,8,25,66,18.8
-876,374,Swim goggles,Lap count and pace,Fitness and sports,Gym,original,Daily,Pocket,Wet / splash,6,7,6,6,7,5,6,3,64.9,6.0,23.99,66,6.2,8,10,78,25.0
-922,3180,Pitching rubber,Pitch count and rest-day rule,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,32,66,20.0
-930,3107,Gym membership card,Visits this month and cost per visit,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,5,6,6,7,6,5,5,5,64.4,5.5,21.99,66,4.7,7,10,67,22.7
-945,395,Golf club,Swing speed and face angle,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,6,7,6,6,6,5,6,4,64.2,6.5,25.99,66,2.5,6,36,72,23.1
-947,397,Tennis racket,Swing speed and sweet-spot hits,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,6,7,6,6,6,5,6,4,64.2,6.5,25.99,66,2.5,6,36,72,23.1
-979,3112,Jump rope handle,Jumps and double-under streak,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,5,6,7,7,5,4,4,5,63.8,5.0,19.99,66,4.1,5,10,61,25.0
-980,3211,Kids sports bag,Gear checklist before practice,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,7,7,5,4,4,5,63.8,7.0,27.99,66,3.5,5,16,61,17.9
-989,415,Weight bench,Rest timer and set log,Fitness and sports,Gym,original,Daily,Large,Dry indoor,5,6,6,6,6,4,6,6,63.8,10.5,39.99,65,2.5,6,36,67,12.5
-1144,3068,Bench press bar hook,Bar racked check and spotter needed signal,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,6,5,6,4,5,62.4,7.5,28.99,65,4.1,7,16,61,17.2
-1211,3070,Adjustable dumbbell dial,Weight selected and reps,Fitness and sports,Gym,original,Many times a day,Pocket,Worn / skin,5,6,6,6,5,4,4,5,62.2,5.5,20.99,65,4.7,7,5,61,23.8
-1215,3170,Basketball hoop rim,Shots made and streak,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
-1224,3105,Gym water jug,Water drunk during workout,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
-1231,3121,Martial arts belt,Classes toward next rank,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
-1233,3126,Meditation cushion,Sit minutes and streak,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,5,6,6,7,5,4,4,5,62.2,5.5,21.99,66,4.7,7,10,61,22.7
-1238,3086,Push-up handles,Reps and form tempo,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
-1390,6800,Pace band (paper),Splits for goal time,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,61.3,7.0,27.99,66,6.2,8,17,61,17.9
-1417,480,Sleeping bag,Temp rating vs current temp,Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,5,6,5,6,6,6,5,6,61.3,13.5,51.99,65,6.2,9,58,67,9.6
-1424,3163,Tennis string,Hours since strung and tension loss,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,6,5,4,5,5,61.3,7.5,28.99,65,4.1,7,16,61,17.2
-1483,6850,Hot tub cover lock,Locked check,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,5,6,5,6,5,6,4,5,60.9,6.5,24.99,65,6.8,9,10,61,20.0
-1541,498,Golf bag,Club distances and shot count,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,6,6,6,6,4,6,5,60.4,6.5,24.99,65,2.5,6,36,67,20.0
-1570,503,Soccer ball,Kick speed and touches,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,7,6,6,7,4,6,4,60.4,6.5,25.99,66,2.5,6,36,78,19.2
-1599,3082,Suspension trainer strap,Reps and angle,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,6,5,4,4,5,60.2,7.5,28.99,65,4.1,7,16,61,17.2
-1631,3185,Hockey helmet,Games and impact count,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,5,6,5,6,5,5,60.0,8.0,30.99,65,4.6,8,32,61,16.1
-1643,519,Trekking pole,"Elevation, distance and sunset countdown",Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,6,5,6,5,60.0,9.5,36.99,65,6.2,9,29,67,13.5
-1716,3181,Baseball pitch counter (clicker),Pitches this game,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,32,61,17.2
-1763,6827,pH test bottle,Last reading,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,5,6,6,6,5,5,4,5,59.3,8.0,30.99,65,5.7,8,32,61,16.1
-1773,544,Pickleball paddle,Rally count and shot speed,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,5,5,4,59.1,6.5,24.99,65,2.5,6,36,73,20.0
-1787,3133,Belay device,Falls caught,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,5,6,5,6,4,5,58.9,8.0,30.99,65,4.6,8,32,61,16.1
-1795,3161,Climbing rope bag,Rope uses and retire date,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,5,6,5,6,4,5,58.9,8.0,30.99,65,4.6,8,32,61,16.1
-1806,548,Football,Spiral quality and throw speed,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,7,5,6,7,4,6,4,58.9,7.0,27.99,66,3.0,7,36,78,17.9
-1811,6842,Lifeguard rescue tube,Rescues,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,6,4,5,58.9,6.5,24.99,65,6.8,9,19,61,20.0
-1816,6849,Pool chemical shed door,Locked check,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,6,4,5,58.9,6.5,24.99,65,6.8,9,19,61,20.0
-1874,3213,Coach clipboard,Lineup and subs timer,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,32,61,17.2
-1886,3130,Pointe shoes,Hours danced and dead-shoe warning,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,32,61,17.2
-1897,3114,Boxing speed bag,Hits per minute,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,16,56,13.8
-1932,3115,Heavy bag chain,Bag hits and round timer,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,16,56,13.8
-1973,3113,Weighted jump rope,Jumps and calories,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,4,5,6,7,5,4,4,5,58.2,5.5,20.99,65,4.7,7,10,56,19.1
-2062,576,Fishing bobber,Bite alert and water temp,Fitness and sports,Gym,original,Weekly,Pocket,Wet / splash,5,6,5,6,7,4,5,5,57.8,6.5,24.99,65,6.8,9,19,73,20.0
-2065,3158,Paddleboard,Distance and wind warning,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,5,6,5,6,5,5,4,5,57.8,8.5,32.99,65,6.2,9,32,61,15.2
-2090,580,Hiking compass,Bearing and waypoint distance,Fitness and sports,Gym,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,6,5,5,4,57.6,7.5,28.99,65,6.8,9,17,67,17.2
-2159,598,Gym bag,Workout streak and session timer,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,4,5,5,6,7,4,5,6,57.1,7.0,25.99,64,3.0,7,18,68,15.4
-2181,3078,Agility ladder,Footwork drill timer,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2186,3116,Focus mitts,Combos thrown,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2187,3096,Grip trainer,Squeezes and grip strength trend,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2188,3083,Gymnastic rings,Holds and rep count,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2189,3136,Hangboard,Hang time and rest,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2193,3077,Plyo box,Jumps and height,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2195,3075,Slam ball,Slams and rest timer,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2199,3076,Wall ball,Reps and target hits,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
-2347,3069,Dumbbell rack,Pairs missing,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
-2364,6852,Golf scorecard holder,Score vs par,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,56.2,7.0,26.99,65,6.2,8,17,56,14.8
-2371,3109,Gym timer cube,"Interval set, rounds left",Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
-2436,6838,Pool swim lesson card,Skills passed,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,4,5,6,7,5,4,4,5,56.2,6.0,22.99,65,6.2,8,19,56,17.4
-2448,3140,Race bib,Race countdown and goal pace,Fitness and sports,Gym,original,Weekly,Pocket,Worn / skin,4,5,6,7,5,4,4,5,56.2,5.5,20.99,65,4.7,7,19,56,19.1
-2456,6794,Running belt bottle,Water left,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
-2457,6806,Running vest (hydration),Liters left,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
-2479,3218,Sports bottle squeeze,Water drunk,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
-2491,617,Sweatband,Sweat loss and hydration need,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,4,5,5,5,6,5,5,6,56.2,6.0,21.99,63,5.2,8,10,62,18.2
-2495,3162,Tennis grip tape,Hours played and regrip time,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
-2533,621,Foam roller,Roll time per muscle,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,4,5,5,6,7,3,5,6,56.0,7.0,25.99,64,3.0,7,18,68,15.4
-2610,631,Surfboard,Wave count and speed,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,5,6,5,5,6,4,5,5,55.8,8.5,31.99,64,6.2,9,32,67,15.6
-2682,3119,Mouth guard case,Wears and replace date,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,5,4,5,55.8,8.0,29.99,64,4.6,8,16,56,13.3
-2695,6835,Pool depth marker,Depth here,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
-2697,6846,Pool steps rail,Slips prevented,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
-2738,638,Ski pole,"Speed, vertical and run count",Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,5,6,5,5,6,4,6,4,55.6,8.0,29.99,64,4.6,8,25,67,16.7
-2739,639,Snowboard,Speed and air time,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,5,6,5,5,6,4,6,4,55.6,8.0,29.99,64,4.6,8,25,67,16.7
-2765,6825,Chlorine bucket,Tabs left,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,5,4,5,55.3,8.0,29.99,64,5.7,8,32,56,13.3
-2799,651,Medicine ball,Throw force and reps,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,4,5,6,55.1,7.0,25.99,64,3.0,7,36,68,15.4
-2825,3134,Quickdraw,Falls held,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,6,4,5,54.9,8.0,29.99,64,4.6,8,32,56,13.3
-2848,663,Flip scoreboard,Score plus game clock,Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,5,6,5,5,6,3,5,5,54.7,13.5,50.99,64,6.2,9,58,67,9.8
-2851,3081,Battle rope anchor,Wave intervals and rest timer,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,7,5,4,4,5,54.7,8.0,29.99,64,4.6,8,32,56,13.3
-2861,666,Coach whistle,Interval timer,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,4,5,5,6,7,3,5,5,54.7,5.0,18.99,64,3.6,7,11,68,21.1
-2869,3088,Exercise ball,Balance minutes and pressure,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2877,3106,Gym locker padlock,Code and locked check,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,4,5,5,6,5,4,4,5,54.7,6.0,22.99,65,5.2,8,10,56,17.4
-2901,3139,Running hydration vest,Water left,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2903,3080,Sled push handle,Pushes and distance,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,7,5,4,4,5,54.7,8.0,29.99,64,4.6,8,32,56,13.3
-2905,3091,Stretch strap,Stretch hold timer,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-2916,3071,Weighted vest,Weight loaded and workout minutes,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
-3212,3177,Baseball helmet,Games and crack check,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,32,56,13.3
-3229,3151,Diving weights,Weight and dive count,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,6.2,9,32,56,12.5
-3288,6826,Pool shock bag,Shock dates,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,6.2,9,32,56,12.5
-3314,3154,Surf leash,Sessions and fray warning,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,6.2,9,32,56,12.5
-3479,3131,Climbing shoes,Sessions and rubber wear,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3487,3188,Figure skates,Hours and blade sharpness,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,25,56,13.3
-3493,3186,Hockey skates,Sharpen hours,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,25,56,13.3
-3526,3159,Rowing oar,Strokes and stroke rate,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,6.2,9,32,56,12.5
-3528,3214,Scorebook,Score and pitch counts,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3541,3212,Team water cooler lid,Water left during game,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3546,3169,Volleyball,Pressure and games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
-3635,3141,Race medal hanger,Medals and next race,Fitness and sports,Gym,original,Weekly,Pocket,Worn / skin,3,4,6,7,5,4,4,5,52.2,5.5,19.99,63,4.7,7,19,51,15.0
-3656,747,Kayak paddle,Stroke count and distance,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,5,6,4,5,5,51.8,8.5,30.99,63,6.2,9,32,62,12.9
-3666,3118,Headgear,Sparring rounds,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,5,4,5,51.8,8.0,28.99,63,4.6,8,16,51,10.3
-3674,6805,Reflective band (running),Night runs,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,51.8,9.5,33.99,62,6.2,9,14,51,8.8
-3714,3209,Fitness dice,Workout rolled,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,7,5,3,4,5,51.6,6.0,21.99,63,5.2,8,10,51,13.6
-3742,3084,Parallettes,Hold time,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,7,5,3,4,5,51.6,8.0,28.99,63,4.6,8,16,51,10.3
-3746,6828,"Pool thermometer (floating, crazy)",Swim-ready temp,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,3,4,5,7,5,3,4,5,51.6,8.5,30.99,63,6.2,9,16,51,9.7
-3765,3144,Step bead bracelet,Miles walked (beads slid),Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,7,5,3,4,5,51.6,6.0,21.99,63,5.2,8,10,51,13.6
-3775,3210,Workout card deck,Card drawn and reps,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,7,5,3,4,5,51.6,6.0,21.99,63,5.2,8,10,51,13.6
-3776,758,Bowling ball,Speed and rev rate,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,4,6,5,51.3,7.5,27.99,64,3.5,8,36,62,14.3
-3777,759,Hockey stick,Shot speed,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,4,6,5,51.3,7.5,27.99,64,3.5,8,36,62,14.3
-3884,3173,Soccer goal net,Goals scored,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,6,7,5,3,4,5,51.1,7.5,27.99,64,4.1,7,32,51,10.7
-3913,774,Ab wheel,Rep counter,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,3,5,4,6,7,3,4,6,50.7,5.5,20.99,65,4.1,8,11,68,14.3
-4051,788,Cornhole board,Score keeper,Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,4,5,5,6,7,2,5,4,50.2,13.5,49.99,64,6.2,9,58,68,8.0
-4078,795,Shin guards,Impact count,Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,5,5,6,50.0,5.5,19.99,63,4.1,8,22,68,15.0
-4081,798,Ping pong paddle,Spin and rally count,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,6,7,3,5,4,49.8,7.5,27.99,64,3.5,8,36,68,14.3
-4136,3087,Ab mat,Crunches,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4143,3072,Ankle weight,Reps and steps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4154,3089,Balance pad,Balance hold time,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4173,3110,Bike trainer skewer,Ride time,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4178,6813,Body glide stick,Chafe prevented,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4179,3157,Bodyboard,Waves caught,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,3,4,5,7,5,3,4,5,49.6,8.5,30.99,63,6.2,9,32,51,9.7
-4190,3090,Bosu-style dome,Balance hold and reps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4239,3205,Cornhole hole ring,Bags in,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
-4255,3085,Dip station,Reps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4281,6797,Finisher medal,Races finished,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,7.5,27.99,64,6.8,9,17,51,10.7
-4295,6808,Foam roller (runner),Roll minutes,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
-4302,6801,Gel flask,Gels left on the run,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4310,3104,Gym towel,Workouts since washed,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4313,3097,Hand gripper,Squeezes,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4335,3122,Kick shield,Kicks,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4347,3143,Lap counter ring,Laps,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
-4353,3102,Lifting shoes,Sessions and sole wear,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4354,3100,Lifting straps (gym),Sets used,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4362,3095,Loop band set,Band used and reps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4376,3092,Massage ball,Roll time per muscle,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4377,3093,Massage stick,Roll time,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4385,3094,Mini band,Reps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4418,3165,Pickleball,Games and crack warning,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4421,3127,Pilates ring,Squeezes,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4435,6795,Race bib belt,Race day countdown,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,7.5,27.99,64,6.8,9,17,51,10.7
-4453,6793,Running shorts pocket,Gel left,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4459,6802,Salt tab tube,Tabs left,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
-4460,3074,Sandbag (training),Fill weight and carries,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4489,3207,Spikeball net,Rallies,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
-4490,3111,Spin shoe cleat,Rides and cleat wear,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4505,3148,Swim fins,Laps and kick count,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4506,3145,Swim kickboard,Laps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4514,3164,Tennis ball hopper,Balls left,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4559,3124,Yoga wheel,Backbend holds,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
-4634,825,Climbing hold,Grip count and route timer,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,3,6,4,48.9,7.5,27.99,64,3.5,8,36,62,14.3
-4635,826,Ice skates,Speed and distance,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,4,5,4,5,6,4,5,4,48.9,8.5,30.99,63,5.2,9,25,62,12.9
-4636,827,Pool cue,Stroke speed and straightness,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,3,6,4,48.9,7.5,27.99,64,3.5,8,36,62,14.3
-4656,836,Weight lifting belt,Tightness and lift count,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,5,4,5,6,4,5,6,48.9,8.5,30.99,63,5.2,9,32,62,9.7
-4660,838,Frisbee,Throw distance and spin,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,4,5,4,6,8,2,5,4,48.7,10.0,36.99,64,6.8,10,29,74,10.8
-4688,3135,Crash pad,Falls landed,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,32,51,10.3
-4751,6810,Ice bath tub,Soak minutes,Fitness and sports,Track,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
-4838,844,Yoga block,Hold timer,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,3,5,4,5,7,3,4,6,48.7,5.5,19.99,63,4.1,8,11,68,15.0
-4893,6819,Aid station table,Water left,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
-4903,3171,Basketball pump needle,Pressure target,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-4945,3179,Catcher's mitt,Pitches caught,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-4977,3194,Cross-country skis,Kilometers and wax,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5035,6859,Golf club grip,Rounds and regrip time,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
-5036,3196,Golf glove,Rounds and wear,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5037,3197,Golf push cart,Holes walked,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
-5139,6871,Pin flag (green),Pin position today,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
-5170,3215,Referee whistle lanyard,Game clock reminder,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5208,3190,Ski boots,Days and buckle settings,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5214,3152,Snorkel mask,Dives and fog-free tip,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
-5218,3192,Snowboard bindings,Strap settings,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5219,3193,Snowshoes,Miles,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
-5221,3172,Soccer cleats,Games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
-5252,869,Tackle box,Lure inventory and fishing regulations,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,5,4,5,6,4,5,5,47.6,10.0,36.99,64,6.8,10,29,62,8.1
-5280,3153,Wetsuit,Dives and rinse reminder,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
-5291,6870,Yardage book,Hole yardages,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
-5313,3201,Disc golf disc,Throws and lost-disc phone number,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,4,3,3,4,47.1,9.5,34.99,63,6.2,9,29,44,8.6
-5317,3079,Speed parachute,Sprint drag sessions,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,7,4,3,3,4,47.1,8.0,28.99,63,4.6,8,32,44,10.3
-5501,876,Baseball glove,Catch count and ball speed,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,3,5,4,5,7,3,4,6,46.7,7.5,27.99,64,3.5,8,36,68,10.7
-5533,887,Kickboard,Lap count,Fitness and sports,Gym,original,Weekly,Pocket,Wet / splash,3,5,4,5,7,3,5,5,46.4,7.0,25.99,64,7.3,10,19,68,11.5
-5868,6803,Running hat (crazy),Sweaty miles,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,10.5,37.99,63,7.3,11,14,46,2.6
-6032,895,Tennis ball can,Pressure left in the balls,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,3,5,4,5,8,2,4,6,45.6,7.5,27.99,64,3.5,8,36,74,10.7
-7053,6860,Golf club head cover (crazy),Drives,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7054,6868,Golf glove (crazy),Rounds,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7055,6853,Golf pencil (crazy),Strokes logged,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7399,6845,Pool volleyball (crazy),Rallies,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-7896,6851,Hot tub cup holder,Drinks and soak time,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,2,3,4,7,4,2,3,4,42.4,7.0,24.99,62,7.3,10,10,39,8.0
-7916,6830,Pool lounger,Sun hours,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,7,4,2,3,4,42.4,9.0,31.99,62,6.8,10,16,39,6.3
-8001,3198,Golf ball retriever,Balls rescued,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
-8036,3195,Sledding saucer,Runs,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,2,3,5,7,4,2,3,4,42.0,8.0,27.99,61,4.6,8,25,39,7.1
-8148,6804,Arm sleeve (running),Cold miles,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
-8171,3128,Barre handle,Pulses and class time,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8210,3137,Bouldering brush,Holds brushed,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8262,6866,Chipping net,Chips in,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
-8301,3189,Curling stone,Throws and sweep calls,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,2,3,4,7,4,2,3,4,40.4,8.5,29.99,62,5.2,9,25,39,6.7
-8321,6855,Divot repair tool (crazy),Divots fixed,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
-8350,3098,Finger stretcher band,Reps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8388,6875,Golf trophy,Wins,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
-8392,3120,Groin cup,Wears,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8406,3117,Hand wraps,Sessions and wash,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8426,3203,Horseshoe stake,Ringers,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
-8480,3206,Ladder toss rung,Points,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
-8490,6843,Lifeguard stand umbrella,Shift time,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
-8491,3101,Lifting chalk block,Chalk left,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8586,6844,Pool chair float,Floats,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,7,4,2,3,4,40.4,7.0,24.99,62,7.3,10,19,39,8.0
-8588,6822,Pool skimmer net,Leaves skimmed,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,6.8,10,16,39,6.5
-8589,6841,Pool snack bar menu,Items left,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,7,4,2,3,4,40.4,7.0,24.99,62,7.3,10,19,39,8.0
-8590,6831,Pool towel bin,Towels clean,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,6.8,10,16,39,6.5
-8593,6832,Pool toy net,Toys stored,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,6.8,10,16,39,6.5
-8603,6865,Practice putting cup,Putts made,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
-8615,6821,Race shirt,Races,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
-8619,6864,Range ball bucket,Balls left,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
-8625,6811,Recovery socks (runner),Hours worn,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8633,6809,Roller ball (runner),Rolls,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8637,6792,Running shoe lace lock,Miles,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
-8677,3123,Sparring pads,Rounds,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8685,3217,Stadium seat cushion,Games attended,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,7,4,2,3,4,40.4,8.5,29.99,62,5.2,9,32,39,6.7
-8706,3150,Swim earplugs,Swims and ear-dry tip,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8707,3149,Swim nose clip,Swims,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8708,3147,Swim paddles,Laps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8709,3146,Swim pull buoy,Laps pulled,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8742,6814,Track lane cone,Laps,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
-8743,6807,Trail shoe gaiter,Miles,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
-8766,3103,Weightlifting gloves,Sessions,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8783,3073,Wrist weight,Reps,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8786,3125,Yoga bolster,Restorative minutes,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
-8904,1000,Chalk bag,Chalk left,Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,2,3,4,5,7,2,4,5,38.9,5.5,18.99,61,4.1,8,22,58,10.5
-8928,6818,Aid station cup,Cups handed out,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-8950,3168,Badminton racket,Games and string tension,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-8953,6854,Ball marker (golf),Putts,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-8954,6873,Ball washer handle,Balls washed,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-8967,3178,Batting gloves,At-bats,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-8996,6812,Blister pad (runner),Pads left,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9006,3202,Bocce pallino,Games,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9139,6874,Course rake (bunker),Bunkers raked,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9160,3129,Dance shoes,Classes,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9234,3184,Field hockey stick,Games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9240,6820,Finish line chute,Finishers,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9315,6861,Golf bag stand,Holes walked,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9316,6857,Golf ball bag,Balls left,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9317,6863,Golf cart key tag,Cart number,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9318,6862,Golf cart seat,Holes ridden,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9319,6869,Golf hat,Rounds,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9320,3200,Golf head cover,Driver swings,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9321,6867,Golf shoe spike,Rounds,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9322,6856,Golf tee bag,Tees left,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9323,6858,Golf towel,Clubs wiped,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9324,3199,Golf umbrella,Rounds,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9374,3187,Ice skate laces,Wears,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,25,39,6.9
-9405,3208,Kubb block,Games,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
-9409,3183,Lacrosse stick,Games and pocket depth,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9462,6817,Mile marker sign (race),Runners passed,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9486,3099,Neck harness,Reps and weight,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9572,6823,Pool brush,Walls brushed,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
-9573,6829,Pool cover drain,Water on cover,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
-9575,6839,Pool goggles bin,Pairs left,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
-9576,6824,Pool hose head,Floor cleaned,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
-9577,6837,Pool kickboard rack,Boards present,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
-9578,6836,Pool lane line reel,Lanes up,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
-9579,6848,Pool lint net,Debris,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
-9580,6840,Pool lost and found,Items found,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
-9581,6834,Pool rules sign,Rules,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
-9604,6796,Race safety pins,Pins left,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9605,3167,Racquetball,Games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9641,3160,Sailing gloves,Sailing hours,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9677,3176,Shoulder pads,Games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9679,3204,Shuffleboard puck,Games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9680,3216,Sideline chair,Games watched,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9686,3156,Skimboard,Rides,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9701,3174,Soccer cones,Drill set,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9703,3182,Softball,Games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9716,3166,Squash racket,Games,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9723,6816,Starting line paint,Starts,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9738,3155,Surf wax comb,Wax date,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9751,6872,Tee box marker,Tee color yardage,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9771,6815,Track spike bag,Spikes present,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
-9772,3142,Track spikes,Races and spike wear,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
-9856,1017,Medal,Event result and time,Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,2,3,4,5,6,1,4,5,37.8,5.5,18.99,61,4.1,8,22,52,10.5
+40,35,Dumbbell,"Reps and sets completed, rest timer and the weight of this dumbbell",Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,7,8,7,8,6,6,6,7,80.9,4.0,16.99,68,2.5,4,11,77,41.2
+250,3067,Barbell collar,Collar locked or loose and total plate weight loaded on that side,Fitness and sports,Gym,original,Many times a day,Pocket,Worn / skin,6,7,7,7,6,5,4,6,72.2,5.0,20.99,68,4.1,5,5,72,28.6
+256,171,Kettlebell,"Swings this set, total for the session and rest time between sets",Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,6,7,6,7,6,5,6,7,72.2,4.5,18.99,68,3.1,6,11,72,31.6
+258,172,Pull-up bar,"Reps this set, best set today and hang time",Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,6,7,6,7,7,5,6,7,72.2,6.5,26.99,67,2.5,6,18,78,22.2
+284,187,Jump rope,"Jumps this session, pace per minute and longest unbroken run",Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,6,7,7,8,6,6,6,3,71.6,4.0,16.99,68,2.5,4,11,72,35.3
+287,3175,Football helmet,Head impacts this game with peak force and a sit-out-for-evaluation flag,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,7,8,5,6,5,8,6,5,71.3,8.0,32.99,67,4.6,8,32,71,21.2
+311,3138,Road racing shoes,Miles raced in this pair and midsole rebound left in percent,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,6,7,7,7,6,5,5,6,71.3,7.0,28.99,67,3.5,5,16,72,20.7
+327,204,Yoga mat,Hold timer for the current pose and left-right weight balance,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,6,7,6,7,6,5,6,6,70.9,6.5,26.99,67,2.5,6,18,72,22.2
+349,218,Barbell,"Reps and bar speed per rep, with a slow-down flag near failure",Fitness and sports,Gym,original,Daily,Large,Dry indoor,6,7,6,6,6,5,6,7,70.2,10.5,41.99,66,2.5,6,36,72,14.3
+375,231,Life jacket,"Buckled and fitted check, with minutes in the water after immersion",Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,6,7,5,6,6,9,6,6,69.8,8.5,33.99,66,6.2,9,32,72,17.7
+426,258,Water canteen,Water left in milliliters and minutes remaining on the purification treatment,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,6,7,6,6,69.1,9.0,35.99,66,5.7,8,29,72,16.7
+468,270,Carabiner,Gate locked or open and the load on the carabiner in kilonewtons,Fitness and sports,Gym,original,Weekly,Pocket,Outdoor / UV,6,7,5,6,7,8,6,6,68.7,7.5,29.99,66,6.8,9,17,78,20.0
+472,272,Mouth guard,Impacts this session with force level and a remove-from-play flag,Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,6,7,5,6,7,8,6,6,68.7,5.0,19.99,66,3.6,7,22,78,30.0
+474,273,Tent,"Inside temperature, carbon monoxide level and wind speed at the ridge",Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,6,7,5,6,6,8,6,6,68.7,13.5,53.99,66,6.2,9,58,72,11.1
+498,6798,Running log book,Miles this week against the training plan and days to race day,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,7.0,28.99,67,6.2,8,9,72,20.7
+507,6799,Training plan card,Today's workout from the plan and the target for each set,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,6,7,6,7,6,5,5,5,68.4,7.0,28.99,67,6.2,8,9,72,20.7
+513,3108,Workout log clipboard,Sets and reps logged this session and personal records broken,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,6,7,6,7,6,5,5,5,68.4,5.5,22.99,68,4.7,7,10,72,26.1
+515,277,Basketball,"Shots taken, shots made and release arc angle",Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,6,7,6,7,6,5,6,4,68.2,6.5,26.99,67,2.5,6,18,72,22.2
+627,6833,Pool safety cover reel,Cover fully closed confirmation and date last opened,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,6,7,5,6,5,7,5,5,67.1,8.5,33.99,66,6.2,9,16,66,17.7
+647,315,Punching bag,"Punches this round, average force and round timer",Fitness and sports,Gym,original,Weekly,Large,Dry indoor,6,7,6,6,6,5,6,6,66.9,10.5,41.99,66,2.5,6,72,72,14.3
+765,351,Protein shaker bottle,Grams of protein mixed today and minutes since the shake was made,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,5,6,6,7,7,4,6,6,65.8,6.5,25.99,66,2.5,6,18,73,19.2
+767,353,Resistance band,Pull force in kilograms and repetitions in the current set,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,5,6,6,7,7,4,6,6,65.8,4.5,17.99,66,3.1,6,11,73,27.8
+768,354,Weight plate,"Total weight loaded on the bar, summed across all plates",Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,5,6,6,7,6,4,6,6,65.8,6.5,25.99,66,2.5,6,18,67,19.2
+772,357,Baseball bat,Swing speed and the point of contact along the barrel,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,6,7,6,6,7,5,6,5,65.6,6.5,25.99,66,2.5,6,36,78,23.1
+788,360,Fishing rod,Line tension in kilograms and a strike alert,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,6,7,6,6,6,5,6,5,65.6,9.0,35.99,66,5.7,8,29,72,16.7
+804,362,Boxing gloves,Punches thrown this round and peak impact force,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,7,6,6,7,5,6,7,65.6,6.5,25.99,66,2.5,6,36,78,19.2
+851,3132,Climbing harness,"Falls arrested, date of manufacture and the retirement date",Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,6,7,5,6,5,7,5,5,65.1,8.0,31.99,66,4.6,8,32,66,18.8
+859,6847,Pool drain cover,Date of the last inspection and the cover's expiry date,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,6,7,5,6,5,7,5,5,65.1,6.5,25.99,66,6.8,9,19,66,23.1
+864,3191,Ski bindings,Release setting on each binding and the date of the last shop test,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,6,7,5,6,5,7,5,5,65.1,8.0,31.99,66,4.6,8,25,66,18.8
+876,374,Swim goggles,"Laps completed and pace per 100 meters, shown in the lens corner",Fitness and sports,Gym,original,Daily,Pocket,Wet / splash,6,7,6,6,7,5,6,3,64.9,6.0,23.99,66,6.2,8,10,78,25.0
+922,3180,Pitching rubber,Pitches thrown this outing and rest days required by the age rule,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,6,7,6,6,5,6,4,5,64.4,7.5,29.99,66,4.1,7,32,66,20.0
+930,3107,Gym membership card,Visits this month and the resulting cost per visit,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,5,6,6,7,6,5,5,5,64.4,5.5,21.99,66,4.7,7,10,67,22.7
+945,395,Golf club,Clubhead speed and face angle at impact,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,6,7,6,6,6,5,6,4,64.2,6.5,25.99,66,2.5,6,36,72,23.1
+947,397,Tennis racket,Swing speed and share of hits on the sweet spot,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,6,7,6,6,6,5,6,4,64.2,6.5,25.99,66,2.5,6,36,72,23.1
+979,3112,Jump rope handle,Jumps this session and the longest unbroken streak,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,5,6,7,7,5,4,4,5,63.8,5.0,19.99,66,4.1,5,10,61,25.0
+980,3211,Kids sports bag,"Gear present before practice: cleats, shin guards, water bottle, mouthguard",Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,7,7,5,4,4,5,63.8,7.0,27.99,66,3.5,5,16,61,17.9
+989,415,Weight bench,Rest time between sets and sets completed,Fitness and sports,Gym,original,Daily,Large,Dry indoor,5,6,6,6,6,4,6,6,63.8,10.5,39.99,65,2.5,6,36,67,12.5
+1144,3068,Bench press bar hook,Bar racked on both hooks or not and the load on the bar,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,6,5,6,4,5,62.4,7.5,28.99,65,4.1,7,16,61,17.2
+1211,3070,Adjustable dumbbell dial,Weight selected and repetitions counted,Fitness and sports,Gym,original,Many times a day,Pocket,Worn / skin,5,6,6,6,5,4,4,5,62.2,5.5,20.99,65,4.7,7,5,61,23.8
+1215,3170,Basketball hoop rim,Shots made out of attempts and the current streak,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
+1225,3105,Gym water jug,Milliliters drunk during the workout against the target,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
+1231,3121,Martial arts belt,Classes attended toward the next rank and classes required,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
+1233,3126,Meditation cushion,Minutes sat today and consecutive days of practice,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,5,6,6,7,5,4,4,5,62.2,5.5,21.99,66,4.7,7,10,61,22.7
+1238,3086,Push-up handles,Repetitions and seconds per repetition,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,7,5,4,4,5,62.2,7.5,29.99,66,4.1,7,16,61,16.7
+1390,6800,Paper pace band,Target split for the current kilometer and time ahead or behind,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,5,6,6,7,5,5,4,5,61.3,7.0,27.99,66,6.2,8,17,61,17.9
+1414,480,Sleeping bag,Bag comfort rating against the temperature inside the tent now,Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,5,6,5,6,6,6,5,6,61.3,13.5,51.99,65,6.2,9,58,67,9.6
+1422,3163,Tennis string,Hours of play since stringing and tension lost,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,6,5,4,5,5,61.3,7.5,28.99,65,4.1,7,16,61,17.2
+1482,6850,Hot tub cover lock,Lock engaged or not and the time the cover was last opened,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,5,6,5,6,5,6,4,5,60.9,6.5,24.99,65,6.8,9,10,61,20.0
+1543,498,Golf bag,Clubs in the bag out of fourteen and the last club taken,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,6,6,6,6,4,6,5,60.4,6.5,24.99,65,2.5,6,36,67,20.0
+1569,503,Soccer ball,Kick speed and touches this session,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,7,6,6,7,4,6,4,60.4,6.5,25.99,66,2.5,6,36,78,19.2
+1598,3082,Suspension trainer strap,Body angle and repetitions in the set,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,5,6,6,6,5,4,4,5,60.2,7.5,28.99,65,4.1,7,16,61,17.2
+1629,3185,Hockey helmet,Games worn and impacts above the concussion-check threshold,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,5,6,5,6,5,5,60.0,8.0,30.99,65,4.6,8,32,61,16.1
+1642,519,Trekking pole,"Elevation, distance walked and minutes until sunset",Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,5,6,5,6,6,5,6,5,60.0,9.5,36.99,65,6.2,9,29,67,13.5
+1716,3181,Baseball pitch counter,Pitches by the current pitcher this game against the league limit,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,5,4,5,59.3,7.5,28.99,65,4.1,7,32,61,17.2
+1763,6827,pH test bottle,Last pool pH reading and the date it was taken,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,5,6,6,6,5,5,4,5,59.3,8.0,30.99,65,5.7,8,32,61,16.1
+1773,544,Pickleball paddle,Shots in the current rally and ball speed off the paddle,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,6,6,6,7,5,5,4,59.1,6.5,24.99,65,2.5,6,36,73,20.0
+1787,3133,Belay device,Falls caught and rope groove wear depth,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,5,6,5,6,4,5,58.9,8.0,30.99,65,4.6,8,32,61,16.1
+1795,3161,Climbing rope bag,"Days of use, falls held and the rope's retirement date",Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,5,6,5,6,4,5,58.9,8.0,30.99,65,4.6,8,32,61,16.1
+1804,548,Football,Throw speed and spin rate,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,5,7,5,6,7,4,6,4,58.9,7.0,27.99,66,3.0,7,36,78,17.9
+1811,6842,Lifeguard rescue tube,Tube on its hook or deployed and the last inspection date,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,6,4,5,58.9,6.5,24.99,65,6.8,9,19,61,20.0
+1816,6849,Pool chemical shed door,Locked or unlocked and temperature inside the shed,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,5,6,5,6,5,6,4,5,58.9,6.5,24.99,65,6.8,9,19,61,20.0
+1874,3213,Coach clipboard,Players on the field and minutes each has played,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,32,61,17.2
+1886,3130,Pointe shoes,Hours danced in this pair and shank stiffness remaining,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,5,6,6,6,5,4,4,5,58.2,7.5,28.99,65,4.1,7,32,61,17.2
+1897,3114,Boxing speed bag,Hits per minute and round time remaining,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,16,56,13.8
+1932,3115,Heavy bag chain,Strikes this round and peak force on the chain,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,7,5,4,4,5,58.2,7.5,28.99,65,4.1,7,16,56,13.8
+1973,3113,Weighted jump rope,Jumps this session and handle weight selected,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,4,5,6,7,5,4,4,5,58.2,5.5,20.99,65,4.7,7,10,56,19.1
+2062,576,Fishing bobber,Bite detected alert and water temperature at the float,Fitness and sports,Gym,original,Weekly,Pocket,Wet / splash,5,6,5,6,7,4,5,5,57.8,6.5,24.99,65,6.8,9,19,73,20.0
+2065,3158,Paddleboard,Distance paddled and wind speed with direction back to shore,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,5,6,5,6,5,5,4,5,57.8,8.5,32.99,65,6.2,9,32,61,15.2
+2090,580,Hiking compass,Bearing to the waypoint and distance remaining,Fitness and sports,Gym,original,Weekly,Pocket,Outdoor / UV,5,6,5,6,6,5,5,4,57.6,7.5,28.99,65,6.8,9,17,67,17.2
+2159,598,Gym bag,Sessions this week and minutes of the current one,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,4,5,5,6,7,4,5,6,57.1,7.0,25.99,64,3.0,7,18,68,15.4
+2181,3078,Agility ladder,Seconds for the last drill run and the best run today,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2186,3116,Focus mitts,Punches caught this round and combinations completed,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2187,3096,Grip trainer,Squeezes today and peak grip force in kilograms,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2188,3083,Gymnastic rings,Hold time in seconds and repetitions this set,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2189,3136,Hangboard,Hang seconds and rest seconds remaining,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2193,3077,Plyo box,Jumps this set and box height in use,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2195,3075,Slam ball,Slams this set and rest seconds remaining,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2199,3076,Wall ball,Repetitions and share that hit the target line,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,7,5,4,4,5,56.7,8.0,29.99,64,4.6,8,16,56,13.3
+2350,3069,Dumbbell rack,"Pairs missing from the rack, by weight",Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
+2366,6852,Golf scorecard holder,Strokes this round against par,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,4,5,6,7,5,4,4,5,56.2,7.0,26.99,65,6.2,8,17,56,14.8
+2373,3109,Gym timer cube,Interval seconds remaining and rounds left,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
+2388,6806,Hydration running vest,Liters remaining in the bladder,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2439,6838,Pool swim lesson card,Skills passed at this level and those remaining,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,4,5,6,7,5,4,4,5,56.2,6.0,22.99,65,6.2,8,19,56,17.4
+2451,3140,Race bib,Minutes until the start and goal pace per kilometer,Fitness and sports,Gym,original,Weekly,Pocket,Worn / skin,4,5,6,7,5,4,4,5,56.2,5.5,20.99,65,4.7,7,19,56,19.1
+2460,6794,Running belt bottle,Milliliters remaining and kilometers to the next refill point,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,4,5,6,6,5,4,4,5,56.2,9.0,33.99,64,5.7,8,14,56,11.8
+2481,3218,Sports bottle squeeze,Milliliters drunk today from this bottle,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
+2494,617,Sweatband,Sweat loss this session in milliliters and fluid to replace,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,4,5,5,5,6,5,5,6,56.2,6.0,21.99,63,5.2,8,10,62,18.2
+2498,3162,Tennis grip tape,Hours played on this grip and a regrip indicator,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,6,6,5,4,4,5,56.2,7.5,27.99,64,4.1,7,16,56,14.3
+2533,621,Foam roller,Seconds rolled on the current muscle and pressure applied,Fitness and sports,Gym,original,Daily,Handheld,Dry indoor,4,5,5,6,7,3,5,6,56.0,7.0,25.99,64,3.0,7,18,68,15.4
+2610,631,Surfboard,Waves ridden and top speed this session,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,5,6,5,5,6,4,5,5,55.8,8.5,31.99,64,6.2,9,32,67,15.6
+2678,3119,Mouth guard case,Wears this season and the replacement date,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,5,4,5,55.8,8.0,29.99,64,4.6,8,16,56,13.3
+2689,6835,Pool depth marker,Water depth at this point in meters and feet,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2691,6846,Pool steps rail,Rail surface wet or dry and hand contact on entry,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,4,5,5,6,5,5,4,5,55.8,6.5,23.99,63,6.8,9,10,56,16.7
+2738,638,Ski pole,Pole plants per minute and top speed on the last run,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,5,6,5,5,6,4,6,4,55.6,8.0,29.99,64,4.6,8,25,67,16.7
+2739,639,Snowboard,Top speed and longest air time today,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,5,6,5,5,6,4,6,4,55.6,8.0,29.99,64,4.6,8,25,67,16.7
+2765,6825,Chlorine bucket,Tablets remaining and the weekly dose for the pool volume,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,4,5,6,6,5,5,4,5,55.3,8.0,29.99,64,5.7,8,32,56,13.3
+2799,651,Medicine ball,Throw force and repetitions this set,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,5,6,7,4,5,6,55.1,7.0,25.99,64,3.0,7,36,68,15.4
+2826,3134,Quickdraw,Falls held and gate wear,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,6,4,5,54.9,8.0,29.99,64,4.6,8,32,56,13.3
+2848,663,Flip scoreboard,Score for each side and the period,Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,5,6,5,5,6,3,5,5,54.7,13.5,50.99,64,6.2,9,58,67,9.8
+2851,3081,Battle rope anchor,Seconds of work remaining and rest seconds next,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,7,5,4,4,5,54.7,8.0,29.99,64,4.6,8,32,56,13.3
+2862,666,Coach whistle,Interval seconds remaining and repetitions left,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,4,5,5,6,7,3,5,5,54.7,5.0,18.99,64,3.6,7,11,68,21.1
+2870,3088,Exercise ball,Ball pressure and minutes balanced today,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2878,3106,Gym locker padlock,Locked or open and the locker number,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,4,5,5,6,5,4,4,5,54.7,6.0,22.99,65,5.2,8,10,56,17.4
+2899,3139,Running hydration vest,Milliliters drunk per hour and liters remaining,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2901,3080,Sled push handle,Pushes today and distance of the last,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,7,5,4,4,5,54.7,8.0,29.99,64,4.6,8,32,56,13.3
+2904,3091,Stretch strap,Seconds held in the stretch and repetitions,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+2916,3071,Weighted vest,Weight loaded in kilograms and minutes worn,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,4,5,5,6,5,4,4,5,54.7,8.0,29.99,64,4.6,8,16,56,13.3
+3214,3177,Baseball helmet,"Games worn, impact count and shell check date",Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,5,4,5,53.8,8.0,29.99,64,4.6,8,32,56,13.3
+3229,3151,Diving weights,Weight carried in kilograms and dives logged,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,6.2,9,32,56,12.5
+3289,6826,Pool shock bag,Date of the last shock treatment and bags remaining,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,6.2,9,32,56,12.5
+3315,3154,Surf leash,Sessions used and wear at the swivel,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,5,4,5,53.8,8.5,31.99,64,6.2,9,32,56,12.5
+3480,3131,Climbing shoes,Sessions climbed and rubber thickness remaining,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3489,3188,Figure skates,Hours skated since sharpening,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,25,56,13.3
+3497,3186,Hockey skates,Hours on the ice since sharpening and hollow depth,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,25,56,13.3
+3530,3159,Rowing oar,Strokes per minute and strokes this piece,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,6,5,4,4,5,52.7,8.5,31.99,64,6.2,9,32,56,12.5
+3532,3214,Scorebook,Score by inning and pitch count for the current pitcher,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3544,3212,Team water cooler lid,Liters remaining during the game,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3548,3169,Volleyball,Ball pressure against the regulation range,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,4,5,5,6,5,4,4,5,52.7,8.0,29.99,64,4.6,8,32,56,13.3
+3634,3141,Race medal hanger,Medals hung and days to the next race,Fitness and sports,Gym,original,Weekly,Pocket,Worn / skin,3,4,6,7,5,4,4,5,52.2,5.5,19.99,63,4.7,7,19,51,15.0
+3656,747,Kayak paddle,Strokes taken and distance paddled,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,4,5,5,5,6,4,5,5,51.8,8.5,30.99,63,6.2,9,32,62,12.9
+3665,3118,Headgear,Rounds sparred and impacts above threshold,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,5,4,5,51.8,8.0,28.99,63,4.6,8,16,51,10.3
+3674,6805,Reflective running band,Light flashing or steady and minutes run after dark,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,5,4,5,51.8,9.5,33.99,62,6.2,9,14,51,8.8
+3713,3209,Fitness dice,Exercise and repetitions rolled,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,7,5,3,4,5,51.6,6.0,21.99,63,5.2,8,10,51,13.6
+3744,3084,Parallettes,Hold time in seconds and sets done,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,7,5,3,4,5,51.6,8.0,28.99,63,4.6,8,16,51,10.3
+3748,6828,Pool thermometer buoy,Water temperature now and the 24-hour low,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,3,4,5,7,5,3,4,5,51.6,8.5,30.99,63,6.2,9,16,51,9.7
+3766,3144,Step bead bracelet,"Kilometers walked, counted by beads moved",Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,7,5,3,4,5,51.6,6.0,21.99,63,5.2,8,10,51,13.6
+3775,3210,Workout card deck,Card drawn: exercise and repetitions,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,7,5,3,4,5,51.6,6.0,21.99,63,5.2,8,10,51,13.6
+3776,758,Bowling ball,Ball speed and revolutions per minute,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,4,6,5,51.3,7.5,27.99,64,3.5,8,36,62,14.3
+3777,759,Hockey stick,Shot speed and flex loaded,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,4,6,5,51.3,7.5,27.99,64,3.5,8,36,62,14.3
+3888,3173,Soccer goal net,Goals scored in this net today,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,6,7,5,3,4,5,51.1,7.5,27.99,64,4.1,7,32,51,10.7
+3913,774,Ab wheel,Rollouts this set and extension reached,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,3,5,4,6,7,3,4,6,50.7,5.5,20.99,65,4.1,8,11,68,14.3
+4051,788,Cornhole board,Score for each side,Fitness and sports,Gym,original,Weekly,Large,Outdoor / UV,4,5,5,6,7,2,5,4,50.2,13.5,49.99,64,6.2,9,58,68,8.0
+4078,795,Shin guards,Impacts this match and guard cracked or intact,Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,3,5,4,5,7,5,5,6,50.0,5.5,19.99,63,4.1,8,22,68,15.0
+4081,798,Ping pong paddle,Rally length and ball spin off the paddle,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,6,7,3,5,4,49.8,7.5,27.99,64,3.5,8,36,68,14.3
+4137,3087,Ab mat,Crunches this set,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4145,3072,Ankle weight,Weight strapped on and steps taken with it,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4161,3089,Balance pad,Seconds balanced on each leg,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4180,3110,Bike trainer skewer,Skewer clamped tight or loose and minutes ridden,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4185,6813,Body glide stick,Applications remaining in the stick,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4186,3157,Bodyboard,Waves caught and the longest ride in seconds,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,3,4,5,7,5,3,4,5,49.6,8.5,30.99,63,6.2,9,32,51,9.7
+4194,3090,Bosu-style dome,Seconds balanced and repetitions on the dome,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4244,3205,Cornhole hole ring,Bags through the hole this game,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4258,3085,Dip station,Dips this set and depth reached,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4281,6797,Finisher medal,"Race name, distance and finish time",Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,7.5,27.99,64,6.8,9,17,51,10.7
+4301,6801,Gel flask,Gel servings remaining in the flask,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4309,3100,Gym lifting straps,Sets used this session and fraying detected,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4310,3104,Gym towel,Workouts since washing and damp or dry in the bag,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4313,3097,Hand gripper,Squeezes today and resistance setting,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4340,3122,Kick shield,Kicks this round and peak impact force,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4355,3143,Lap counter ring,Laps counted this swim or run,Fitness and sports,Gym,original,Daily,Pocket,Worn / skin,3,4,5,6,5,3,4,5,49.6,6.0,21.99,63,5.2,8,10,51,13.6
+4362,3102,Lifting shoes,Sessions lifted and heel compression,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4369,3095,Loop band set,Band in use by resistance and repetitions,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4382,3092,Massage ball,Seconds on the current spot and pressure,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4383,3093,Massage stick,Minutes rolled and passes per muscle,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4389,3094,Mini band,Repetitions this set and stretch force,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4422,3165,Pickleball,Games played and crack detected,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4424,3127,Pilates ring,Squeezes this set and force held,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4438,6795,Race bib belt,Days until race day and bib attached or not,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,7.5,27.99,64,6.8,9,17,51,10.7
+4455,6808,Runner's foam roller,Minutes rolled after today's run,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,7.5,26.99,62,6.8,9,9,51,11.1
+4457,6793,Running shorts pocket,Gels in the pocket and zipper closed or open,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4462,6802,Salt tab tube,Tablets remaining and the time the next one is due,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,49.6,9.5,33.99,62,6.2,9,14,51,8.8
+4490,3207,Spikeball net,Longest rally and points in this game,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,5,3,4,5,49.6,9.5,34.99,63,6.2,9,29,51,8.6
+4491,3111,Spin shoe cleat,Rides on these cleats and wear at the contact points,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4504,3148,Swim fins,Kicks per lap and laps swum,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4505,3145,Swim kickboard,Laps with the board this session,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4515,3164,Tennis ball hopper,Balls remaining in the hopper,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4528,3074,Training sandbag,Fill weight and carries today,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4559,3124,Yoga wheel,Seconds held in the backbend and repetitions,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,3,4,5,6,5,3,4,5,49.6,8.0,28.99,63,4.6,8,16,51,10.3
+4634,825,Climbing hold,Grips on this hold today and loose-bolt detected,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,3,6,4,48.9,7.5,27.99,64,3.5,8,36,62,14.3
+4635,826,Ice skates,Speed and distance skated,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,4,5,4,5,6,4,5,4,48.9,8.5,30.99,63,5.2,9,25,62,12.9
+4636,827,Pool cue,Stroke speed and straightness of the last shot,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,4,5,4,5,6,3,6,4,48.9,7.5,27.99,64,3.5,8,36,62,14.3
+4656,836,Weight lifting belt,Belt tightness and lifts this session,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,5,4,5,6,4,5,6,48.9,8.5,30.99,63,5.2,9,32,62,9.7
+4660,838,Frisbee,Throw distance and spin rate,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,4,5,4,6,8,2,5,4,48.7,10.0,36.99,64,6.8,10,29,74,10.8
+4689,3135,Crash pad,Falls landed this session and foam compression,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,4,4,5,48.7,8.0,28.99,63,4.6,8,32,51,10.3
+4746,6810,Ice bath tub,Minutes in the bath and water temperature,Fitness and sports,Track,original,Weekly,Pocket,Cold / fridge,3,4,5,6,5,4,4,5,48.7,6.0,21.99,63,5.2,8,15,51,13.6
+4838,844,Yoga block,Seconds held in the pose,Fitness and sports,Gym,original,Daily,Pocket,Dry indoor,3,5,4,5,7,3,4,6,48.7,5.5,19.99,63,4.1,8,11,68,15.0
+4893,6819,Aid station table,Liters of water remaining and cups poured,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+4905,3171,Basketball pump needle,Target pressure for the ball and pressure measured,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+4946,3179,Catcher's mitt,Pitches caught this game,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+4977,3194,Cross-country skis,Kilometers skied and kilometers since waxing,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5029,6859,Golf club grip,Rounds played on this grip and a regrip indicator,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5030,3196,Golf glove,Rounds worn and palm wear,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5031,3197,Golf push cart,Holes walked and distance covered,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,9.5,33.99,62,6.2,9,29,51,8.8
+5038,6871,Green pin flag,Pin position on the green today and depth from the front,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5165,3215,Referee whistle lanyard,Game clock and period,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5202,3190,Ski boots,Days skied and buckle setting for each clasp,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5207,3152,Snorkel mask,Dives this trip and strap tension,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5211,3192,Snowboard bindings,Strap and stance settings saved,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5212,3193,Snowshoes,Kilometers walked and binding wear,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,25,51,10.3
+5214,3172,Soccer cleats,Matches played in this pair and upper stretch,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,6,5,3,4,5,47.6,8.0,28.99,63,4.6,8,32,51,10.3
+5245,869,Tackle box,Lures inside by type and the local size limit,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,5,4,5,6,4,5,5,47.6,10.0,36.99,64,6.8,10,29,62,8.1
+5278,3153,Wetsuit,Dives since rinsing and rinsed after the last or not,Fitness and sports,Gym,original,Weekly,Handheld,Wet / splash,3,4,5,6,5,3,4,5,47.6,8.5,30.99,63,6.2,9,32,51,9.7
+5291,6870,Yardage book,Yardage to the green from the ball's position on this hole,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,3,4,5,6,5,3,4,5,47.6,7.5,26.99,62,6.8,9,17,51,11.1
+5313,3201,Disc golf disc,Throws this round and the owner's phone if found,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,3,4,5,7,4,3,3,4,47.1,9.5,34.99,63,6.2,9,29,44,8.6
+5317,3079,Speed parachute,Sprints with the chute today and drag force,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,3,4,5,7,4,3,3,4,47.1,8.0,28.99,63,4.6,8,32,44,10.3
+5501,876,Baseball glove,Catches this session and speed of the last ball caught,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,3,5,4,5,7,3,4,6,46.7,7.5,27.99,64,3.5,8,36,68,10.7
+5533,887,Kickboard,Kick sets completed and rest seconds remaining,Fitness and sports,Gym,original,Weekly,Pocket,Wet / splash,3,5,4,5,7,3,5,5,46.4,7.0,25.99,64,7.3,10,19,68,11.5
+6006,6803,Trail running visor,UV index and kilometers run this week,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,10.5,37.99,63,7.3,11,14,46,2.6
+6032,895,Tennis ball can,Pressure remaining in the can,Fitness and sports,Gym,original,Weekly,Handheld,Dry indoor,3,5,4,5,8,2,4,6,45.6,7.5,27.99,64,3.5,8,36,74,10.7
+6934,6860,Driver sock cover,Club inside and cover on or left behind,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7062,6853,Golf stroke counter,Strokes this hole and this round,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7374,6845,Pool volleyball,Ball pressure and rallies,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7410,6868,Rain golf glove,Grip wetness and rounds used,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7890,6851,Hot tub cup holder,Drink temperature and minutes soaking,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,2,3,4,7,4,2,3,4,42.4,7.0,24.99,62,7.3,10,10,39,8.0
+7911,6830,Pool lounger,Minutes in the sun and UV index now,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,7,4,2,3,4,42.4,9.0,31.99,62,6.8,10,16,39,6.3
+8002,3198,Golf ball retriever,Balls retrieved this round and pole extension,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,5,7,4,2,3,4,42.0,9.5,33.99,62,6.2,9,29,39,5.9
+8036,3195,Sledding saucer,Runs today and top speed,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,2,3,5,7,4,2,3,4,42.0,8.0,27.99,61,4.6,8,25,39,7.1
+8148,6804,Arm sleeve (running),Skin temperature and kilometers run in them,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8171,3128,Barre handle,Pulses counted and class minutes left,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8210,3137,Bouldering brush,Holds brushed this session,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8262,6866,Chipping net,Chips landed in the net of attempts,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8301,3189,Curling stone,Stone speed and rotation on this throw,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,2,3,4,7,4,2,3,4,40.4,8.5,29.99,62,5.2,9,25,39,6.7
+8348,3098,Finger stretcher band,Reps this set and resistance level,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8386,6875,Golf trophy,"Tournament, year and winning score",Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8390,3120,Groin cup,Size and games worn this season,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8404,3117,Hand wraps,Sessions since washing and wrap length,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8424,3203,Horseshoe stake,Ringers landed on this stake today,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8478,3206,Ladder toss rung,Points for this rung and throws landed,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,10.0,34.99,61,6.8,10,29,39,5.7
+8488,6843,Lifeguard stand umbrella,Time on shift and UV index,Fitness and sports,Pool,original,Daily,Pocket,Wet / splash,2,3,4,6,4,2,3,4,40.4,7.0,23.99,61,7.3,10,10,39,8.3
+8489,3101,Lifting chalk block,Grams of chalk left in the block,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8573,6855,Pitch mark repair fork,Marks repaired this round,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8585,6844,Pool chair float,Minutes floating and sun exposure,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,7,4,2,3,4,40.4,7.0,24.99,62,7.3,10,19,39,8.0
+8587,6822,Pool skimmer net,Debris skimmed today by weight,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,6.8,10,16,39,6.5
+8588,6841,Pool snack bar menu,Items available and sold out,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,7,4,2,3,4,40.4,7.0,24.99,62,7.3,10,19,39,8.0
+8589,6831,Pool towel bin,Clean towels left in the bin,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,6.8,10,16,39,6.5
+8592,6832,Pool toy net,Toys stored and ones still in the pool,Fitness and sports,Pool,original,Daily,Handheld,Wet / splash,2,3,4,6,4,2,3,4,40.4,9.0,30.99,61,6.8,10,16,39,6.5
+8603,6865,Practice putting cup,Putts made of attempts,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8615,6821,Race shirt,"Race name, date and finish time",Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8619,6864,Range ball bucket,Balls left in the bucket,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,7,4,2,3,4,40.4,8.0,27.99,61,7.3,10,17,39,7.1
+8625,6811,Recovery socks (runner),Hours worn after the run,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8633,6809,Roller ball (runner),Minutes rolled and spot pressure,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8637,6792,Running shoe lace lock,Lace tension and kilometers on the shoes,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8676,3123,Sparring pads,Rounds held and impacts absorbed,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8683,3217,Stadium seat cushion,"Section, row and games attended",Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,7,4,2,3,4,40.4,8.5,29.99,62,5.2,9,32,39,6.7
+8704,3150,Swim earplugs,Swims used and pair complete,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8705,3149,Swim nose clip,Swims used and clip tension,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8706,3147,Swim paddles,Laps with paddles this session,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8707,3146,Swim pull buoy,Laps pulled this session,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8740,6814,Track lane cone,Lane number and laps counted,Fitness and sports,Track,original,Daily,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,8.0,27.99,61,7.3,10,9,39,7.1
+8741,6807,Trail shoe gaiter,Kilometers on the trail and strap wear,Fitness and sports,Track,original,Daily,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,40.4,10.0,34.99,61,6.8,10,14,39,5.7
+8764,3103,Weightlifting gloves,Sessions since washing and grip wear,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8783,3073,Wrist weight,Reps this set and weight in grams,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8786,3125,Yoga bolster,Minutes in the pose and breaths per minute,Fitness and sports,Gym,original,Daily,Handheld,Worn / skin,2,3,4,6,4,2,3,4,40.4,8.5,28.99,60,5.2,9,16,39,6.9
+8904,1000,Chalk bag,Chalk left and dips this climb,Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,2,3,4,5,7,2,4,5,38.9,5.5,18.99,61,4.1,8,22,58,10.5
+8927,6818,Aid station cup,Cups handed out and kilometer mark,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+8949,3168,Badminton racket,String tension and games played,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+8952,6854,Ball marker (golf),Putts this round and hole number,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+8953,6873,Ball washer handle,Balls washed today and fluid level,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+8966,3178,Batting gloves,At-bats worn and grip wear,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+8995,6812,Blister pad (runner),Pads left and kilometers on this pad,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9005,3202,Bocce pallino,Distance to the nearest ball,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9137,6874,Course rake (bunker),Bunkers raked today,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9158,3129,Dance shoes,Hours danced this month and suede sole brushing due,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9233,3184,Field hockey stick,Games played and hits this match,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9239,6820,Finish line chute,Finishers through and clock time,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9314,6861,Golf bag stand,Holes walked and bag weight,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9315,6857,Golf ball bag,Balls left in the bag,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9316,6863,Golf cart key tag,Cart number and return time,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9317,6862,Golf cart seat,Holes ridden and riders,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9318,6869,Golf hat,Rounds worn and sun hours,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9319,3200,Golf head cover,Cover on or off and driver swings,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9320,6867,Golf shoe spike,Rounds on the spikes and wear,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9321,6856,Golf tee bag,Tees left by length,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9322,6858,Golf towel,Clubs wiped this round and damp or dry,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9323,3199,Golf umbrella,Open or closed and wind gust speed,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9373,3187,Ice skate laces,Lace tension and sessions skated,Fitness and sports,Gym,original,Weekly,Handheld,Cold / fridge,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,25,39,6.9
+9404,3208,Kubb block,Blocks standing and game score,Fitness and sports,Gym,original,Weekly,Handheld,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,10.0,34.99,61,6.8,10,29,39,5.7
+9408,3183,Lacrosse stick,Games played and pocket depth,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9460,6817,Mile marker sign (race),Mile number and runners passed,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9484,3099,Neck harness,Reps this set and load,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9570,6823,Pool brush,Walls brushed and date of the last pass,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9571,6829,Pool cover drain,Water depth on the cover and pump running,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9573,6839,Pool goggles bin,Loaner pairs left,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9574,6824,Pool hose head,Floor area vacuumed and suction,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9575,6837,Pool kickboard rack,Boards present of the set,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9576,6836,Pool lane line reel,Lane lines out and on the reel,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9577,6848,Pool lint net,Debris caught and date emptied,Fitness and sports,Pool,original,Weekly,Handheld,Wet / splash,2,3,4,6,4,2,3,4,38.4,9.0,30.99,61,6.8,10,32,39,6.5
+9578,6840,Pool lost and found,Items held and oldest date,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9579,6834,Pool rules sign,Rules and lifeguard on duty or not,Fitness and sports,Pool,original,Weekly,Pocket,Wet / splash,2,3,4,6,4,2,3,4,38.4,7.0,23.99,61,7.3,10,19,39,8.3
+9602,6796,Race safety pins,Safety pins left for bibs,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9603,3167,Racquetball,Games played and ball bounce check,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9640,3160,Sailing gloves,Hours sailed and palm wear,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9676,3176,Shoulder pads,Games worn and fit check date,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9678,3204,Shuffleboard puck,Points scored and frames played,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9679,3216,Sideline chair,Games watched this season,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9685,3156,Skimboard,Rides today and longest slide,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9700,3174,Soccer cones,Drill layout and cones out of the stack,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9702,3182,Softball,Pitch speed and innings played,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9715,3166,Squash racket,Grip wear and matches this month,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9722,6816,Starting line paint,Heat number and starts today,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9737,3155,Surf wax comb,Date waxed and water temperature rating,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9751,6872,Tee box marker,Tee color and distance to the hole,Fitness and sports,Course,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9771,6815,Track spike bag,Spikes and wrench present,Fitness and sports,Track,original,Weekly,Pocket,Outdoor / UV,2,3,4,6,4,2,3,4,38.4,8.0,27.99,61,7.3,10,17,39,7.1
+9772,3142,Track spikes,Races run and spike pin wear,Fitness and sports,Gym,original,Weekly,Handheld,Worn / skin,2,3,4,6,4,2,3,4,38.4,8.5,28.99,60,5.2,9,32,39,6.9
+9856,1017,Medal,"Event, result and finishing time",Fitness and sports,Gym,original,Weekly,Pocket,Dry indoor,2,3,4,5,6,1,4,5,37.8,5.5,18.99,61,4.1,8,22,52,10.5

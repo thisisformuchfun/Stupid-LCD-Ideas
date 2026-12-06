@@ -143,13 +143,17 @@ def fill(budget_s=600, max_pending=4, stop=None):
     from PIL import Image
     jp = os.path.join(d(), "jobs.json")
     try:
-        jobs = json.load(open(jp))
+        with open(jp, encoding="utf-8") as f:
+            jobs = json.load(f)
     except Exception:
         jobs = {}
     t_end = time.time() + budget_s; made = 0
 
     def save():
-        json.dump(jobs, open(jp + ".tmp", "w")); os.replace(jp + ".tmp", jp)
+        tmp = jp + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(jobs, f)
+        os.replace(tmp, jp)
 
     while time.time() < t_end and not (stop and stop.is_set()):
         todo = [k for k in keys() if not have(k)]
@@ -172,7 +176,14 @@ def fill(budget_s=600, max_pending=4, stop=None):
                     g = (_call(f"/generate/status/{v['id']}").get("generations") or [{}])[0]
                     if g.get("censored") or not g.get("img"):
                         _log(f"{k}: censored or empty, retrying"); jobs[k] = {"tries": v.get("tries", 0) + 1}; save(); continue
-                    raw = urllib.request.urlopen(urllib.request.Request(g["img"], headers={"User-Agent": HDR["User-Agent"]}), timeout=60).read()
+                    import urllib.parse
+                    u = urllib.parse.urlparse(str(g["img"]))
+                    if u.scheme != "https" or not u.netloc:
+                        raise ValueError(f"refused non-https image url: {u.scheme}")
+                    with urllib.request.urlopen(urllib.request.Request(g["img"], headers={"User-Agent": HDR["User-Agent"]}), timeout=60) as resp:
+                        raw = resp.read(15 * 2 ** 20 + 1)
+                    if len(raw) > 15 * 2 ** 20:
+                        raise ValueError("image exceeds 15 MB limit")
                     im = Image.open(io.BytesIO(raw))
                     im = im.convert("RGBA") if not k.startswith("arena_") else im.convert("RGB")
                     tmp = os.path.join(d(), k + ".tmp.webp")
@@ -181,6 +192,7 @@ def fill(budget_s=600, max_pending=4, stop=None):
                     _log(f"{k}: saved ({g.get('model')})")
                 except Exception as e:
                     _log(f"{k}: download failed {str(e)[:120]}")
+                    jobs[k] = {"tries": v.get("tries", 0) + 1}; save()
         pend = {k: v for k, v in jobs.items() if v.get("id") and not have(k)}
         todo = [k for k in keys() if not have(k)]
         for k in todo:
@@ -232,7 +244,13 @@ def background(stop):
         except Exception as e:
             _log(f"sheets error {str(e)[:160]}")
         try:
-            if not all(have(k) for k in keys()):
+            jp = os.path.join(d(), "jobs.json")
+            try:
+                with open(jp, encoding="utf-8") as f:
+                    jobs = json.load(f)
+            except Exception:
+                jobs = {}
+            if any(not have(k) and (jobs.get(k, {}).get("id") or jobs.get(k, {}).get("tries", 0) < 4) for k in keys()):
                 fill(budget_s=600, stop=stop)
         except Exception as e:
             _log(f"fill error {str(e)[:160]}")

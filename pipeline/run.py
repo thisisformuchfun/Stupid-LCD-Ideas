@@ -3,7 +3,7 @@
   python run.py doctor          check GPU, Python packages, ffmpeg, Ollama models, ComfyUI
   python run.py all             every stage in order; safe to stop and rerun, it resumes
   python run.py <stage> [--limit N]
-        stages: ideas rank specs images qa clips 3d cad site pack
+        stages: ideas rank ideajudge specs images qa clips 3d cad site pack
   python run.py bench           render the same 6 items with Z-Image-Turbo and FLUX.2 klein, print seconds per image
   python run.py status          what is done, what is left
   python run.py all --dry-run   whole pipeline against built-in fake Ollama and ComfyUI servers with placeholder images
@@ -20,14 +20,26 @@ def acquire_lock():
     p = out("run.lock")
     if os.path.exists(p):
         try:
-            pid = int(open(p).read().strip() or 0)
+            with open(p, encoding="utf-8") as f:
+                pid = int(f.read().strip() or 0)
         except Exception:
             pid = 0
         if pid and pid_alive(pid):
             print(f"another lcd-forge run is active (pid {pid}); exiting"); sys.exit(0)
-    open(p, "w").write(str(os.getpid()))
+    with open(p, "w", encoding="utf-8") as f:
+        f.write(str(os.getpid()))
     import atexit
-    atexit.register(lambda: os.path.exists(p) and open(p).read().strip() == str(os.getpid()) and os.remove(p))
+
+    def _unlock():
+        try:
+            if os.path.exists(p):
+                with open(p, encoding="utf-8") as f:
+                    cur = f.read().strip()
+                if cur == str(os.getpid()):
+                    os.remove(p)
+        except OSError:
+            pass
+    atexit.register(_unlock)
 
 
 def pid_alive(pid):
@@ -36,9 +48,20 @@ def pid_alive(pid):
         h = ctypes.windll.kernel32.OpenProcess(0x1000, False, pid)
         if not h:
             return False
-        code = ctypes.c_ulong()
-        ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code)); ctypes.windll.kernel32.CloseHandle(h)
-        return code.value == 259
+        try:
+            code = ctypes.c_ulong()
+            ctypes.windll.kernel32.GetExitCodeProcess(h, ctypes.byref(code))
+            if code.value != 259:
+                return False
+            buf = ctypes.create_unicode_buffer(512)
+            sz = ctypes.c_ulong(len(buf))
+            if ctypes.windll.kernel32.QueryFullProcessImageNameW(h, 0, buf, ctypes.byref(sz)):
+                exe = os.path.basename(buf.value).lower()
+                if exe and not exe.startswith("python"):
+                    return False
+            return True
+        finally:
+            ctypes.windll.kernel32.CloseHandle(h)
     try:
         os.kill(pid, 0); return True
     except Exception:
@@ -55,7 +78,7 @@ def idle_seconds():
     li = LII(); li.cbSize = ctypes.sizeof(LII)
     if not ctypes.windll.user32.GetLastInputInfo(ctypes.byref(li)):
         return 10 ** 9
-    return (ctypes.windll.kernel32.GetTickCount() - li.dwTime) / 1000.0
+    return ((ctypes.windll.kernel32.GetTickCount() - li.dwTime) & 0xFFFFFFFF) / 1000.0
 
 
 def allowed_now():
@@ -75,10 +98,19 @@ def allowed_now():
         return False, night
 
 
+def on_hold():
+    """out\\hold.flag: the system is being rebuilt. No run starts (scheduled, idle, keeper or by hand with "all"), and a
+    running one frees the GPU and stops within 30 s. Delete the flag to go back on air."""
+    from forge.util import out
+    return os.path.exists(out("hold.flag"))
+
+
 def gate():
     """Scheduled runs: not before schedule.not_before; at night always; by day only once the PC has been idle
     for idle_minutes (the idle trigger can fire sooner, so wait it out, and give up as soon as someone touches it)."""
     from forge import util
+    if on_hold():
+        util.log("schedule: on hold (out\\hold.flag); not starting"); return False
     nb = str(util.cfg().get("schedule", {}).get("not_before") or "")
     if nb and time.strftime("%Y-%m-%d %H:%M") < nb:
         util.log(f"schedule: first run is set for {nb}; not starting"); return False
@@ -109,24 +141,42 @@ def watchdog():
             time.sleep(30)
             ok, night = allowed_now()
             restart = os.path.exists(flag)
+            hold = on_hold()
+            if hold:
+                ok = False; restart = False
             if restart or not ok:
                 log("restart requested (out\\restart.flag): stopping so run_all.bat starts again on the new code" if restart else
+                    "on hold (out\\hold.flag): freeing the GPU and stopping" if hold else
                     "schedule: PC in use outside the night window, pausing (will resume on the next trigger)")
                 try:
-                    from forge import cad
-                    cad.kill_children()                       # CAD workers run as separate processes
+                    from forge import b3d
+                    b3d.stop_worker()                         # the build123d worker runs as a separate process
                 except Exception:
                     pass
                 try:
-                    from forge import llm, model3d
-                    llm.unload(cfg()["ollama"]["idea_model"]); llm.unload(cfg()["ollama"]["vlm_model"]); model3d.interrupt()
-                    if not restart:
-                        model3d.stop_server()                # pausing: ComfyUI goes too (a restart keeps it warm)
+                    from forge import stevebench
+                    stevebench.kill_children()                # SteveBench's llama-server and harness
+                except Exception:
+                    pass
+                try:
+                    from forge import llm
+                    llm.unload_all()                          # Qwen 4's server
+                except Exception:
+                    pass
+                try:
+                    from forge import music
+                    music.stop()                              # ComfyUI, when tracks were being made
                 except Exception:
                     pass
                 try:
                     from forge import power
-                    power.stop()                              # pausing: the GPU goes back to its default power limit
+                    if not restart:
+                        power.stop()                          # pausing: reset GPU limit (on restart, keep guard alive to avoid 480W race)
+                except Exception:
+                    pass
+                try:
+                    from forge import tokens
+                    tokens.flush()
                 except Exception:
                     pass
                 try:
@@ -134,6 +184,15 @@ def watchdog():
                     jsave(out("paused.json"), {"t": time.time(), "why": "restart" if restart else "schedule"})
                 except Exception:
                     pass                                      # the rotation picks up at the right turn next time
+                try:
+                    lp = out("run.lock")
+                    if os.path.exists(lp):
+                        with open(lp, encoding="utf-8") as f:
+                            cur = f.read().strip()
+                        if cur == str(os.getpid()):
+                            os.remove(lp)
+                except OSError:
+                    pass
                 os._exit(0)
     threading.Thread(target=loop, daemon=True).start()
 
@@ -150,21 +209,18 @@ def keep_awake():
 def dry_setup(args):
     from forge import util
     c = util.load_config(args.config)
-    from tests import mock_ollama, mock_comfy
-    po = mock_ollama.start(0); pc = mock_comfy.start(0)
+    from tests import mock_qwen
+    po = mock_qwen.start(0)
     c["out_dir"] = args.out or "out_dry"
-    c["ollama"]["url"] = f"http://127.0.0.1:{po}"
-    c["model3d"]["comfy_url"] = f"http://127.0.0.1:{pc}"
-    c["model3d"]["workflow_api"] = "tests/fake_workflow_api.json"
+    c.setdefault("qwen", {})["url"] = f"http://127.0.0.1:{po}"
+    if os.environ.get("LCD_B3D_PY"):
+        c["cad"].setdefault("b3d", {})["python"] = os.environ["LCD_B3D_PY"]
     c["images"]["backend"] = args.backend or "mock"
+    c.setdefault("stevebench", {})["enabled"] = False             # never start the 20 GB download from a dry run
     if args.target:
         c["ideas"]["target_total"] = args.target
     c["clips"]["top_n"] = min(c["clips"]["top_n"], args.clips)
-    c["model3d"]["top_n"] = min(c["model3d"]["top_n"], args.models)
-    c["model3d"]["chunk"] = max(1, args.models // 2)
-    c["cad"]["mock"] = not args.real_cad
-    c["cad"]["image_limit"] = max(4, args.models * 2)       # the image-pass CAD on the best ranks only
-    util.log(f"dry run: fake Ollama on {po}, fake ComfyUI on {pc}, images={c['images']['backend']}, out={c['out_dir']}")
+    util.log(f"dry run: fake Qwen 4 on {po}, images={c['images']['backend']}, out={c['out_dir']}")
 
 
 def status():
@@ -181,6 +237,9 @@ def status():
     cd = jload(out("cad.json"), {}) or {}
     print(f"ideas   {len(seed) + len(new):,} / {cfg()['ideas']['target_total']:,}  ({len(new):,} new)")
     print(f"ranked  {len(items):,}")
+    from forge import ideajudge
+    jc = ideajudge.counts()
+    print(f"judged  {jc['n']:,} ideas as text: {jc['keep']:,} kept, {jc['twist']:,} twisted, {jc['new']:,} replaced")
     print(f"specs   {len(sp):,}")
     print(f"images  {fin:,} final, {att:,} attempts, {unq:,} waiting for QA")
     print(f"clips   {clips:,} / {cfg()['clips']['top_n']:,}")
@@ -194,7 +253,6 @@ def status():
 def doctor():
     import shutil, subprocess
     from forge.util import cfg
-    from forge import llm, model3d
     ok = True
 
     def line(good, what, fix=""):
@@ -217,13 +275,11 @@ def doctor():
     from forge.clips import ffmpeg
     try:
         line(True, "ffmpeg " + ffmpeg())
-    except SystemExit as e:
+    except (SystemExit, RuntimeError) as e:
         line(False, "ffmpeg", str(e))
-    tags = llm.ping()
-    line(tags is not None, f"Ollama at {cfg()['ollama']['url']}", "install Ollama and start it")
-    for m in (cfg()["ollama"]["idea_model"], cfg()["ollama"]["vlm_model"]):
-        have = tags is not None and any(t == m or t.split(":")[0] == m.split(":")[0] and t.endswith(m.split(":")[-1]) for t in tags)
-        line(have, f"model {m}", f"ollama pull {m}")
+    from forge import qwen, b3d
+    line(qwen.ready(), f"{qwen.name()} (weights, vision projector, llama.cpp)", f"missing {qwen.missing()}: the run downloads it (forge/bench_fetch.py)")
+    line(b3d.env_ok(), "build123d (.venv-b3d)", "the run sets it up the first time (python -m forge.b3d --setup)")
     try:
         from huggingface_hub import try_to_load_from_cache
         repo = {"zimage": cfg()["images"]["zimage_repo"], "flux2klein": cfg()["images"]["flux2klein_repo"]}.get(cfg()["images"]["backend"])
@@ -234,22 +290,6 @@ def doctor():
             print(f"  --   images.backend is {cfg()['images']['backend']} (test backend)")
     except Exception as e:
         line(False, "huggingface_hub", str(e))
-    if cfg()["model3d"]["enabled"]:
-        r = model3d.ready()
-        print(("  ok   " if r else "  --   ") + f"ComfyUI at {cfg()['model3d']['comfy_url']}" + ("" if r else "  (optional: 3D stage is skipped until it runs)"))
-        wf, err = model3d.load_workflow()
-        print(("  ok   " if wf else "  --   ") + ("3D workflow " + cfg()["model3d"]["workflow_api"] if wf else "3D workflow: " + err))
-    if cfg().get("cad", {}).get("enabled", True):
-        from forge import cad as cadmod
-        py = cadmod.worker_python()
-        line(py is not None, "CAD venv (.venv-cad)", "rerun setup_now.bat")
-        if py:
-            r = subprocess.run([py, "-c", "import cadquery, pyvista, transformers, qwen_vl_utils, torch; print(torch.cuda.is_available())"],
-                               capture_output=True, text=True)
-            line(r.returncode == 0 and "True" in r.stdout, "CAD venv imports and CUDA", (r.stderr or r.stdout)[-200:])
-            if cfg()["cad"].get("coder", True):
-                cr = os.path.exists(os.path.join(cadmod.coder_dir(), "lcd_forge.json"))
-                print(("  ok   " if cr else "  --   ") + "CAD-Coder 13B" + ("" if cr else " not converted yet (done automatically on first use: 27 GB download)"))
     print("  ok   Node.js (GLB compression)" if shutil.which("npx") else "  --   Node.js not found: GLBs are not compressed, big ones are dropped (optional)")
     try:
         free = shutil.disk_usage(HERE).free / 2 ** 30
@@ -262,7 +302,7 @@ def doctor():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("stage", choices=["doctor", "all", "ideas", "rank", "specs", "images", "qa", "clips", "3d", "cad", "site", "pack", "bench", "status", "setup3d", "gate", "dash", "judges", "broadcast"])
+    ap.add_argument("stage", choices=["doctor", "all", "ideas", "rank", "specs", "images", "qa", "clips", "3d", "cad", "site", "pack", "bench", "status", "ideajudge", "setup3d", "gate", "dash", "judges", "broadcast", "music", "tiktok"])
     ap.add_argument("--limit", type=int, default=None, help="do at most N units of work in this stage")
     ap.add_argument("--config", default=None)
     ap.add_argument("--dry-run", action="store_true", help="fake Ollama + ComfyUI, placeholder images, separate out folder")
@@ -277,6 +317,13 @@ def main():
     ap.add_argument("--unattended", action="store_true", help="scheduled-task mode: obey the night/idle schedule")
     ap.add_argument("--bc", default="start", choices=["start", "auto", "setup", "stop", "status", "autostart-on", "autostart-off"],
                     help="broadcast: the YouTube stream through OBS (forge/broadcast.py, start_broadcast.bat)")
+    ap.add_argument("--tk", default="status", choices=["status", "next", "render", "post", "ingest", "analyze"],
+                    help="tiktok: vertical short generator, official API uploader, and engagement data miner (forge/tiktok.py)")
+    ap.add_argument("--format", default="auto", choices=["auto", "roast", "vs_cad", "shame", "plunger"],
+                    help="tiktok render/next format override")
+    ap.add_argument("--mode", default="draft", choices=["draft", "direct"],
+                    help="tiktok post mode: draft (TikTok inbox, no audit needed) or direct (audited Content Posting API)")
+    ap.add_argument("--csv", default=None, help="tiktok ingest: path to a TikTok Studio analytics CSV file")
     a = ap.parse_args()
     from forge import util
     if a.dry_run:
@@ -290,12 +337,22 @@ def main():
     if a.stage == "broadcast":                            # the YouTube stream through OBS (no lock: it only starts OBS)
         from forge import broadcast
         sys.exit(broadcast.main(a.bc) or 0)
+    if a.stage == "tiktok":                               # vertical shorts + engagement mining (CPU-only, safe alongside live run)
+        from forge import tiktok
+        sys.exit(tiktok.main(cmd=a.tk, limit=a.limit, fmt=a.format, mode=a.mode, csv_path=a.csv) or 0)
     if a.stage == "dash":                                 # the live dashboard server (no lock: it only reads)
         from forge import dash
         return dash.serve(open_browser=a.open)
+    if a.stage == "music":                                # the playlists (forge/music.py): make what the songbook lists and data/music lacks
+        from forge import music
+        if a.limit == 0:
+            print(music.status()); return
+        print("made", music.run(limit=a.limit), "tracks;", music.status()); return
     if a.stage == "judges":
         from forge import judges
         n = judges.fill(budget_s=10 ** 6); print(f"judges: {n} new images"); return
+    if a.stage not in ("doctor", "status", "setup3d", "gate", "dash") and on_hold() and not a.dry_run:
+        util.log(f"on hold (out\\hold.flag): '{a.stage}' not started"); print("on hold (out\\hold.flag)"); return
     if a.stage not in ("doctor", "status", "setup3d", "gate"):
         acquire_lock()
     if a.stage == "gate":                                 # run_all.bat asks this before starting Ollama/ComfyUI
@@ -311,6 +368,7 @@ def main():
             dash.ensure(open_browser=not a.unattended)  # live view; opens it on manual runs
         except Exception:
             pass
+    if a.stage in ("all", "images", "qa", "3d", "cad", "bench") and not a.dry_run:
         try:
             from forge import power
             power.start()                               # power cap while this run works; reset on any exit
@@ -318,14 +376,33 @@ def main():
             atexit.register(power.stop)
         except Exception:
             pass
-    from forge import ideas, build, specs, images, qa, clips, model3d, cad, site
+    if a.stage == "all" and not a.dry_run:
+        try:
+            from forge import reset
+            reset.maybe()                               # out\reset.flag: archive the listed outputs before any state is loaded
+        except Exception as e:
+            util.log(f"reset failed: {str(e)[:200]}")
+    from forge import ideas, build, specs, images, qa, clips, site
     t0 = time.time()
     s = a.stage
+    if s == "all" and (not a.dry_run or os.environ.get("LCD_TEST_PREP")):
+        from forge import prep                          # the move to Qwen 4: finished here while the construction page is up
+        while prep.on():
+            if prep.run():
+                while prep.on():
+                    time.sleep(15)
+            else:
+                util.log("prep: trying again in 10 minutes")
+                for _ in range(40):
+                    if not prep.on():
+                        break
+                    time.sleep(15)
     if s == "doctor":
         sys.exit(0 if doctor() else 1)
     if s == "status":
         return status()
     if s == "setup3d":
+        from forge import model3d
         sys.exit(0 if model3d.setup_models() else 1)
     if s == "bench":
         return images.bench([a.backend] if a.backend else None)
@@ -335,8 +412,11 @@ def main():
         build.run()
     if s == "all":
         site.maybe_refresh(force=True, cdn=a.cdn)       # all 10,000 cards right away, with whatever media exists so far
-    if s in ("specs", "all"):
-        specs.run(a.limit)
+    if s == "ideajudge" or (s == "all" and not (util.cfg().get("rotation") or {}).get("enabled")):
+        from forge import ideajudge                     # Qwen 4 judges every idea as text before anything is drawn
+        ideajudge.run(a.limit)
+    if s == "specs" or (s == "all" and not (util.cfg().get("rotation") or {}).get("enabled")):
+        specs.run(a.limit)                              # with the rotation on, Qwen 4 writes each batch's briefs just before it is drawn
     if s == "images":
         images.run(a.limit)
     if s == "qa":
@@ -372,29 +452,14 @@ def main():
     if s in ("clips", "all"):
         clips.run(a.limit)
     if s == "3d":
+        from forge import model3d                       # retired Dec 4 (the GLB now comes from the CAD solid); kept for reference
         model3d.run(a.limit)
-    if s == "cad":
-        model3d.free(); cad.run_image(a.limit); cad.run(a.limit)
-    if s == "all":
-        # a first CAD for every item from its final render (CAD-Coder 13B), best ranks first, site refreshed as it goes
-        model3d.free()
-        while cad.run_image():
-            site.maybe_refresh(cdn=a.cdn)
+    if s == "cad" or s == "all":
+        from forge import b3d                           # Qwen 4 drafts CAD in build123d (rotation off: one pass over everything)
+        b3d.run(a.limit)
     if s in ("site", "all"):
         site.run(a.cdn)
     if s in ("pack", "all"):
-        site.pack()
-    if s == "all":
-        # the long tail: TRELLIS.2 meshes in chunks (best ranks first), CAD for each chunk, site refreshed as it grows
-        chunk = int(util.cfg()["model3d"].get("chunk", 100))
-        while True:
-            n3 = model3d.run(chunk)
-            model3d.free()
-            nc = cad.run()
-            if n3 or nc:
-                site.maybe_refresh(force=True, cdn=a.cdn)
-            if not n3 and not nc:
-                break
         site.pack()
     util.log(f"done: {s} in {(time.time() - t0) / 60:.1f} min")
     if s == "all":

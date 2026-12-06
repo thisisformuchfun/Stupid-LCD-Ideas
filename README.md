@@ -1,24 +1,31 @@
 # Stupid-LCD-Ideas
 
-10,000 objects with LCDs, generated, judged and modeled live on YouTube by a single RTX 4090.
+10,000 everyday objects with a screen built in, designed one at a time, live on YouTube, by one model on
+one RTX 4090.
 
-![A live 3D mesh verdict on the stream](docs/img/live-mesh.jpg)
+![One product through the line: the original object, three candidates with a screen, and the CAD](docs/img/the-line-candle-jar-lid.jpg)
 
 This is LCDs On Everything, a Meatbag Labs project: 10,000 everyday objects that have no power and no
-electronics today, each with a full-color LCD built in and a reason for it. Ranked, scored and published
+electronics today, each with a full-color LCD built in and a specific job for it. Each one goes from a
+line of text to a picture, a motion clip and parametric CAD while you watch. Ranked, scored and published
 in the open. The benchmark is the smart plunger.
 
 - Live show: LCDs On Everything, on YouTube, around the clock
-- Catalog site (sortable, with renders): https://claude.ai/artifact/BkK3w54krNnDZHcdJpv7uJ
+- Catalog site (sortable, with renders, clips, 3D models and CAD code): https://thisisformuchfun.github.io/Stupid-LCD-Ideas/
 - All 10,000 ideas: [catalog/](catalog/)
 - The code that runs the whole thing: [pipeline/](pipeline/)
 
 ## Contents
 
-- [How it works](#how-it-works)
-- [The show](#the-show)
+- [What changed in December 2026](#what-changed-in-december-2026)
+- [The line](#the-line)
 - [How the judging works](#how-the-judging-works)
-- [The game: from idea to engineering files](#the-game-from-idea-to-engineering-files)
+- [The show](#the-show)
+- [Chime in: a person in the loop](#chime-in-a-person-in-the-loop)
+- [SteveBench on the stream](#stevebench-on-the-stream)
+- [The music](#the-music)
+- [Levels: from idea to engineering files](#levels-from-idea-to-engineering-files)
+- [The catalog site](#the-catalog-site)
 - [People as judges (planned)](#people-as-judges-planned)
 - [The top 48](#the-top-48)
 - [The deal](#the-deal)
@@ -27,177 +34,237 @@ in the open. The benchmark is the smart plunger.
 - [Columns](#columns)
 - [License](#license)
 
-## How it works
+## What changed in December 2026
 
-One PC takes every idea from a line of text to files an engineer can open. Every step is shown live.
+The whole system was rebuilt between December 4 and 5. If you saw the earlier version (24 cartoon judges,
+arena fights, TRELLIS meshes, CadQuery), this is what is different:
+
+- One model does all the thinking: Qwen4 35B-A3B, running locally in llama.cpp with its vision projector.
+  It writes the render briefs, judges the pictures, writes the CAD, looks at what it built and fixes it.
+  Z-Image-Turbo still draws. The older models (qwen3.8, qwen3-vl, TRELLIS.2, CAD-Coder, CADReasoner) are
+  retired.
+- CAD is build123d now, not CadQuery, and the 3D model is made from the CAD solid. The image-to-3D mesh
+  step is gone.
+- One product at a time. Every product goes through everything (brief, pictures, review, clip, CAD, 3D
+  model) before the next one starts, best ranks first.
+- All 10,000 ideas were rewritten. Each is now a specific, serious job for the screen, no two alike, and
+  the joke objects were replaced by real ones. The ids and the hand scores are unchanged.
+- The tone is serious. The fights, the judges with personas and the jokes are gone. Two announcers say,
+  briefly, what the agent is working on.
+- All outputs were started over from rank 1. The old renders are not in this repository any more.
+- New: a host can chime in by camera and voice and take over decisions, SteveBench runs live between
+  build turns, and the stream has its own original music.
+
+## The line
+
+`pipeline/forge/showcase.py` runs one product at a time:
 
 ```mermaid
 flowchart LR
-  A["10,000 ideas<br/>8 hand scores each"] --> B["Render<br/>concept art with the screen built in"]
-  B --> C{"Vision verdict<br/>is it the object, with a<br/>full-color screen on it?"}
-  C -- "fail: redraw, up to 3 tries" --> B
-  C -- "pass" --> D["Motion clip"]
-  C -- "pass" --> E["3D mesh<br/>from the one render"]
-  E --> F["CAD<br/>CadQuery code + STEP"]
-  D --> G["Open catalog<br/>free to download"]
-  E --> G
-  F --> G
-  G --> H["Top ranks get built<br/>then Kickstarter"]
+  A["Idea<br/>name + what the screen shows"] --> B["Reference brief<br/>the real object, its working<br/>surfaces, where a screen fits"]
+  B --> C["The original<br/>Z-Image draws the plain object"]
+  C --> D["Three candidates<br/>with the screen"]
+  D --> E{"Qwen 4 review<br/>7 of 10 to pass"}
+  E -- "none passed: rewrite the brief,<br/>draw again, twice at most" --> D
+  E -- "best one" --> F["Motion clip"]
+  F --> G["CAD in build123d<br/>up to 3 rounds, best kept"]
+  G --> H["STEP, STL, textured GLB<br/>+ the code"]
+  H --> I["Catalog site"]
 ```
 
-The stream is that pipeline with a game drawn on top of it:
+1. The brief. Qwen 4 first writes down what the object looks like as it is sold today, the features it
+   must keep, the working surfaces a screen may not touch, whether a version with a display already
+   exists and what this one does better, then which part carries the screen and how big it is.
+2. The original. Z-Image-Turbo draws the plain object with no screen. Qwen 4 checks it; a wrong one is
+   drawn again.
+3. Three candidates. One is drawn from the brief alone, two are drawn from the original itself (image to
+   image), so the product stays the true object.
+4. The review. Qwen 4 looks at each candidate next to the original, scores it, then picks the best of
+   the round side by side.
+5. The clip. A 6 second motion clip of the winner.
+6. The CAD. Qwen 4 sees the picture and the brief and writes a build123d program with two parts: the body
+   and the screen. The program is run, checked, drawn from four sides, and Qwen 4 looks at the views next
+   to the picture and fixes its own code. Up to 3 rounds, best kept.
+7. The model. STEP and STL from the solid, and a GLB with materials (wood, brushed metal, fabric and so
+   on) and the screen lit with its readout.
+
+Where the run stands (December 5, 2026, evening): 142 products through the line since the restart. 132
+pictures passed the review; 123 of the 142 scored 9 or 10. 142 have CAD, 92 of them at 8 of 10 and none
+higher yet. The first products are getting a second pass under the stricter review.
+
+## How the judging works
+
+Everything is judged by Qwen 4 looking at pictures. There are three checks.
+
+The picture. Each candidate is compared with the original:
+
+    what differs from the original
+    is it still the true object
+    is the screen on the part the brief named
+    are the working surfaces free
+    is the screen a believable size
+    is the text on it readable
+    is it at least as well made as the original
+    is the improvement visible
+    score, 1 to 10
+
+7 of 10 passes. One "no" on form, place, surfaces, size or quality fails the picture whatever the score.
+When no candidate passes, Qwen 4 rewrites the brief from its own review and Z-Image draws again, twice at
+most. After that the best one goes on, marked as below the bar. Every screen has to be a full-color pixel
+display: segment, character, one-color and e-paper screens fail.
+
+The CAD, measured. The worker checks the program without asking the model: both parts are valid solids,
+the screen touches the body, the screen is a sensible size and not buried, the whole thing is a sensible
+size.
+
+The CAD, looked at. Qwen 4 sees four views of what it built next to the picture: does it look like it,
+is the screen right, a score from 1 to 10, what is missing and one fix. That goes back into the next
+round. Under 9 the product comes back for another pass later, and a pass that does not beat the CAD it
+already has is dropped.
+
+```mermaid
+flowchart TD
+  R["Qwen 4 writes a build123d program"] --> X["Worker runs it"]
+  X --> K{"Valid solids, screen on the body,<br/>sensible size?"}
+  K -- "error or failed check" --> R
+  K -- "ok" --> V["Four views drawn"]
+  V --> L["Qwen 4 compares the views with the picture<br/>score, what is missing, one fix"]
+  L -- "under 9 and rounds left" --> R
+  L --> B["Best round kept:<br/>code, STEP, STL, GLB"]
+```
+
+CAD levels (`pipeline/forge/grade.py`): NO SOLID, RUNS ONLY, HAS ITS SCREEN, KEEPS THE DESIGN.
+
+Judging decides what gets through each step. It does not change the ranking. The ranking comes from the
+8 hand scores in the catalog (see [Columns](#columns)).
+
+## The show
+
+LCDs On Everything runs around the clock on YouTube from one PC. Nothing on screen is staged: it is the
+line above, as it happens.
 
 ```mermaid
 flowchart LR
-  P["Pipeline<br/>run.py"] -- "events: render, verdict,<br/>mesh, CAD" --> D["Dashboard server<br/>forge/dash.py"]
-  S["Line writer<br/>forge/show.py"] --> D
-  K["Kokoro voices, CPU<br/>forge/voice.py"] --> D
+  P["The line<br/>run.py, forge/showcase.py"] -- "events" --> D["Dashboard server<br/>forge/dash.py"]
+  Q["Qwen 4, live<br/>what it reads and writes"] --> D
+  S["Announcer lines<br/>forge/booth.py, forge/show.py"] --> D
+  K["Voices, on the CPU<br/>forge/voice.py"] --> D
+  M["Music<br/>data/music"] --> D
+  H["Host app<br/>camera and voice"] -. "WebRTC" .-> B
   D --> B["Show page<br/>/?broadcast=1"]
   B --> O["OBS"] --> Y["YouTube"]
 ```
 
-## The show
-
-LCDs On Everything runs around the clock on YouTube from one PC with one RTX 4090. Nothing on screen is
-staged: every fight is a real pass or fail that the pipeline just produced.
-
-![A replay fight in the arena](docs/img/arena-replay.png)
-
 What is on screen:
 
-- The arena. A judge and an item fight. The item is the newest render, 3D mesh or CAD model.
-- The item card. Rank, what the screen shows, the 8 hand scores, parts cost, retail price, margin,
+- The product on the line: the original, the three candidates, the review, the clip, then the CAD.
+- CAD, live: the build123d code streaming in as Qwen 4 writes it, its four views of what it built, the
+  round scores, the geometry checks, then the finished model turning next to its code.
+- The item card: rank, what the screen shows, the 8 hand scores, parts cost, retail price, margin,
   battery life, weeks to a prototype.
-- The booth. Two announcers, Vic Voltage (play-by-play) and Penny Pixel (the numbers), plus a voice for
-  each judge. All speech is generated locally with Kokoro, and every line is captioned.
-- The ticker. How many of the 10,000 are rendered, judged, clipped, meshed and modeled in CAD.
+- A Qwen 4 badge: what the model is doing right now and its tokens per second.
+- Two announcers, Vic and Penny. Short lines, nothing written to be funny: what is happening and what
+  the agent is working on. Qwen 4 only states its verdicts. Every line is captioned.
 
-Live work always goes first and is marked LIVE. When the GPU has nothing new, the show plays from the
-vault, marked REPLAY or FROM THE VAULT.
+The voices run on the CPU so the GPU is never touched. Vic and Penny are Chatterbox Nano speaking in the
+voice of two short reference clips, which were made from a written description. Nobody's real voice.
+Everything else is Kokoro.
 
-```mermaid
-flowchart TD
-  Q{"Is a fresh verdict, mesh<br/>or CAD model waiting?"}
-  Q -- "yes" --> L["LIVE<br/>it fights next"]
-  Q -- "no" --> V["FROM THE VAULT<br/>next segment of the rundown"]
-  L --> Q
-  V -- "steps aside at its next line<br/>if something live arrives" --> Q
-```
+## Chime in: a person in the loop
 
-The rundown, with a replay fight between each segment:
+`chime_in.bat` opens a small app on the stream PC (`pipeline/forge/host.py`).
+
+- Go on air with camera and mic, or voice and an avatar. The host appears in a frame on the stream.
+- Talk and the announcers stop. What was said is recognized locally (faster-whisper) and they answer.
+- Take control and the host's frame becomes the big one. Qwen 4 moves to an advice line and the line
+  waits at each decision: which candidate goes on, draw again with a note, skip, accept the CAD or ask
+  for another pass. No answer in 150 seconds and Qwen 4's suggestion is used.
+- It learns from the host: which answer styles work (a bandit over four styles), where the pass bar for
+  pictures should sit (it moves toward what the host accepts), and standing notes ("from now on",
+  "always", "never") that go into Qwen 4's prompts. This is learning from feedback, not weight training.
+
+Built December 5. Not yet tested with a real camera and microphone.
+
+## SteveBench on the stream
+
+Between build turns the GPU runs one SteveBench design live: a one-shot R&D design brief on the same Qwen
+4 weights, under SteveBench's fixed protocol (8 minutes, 12 requests, temperature 0, offline sandbox).
+The stream shows the model's thinking and tool calls, the clock, and the five checks lighting up.
+
+The deck is 28 briefs: SteveBench's own six, graded by SteveBench's grader, and 22 workshop briefs
+written for the show (`pipeline/forge/bench_briefs.py`). Workshop results are kept apart and are not
+compared with the SteveBench leaderboard.
+
+## The music
+
+Everything on the stream is original and made on the same PC with ACE-Step 1.5 turbo, so there is
+nothing for a rights holder to claim: no covers, no remixes, no samples.
+
+- Takeoff FM: 60 songs with words about an AI on its way up, each in the style of a different decade, by
+  bands that do not exist.
+- Scene music: separate playlists for build turns, the benchmark and the background, so a long stream
+  does not sound the same all day.
+
+The audio files are not in this repository (about 900 MB). The songbook, with the style, tempo, key and
+words of every track, is [pipeline/data/music/songbook.json](pipeline/data/music/songbook.json), and
+`pipeline/forge/music.py` makes any track the songbook lists.
+
+## Levels: from idea to engineering files
+
+| Level | What the product gains | Gate to get there |
+| --- | --- | --- |
+| 0 Idea | a name, what the screen shows, 8 scores, cost and price estimates | written and scored by hand |
+| 1 Picture | the real object with the screen built in | Qwen 4's review against the original |
+| 2 Clip | a 6 second motion clip | none |
+| 3 CAD | build123d code, STEP, STL | it builds, the screen is on the body, Qwen 4's look |
+| 4 3D model | a GLB with materials, made from the CAD solid | none |
+| 5 Built | a real prototype, then Kickstarter | people, for the top-ranked items |
+
+The GPU takes turns: 45 minutes on the line, then one SteveBench design (12 minutes), with a few minutes
+of music making before a turn while the songbook still has tracks to make.
+
+The point of the format: an idea-to-engineering workflow is normally invisible. Here every step is a
+visible event with a reason and a file at the end. Anyone watching can see what the agent decided and
+why, and download what came out.
+
+## The catalog site
+
+https://thisisformuchfun.github.io/Stupid-LCD-Ideas/
+
+All 10,000 ideas, sortable by any score, searchable, filterable by category, frequency and environment.
+Products that have been through the line have their picture, clip, a 3D viewer and the build123d code
+with a download button. A link ending in `#item-<id>` opens that product's card.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/img/cad-corner.jpg" alt="CAD corner"><br><b>CAD corner.</b> The solid, turning, next to the CadQuery code that builds it.</td>
-<td width="50%"><img src="docs/img/hall-of-shame.jpg" alt="Hall of shame"><br><b>Hall of shame.</b> Three failed renders and the reason each was thrown out.</td>
-</tr>
-<tr>
-<td><img src="docs/img/price-check.jpg" alt="Price check"><br><b>Price check.</b> Guess the shelf price, then the parts cost and margin are revealed.</td>
-<td><img src="docs/img/top10.jpg" alt="The top 10"><br><b>The top 10.</b> One per turn, counting down.</td>
-</tr>
-<tr>
-<td><img src="docs/img/what-you-are-watching.png" alt="What you are watching"><br><b>What you are watching.</b> About every 6 minutes, for people who just arrived.</td>
-<td><img src="docs/img/live-mesh.jpg" alt="Mesh"><br><b>Mesh reveal.</b> A finished 3D model, all the way around. Fresh meshes go on air live, like this one.</td>
+<td width="50%"><img src="docs/img/catalog.jpg" alt="The catalog site"></td>
+<td width="50%"><img src="docs/img/catalog-item.jpg" alt="A product card with its 3D model and CAD code"></td>
 </tr>
 </table>
 
-## How the judging works
-
-There are two layers: the verdict, which is real, and the fight, which is how the verdict is shown.
-
-```mermaid
-flowchart TD
-  R["New render"] --> M["Vision model answers the checklist"]
-  M --> P{"Right object, screen visible,<br/>screen on the object, full color,<br/>score 3 or more?"}
-  P -- "yes" --> W["A judge takes the fight<br/>PROMOTE IT"]
-  W --> N["On to 3D and CAD"]
-  P -- "no" --> X["A judge takes the fight<br/>FINISH IT, and reads out the reason"]
-  X --> T{"Fewer than 3 attempts?"}
-  T -- "yes" --> D["Redraw: new seed,<br/>different screen style"]
-  D --> M
-  T -- "no" --> K["Best attempt is kept"]
-```
-
-The verdict. A local vision model (qwen3-vl 8B) looks at every render and answers a fixed checklist:
-
-    object_ok       is the main subject clearly the right object?
-    lcd_visible     is a small screen clearly visible?
-    lcd_on_object   is the screen part of the object, not a phone or gadget next to it?
-    rgb_screen      is it a full-color pixel display? Segment, character, dot-matrix, one-color
-                    backlit and e-paper screens all fail.
-    clean           no people, hands, watermarks, duplicates or random text?
-    score           1 to 5 as a product concept photo
-    problem         a few words on the main problem
-
-A render passes when the object is right, the screen is visible, the screen is on the object, the screen
-is full color, and the score is 3 or more. A render that fails is drawn again with a new seed and a
-different screen style, up to 3 attempts, and the best attempt is kept.
-
-The fight. Each verdict is handed to one of 24 judges (Judge Pixel Peeper, Grandma Gamut, Count
-Dithercula, Big Dave from QA, the Plunger Paladin and the rest), in one of 12 arenas. The outcome is
-already decided by the verdict. A pass ends with PROMOTE IT and the item moves on. A fail ends with
-FINISH IT, one of 1,200 named kill moves, and the render goes back to be redrawn. The judge reads out the
-vision model's actual reason.
-
-3D meshes and CAD models get fights too, as they land. A mesh passes if the image-to-3D model produced a
-usable mesh. For CAD, up to three candidate programs are run and compared with the mesh, the closest one
-is kept, and it passes if it builds a valid solid.
-
-Judging decides what gets through each gate. It does not change the ranking. The ranking comes from the
-8 hand scores in the catalog (see [Columns](#columns)).
-
-## The game: from idea to engineering files
-
-Every item is a character that levels up. Each level is a real engineering artifact, and each gate
-between levels is a fight.
-
-| Level | What the item gains | Gate to get there |
-| --- | --- | --- |
-| 0 Idea | a name, what the screen shows, 8 scores, cost and price estimates | written and scored by hand |
-| 1 Render | concept art with the screen built in | the vision verdict |
-| 2 Clip | a 6 second motion clip | none |
-| 3 3D mesh | a textured GLB made from the one render | did it produce a mesh |
-| 4 CAD | CadQuery code and a STEP file you can edit | does it build a valid solid |
-| 5 Built | a real prototype, then Kickstarter | people, for the top-ranked items |
-
-The GPU takes turns so that every level is always moving. Best ranks go first at every level.
-
-```mermaid
-pie showData title One turn of the GPU, in minutes
-  "Renders and judging" : 18
-  "3D meshes" : 18
-  "CAD" : 18
-  "Clips and site" : 6
-```
-
-Where the run stands (December 1, 2026): 9,132 of 10,000 rendered, 8,962 judged, 198 meshes, 183 CAD
-models.
-
-The point of the format: an idea-to-engineering pipeline is normally invisible. Here every step is a
-visible event with a winner, a loser, a reason and a file at the end. Anyone watching can see which ideas
-survive each gate, why the others did not, and download what came out.
+The site is the `gh-pages` branch of this repository: one commit, replaced when the catalog is rebuilt.
 
 ## People as judges (planned)
 
-Today every judge is an AI. The judge seat is deliberately small: it gets one item and a checklist, and
+Today the judge is Qwen 4, and the host can overrule it from the chime-in app. The judge seat is deliberately small: it gets one item and a checklist, and
 returns pass or fail, a score and a reason. Anything that can answer that can sit in the seat, so people
-can replace or join the AI judges without changing the rest of the game. None of this is built yet.
+can replace or join the AI judges without changing the rest of the line. Apart from the host seat, none of this is built yet.
 
 ```mermaid
 flowchart LR
   I["Item + checklist"] --> S(("Judge seat"))
-  A["AI vision model<br/>today"] -.-> S
+  A["Qwen 4<br/>today"] -.-> S
   C["Chat votes<br/>planned"] -.-> S
   G["Guest judges<br/>planned"] -.-> S
   E["Engineers and buyers<br/>planned"] -.-> S
   S --> O["Pass or fail, score, reason"]
-  O --> F["The fight on stream"]
+  O --> F["Shown on the stream"]
   O --> R["Record per judge"]
 ```
 
 The plan, in order:
 
-1. Chat votes. Viewers vote on each fight (build it or bin it). The crowd result is shown next to the
+1. Chat votes. Viewers vote on each verdict (build it or bin it). The crowd result is shown next to the
    AI verdict, and "the crowd overruled the judge" becomes its own event.
 2. A crowd score. Votes are saved per item as a new column in the catalog, next to the hand scores, so
    the ranking can use what people actually want.
@@ -214,25 +281,26 @@ teams.
 <!-- lcd-top:start -->
 ## The top 48
 
-The 48 best-scoring ideas, with their renders. Click a picture for the full-size render. All 10,000 are in
-[catalog/](catalog/).
+The 48 best-ranked products that have been through the line so far, with the picture Qwen 4 picked. Click
+a picture for its card in the catalog site, with the clip, the 3D model and the CAD code. All 10,000 are
+in [catalog/](catalog/).
 
 <table>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/1.webp"><img src="renders/top48/1.webp" width="180" alt="Weekly pill organizer"></a><br><b>#1 Weekly pill organizer</b><br><sub>Which slot is due now and missed-dose alert</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/2.webp"><img src="renders/top48/2.webp" width="180" alt="Food storage container"></a><br><b>#2 Food storage container</b><br><sub>Date stored, contents and eat-by countdown on the lid</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/3.webp"><img src="renders/top48/3.webp" width="180" alt="Baby bottle"></a><br><b>#3 Baby bottle</b><br><sub>Milk temp, ounces drunk and feeding log</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/4.webp"><img src="renders/top48/4.webp" width="180" alt="Pill bottle cap"></a><br><b>#4 Pill bottle cap</b><br><sub>Last opened time, doses today and missed-dose alert</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/5.webp"><img src="renders/top48/5.webp" width="180" alt="Inhaler"></a><br><b>#5 Inhaler</b><br><sub>Puffs left and daily use log</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/6.webp"><img src="renders/top48/6.webp" width="180" alt="Insulin pen"></a><br><b>#6 Insulin pen</b><br><sub>Last dose time and units</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/7.webp"><img src="renders/top48/7.webp" width="180" alt="Child car seat"></a><br><b>#7 Child car seat</b><br><sub>Install angle, harness tightness and child-left-in-car alarm</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/3574.webp"><img src="renders/top48/3574.webp" width="180" alt="Pill bottle lid"></a><br><b>#8 Pill bottle lid</b><br><sub>Doses left, last taken time, and refill date</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/8.webp"><img src="renders/top48/8.webp" width="180" alt="Baby formula can"></a><br><b>#9 Baby formula can</b><br><sub>Scoops left, mix ratio, prepared-bottle safe timer</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/9.webp"><img src="renders/top48/9.webp" width="180" alt="Epinephrine auto-injector case"></a><br><b>#10 Epinephrine auto-injector case</b><br><sub>Expiry countdown and temp exposure warning</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/10.webp"><img src="renders/top48/10.webp" width="180" alt="Breast milk storage bag"></a><br><b>#11 Breast milk storage bag</b><br><sub>Pump time and safe-use countdown</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/11.webp"><img src="renders/top48/11.webp" width="180" alt="Litter box"></a><br><b>#12 Litter box</b><br><sub>Visits per day, cat weight and scoop reminder</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/12.webp"><img src="renders/top48/12.webp" width="180" alt="Prescription bottle"></a><br><b>#13 Prescription bottle</b><br><sub>Refill countdown and pharmacy pickup</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/13.webp"><img src="renders/top48/13.webp" width="180" alt="Changing pad"></a><br><b>#14 Changing pad</b><br><sub>Baby weight trend at every change</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/14.webp"><img src="renders/top48/14.webp" width="180" alt="Cutting board"></a><br><b>#15 Cutting board</b><br><sub>Built-in scale, nutrition per item, raw-meat cross-contamination timer</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/15.webp"><img src="renders/top48/15.webp" width="180" alt="Milk jug sleeve"></a><br><b>#16 Milk jug sleeve</b><br><sub>Clip-on open date, expiry countdown and ounces left</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/16.webp"><img src="renders/top48/16.webp" width="180" alt="Coffee mug"></a><br><b>#17 Coffee mug</b><br><sub>Drink temp, too-hot warning and caffeine tally</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/17.webp"><img src="renders/top48/17.webp" width="180" alt="Reusable water bottle"></a><br><b>#18 Reusable water bottle</b><br><sub>Ounces drunk today, sip reminders, goal ring</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/3582.webp"><img src="renders/top48/3582.webp" width="180" alt="Pain reliever bottle"></a><br><b>#19 Pain reliever bottle</b><br><sub>Doses today vs daily max</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/18.webp"><img src="renders/top48/18.webp" width="180" alt="Bus stop sign"></a><br><b>#20 Bus stop sign</b><br><sub>Next bus arrival</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/19.webp"><img src="renders/top48/19.webp" width="180" alt="Milk carton"></a><br><b>#21 Milk carton</b><br><sub>Expiry countdown from fill date and sour risk from temp history</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/20.webp"><img src="renders/top48/20.webp" width="180" alt="Food pan lid"></a><br><b>#22 Food pan lid</b><br><sub>Date and time label automatic</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/21.webp"><img src="renders/top48/21.webp" width="180" alt="Salt shaker"></a><br><b>#23 Salt shaker</b><br><sub>Daily sodium tally per person</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/3578.webp"><img src="renders/top48/3578.webp" width="180" alt="Children&#x27;s medicine cup"></a><br><b>#24 Children&#x27;s medicine cup</b><br><sub>Last dose time and next safe dose</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/22.webp"><img src="renders/top48/22.webp" width="180" alt="Mailbox"></a><br><b>#25 Mailbox</b><br><sub>Mail has arrived, delivery time and outgoing-flag status</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/23.webp"><img src="renders/top48/23.webp" width="180" alt="Dog collar"></a><br><b>#26 Dog collar</b><br><sub>Name and owner phone on a lost-mode display</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/24.webp"><img src="renders/top48/24.webp" width="180" alt="Pet medication pouch"></a><br><b>#27 Pet medication pouch</b><br><sub>Dose given and next dose due</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/25.webp"><img src="renders/top48/25.webp" width="180" alt="Deadbolt (mechanical)"></a><br><b>#28 Deadbolt (mechanical)</b><br><sub>Locked status visible from inside and last unlocked time</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/26.webp"><img src="renders/top48/26.webp" width="180" alt="Dog food bowl"></a><br><b>#29 Dog food bowl</b><br><sub>Food eaten today and feeding times</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/27.webp"><img src="renders/top48/27.webp" width="180" alt="Front door"></a><br><b>#30 Front door</b><br><sub>Locked, who is home and weather outside</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/28.webp"><img src="renders/top48/28.webp" width="180" alt="Pet water bowl"></a><br><b>#31 Pet water bowl</b><br><sub>Water drunk today and refill alert</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/29.webp"><img src="renders/top48/29.webp" width="180" alt="Running sneakers"></a><br><b>#32 Running sneakers</b><br><sub>Miles on this pair and replace-at-400 countdown</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/30.webp"><img src="renders/top48/30.webp" width="180" alt="Vitamin bottle"></a><br><b>#33 Vitamin bottle</b><br><sub>Taken-today check and streak</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/31.webp"><img src="renders/top48/31.webp" width="180" alt="Wallet"></a><br><b>#34 Wallet</b><br><sub>Weekly budget left, cash on hand, lost-wallet beep</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/32.webp"><img src="renders/top48/32.webp" width="180" alt="Kids toothbrush"></a><br><b>#35 Kids toothbrush</b><br><sub>Brush timer with cartoon progress and streak</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/2646.webp"><img src="renders/top48/2646.webp" width="180" alt="Oil change sticker"></a><br><b>#36 Oil change sticker</b><br><sub>Miles and days until next oil change, live</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/2648.webp"><img src="renders/top48/2648.webp" width="180" alt="Tire sidewall valve stem"></a><br><b>#37 Tire sidewall valve stem</b><br><sub>Pressure and slow-leak trend</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/33.webp"><img src="renders/top48/33.webp" width="180" alt="Crib rail"></a><br><b>#38 Crib rail</b><br><sub>Baby sleep time, room temp and rollover alert</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/34.webp"><img src="renders/top48/34.webp" width="180" alt="Oven mitt"></a><br><b>#39 Oven mitt</b><br><sub>Grip surface temp warning before you get burned</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/35.webp"><img src="renders/top48/35.webp" width="180" alt="Dumbbell"></a><br><b>#40 Dumbbell</b><br><sub>Rep counter, set timer and weight label</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/36.webp"><img src="renders/top48/36.webp" width="180" alt="Knitting needles"></a><br><b>#41 Knitting needles</b><br><sub>Row counter and stitch count</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/2659.webp"><img src="renders/top48/2659.webp" width="180" alt="Rearview mirror"></a><br><b>#42 Rearview mirror</b><br><sub>Kids in back counter and forgotten-child reminder</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/37.webp"><img src="renders/top48/37.webp" width="180" alt="Tampon box"></a><br><b>#43 Tampon box</b><br><sub>Hours since inserted for toxic shock safety</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/38.webp"><img src="renders/top48/38.webp" width="180" alt="Water filter pitcher"></a><br><b>#44 Water filter pitcher</b><br><sub>Gallons filtered, filter life and TDS readout</sub></td></tr>
-<tr><td align="center" valign="top" width="25%"><a href="renders/top48/2681.webp"><img src="renders/top48/2681.webp" width="180" alt="Bus stop shelter post"></a><br><b>#45 Bus stop shelter post</b><br><sub>Next bus in minutes from schedule</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/5391.webp"><img src="renders/top48/5391.webp" width="180" alt="Shopping cart handle"></a><br><b>#46 Shopping cart handle</b><br><sub>Running total and budget left</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/39.webp"><img src="renders/top48/39.webp" width="180" alt="Drink coaster"></a><br><b>#47 Drink coaster</b><br><sub>Drink temp, refill nudge, hydration count</sub></td><td align="center" valign="top" width="25%"><a href="renders/top48/3301.webp"><img src="renders/top48/3301.webp" width="180" alt="Breast milk bottle"></a><br><b>#48 Breast milk bottle</b><br><sub>Pumped time and safe-until time</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-1"><img src="renders/top48/1.jpg" width="180" alt="Weekly pill organizer"></a><br><b>#1 Weekly pill organizer</b><br><sub>Which compartment is due now, time of the next dose and a missed-dose alert</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-2"><img src="renders/top48/2.jpg" width="180" alt="Food storage container"></a><br><b>#2 Food storage container</b><br><sub>Contents, date stored and days until it should be eaten, set at the lid</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-3"><img src="renders/top48/3.jpg" width="180" alt="Baby bottle"></a><br><b>#3 Baby bottle</b><br><sub>Milk temperature, volume taken this feed and time since the last feed</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-4"><img src="renders/top48/4.jpg" width="180" alt="Pill bottle cap"></a><br><b>#4 Pill bottle cap</b><br><sub>Time since the cap was last opened and doses taken today against the label</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-5"><img src="renders/top48/5.jpg" width="180" alt="Inhaler"></a><br><b>#5 Inhaler</b><br><sub>Puffs left in the canister, puffs today and a refill-soon warning at 20</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-6"><img src="renders/top48/6.jpg" width="180" alt="Insulin pen"></a><br><b>#6 Insulin pen</b><br><sub>Units and time of the last injection, so a dose is never doubled</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-7"><img src="renders/top48/7.jpg" width="180" alt="Child car seat"></a><br><b>#7 Child car seat</b><br><sub>Recline angle correct or not, harness tension and a child-still-buckled alarm</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-3574"><img src="renders/top48/3574.jpg" width="180" alt="Pill bottle travel lid"></a><br><b>#8 Pill bottle travel lid</b><br><sub>Pills left by weight, days of supply remaining and refill-by date</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-8"><img src="renders/top48/8.jpg" width="180" alt="Baby formula can"></a><br><b>#9 Baby formula can</b><br><sub>Scoops left by weight, days since opening and a one-month discard date</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-9"><img src="renders/top48/9.jpg" width="180" alt="Epinephrine auto-injector case"></a><br><b>#10 Epinephrine auto-injector case</b><br><sub>Expiry countdown and a warning if the injector got too hot or too cold</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-10"><img src="renders/top48/10.jpg" width="180" alt="Breast milk storage bag"></a><br><b>#11 Breast milk storage bag</b><br><sub>Date and time pumped, volume and use-by time for fridge or freezer</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-11"><img src="renders/top48/11.jpg" width="180" alt="Litter box"></a><br><b>#12 Litter box</b><br><sub>Visits today per cat, weight at each visit and a clean-now signal</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-12"><img src="renders/top48/12.jpg" width="180" alt="Prescription bottle"></a><br><b>#13 Prescription bottle</b><br><sub>Days until the refill is due and whether the pharmacy has it ready</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-13"><img src="renders/top48/13.jpg" width="180" alt="Changing pad"></a><br><b>#14 Changing pad</b><br><sub>Baby weight at each change and the growth trend over weeks</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-14"><img src="renders/top48/14.jpg" width="180" alt="Cutting board"></a><br><b>#15 Cutting board</b><br><sub>Weight of what is on the board and nutrition per item, with a raw-meat wash flag</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-15"><img src="renders/top48/15.jpg" width="180" alt="Milk jug sleeve"></a><br><b>#16 Milk jug sleeve</b><br><sub>Date opened, days left and volume remaining by weight</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-16"><img src="renders/top48/16.jpg" width="180" alt="Coffee mug"></a><br><b>#17 Coffee mug</b><br><sub>Drink temperature, safe-to-sip indicator and cups of caffeine today</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-17"><img src="renders/top48/17.jpg" width="180" alt="Reusable water bottle"></a><br><b>#18 Reusable water bottle</b><br><sub>Volume drunk today against a goal and time since the last drink</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-3582"><img src="renders/top48/3582.jpg" width="180" alt="Pain reliever bottle"></a><br><b>#19 Pain reliever bottle</b><br><sub>Doses in the last 24 hours against the daily maximum, with a lockout timer</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-18"><img src="renders/top48/18.jpg" width="180" alt="Bus stop sign"></a><br><b>#20 Bus stop sign</b><br><sub>Minutes until the next two buses on each route, from the transit feed</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-19"><img src="renders/top48/19.jpg" width="180" alt="Milk carton"></a><br><b>#21 Milk carton</b><br><sub>Expiry countdown adjusted for hours spent above fridge temperature</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-20"><img src="renders/top48/20.jpg" width="180" alt="Food pan lid"></a><br><b>#22 Food pan lid</b><br><sub>Prep date and time recorded when the lid closes, with discard time</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-21"><img src="renders/top48/21.jpg" width="180" alt="Salt shaker"></a><br><b>#23 Salt shaker</b><br><sub>Grams of salt dispensed today per household member against a limit</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-3578"><img src="renders/top48/3578.jpg" width="180" alt="Children&#x27;s medicine cup"></a><br><b>#24 Children&#x27;s medicine cup</b><br><sub>Volume poured in mL, time of the last dose and earliest safe next dose</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-22"><img src="renders/top48/22.jpg" width="180" alt="Mailbox"></a><br><b>#25 Mailbox</b><br><sub>Mail delivered today yes or no, time of delivery and outgoing mail waiting</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-23"><img src="renders/top48/23.jpg" width="180" alt="Dog collar"></a><br><b>#26 Dog collar</b><br><sub>Pet name, owner phone and a lost-mode message when away from home</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-24"><img src="renders/top48/24.jpg" width="180" alt="Pet medication pouch"></a><br><b>#27 Pet medication pouch</b><br><sub>Dose given today yes or no, time given and next dose due</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-25"><img src="renders/top48/25.jpg" width="180" alt="Deadbolt (mechanical)"></a><br><b>#28 Deadbolt (mechanical)</b><br><sub>Bolt thrown or not, readable from inside, and time of the last change</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-26"><img src="renders/top48/26.jpg" width="180" alt="Dog food bowl"></a><br><b>#29 Dog food bowl</b><br><sub>Grams eaten today, meal times and a fed-already indicator for the family</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-27"><img src="renders/top48/27.jpg" width="180" alt="Front door"></a><br><b>#30 Front door</b><br><sub>Locked status, who is home and the outdoor temperature before you leave</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-28"><img src="renders/top48/28.jpg" width="180" alt="Pet water bowl"></a><br><b>#31 Pet water bowl</b><br><sub>Volume drunk today, water level and time since last refill</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-29"><img src="renders/top48/29.jpg" width="180" alt="Running sneakers"></a><br><b>#32 Running sneakers</b><br><sub>Miles on this pair and remaining life before the cushioning is worn out</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-30"><img src="renders/top48/30.jpg" width="180" alt="Vitamin bottle"></a><br><b>#33 Vitamin bottle</b><br><sub>Taken today yes or no, set by the cap sensor, and days of supply left</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-31"><img src="renders/top48/31.jpg" width="180" alt="Wallet"></a><br><b>#34 Wallet</b><br><sub>Cash inside by count, weekly spending against budget and a left-behind alert</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-32"><img src="renders/top48/32.jpg" width="180" alt="Kids toothbrush"></a><br><b>#35 Kids toothbrush</b><br><sub>Two-minute timer by mouth quadrant and days brushed in a row</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-2646"><img src="renders/top48/2646.jpg" width="180" alt="Oil change sticker"></a><br><b>#36 Oil change sticker</b><br><sub>Miles and days until the next oil change, counted from the odometer link</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-2648"><img src="renders/top48/2648.jpg" width="180" alt="Tire valve stem"></a><br><b>#37 Tire valve stem</b><br><sub>Tire pressure and a slow-leak trend over the past week</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-33"><img src="renders/top48/33.jpg" width="180" alt="Crib rail"></a><br><b>#38 Crib rail</b><br><sub>Minutes asleep, room temperature and time since the last movement</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-34"><img src="renders/top48/34.jpg" width="180" alt="Oven mitt"></a><br><b>#39 Oven mitt</b><br><sub>Surface temperature of what is being gripped and seconds of safe hold time</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-35"><img src="renders/top48/35.jpg" width="180" alt="Dumbbell"></a><br><b>#40 Dumbbell</b><br><sub>Reps and sets completed, rest timer and the weight of this dumbbell</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-36"><img src="renders/top48/36.jpg" width="180" alt="Knitting needles"></a><br><b>#41 Knitting needles</b><br><sub>Row count, stitches per row and position in the pattern repeat</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-2659"><img src="renders/top48/2659.jpg" width="180" alt="Rearview mirror"></a><br><b>#42 Rearview mirror</b><br><sub>Rear seats occupied indicator and a check-back-seat prompt at engine off</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-37"><img src="renders/top48/37.jpg" width="180" alt="Tampon box"></a><br><b>#43 Tampon box</b><br><sub>Box count left and days until the next cycle is expected to start</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-38"><img src="renders/top48/38.jpg" width="180" alt="Water filter pitcher"></a><br><b>#44 Water filter pitcher</b><br><sub>Liters filtered, filter life left in percent and dissolved-solids reading</sub></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-2681"><img src="renders/top48/2681.jpg" width="180" alt="Bus stop shelter post"></a><br><b>#45 Bus stop shelter post</b><br><sub>Service alerts and detours affecting this stop, with the next scheduled time</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-5391"><img src="renders/top48/5391.jpg" width="180" alt="Shopping cart handle"></a><br><b>#46 Shopping cart handle</b><br><sub>Running total of scanned items and amount left in the shopping budget</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-39"><img src="renders/top48/39.jpg" width="180" alt="Drink coaster"></a><br><b>#47 Drink coaster</b><br><sub>Drink temperature and volume left, measured through the base</sub></td><td align="center" valign="top" width="25%"><a href="https://thisisformuchfun.github.io/Stupid-LCD-Ideas/#item-3301"><img src="renders/top48/3301.jpg" width="180" alt="Breast milk bottle"></a><br><b>#48 Breast milk bottle</b><br><sub>Time pumped, volume and safe-until time at room or fridge temperature</sub></td></tr>
 </table>
 
-<sub>Renders are concept art: the screens and the text on them are invented by the models.</sub>
+<sub>Catalog built 2026-12-05. Renders are concept art: the screens and the text on them are invented by the models.</sub>
 <!-- lcd-top:end -->
 
 ## The deal
@@ -252,32 +320,41 @@ a patent. See [DISCLOSURE.txt](DISCLOSURE.txt).
 ## Source code
 
 Everything that makes the catalog and runs the show is in [pipeline/](pipeline/). It is the code as it
-runs on the stream PC. The full manual is [pipeline/README.txt](pipeline/README.txt).
+runs on the stream PC, as of December 5, 2026. The full manual is [pipeline/README.txt](pipeline/README.txt).
 
     pipeline/run.py                the command line: every stage, the dashboard, the broadcast
     pipeline/config.yaml           every setting
-    pipeline/forge/images.py       renders (Z-Image-Turbo through diffusers)
-    pipeline/forge/qa.py           the vision verdict
-    pipeline/forge/model3d.py      3D meshes (ComfyUI image-to-3D template)
-    pipeline/forge/cad.py          CAD (CAD-Coder and CADReasoner, scored against the mesh)
+    pipeline/forge/showcase.py     the line: one product at a time, start to finish
+    pipeline/forge/qwen.py         the Qwen 4 server (llama.cpp) and its live feed for the stream
+    pipeline/forge/llm.py          the client every stage uses to ask Qwen 4
+    pipeline/forge/specs.py        the reference and render briefs
+    pipeline/forge/images.py       pictures (Z-Image-Turbo through diffusers)
+    pipeline/forge/qa.py           the picture review
     pipeline/forge/clips.py        motion clips
+    pipeline/forge/b3d.py          CAD: Qwen 4 writing build123d, looking at it and fixing it
+    pipeline/forge/b3d_worker.py   runs the CAD programs, checks them, exports STEP, STL and GLB
+    pipeline/forge/grade.py        CAD levels
     pipeline/forge/site.py         the catalog site build
-    pipeline/forge/rotation.py     the GPU taking turns between stages
+    pipeline/forge/rotation.py     the GPU taking turns
     pipeline/forge/dash.py         the live view server
-    pipeline/forge/_dash.html      the live view and the show page (arena, item card, rundown)
-    pipeline/forge/judges.py       the 24 judges, 12 arenas and 1,425 moves
-    pipeline/forge/show.py         item cards, the vault, and every spoken line
-    pipeline/forge/voice.py        the Kokoro voice booth
+    pipeline/forge/_dash.html      the live view and the show page
+    pipeline/forge/booth.py        what the announcers say about the work in progress
+    pipeline/forge/show.py         item cards and spoken lines
+    pipeline/forge/voice.py        the voice booth (Chatterbox Nano and Kokoro, on the CPU)
+    pipeline/forge/host.py         the chime-in app: camera, voice, take control, learning
+    pipeline/forge/stevebench.py   SteveBench on the stream
+    pipeline/forge/music.py        makes the tracks in the songbook (ACE-Step 1.5 turbo)
     pipeline/forge/broadcast.py    OBS setup and start for YouTube
-    pipeline/data/seed_items.json  the 10,000 ideas the pipeline starts from
+    pipeline/data/seed_items.json  the original 10,000 ideas with their hand scores
+    pipeline/data/ideas_v4.jsonl   the December 5 rewrite of all 10,000, laid over the seed list
     pipeline/tests/                fake model servers for a dry run with no GPU
 
-Needs an RTX 4090 class GPU (24 GB), 32 GB of RAM, about 150 GB of disk, Windows 10/11 or Linux. Models
-are not in this repository; the setup scripts download them.
+Files from the first version (model3d.py, cad.py, cad_worker.py, cadcoder_worker.py, stepcad.py,
+judges.py, ideajudge.py, sheets.py) are still in the folder. The line does not use them.
 
-    Windows:  powershell -ExecutionPolicy Bypass -File .\setup_windows.ps1 -With3D   then   run_all.bat
-    Linux:    bash setup_linux.sh --3d                                               then   bash run_all.sh
-    No GPU:   python run.py all --dry-run --target 3000
+Needs an RTX 4090 (24 GB), 48 GB of RAM or more, about 100 GB of disk, Windows 10/11. Models are not in
+this repository; the setup scripts and the run download them. Setup is described in
+[pipeline/README.txt](pipeline/README.txt) under SETUP.
 
 Third-party parts and their licenses are listed in [pipeline/THIRD_PARTY.txt](pipeline/THIRD_PARTY.txt).
 
@@ -286,16 +363,17 @@ Third-party parts and their licenses are listed in [pipeline/THIRD_PARTY.txt](pi
     catalog/lcd_ideas_10000.csv   all 10,000 ideas with scores, in rank order
     catalog/ALL_IDEAS.txt         the same list as plain text, one idea per line
     catalog/by_category/          one CSV per category; GitHub shows each as a searchable table
-    renders/top48/                the renders of the top 48 items
+    renders/top48/                the pictures of the top 48 products through the line
     pipeline/                     the source code of the pipeline and the show
-    docs/img/                     screenshots of the stream
+    docs/img/                     pictures used in this README
+    gh-pages branch               the catalog site
     DISCLOSURE.txt                the technical disclosure: what every item is and how it is built
     LICENSE                       what you may do with this
     COMMERCIAL.txt                who needs a commercial license and how to get one
     LICENSES/                     full license texts
 
-Coming as the pipeline finishes them, as release downloads: a render, a motion clip, a 3D model (GLB)
-and parametric CAD (CadQuery code and STEP) for every item.
+On the catalog site for every product that has been through the line: the picture, the motion clip, the
+3D model and the build123d code. STEP and STL files will come as release downloads.
 
 ## Columns
 
@@ -326,9 +404,9 @@ The estimates are rough ranking aids from a simple formula. They are not quotes.
 
 ## How it was made
 
-The list was written and scored with AI tools under Steve Shaffer's direction. The renders, clips, 3D
-models and CAD come from an automated pipeline running on one RTX 4090, with a vision model judging every
-render. Renders are concept art.
+The list was written and scored with AI tools under Steve Shaffer's direction, and rewritten in full on
+December 5, 2026. The pictures, clips, CAD and 3D models come from an automated pipeline running on one
+RTX 4090: Z-Image-Turbo draws and Qwen4 35B-A3B does everything else. Renders are concept art.
 
 ## License
 

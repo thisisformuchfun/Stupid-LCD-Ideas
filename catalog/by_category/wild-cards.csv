@@ -1,387 +1,387 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-358,2030,Breakroom coffee pot handle,Brewed-at time and who emptied it,Wild cards,Anywhere,crazy,Many times a day,Handheld,High heat,5,6,6,7,9,5,6,7,70.2,10.0,38.99,65,8.1,9,5,85,12.8
-514,2026,Shared fridge shelf label,Whose food and expiry,Wild cards,Anywhere,crazy,Daily,Handheld,Cold / fridge,5,6,6,7,9,4,6,8,68.4,7.5,29.99,66,4.1,7,13,85,16.7
-589,2032,Waiting room chair,Minutes waited and position in queue,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,5,6,8,67.6,6.5,25.99,66,2.5,6,36,85,19.2
-723,2028,Roommate chore wheel,Whose turn and days overdue,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,8,66.4,6.5,25.99,66,2.5,6,36,85,19.2
-746,2033,DMV ticket,Number called and wait time,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,5,6,5,7,9,5,6,8,66.0,5.0,19.99,66,3.6,7,22,85,25.0
-751,2040,Porch package box,Package inside and temp,Wild cards,Anywhere,crazy,Daily,Handheld,Outdoor / UV,5,6,5,6,9,5,6,8,66.0,9.5,36.99,65,6.2,9,14,85,13.5
-870,2013,Garage shelf bin,What is in the bin without opening it,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,7,65.1,6.5,25.99,66,2.5,6,36,85,19.2
-1250,2010,Doorbell button (mechanical chime),Packages waiting outside,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,4,6,5,6,8,4,6,8,62.2,5.0,19.99,66,3.6,7,11,79,20.0
-1251,2038,Mailbox flag,Mail truck ETA,Wild cards,Anywhere,crazy,Daily,Pocket,Outdoor / UV,4,6,5,6,9,4,6,8,62.2,7.5,28.99,65,6.8,9,9,85,13.8
-1252,2027,Office fridge milk,Mystery milk age,Wild cards,Anywhere,crazy,Weekly,Handheld,Cold / fridge,4,6,5,7,9,4,6,8,62.2,8.0,30.99,65,4.6,8,25,85,12.9
-1603,2014,Attic box,Contents list and years since opened,Wild cards,Anywhere,crazy,Weekly,Large,Dry indoor,4,6,5,6,9,4,6,8,60.2,11.0,41.99,65,3.0,7,72,85,9.5
-1687,2017,Toolshed padlock,Last opened and by whom,Wild cards,Anywhere,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,5,6,8,59.8,10.0,38.99,65,6.8,10,29,79,10.3
-1779,2046,Fridge door seal,Leak detector and door-left-open time,Wild cards,Anywhere,crazy,Daily,Large,Cold / fridge,4,6,4,6,7,6,5,6,59.1,12.5,47.99,65,5.2,9,25,73,8.3
-2011,9587,Dad joke book,Eye rolls,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
-2014,9639,Desk punching bag,Punches during meetings,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
-2036,9522,Pillow (flipped to cold side),Flips per night,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
-2041,9514,Rubber duck (debugging),Bugs explained to it,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
-2043,9524,Shower thought pad (waterproof),Ideas saved,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
-2086,2011,Front step,Footsteps and slip warning,Wild cards,Anywhere,crazy,Many times a day,Large,Outdoor / UV,3,5,4,5,8,6,5,8,57.8,14.0,50.99,63,6.8,10,14,74,5.9
-2239,9627,Habit tracker card,Streak,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2257,9628,Pomodoro tomato (wind-up),Sessions done,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
-2551,9572,Borrowed book (never returned),Days borrowed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2552,9573,Borrowed tupperware,Days borrowed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2554,8950,Bubble wrap sheet,Bubbles popped,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2560,9542,Cookie tin (sewing kit),Disappointment level,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2562,9567,Diet start date card,Days since Monday,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2566,9569,Gift card (forgotten),Balance unused,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2569,9571,IOU note,Amount owed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2570,9543,Ice cream tub (leftovers),Disappointment level,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2577,8952,Moving box (labeled kitchen),Years unopened since the move,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2578,8932,Mystery cable box,Cables for devices you no longer own,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
-2579,9566,New Year resolution list,Resolutions alive,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2588,8930,Plastic bag of bags,Bags stuffed inside,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
-2600,9618,Swear jar (home),Dollars,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2604,9562,Unused gym membership card,Cost per visit (infinity),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
-2748,2043,Compost caddy lid,Days since emptied and smell index,Wild cards,Anywhere,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,4,5,8,55.6,7.5,27.99,64,3.5,8,18,80,10.7
-2924,2016,Spare key rock,Last used and who knows about it,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,5,5,8,54.7,8.0,29.99,64,7.3,10,17,80,10.0
-2932,2031,Breakroom microwave line card,Your place in the line,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,5,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
-2936,2029,Dorm door whiteboard frame,Roommate in or out,Wild cards,Anywhere,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,3,5,8,54.4,7.5,27.99,64,3.5,8,18,80,10.7
-3041,9619,Vacation fund jar,Dollars saved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
-3576,2034,Bakery number tag,Your turn countdown,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,5,8,52.4,5.5,20.99,65,4.1,8,22,80,14.3
-3580,2052,Bike basket,Groceries weight and rain alert,Wild cards,Anywhere,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,4,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
-3602,2037,Lemonade stand jar,Cups sold and profit,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,3,5,8,52.4,8.0,29.99,64,7.3,10,17,80,10.0
-3612,2042,Recycling bin lid sticker,What is recyclable this week,Wild cards,Anywhere,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,9,3,5,8,52.4,10.0,36.99,64,6.8,10,29,80,8.1
-3821,2015,Basement stair rail,Flood level below,Wild cards,Anywhere,crazy,Weekly,Large,Dry indoor,3,5,4,5,7,6,5,6,51.1,11.5,41.99,63,3.5,8,72,68,7.1
-4576,2025,Last slice plate,Who is about to take the last slice,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,3,7,9,2,4,9,49.3,6.0,22.99,65,4.7,9,22,80,8.7
-4637,2048,Air vent filter tape,Filter age,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,4,5,6,48.9,7.5,27.99,64,3.5,8,36,68,10.7
-4860,2041,Trash bag tie,Bag fill weight,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,4,4,6,9,2,4,8,48.2,5.5,19.99,63,4.1,8,11,75,10.0
-5355,9588,Compliment jar,Compliments given,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5357,9640,Desk basketball hoop,Shots,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5358,9646,Desk bell (ding for service),Dings,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5370,9861,"Doorstop (wedge, crazy)",Doors held and slams prevented,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5378,9629,Focus timer sand,Minutes focused,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5397,9585,Joke of the day card,Groans,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5434,9586,Pun jar,Puns made,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5462,9530,Stairs (squeaky),Squeaks at night,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5470,9523,Thinking chair,Ideas had in the chair,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
-5497,2018,Paper towel tube,Sheets left inside the roll itself,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,3,6,9,1,4,8,46.9,6.0,22.99,65,4.7,9,11,80,8.7
-5558,2036,Garage sale price sticker,Haggle floor price,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,4,4,6,9,2,4,8,46.2,5.5,19.99,63,4.1,8,22,75,10.0
-5565,2039,Newspaper bag,Delivery time and weather,Wild cards,Anywhere,crazy,Daily,Pocket,Outdoor / UV,2,4,4,5,9,2,4,8,46.2,8.0,27.99,61,7.3,10,9,75,7.1
-5567,2051,Pool float cup holder,Drink temp and sun time,Wild cards,Anywhere,crazy,Weekly,Pocket,Wet / splash,2,4,4,6,9,2,4,8,46.2,7.0,24.99,62,7.3,10,19,75,8.0
-5614,2022,Couch cushion crack,Coins and remotes lost inside,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,5,3,6,9,2,4,8,46.0,8.0,29.99,64,4.1,9,36,80,6.7
-5628,2012,Light pole banner,Event countdown in town,Wild cards,Anywhere,crazy,Daily,Large,Outdoor / UV,2,4,4,5,7,3,5,6,45.8,14.0,48.99,61,6.8,10,29,63,4.1
-5646,9520,Blanket burrito wrap,Burrito minutes,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5700,9643,Desk Newton cradle (crazy),Clacks,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5701,9642,Desk catapult,Launches,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5703,9641,Desk golf set,Putts,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5704,9644,Desk hourglass (crazy),Flips,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5705,9645,Desk magic 8 ball (crazy),Questions,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5706,9648,Desk mug (sarcastic),Laughs,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5707,9649,Desk plant (crazy),Waterings,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5708,9647,Desk sign (sarcastic),Laughs,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5710,9638,Desk zen garden (crazy),Rakes,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5727,9532,Door (squeaky),Squeaks,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5741,9630,Fidget ring,Spins,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5744,9531,Floorboard (squeaky),Sneak attempts,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5760,9590,Gratitude stone,Thanks counted,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5765,9529,Hallway runner (crazy),Socks slid on it,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5787,9636,Kinetic sand (crazy),Shapes,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5803,9637,Magnetic putty,Things eaten by the putty,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5855,9593,Prayer flag,Wind blessings,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5883,9635,Slime (crazy),Stretch,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5894,9634,Squishy (crazy),Squeezes,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5905,9632,Stress cube,Clicks,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-5906,9633,Stress pig,Squeezes,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6023,9592,Wishing coin,Wishes,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6026,9631,Worry beads,Clicks,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6027,9591,Worry doll,Worries told,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
-6075,2020,Lunch napkin note,Parent message of the day,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,4,4,5,9,1,4,8,45.1,5.5,19.99,63,4.1,8,11,75,10.0
-6079,8936,Allen key (spare),Flat-pack builds,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6081,8977,Antique coin,Value estimate,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6089,9607,Badge (scout),Badges earned,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6094,8988,"Balloon (helium, last one)",Days still floating,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6123,9596,Bonsai (gift),Days survived,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6124,9863,Bookmark (crazy),Books abandoned at this page,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6126,9575,Borrowed hoodie,Days with ex,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6127,9574,Borrowed ladder,Days borrowed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6132,9613,Bucket list jar,Items done,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6133,9568,Budget spreadsheet printout,Days followed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6136,9544,Butter tub (leftovers),Surprises,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6137,9046,Cactus (crazy),Pokes received,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6140,9557,Calendar (last year's),Days since it was relevant,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6145,8949,Cardboard box (giant),Days as a fort,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6146,8953,Cardboard tube,Lightsaber battles,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6161,9049,Chia pet,Sprout days,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6164,9617,Chore jar,Chores pulled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6168,8924,Cinder block,Shelves held up in the dorm,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6174,9865,Coat hanger (wire),Uses besides hanging coats,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6177,9877,Coin (found),Coins found this year,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6195,9616,Date idea jar,Dates done,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6210,8935,Extra screw bag,Furniture it belongs to (unknown),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6213,8960,Fake spider,Screams caused,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6224,8938,Fortune cookie fortune (saved),Fortunes that came true,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6226,8975,Fossil shark tooth,Age in millions of years,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6254,8945,Googly eye,Things it was stuck to,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6266,9897,Hair tie (found),Hair ties,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6279,9525,Idea jar,Ideas added and done,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6281,8933,Instruction manual (unread),Days unread,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6283,9535,Jar lid (stuck),Attempts before help,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6285,8931,Junk drawer key,Keys that open nothing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6289,9536,Ketchup bottle (last bit),Shakes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6298,9900,Lego (found),Bricks under the couch,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6303,9029,Lid without container,Days alone,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6311,9874,Lucky pen (exam),Exams passed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6312,9517,Lucky sock (game day),Wins while worn,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6321,8972,Meteorite fragment,Miles traveled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6323,8928,Milk crate (dorm),Uses as furniture,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6347,8991,Origami crane,Cranes toward 1000,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6355,8992,Paper airplane (crazy),Flight record,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6367,8946,Pet rock (crazy),Tricks learned (zero),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6371,9561,Picture frame (stock photo),Days still showing the stock photo,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6375,9621,Piggy bank (adult),Savings,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6383,9553,Pizza saver table,Pizzas saved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6389,9002,Pocket change,Coins in pocket,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6393,8956,Popsicle stick bridge,Weight held,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6410,9039,Rock (skipping),Skips record,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6412,8958,Rubber chicken,Squeaks and laughs,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6414,9870,Rubber stamp (approved),Things approved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6424,9899,Screw (found),Screws (mystery source),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6425,9050,Sea monkey tank,Monkeys counted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6426,9537,Shampoo bottle (upside down),Days upside down,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6447,9891,Sock (found),Socks reunited,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6448,9023,Sock (single),Days separated from its pair,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6450,9526,Someday box,Items waiting for someday,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6453,8934,Spare button envelope,Buttons for clothes you donated,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6466,9038,Stick (good one),Days kept as the best stick,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6467,9556,Sticky note reminder (forgotten),Days ignored,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6485,9578,Time capsule (home),Years to open,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6511,9626,Vision board,Goals reached,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6517,8959,Whoopee cushion,Successful pranks,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6522,9565,"Yoga mat (rolled, untouched)",Days rolled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
-6591,2009,Fence picket,Neighbor small-talk counter,Wild cards,Anywhere,crazy,Daily,Large,Outdoor / UV,1,4,3,6,9,1,4,9,44.2,14.5,51.99,62,7.3,11,29,75,1.9
-6642,9041,Acorn (crazy),Squirrel attempts,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6643,9908,Acorn (found),Acorns,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6645,9614,Adventure box,Adventures logged,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6648,9047,Air plant (crazy),Soak days,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6649,9597,Air plant (gift),Days alive,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6658,9051,Ant (single),Steps,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6670,8976,Arrowhead,Years old guess,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6671,9925,Arrowhead (found),Arrowheads,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6681,8987,Balloon animal,Hours before pop,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6714,9056,Belly button lint,Collection mass,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6721,9550,Binder clip (cable),Cables held,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6727,9920,Bird nest (found),Nests,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6734,9028,Board game die (lost),Games without it,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6736,9898,Bobby pin (found),Pins,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6739,9922,Bone (found),Bones,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6742,9048,Bonsai (crazy),Years shaped,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6743,9889,Bookmark (found),Books,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6746,9926,Bottle (found),Bottles,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6747,9005,Bottle cap (crazy),Caps flipped,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6749,9599,Bottle garden,Years sealed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6757,9545,Bread bag (shoes),Shoes wrapped,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6758,9007,Bread clip (crazy),Clips collected,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6763,8923,Brick,Days since it was laid and wall it belongs to,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6765,8985,Bubble wand (crazy),Bubbles,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6767,9014,Bungee cord (crazy),Snaps,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6775,9879,Button (found),Buttons rescued,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6784,9927,Can (found),Cans,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6791,9928,Cap (found),Caps,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6799,9903,Card (found),Cards,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6810,9610,Certificate (crazy),Achievements,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6812,8926,Chain link,Load tested,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6818,8967,Chattering teeth,Chatters,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6833,9022,Chopstick (single),Missing partner days,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6845,9563,Clothes-drying exercise rack,Clothes hung,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6846,9551,Clothespin (chip bag),Bags sealed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6848,9564,Coat chair (crazy),Coats on it,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6851,9540,Coffee can (screws),Screws,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6852,9869,Coffee ring (desk),Rings counted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6854,9620,Coin jar (crazy),Coins,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6855,9018,Coin roll (crazy),Coins rolled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6880,9519,Couch cushion fort flag,Fort days standing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6884,9918,Crab shell (found),Shells,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6902,9515,Desk cactus (crazy),Watered never,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6907,9902,Dice (found),Dice,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6908,9019,Dice (lucky),Sixes rolled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6911,8974,Dinosaur tooth (replica),Roars,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6923,9534,Drawer (stuck),Tugs,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6928,9012,Duct tape wallet,Days lasted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6930,9882,Earring (found),Earrings,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6931,9024,Earring (single),Days missing the other,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6939,8954,Egg carton (craft),Crafts made,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6941,9921,Egg shell (found),Shells,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6949,9583,Escape room puzzle box (home),Solve attempts,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6950,9054,Eyelash wish,Wishes made,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6954,8963,Fake dog poop,Prank success rate,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6956,9559,Fake plant (dusty),Dust thickness,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6960,9577,Family heirloom,Generations,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6965,9906,"Feather (found, crazy)",Feathers,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6969,9057,Fingernail clipping,Moon phases,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6982,9910,Flower (found),Flowers pressed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6990,9555,Fortune cookie wisdom card,Fortunes saved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6992,9873,Fortune slip (wallet),Days carried,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6993,9624,"Fortune teller (paper, crazy)",Fortunes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6994,9924,Fossil (found),Fossils,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6996,9911,Four-leaf clover (found),Clovers,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-6997,8943,Four-leaf clover (laminated),Luck days,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7009,8944,Fuzzy pom-pom,Fluff level,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7010,8964,Gag gift box,Gifts given,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7047,9892,Glove (found),Gloves,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7066,9546,Grocery bag ball,Bags compressed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7069,9004,Gum wrapper chain,Length,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7075,9053,Hair strand,Length,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7080,9576,Hand-me-down jacket,Owners so far,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7087,9893,Hat (found),Hats,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7097,9582,Hidden key rock (crazy),Burglars fooled (hopefully),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7109,8941,Horseshoe (lucky),Luck units collected,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7114,8982,"Hourglass (sand, crazy)",Flips,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7119,9032,Ice cube,Melt countdown,Wild cards,Anywhere,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
-7132,8961,Joy buzzer,Handshakes shocked,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7136,9527,Junk mail pile (crazy),Pieces and days,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7140,8984,Kaleidoscope (crazy),Twists,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7146,9868,Ketchup stain,Days on the shirt,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7147,9881,Key (found),Keys found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7148,9030,Key without lock,Doors tried,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7149,9604,Keychain (souvenir crazy),Trips,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7152,9872,Kids meal toy,Days played with,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7155,9589,Kindness rock,Rocks hidden for strangers,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7160,8989,Kite string (tangled),Knots,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7174,8971,Lava rock (crazy),Volcano it came from,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7184,9907,Leaf (found),Leaves,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7185,9042,Leaf (perfect),Days pressed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7186,9027,Lego piece (lost),Days missing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7192,9896,Lighter (found),Lighters,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7204,9528,Lost and found (home),Items found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7206,9539,Lotion bottle (cut open),Uses after cutting,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7207,9579,Love letter box,Letters,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7208,9594,Lucky bamboo,Years growing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7209,9875,Lucky charm (pocket),Wins attributed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7211,8939,Lucky penny,Days carried and luck events,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7214,9021,Magic coin,Tricks done,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7215,9603,Magnet (souvenir crazy),Places,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7217,9862,Magnet poetry set,Poems composed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7220,9886,Map (found),Places,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7223,9880,Marble (found),Marbles,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7228,9541,Mason jar (everything),Uses,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7229,8996,Matchbook (crazy),Matches left,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7233,9608,Medal (participation),Events,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7234,8981,Message bottle,Messages inside,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7236,8994,Message in a paper boat,Voyages,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7237,9600,Message pebble,Messages painted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7241,9025,Mitten (single),Days lost,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7247,9595,Money tree plant,Money (zero),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7250,9625,Mood board,Moods pinned,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7252,8973,Moon dust vial (fake),Gullible guests,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7259,9037,Mud cake,Bake time,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7267,8965,Mustache on a stick,Photos,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7271,9867,"Napkin (restaurant, pocket)",Days in your pocket,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7276,9883,Note (found),Notes found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7280,9516,Office pet rock,Meetings attended,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7281,8978,Old key (skeleton),Doors tried,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7291,8951,Packing peanut,Peanuts escaped,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7295,9601,Paint rock (garden),Rocks hidden,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7298,8929,Pallet furniture,Splinters gotten,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7300,8948,Paper bag puppet,Voices done,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7301,8993,Paper boat,Puddle voyages,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7302,9010,Paper clip (crazy),Bends,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7303,9871,Paper crown (fast food),Wears,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7304,8990,Paper fortune teller,Fortunes told,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7331,9605,Patch (travel),Places,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7334,9914,Pebble (found),Pebbles,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7337,9895,Pen (found),Pens,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7338,9031,Pen without cap,Days dried out,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7340,9622,Penny (flattened),Machines found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7341,9878,Penny jar (crazy),Pennies,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7345,9518,Pet plant name tag,Days since named,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7349,9884,Photo (found),Mystery photos,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7360,9606,Pin (enamel),Pins collected,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7361,9040,Pine cone (crazy),Scales,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7362,9909,Pine cone (found),Cones,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7366,8957,Pipe cleaner,Shapes made,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7373,9611,Plaque (crazy),Honors,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7377,9866,Plastic fork (single),Meals saved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7378,9020,Playing card (joker),Games used as a wild card,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7379,9000,Pocket comb (crazy),Combs,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7380,8998,Pocket compass (crazy),Times you were lost,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7382,9001,Pocket lint,Lint mass,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7383,8999,Pocket mirror (crazy),Selfies with a mirror,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7396,9549,Pool noodle (door stop),Fingers saved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7404,9885,Postcard (found),Places,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7415,9036,Puddle boot,Splashes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7416,9006,Pull tab collection,Tabs collected,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7423,9901,Puzzle piece (found),Pieces,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7424,9026,Puzzle piece (lost),Days missing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7429,8942,Rabbit foot keychain,Luck claimed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7433,9570,Rain check slip,Days until used,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7438,9035,Raindrop catcher,Drops caught,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7441,9003,Receipt (crumpled),Days in the pocket,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7442,9888,Receipt (found),Purchases imagined,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7450,9612,Ribbon (crazy),Ribbons,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7451,9584,Riddle card,Riddles solved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7455,9615,Road trip jar,States visited,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7457,9905,Rock (found),Rocks,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7462,8925,Rope (single strand),Knots tied and holding force,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7465,9009,Rubber band (crazy),Snaps,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7466,9547,Rubber band (door),Doors held,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7468,8968,Rubber band gun,Shots,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7471,9011,Safety pin (crazy),Emergencies fixed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7473,9045,Sand dollar (crazy),Value in sand dollars,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7474,9916,Sand dollar (found),Dollars,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7488,9915,Sea glass (found),Pieces,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7490,9044,Seashell (crazy),Ocean sounds heard,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7491,9580,Secret diary key,Times opened,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7498,9904,Shell (found),Shells,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7504,9552,Shower cap (shoe cover),Shoes covered,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7518,9521,Sleeping bag (indoor),Movie nights,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7524,9043,Snail shell (crazy),Spirals,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7525,9919,Snail shell (found),Shells,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7527,8962,Snake in a can,Jumps,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7534,8983,Snow globe (crazy),Shakes and settle time,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7535,9602,Snow globe (souvenir crazy),Shakes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7537,9033,Snowball (crazy),Hits,Wild cards,Anywhere,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
-7542,8986,Soap bubble jar,Bubbles left,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7545,8947,Sock puppet,Shows performed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7556,8969,Spitball straw,Shots (gross),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7565,9917,Starfish (found),Arms,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7570,9913,"Stick (found, crazy)",Sticks,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7571,9017,Sticky note (last one),Notes written,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7572,9558,Stopped hands (decor),Times correct per day (two),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7574,8970,Stress ball (face),Squeezes before it rips,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7583,9015,Super glue (dried),Fingers glued,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7589,9929,Tab (found),Tabs,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7593,8937,Takeout chopsticks bundle,Pairs never used,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7594,9554,Takeout menu magnet,Orders placed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7602,9548,Tennis ball (garage),Parks perfectly,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7603,9598,Terrarium (gift),Days alive,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7610,9887,Ticket stub (found),Shows,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7615,8979,Time-worn map,Treasure hunts,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7625,9052,Toenail (crazy),Growth since trim,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7631,8955,Toilet roll tube (craft),Binoculars made,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7636,9055,"Tooth (baby, saved)",Years since lost,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7637,9923,Tooth (found),Teeth,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7638,9623,Tooth fairy coin,Teeth,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7641,9538,Toothpaste tube (rolled),Rolls,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7646,9890,Toy (found),Toys,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7651,8980,Treasure chest (crazy),Gold coins (chocolate),Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7653,9581,Treasure map (home),Treasures found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7661,9609,Trophy (bowling),Strikes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7672,9912,Twig (found),Twigs,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7673,9008,Twist tie (crazy),Ties hoarded,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7677,9894,Umbrella (found),Umbrellas,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7678,9864,Umbrella (lost and found),Owners so far,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7682,9560,Vase (empty),Days without flowers,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7692,9016,WD-40 (crazy),Squeaks fixed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7698,9034,Water balloon (crazy),Splash radius,Wild cards,Anywhere,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-7704,8995,Wax candle stub,Hours left,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7705,8966,Wax lips,Wears,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7722,9533,Window (stuck),Attempts to open,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7725,9876,Wishbone (crazy),Wishes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7726,8940,Wishbone (dry),Days drying before the pull,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7733,8927,Wooden crate,Times sat on as a chair,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7738,9930,Wrapper (found),Wrappers,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7746,9013,Zip tie (crazy),Things fixed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7747,8997,Zippo-style lighter case,Flicks,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
-7800,2044,Broom closet door,Cleaning supplies low,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
-7954,2008,Brick in the wall,Building age and how many bricks laid that day,Wild cards,Anywhere,crazy,Daily,Large,Outdoor / UV,1,4,3,5,9,1,4,9,42.2,14.5,50.99,62,7.3,11,29,75,2.0
-8136,2019,Cereal box toy,Toy rarity rating,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,6,9,1,4,8,40.9,6.0,21.99,63,4.7,9,22,75,4.5
-8137,2035,Ice cream truck sign,Truck arriving estimate,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,6,9,1,4,8,40.9,8.5,30.99,63,7.9,11,17,75,3.2
-8138,2023,Junk mail pile,Days ignored,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,1,4,3,6,9,1,4,8,40.9,8.0,28.99,63,4.1,9,36,75,3.4
-8881,2045,Dust bunny,Days since last dusting,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,9,39.8,6.0,20.99,61,4.7,9,22,70,4.8
-8884,2050,Hammock pillow,Nap timer,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,6,9,1,3,8,39.8,8.5,30.99,63,7.9,11,17,75,3.2
-8889,2024,Sock with a hole,Hole size growth tracker,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,9,39.8,6.0,20.99,61,4.7,9,22,70,4.8
-8891,2049,Garden hose kink,Kink location finder,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,6,9,1,4,8,39.6,8.5,28.99,60,7.9,11,17,70,3.4
-9844,2021,Rubber doorstop wedge,Door slam prevented count,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,5,9,1,3,8,38.4,6.0,20.99,61,4.7,9,11,70,4.8
-9849,2047,Window sill dust,Dust depth meter lol,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8
+358,2030,Breakroom coffee pot handle,Time brewed and cups left in the pot,Wild cards,Anywhere,crazy,Many times a day,Handheld,High heat,5,6,6,7,9,5,6,7,70.2,10.0,38.99,65,8.1,9,5,85,12.8
+514,2026,Shared fridge shelf label,Owner of each item on the shelf and its discard date,Wild cards,Anywhere,crazy,Daily,Handheld,Cold / fridge,5,6,6,7,9,4,6,8,68.4,7.5,29.99,66,4.1,7,13,85,16.7
+589,2032,Waiting room chair,Position in the queue and estimated minutes until called,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,5,6,8,67.6,6.5,25.99,66,2.5,6,36,85,19.2
+722,2028,Roommate chore wheel,Chore assigned to each roommate this week and days overdue,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,8,66.4,6.5,25.99,66,2.5,6,36,85,19.2
+746,2033,DMV ticket,Number now being served and how many are ahead of this ticket,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,5,6,5,7,9,5,6,8,66.0,5.0,19.99,66,3.6,7,22,85,25.0
+751,2040,Porch package box,"Package inside, time delivered and internal temperature",Wild cards,Anywhere,crazy,Daily,Handheld,Outdoor / UV,5,6,5,6,9,5,6,8,66.0,9.5,36.99,65,6.2,9,14,85,13.5
+870,2013,Garage shelf bin,Contents list of the bin and the date it was last opened,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,5,6,6,7,9,4,6,7,65.1,6.5,25.99,66,2.5,6,36,85,19.2
+1250,2038,Mailbox flag,Estimated arrival time of the mail carrier today,Wild cards,Anywhere,crazy,Daily,Pocket,Outdoor / UV,4,6,5,6,9,4,6,8,62.2,7.5,28.99,65,6.8,9,9,85,13.8
+1251,2010,Mechanical doorbell button,Packages left at the door and time of the last ring,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,4,6,5,6,8,4,6,8,62.2,5.0,19.99,66,3.6,7,11,79,20.0
+1253,2027,Shared fridge milk clip,Date opened and days of life left,Wild cards,Anywhere,crazy,Weekly,Handheld,Cold / fridge,4,6,5,7,9,4,6,8,62.2,8.0,30.99,65,4.6,8,25,85,12.9
+1604,2014,Attic box,Contents list and the owner in the household,Wild cards,Anywhere,crazy,Weekly,Large,Dry indoor,4,6,5,6,9,4,6,8,60.2,11.0,41.99,65,3.0,7,72,85,9.5
+1687,2017,Toolshed padlock,Time last opened and locked or unlocked now,Wild cards,Anywhere,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,6,8,5,6,8,59.8,10.0,38.99,65,6.8,10,29,79,10.3
+1779,2046,Fridge door seal,Seal leak detected and seconds the door has been open,Wild cards,Anywhere,crazy,Daily,Large,Cold / fridge,4,6,4,6,7,6,5,6,59.1,12.5,47.99,65,5.2,9,25,73,8.3
+2010,9522,Cooling pillow,Surface temperature against the sleeper's comfort setting,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2012,9639,Desk exercise pedal,Minutes pedaled today and revolutions,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2014,9514,Developer desk flag,Build passing or failing and tests failed,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2047,9587,Visitor comment book,Comments left this week and the date of the last one,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2049,9524,Waterproof notepad,Pages used and pages remaining,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,6,8,5,2,4,9,58.0,4.5,17.99,66,3.1,6,11,56,11.1
+2086,2011,Front step,Footsteps at the door today and the time of the last,Wild cards,Anywhere,crazy,Many times a day,Large,Outdoor / UV,3,5,4,5,8,6,5,8,57.8,14.0,50.99,63,6.8,10,14,74,5.9
+2242,9627,Habit tracker card,Days in a row for one habit and the best streak so far,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2274,9628,Wind-up focus timer,Minutes left in the session and sessions completed today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,5,8,5,2,4,9,56.4,5.0,19.99,66,3.6,7,11,56,10.0
+2550,9566,Annual goals list,"Goals on track, behind and done",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2551,8930,Bag dispenser,Bags inside and a full indicator,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2556,8932,Cable storage box,Cables inside by connector type,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,5,6,8,5,2,4,9,56.0,6.5,24.99,65,2.5,6,36,56,8.0
+2558,9573,Container return tag,Owner's name and date the container was handed over,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2564,9618,Family savings jar,Total saved and deposits this week,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2567,8950,Fragile parcel wrap,Shock events recorded and the largest in g,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2569,9569,Gift card reminder sleeve,Unused balance and days until it expires,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2571,9562,Gym access card,Days since the last visit and the renewal date,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2575,8952,Kitchen moving box,Fragile items inside and the cabinet each group belongs in,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2578,9572,Lending slip,"Item lent, borrower and days out",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2580,9571,Loan note,"Amount lent, to whom and the agreed repayment date",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2583,9567,Meal plan card,Day of the plan and today's meals prepared or not,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2588,9543,Reused tub label,"Contents and date stored, for tubs reused as containers",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2595,9542,Sewing kit tin,"Needles, thread colors and buttons present",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,6,8,5,2,4,9,56.0,4.5,17.99,66,3.1,6,22,56,11.1
+2748,2043,Compost caddy lid,Days since emptied and odor level,Wild cards,Anywhere,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,4,5,8,55.6,7.5,27.99,64,3.5,8,18,80,10.7
+2924,2016,Spare key rock,Key present in the hide or taken and time last opened,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,5,5,8,54.7,8.0,29.99,64,7.3,10,17,80,10.0
+2932,2031,Breakroom microwave line card,Position in the queue and minutes until the turn,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,3,5,4,6,9,3,5,8,54.4,5.5,20.99,65,4.1,8,11,80,14.3
+2935,2029,Dorm door whiteboard frame,Occupant in or out and a message for visitors,Wild cards,Anywhere,crazy,Daily,Handheld,Dry indoor,3,5,4,6,9,3,5,8,54.4,7.5,27.99,64,3.5,8,18,80,10.7
+3041,9619,Vacation fund jar,Amount saved and percent of the trip cost,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,5,8,5,2,4,9,54.4,5.0,19.99,66,3.6,7,22,56,10.0
+3577,2034,Bakery number tag,Minutes until this number is called at the current pace,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,9,3,5,8,52.4,5.5,20.99,65,4.1,8,22,80,14.3
+3580,2052,Bike basket,Load in the basket in kilograms and rain expected on the ride,Wild cards,Anywhere,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,8,4,4,8,52.4,10.0,36.99,64,6.8,10,29,74,8.1
+3602,2037,Lemonade stand jar,Coins in the jar by weight and change available,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,9,3,5,8,52.4,8.0,29.99,64,7.3,10,17,80,10.0
+3612,2042,Recycling bin lid sticker,Materials accepted this week and the collection day,Wild cards,Anywhere,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,6,9,3,5,8,52.4,10.0,36.99,64,6.8,10,29,80,8.1
+3821,2015,Basement stair rail,Water depth at the bottom of the stairs,Wild cards,Anywhere,crazy,Weekly,Large,Dry indoor,3,5,4,5,7,6,5,6,51.1,11.5,41.99,63,3.5,8,72,68,7.1
+4577,2025,Serving plate,Portions remaining and minutes since it was set out,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,5,3,7,9,2,4,9,49.3,6.0,22.99,65,4.7,9,22,80,8.7
+4637,2048,Air vent filter tape,Days since the vent filter was changed,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,4,5,6,48.9,7.5,27.99,64,3.5,8,36,68,10.7
+4860,2041,Trash bag tie,Bag weight before lifting,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,4,4,6,9,2,4,8,48.2,5.5,19.99,63,4.1,8,11,75,10.0
+5326,9588,Appreciation note jar,Notes inside and the date of the latest,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5352,9586,Conversation starter jar,Cards remaining and the one drawn today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5368,9861,Door wedge,Door held open or released and for how long,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5434,9640,Recycling paper bin,Sheets recycled today by weight,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5440,9629,Sand timer,Minutes remaining and turns today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5447,9646,Shop counter bell,Customers waiting and staff called or not,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5460,9530,Stair tread sensor strip,Steps at night and by which stair,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5463,9523,Study armchair,Minutes seated today and lamp on or off,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5485,9585,Word of the day card,"Word, meaning and day number",Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,4,3,8,5,1,3,9,47.1,6.0,22.99,65,4.7,9,11,51,4.3
+5497,2018,Paper towel tube,"Sheets remaining, shown on the tube",Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,5,3,6,9,1,4,8,46.9,6.0,22.99,65,4.7,9,11,80,8.7
+5559,2036,Garage sale price sticker,Price and reduced or firm,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,2,4,4,6,9,2,4,8,46.2,5.5,19.99,63,4.1,8,22,75,10.0
+5565,2039,Newspaper bag,Delivery time today and bag dry or wet,Wild cards,Anywhere,crazy,Daily,Pocket,Outdoor / UV,2,4,4,5,9,2,4,8,46.2,8.0,27.99,61,7.3,10,9,75,7.1
+5567,2051,Pool float cup holder,Drink temperature and minutes in the sun,Wild cards,Anywhere,crazy,Weekly,Pocket,Wet / splash,2,4,4,6,9,2,4,8,46.2,7.0,24.99,62,7.3,10,19,75,8.0
+5621,2022,Sofa gap catcher,Items caught in the gap,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,5,3,6,9,2,4,8,46.0,8.0,29.99,64,4.1,9,36,80,6.7
+5628,2012,Light pole banner,Event name and days until it,Wild cards,Anywhere,crazy,Daily,Large,Outdoor / UV,2,4,4,5,7,3,5,6,45.8,14.0,48.99,61,6.8,10,29,63,4.1
+5657,9634,Calm-down kit box,Items inside and minutes used today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5668,9592,Challenge coin,"Unit, date awarded and serial number",Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5679,9591,Comfort object pouch,Item inside or taken out and by which child,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5689,9645,Decision card deck,Card drawn and the option it names,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5691,9642,Desk cable clip,Cables held and the device each belongs to,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5693,9643,Desk pendulum,Period in seconds and swings counted,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5694,9638,Desk sand tray,Minutes of break taken with it today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5695,9647,Desk status sign,"Available, busy or away, with a return time",Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5697,9649,Desk succulent,Days since watering and light hours today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5729,9630,Fidget ring,Spins today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5752,9590,Gratitude stone,Times held today and the note set for the day,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5757,9633,Hand warmer egg,Surface temperature and minutes of warmth left,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5761,9532,Hinge pin cap,Openings today and hinge friction,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5772,9648,Insulated desk mug,Drink temperature and minutes it stays hot,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5807,9531,Loose floorboard marker,Board movement in millimeters under load,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5809,9637,Magnetic parts dish,Fasteners held and count,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5814,9644,Meeting sand timer,Minutes left for the speaker,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5831,9641,Office putting mat,Putts made out of attempts,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5861,9593,Prayer flag,Wind speed at the flag and days flown,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5876,9529,Runner rug gripper,Rug slip detected and grip pad age,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5883,9635,Sensory putty tin,Resistance grade and minutes used,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5884,9636,Sensory sand bin,Minutes of play and lid closed or open,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+5908,9632,Stress cube,Minutes handled today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6017,9520,Wearable blanket,Minutes worn and temperature inside,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6028,9631,Worry beads,Beads counted this session,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,8,5,1,3,9,45.8,6.0,21.99,63,4.7,9,11,46,4.5
+6075,2020,Lunch napkin note,Allergy reminder and pickup time for today,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,2,4,4,5,9,1,4,8,45.1,5.5,19.99,63,4.1,8,11,75,10.0
+6080,8977,Antique coin,"Year, mint and grade of the coin",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6082,8949,Appliance carton,"Contents, weight and this-way-up tilt detected",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6083,8933,Appliance manual folder,Manuals inside and warranty dates,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6084,9870,Approval stamp,Documents stamped today and date set,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6113,9536,Bottle emptying stand,Bottles draining and minutes inverted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6119,9613,Bucket list jar,Items done out of the list in the jar,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6123,9046,Cactus glove clip,Gloves present beside the plant and spines handled today,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6144,9617,Chore jar,Chores remaining in the jar and the one drawn today,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6158,9029,Container lid rack,Lids stored and containers they match,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6165,8945,Craft eye pack,Pieces remaining by size,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6173,9616,Date idea jar,Ideas remaining in the jar and the date of the last one done,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6183,8928,Dorm storage crate,Load in the crate against its rating,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6198,9874,Exam pen pouch,"Pens, pencils and eraser present before the exam",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6210,8975,Fossil shark tooth,Estimated age and where it was found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6211,9877,Found coin tray,Coins dropped in and their total,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6212,9899,Found hardware tray,Parts found and where,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6219,8936,Furniture assembly key,Bolt size it fits and bolts tightened,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6230,9596,Gift plant care tag,Days since it was received and watering interval,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6252,9897,Hair tie carabiner,Ties on the clip,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6255,8988,Helium tank gauge,Balloons the tank can still fill,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6261,9621,Home savings tin,Amount saved and deposits this month,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6262,9578,Home time capsule,Date sealed and date to open,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6268,9568,Household budget sheet,Spent this month against the plan by category,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6271,9525,Idea jar,Ideas added and ideas carried out,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6273,8959,Inflatable seat cushion,Air pressure and minutes seated,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6276,9537,Inverting bottle cap stand,Bottle inverted and milliliters left,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6279,8938,Keepsake slip holder,Slips kept and the date of each,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6283,9891,Laundry lost sock clip,Socks waiting for a match and since when,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6297,9575,Lost property tag,"Item, finder and date handed in",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6306,8972,Meteorite fragment,Mass in grams and the fall it came from,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6324,9023,Odd sock board,Singles pinned and days each has waited,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6332,8991,Origami crane,Cranes folded toward the thousand,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6336,8946,Painted rock,Date painted and where it was hidden for finders,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6339,8992,Paper plane log card,Best distance and the fold design used,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6362,9553,Pizza saver,Box lid height held and lid sag detected,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6365,9002,Pocket coin holder,Coins carried by value,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6370,8956,Popsicle stick bridge,Load held by the bridge in kilograms,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6372,8953,Poster tube,Contents and the date rolled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6375,8958,Poultry processing tag,"Flock, date processed and weight",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6392,9556,Reminder note holder,Note text and days since it was written,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6396,9863,Ribbon page marker,Page marked and days since the book was opened,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6411,9607,Scout merit badge,Requirements completed out of the total,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6414,9050,Sea monkey tank,Days since hatching and water temperature,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6422,8924,Shelf support block,Load on the block and level,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6432,9039,Skipping stone pouch,Stones collected and best skip count,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6442,9526,Someday box,Items inside and the date each was added,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6444,8934,Spare button envelope,Buttons inside and the garment they belong to,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6445,8935,Spare hardware bag,Parts inside and the furniture they belong to,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6449,8960,Spider catcher wand,Catches and releases this month,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6452,9049,Sprouting planter,Days since seeding and sprout height,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6469,9561,Tabletop photo frame,Date the photo was taken and who is in it,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6474,9517,Team sock pair tag,Player number and washed since the last game or not,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6488,9574,Tool loan tag,"Lent to, date lent and due back",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6496,9544,Tub relabel sticker,Actual contents and date stored,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6501,9535,Under-cabinet jar opener,Torque applied and lid released or not,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6502,9900,Under-sofa retrieval tray,Items collected from under the sofa,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6503,8931,Unknown key tag,Lock it was found to fit and the date tested,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6509,9626,Vision board,Goals on the board and those reached,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6510,9038,Walking staff,Kilometers walked and tip wear,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6512,9557,Wall year planner,Week number and days left in the year,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6517,9865,Wire hanger bundle,Hangers in the bundle for return to the cleaner,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6522,9565,Yoga mat strap,Days since the mat was unrolled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,8,5,1,3,9,45.1,6.0,22.99,65,4.7,9,22,51,4.3
+6591,2009,Fence picket,Picket loose or firm and paint year,Wild cards,Anywhere,crazy,Daily,Large,Outdoor / UV,1,4,3,6,9,1,4,9,44.2,14.5,51.99,62,7.3,11,29,75,1.9
+6642,9041,Acorn collection bag,Acorns gathered by weight for planting,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6644,9614,Adventure box,Outings logged and the next planned,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6646,9047,Air plant mister,Sprays today and days since soaking,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6647,9597,Air plant shell,Days since soaking and light level,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6656,9051,Ant observation loupe,Magnification and minutes observed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6661,8979,Antique map tube,"Map title, year and humidity inside",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6672,8976,Arrowhead,Estimated age and site found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6677,9925,Artifact find tag,"Find number, grid square and depth",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6678,9559,Artificial plant,Days since dusted and leaves faded by sun,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6681,9612,Award ribbon,"Event, class and placing",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6683,9055,Baby tooth keepsake box,Teeth kept and the date of each,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6686,9546,Bag recycling tube,Bags stuffed in and tube full or not,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6690,8987,Balloon modelling pump,Balloons inflated and pump strokes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6710,9916,Beach survey quadrat,Tests counted in the square,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6729,9011,Blanket pin,Clasp closed or open,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6739,9922,Bone find label,"Site, date and species identified",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6742,9048,Bonsai training wire,Months on the branch and bite-in detected,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6745,9926,Bottle deposit bag,Bottles collected and refund value,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6746,9599,Bottle garden,Years sealed and condensation level,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6753,9609,Bowling trophy,"Event, score and date",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6755,9007,Bread tag,Bake date and best-before date,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6759,8923,Brick,Date laid and the wall it belongs to,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6763,8985,Bubble solution bottle,Solution remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6764,9560,Bud vase,Water level and days since the stem was changed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6765,9014,Bungee hook cap,Hook seated and cord stretch,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6774,9550,Cable management clip,Cables held and their labels,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6781,9927,Can recycling sack,Cans collected by weight,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6785,9031,Capless pen,Tip retracted or exposed and ink remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6789,9876,Carcass shears,Cuts made and blades washed since,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6790,9020,Card deck box,Jokers in or out and cards counted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6798,9610,Certificate holder,"Title, date awarded and issuing body",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6800,8926,Chain link,Load tested to and date of the test,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6803,9620,Change sorting tray,Coins by denomination,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6813,9022,Chopstick sleeve,Pair inside or one missing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6824,9057,Clipper clippings tray,Clippings tray full or empty,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6825,9558,Clock face decor,Time it was set to and why,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6831,8939,Coin holder card,"Year, mint and the date it was found",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6832,9018,Coin roll tube,Coins in the roll out of the full count,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6843,9909,Cone collection basket,Cones by species,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6865,8966,Costume prop bag,Props inside by count,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6872,8954,Craft egg carton,Sections filled with craft supplies by color,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6873,8944,Craft pom-pom bag,Pieces remaining by color,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6874,8955,Craft toilet roll tube,Tubes saved for crafts,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6879,9005,Crown cap sorting tray,Caps sorted by brewery,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6899,8967,Dental model,Tooth selected and its name,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6902,9515,Desk cactus pot,Weeks since watering and soil dry or damp,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6903,9869,Desk coaster,Drink temperature and minutes since it was set down,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6914,9552,Disposable shoe cover box,Pairs remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6923,8941,Door horseshoe,Nail fixings secure,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6924,9547,Door latch strap,Latch held open for quiet closing or released,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6927,9534,Drawer runner,Pull force needed and runner alignment,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6938,9012,Duct tape wallet,Cards inside and seam wear,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6942,9024,Earring pair card,Both earrings on the card or one missing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6952,9921,Eggshell compost jar,Shell weight collected and dried or wet,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6954,8968,Elastic launcher toy,Bands loaded and safety catch on or off,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6958,9606,Enamel pin,"Event, year and edition number",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6960,9608,Event medal,"Event, distance and date",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6961,9888,Expense receipt pouch,Receipts inside and total,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6965,9577,Family heirloom,Generations it has passed through and the current keeper,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6969,9540,Fastener can,Contents by type and weight,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6970,9906,Feather collection sleeve,Feathers by species,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6977,9549,Finger pinch door guard,Guard on the door and closing gap,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6985,8997,Flip lighter case,Lid closed and fuel level,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6990,9910,Flower press,Days pressing and layers loaded,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6992,8970,Foam stress ball,Squeezes today and foam fatigue,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6993,8942,Fob keyring,Keys attached and fob tag ID,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6995,8993,Folded paper boat,Minutes afloat and distance drifted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6996,9624,Folded paper game,Rounds played,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+6998,9563,Folding drying rack,Items hung and rack locked open,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7005,9924,Fossil find bag,"Site, layer and date collected",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7006,9903,Found card envelope,Card type and date handed in,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7007,9881,Found key envelope,Where found and date,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7008,9883,Found note board,Notes pinned and date found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7009,9884,Found photo envelope,Where and when it was found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7010,9901,Found piece envelope,Puzzle it belongs to,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7023,9902,Game piece jar,Pieces inside and the games they belong to,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7024,9548,Garage wall bump pad,Distance to the wall and contact made,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7029,9601,Garden marker rock,Plant name painted and bed number,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7046,9905,Geology specimen bag,"Site, date and rock type",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7052,8964,Gift box,Recipient and contents fragile or not,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7054,9598,Gift terrarium card,Plants inside and watering interval,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7057,8983,Glitter globe,Seconds until the glitter settles,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7058,9015,Glue nozzle cap,Cap on and nozzle sealed or blocked,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7075,9053,Hair sample envelope,Sample ID and date taken,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7076,9898,Hairpin magnet strip,Pins held,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7077,9564,Hall chair,Coats left on the chair and hooks free nearby,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7083,8961,Hand tally counter,Count and resets today,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7084,9576,Hand-me-down label,Size and names of previous wearers,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7097,9009,Heavy-duty elastic band,Stretch against its breaking limit,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7111,9528,Home lost and found box,Items inside and days waiting,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7112,9583,Home puzzle box,Attempts and steps solved,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7113,9581,Home treasure map,Clues found out of those hidden,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7121,9032,Ice bucket,Ice remaining and meltwater level,Wild cards,Anywhere,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7136,9010,Jumbo paper clip,Sheets held against capacity,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7141,8980,Keepsake chest,Items inside and lid locked or open,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7143,9582,Key hide capsule,Capsule closed and key present,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7144,9030,Key identification tag,Lock this key fits,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7148,9871,Kids meal crown,Child's name and party table,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7149,9872,Kids meal toy,Toy name and the set it completes,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7152,9589,Kindness rock,Message painted and where it was left,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7154,8989,Kite line winder card,Line length wound and tangles,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7164,8943,Laminated four-leaf clover,Date found and place,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7167,9054,Lash comb,Uses since cleaning,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7176,9907,Leaf identification key,Leaf shape selected and the tree it matches,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7177,9042,Leaf pressing book,Leaves pressing and days in,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7183,9889,Library lost item slip,Item found in the book and date,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7185,9896,Lighter safety case,Lighter inside and child lock on,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7189,9056,Lint trap tray,Lint collected by weight,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7190,9930,Litter pick bag,Items collected by weight,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7192,9928,Lost cap bin tag,Caps held and date found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7193,9882,Lost earring card,Single earrings held and date found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7194,9892,Lost glove peg,Gloves waiting to be claimed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7195,9893,Lost hat hook,Hats waiting and date found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7196,9895,Lost pen cup,Pens handed in,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7197,9890,Lost toy shelf tag,Toys waiting and date found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7198,9894,Lost umbrella bin,Umbrellas held and date found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7199,9579,Love letter box,Letters inside and the date of the earliest,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7200,9016,Lubricant straw clip,Straw attached and can remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7201,9594,Lucky bamboo,"Stalks, water level and days since the water was changed",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7205,9021,Magic trick prop box,Props present for the routine,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7207,9862,Magnet poetry set,Words on the board and lines composed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7208,9527,Mail recycling bin,Pieces discarded this week,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7211,9880,Marble jar,Marbles by count,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7215,8996,Matchbook,Matches remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7220,9516,Meeting room door wedge,Door propped or closed and meeting in progress,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7222,8981,Message bottle,Notes inside the bottle,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7223,9600,Message pebble,Message painted on the pebble and date,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7225,8973,Mineral sample vial,"Mineral name, source and mass",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7229,9027,Missing piece list,"Pieces missing from the set, by number",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7234,9595,Money tree plant,Days since watering and trunk braid intact,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7237,9625,Mood board,Items pinned and the theme,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7247,9037,Mud play mold,Molds turned out today,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7260,9920,Nest survey marker,Nest height and occupied or empty,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7279,8951,Packing fill bag,Fill remaining by volume,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7284,8929,Pallet furniture,Load on the piece and fasteners tight,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7286,9541,Pantry storage jar,Contents label and date filled,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7287,8948,Paper bag puppet,Characters made with this puppet,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7288,8994,Paper boat race card,Heat number and finishing place,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7289,9004,Paper chain strip pack,Strips remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7291,8990,Paper fortune teller,Numbers and colors chosen this round,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7293,8969,Paper straw box,Straws remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7319,9914,Pebble collection tray,Pebbles by beach,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7323,9551,Peg bag,Pegs remaining in the bag,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7325,9878,Penny roll tray,Rolls completed and coins toward the next,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7327,9518,Pet plant name tag,Plant name and date it was potted,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7333,8965,Photo prop stick,Props in the set and the one in use,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7338,9040,Pine cone weather stick,"Scales open or closed, as humidity",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7339,8957,Pipe cleaner,Pieces remaining in the pack by color,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7347,9519,Play fort flag,Fort open or closed sign set by the child,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7350,9000,Pocket comb,Teeth intact and days since cleaned,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7351,8998,Pocket compass,Bearing in degrees and declination set,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7353,9001,Pocket lint brush,Uses since emptied,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7354,9003,Pocket receipt wallet,Receipts held today,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7355,8999,Pocket signal mirror,Sighting hole aligned and sun angle,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7356,9867,Pocket tissue pack,Tissues remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7357,9875,Pocket token,Token carried or left behind today,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7378,9885,Postcard album,Cards by place,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7385,9019,Precision dice,Roll result and fairness count over time,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7387,9911,Pressed leaf card,Species and date pressed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7388,9622,Pressed penny book,Coins collected out of the slots,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7394,9036,Puddle boot,Water depth stepped in and boot height,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7395,9006,Pull tab collection,Tabs collected by weight for donation,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7400,9026,Puzzle missing-piece card,Position of the gap in the grid,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7402,9555,Quote card box,Cards inside and the one drawn today,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7408,9570,Rain check slip,"Item owed, store and the date it expires",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7409,9035,Rain collection funnel,Milliliters collected this shower,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7417,9611,Recognition plaque,"Recipient, achievement and date",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7431,8974,Replica dinosaur tooth,"Species, length and the original's age",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7437,9866,Reusable cutlery pouch,"Fork, knife and spoon present",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7440,9584,Riddle card,Riddle shown and solved or not,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7445,9615,Road trip jar,States visited and kilometers this trip,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7465,9045,Sand dollar display box,Diameter and beach found,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7479,9915,Sea glass sorting tray,Pieces by color,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7480,9917,Sea star survey card,Arms and diameter measured,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7482,9044,Seashell identification card,Shell type and the animal that made it,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7486,9580,Secret diary key,Diary locked or unlocked and key present,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7487,9908,Seed collecting envelope,"Species, site and date collected",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7496,9904,Shell bag,Shells collected against the beach limit,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7497,9918,Shell collection box,Shells by species,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7499,9919,Shell specimen tube,Species and site,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7503,9545,Shoe travel bag,Shoes inside and dry or wet,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7511,9025,Single mitten clip,Mitten held and days waiting for its pair,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7512,8925,Single-strand rope,Knot type and holding force,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7516,8978,Skeleton key,Lock it opens and the date it was made,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7521,9521,Sleepover mat,Nights used and rolled dry or damp,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7526,9043,Snail shell caliper,Shell width in millimeters,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7536,9033,Snowball target,Hits scored and distance,Wild cards,Anywhere,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7539,8986,Soap bubble jar,Bubble solution remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7542,8947,Sock puppet,Shows performed with the puppet,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7550,9602,Souvenir globe,Place and year bought,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7551,9604,Souvenir keychain,Place and date of the trip,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7552,9603,Souvenir magnet,City and year visited,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7557,9879,Spare button card,Buttons on the card and the garment they match,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7559,9028,Spare dice tin,Dice inside by type,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7566,8962,Spring toy canister,Lid on and spring compressed,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7574,9868,Stain remover wipe pack,Wipes remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7579,9913,Stick measuring gauge,Length and diameter of the stick,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7580,9017,Sticky note dispenser,Notes remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7581,8940,Stock bones bag,Days in the freezer and weight,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7599,9929,Tab collection jar,Tabs by count,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7606,8937,Takeout chopsticks bundle,Pairs in the bundle,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7607,9554,Takeout menu magnet,"Restaurant, phone and the last order date",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7619,8982,Three-minute sand glass,Seconds remaining,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7620,9887,Ticket stub album,Stubs kept and the latest event,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7632,9052,Toenail clipper guard,Days since trimming,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7639,9623,Tooth fairy pouch,Tooth inside or collected,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7640,9923,Tooth find label,Species identified and site,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7641,9538,Toothpaste tube roller,Paste remaining in the tube,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7646,8984,Toy kaleidoscope,Turns this viewing,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7648,9886,Trail map box,Maps remaining for hikers,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7653,9605,Travel patch,Place and year of the trip,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7672,9539,Tube squeezer key,Product remaining in the tube,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7677,9912,Twig bundle tie,Bundle weight and dry or damp,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7679,9008,Twist tie spool,Meters of tie remaining and cutter covered,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7681,9864,Umbrella name tag,Owner's phone and dry or wet,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7691,8971,Volcanic rock sample,"Volcano, flow date and rock type",Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7699,9873,Wallet emergency card,Contact name and phone,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7702,9034,Water balloon filler nozzle,Balloons filled and water used,Wild cards,Anywhere,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7709,8995,Wax candle stub,Burn minutes remaining in the stub,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7728,9533,Window sash lift,Force needed to open and track clean or painted shut,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7733,8927,Wooden crate,Load on the crate and slats intact,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7744,8963,Yard waste marker flag,Spots flagged for cleanup,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7747,9013,Zip tie,Tie locked and tail trimmed or sharp,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,8,5,1,3,9,43.8,6.0,21.99,63,4.7,9,22,46,4.5
+7800,2044,Broom closet door,Supplies running low behind the door,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,4,6,42.7,7.5,26.99,62,3.5,8,36,69,7.4
+7954,2008,Dated cornerstone brick,Year laid and the building's construction record,Wild cards,Anywhere,crazy,Daily,Large,Outdoor / UV,1,4,3,5,9,1,4,9,42.2,14.5,50.99,62,7.3,11,29,75,2.0
+8136,2019,Cereal box toy,Toy number in the series and how many were made,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,4,3,6,9,1,4,8,40.9,6.0,21.99,63,4.7,9,22,75,4.5
+8137,2023,Hallway mail sorting tray,Pieces waiting and oldest postmark,Wild cards,Anywhere,crazy,Weekly,Handheld,Dry indoor,1,4,3,6,9,1,4,8,40.9,8.0,28.99,63,4.1,9,36,75,3.4
+8138,2035,Ice cream truck sign,Minutes until the truck reaches this stop,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,6,9,1,4,8,40.9,8.5,30.99,63,7.9,11,17,75,3.2
+8883,2050,Hammock pillow,Minutes napped and wake alarm,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,6,9,1,3,8,39.8,8.5,30.99,63,7.9,11,17,75,3.2
+8888,2024,Sock darning egg,Socks mended and hole size,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,9,39.8,6.0,20.99,61,4.7,9,22,70,4.8
+8889,2045,Under-sofa dust tag,Days since dusting under here,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,9,39.8,6.0,20.99,61,4.7,9,22,70,4.8
+8891,2049,Garden hose kink guard,Flow rate and kink detected,Wild cards,Anywhere,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,6,9,1,4,8,39.6,8.5,28.99,60,7.9,11,17,70,3.4
+9843,2021,Rubber doorstop wedge,Door held open and push force,Wild cards,Anywhere,crazy,Daily,Pocket,Dry indoor,1,3,3,5,9,1,3,8,38.4,6.0,20.99,61,4.7,9,11,70,4.8
+9848,2047,Window sill drip tray,Condensation collected and date wiped,Wild cards,Anywhere,crazy,Weekly,Pocket,Dry indoor,1,3,3,6,9,1,3,8,38.4,6.0,20.99,61,4.7,9,22,70,4.8

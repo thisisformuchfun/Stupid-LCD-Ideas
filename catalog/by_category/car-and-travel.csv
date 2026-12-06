@@ -1,165 +1,165 @@
 rank,id,name,concept,cat,room,batch,freqLabel,sizeLabel,envLabel,U,W,F,M,A,S,R,N,score,bom,retail,margin,diff,proto,battery,viral,value
-133,1642,Tire valve cap,Tire pressure right on the cap,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,7,8,8,8,6,7,6,3,76.2,6.0,25.99,69,5.1,5,17,77,26.9
-744,1671,Bike share basket,Ride time left before fee,Car and travel,On the road,crazy,Daily,Handheld,Outdoor / UV,5,6,5,6,8,5,6,8,66.0,9.5,36.99,65,6.2,9,14,79,13.5
-806,1649,Highway mile marker,Next exit and traffic ahead,Car and travel,On the road,crazy,Many times a day,Large,Outdoor / UV,5,6,4,5,7,5,7,8,65.6,14.0,52.99,64,6.8,10,14,73,9.4
-891,1659,Luggage tag,"Flight, bag status and owner",Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,5,6,5,7,8,4,6,8,64.9,5.0,19.99,66,3.6,7,22,79,25.0
-1114,9165,Are-we-there-yet card,Times asked and miles left,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,3,6,6,8,5,3,4,9,63.1,7.0,27.99,66,6.2,8,9,61,10.7
-1253,1685,Parking garage ticket,Time parked and fee,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,5,7,8,4,6,8,62.2,5.0,19.99,66,3.6,7,22,79,20.0
-1509,1650,Deer crossing sign,Deer seen nearby today,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,4,6,4,5,7,6,6,8,60.9,14.0,52.99,64,6.8,10,29,73,7.5
-1700,1673,Back seat organizer,Are we there yet countdown,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,4,6,4,6,9,4,5,8,59.6,7.5,28.99,65,3.5,8,18,85,13.8
-1708,1653,Train seat tray,Arrival time and next station,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,4,6,4,6,8,4,5,8,59.6,7.5,28.99,65,3.5,8,18,79,13.8
-1832,1698,Anchor line,Depth and drag alert,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,4,6,4,5,7,7,5,8,58.9,9.0,33.99,64,6.8,10,32,73,11.8
-1838,1691,Hitch pin,Pin in and locked,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,4,6,4,5,7,7,5,8,58.9,8.0,29.99,64,7.3,10,17,73,13.3
-1841,1639,Trailer safety chain,Hitch check and tension,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,7,7,5,8,58.9,10.0,37.99,64,6.8,10,29,73,10.5
-1851,1647,Parking curb stop,Distance to bumper while parking,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,4,6,4,5,8,5,5,8,58.7,14.0,52.99,64,6.8,10,29,79,7.5
-1855,1686,Valet ticket,Car arriving countdown,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,4,6,8,4,6,8,58.7,5.5,20.99,65,4.1,8,22,79,19.1
-1993,1662,Boarding pass holder,Gate changes,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,5,6,8,3,5,8,58.0,5.0,19.99,66,3.6,7,22,79,20.0
-2003,9169,Backseat divider,Line crossings by siblings,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
-2004,9188,Car wash ticket (crazy),Days until rain ruins it,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
-2033,9177,Parking garage ticket (crazy),Minutes spent finding your car,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
-2077,1692,Kayak roof strap,Strap tension,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,8,6,5,8,57.8,10.0,37.99,64,6.8,10,29,79,10.5
-2080,1693,RV awning arm,Wind warning to retract,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,7,6,5,8,57.8,10.0,37.99,64,6.8,10,29,73,10.5
-2092,1655,Airplane tray table,Flight time left and turbulence,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,4,5,8,57.6,7.5,28.99,65,3.5,8,36,79,13.8
-2094,1660,Baggage claim carousel ticket,Which carousel and ETA,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,4,6,8,4,5,8,57.6,5.5,20.99,65,4.1,8,22,79,19.1
-2108,1658,Overhead bin latch,Bin full or space left,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,4,5,8,57.6,7.5,28.99,65,3.5,8,36,79,13.8
-2111,1675,Road trip cooler,Food temp and snack count,Car and travel,On the road,crazy,Weekly,Handheld,Cold / fridge,4,6,4,6,8,4,5,8,57.6,8.5,32.99,65,5.2,9,25,79,12.1
-2112,1656,Seatback pocket,Items left behind alert,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,9,4,5,8,57.6,7.5,28.99,65,3.5,8,36,85,13.8
-2117,1670,Taxi seat,Fare so far and route,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,4,5,8,57.6,7.5,28.99,65,3.5,8,36,79,13.8
-2198,1688,Truck bed liner,Load weight and shift alert,Car and travel,On the road,crazy,Weekly,Large,Outdoor / UV,4,6,4,5,8,5,5,8,56.7,14.0,52.99,64,6.8,10,58,79,7.5
-2225,1638,Gear shift knob (manual),Shift count and clutch wear,Car and travel,On the road,crazy,Many times a day,Pocket,Dry indoor,3,5,4,6,8,3,5,8,56.4,5.5,20.99,65,4.1,8,5,74,14.3
-2248,9166,License plate game card,States spotted,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,56.4,7.5,28.99,65,6.8,9,9,56,6.9
-2261,9167,Road trip bingo card,Squares hit,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,56.4,7.5,28.99,65,6.8,9,9,56,6.9
-2262,9164,Road trip snack bag,Snacks left until the next stop,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,56.4,7.5,28.99,65,6.8,9,9,56,6.9
-2547,9209,Airplane armrest (middle),Armrest battles won,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,56.0,7.0,26.99,65,6.2,8,17,56,7.4
-2741,1694,RV sewer hose,Tank level and dump due,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,7,4,5,8,55.6,10.0,37.99,64,6.8,10,29,73,10.5
-2933,1674,Car window shade (kids),UV on the kid side,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,4,4,8,54.4,7.5,27.99,64,3.5,8,18,74,10.7
-2948,1679,Snow brush,Snow cleared and ice thickness,Car and travel,On the road,crazy,Daily,Handheld,Cold / fridge,3,5,4,6,8,4,4,8,54.4,8.5,31.99,64,5.2,9,13,74,9.4
-2949,1654,Subway pole,Next stop and crowd level,Car and travel,On the road,crazy,Many times a day,Handheld,Dry indoor,3,5,4,5,8,4,4,8,54.4,7.5,27.99,64,3.5,8,9,74,10.7
-2957,1680,Windshield ice shield,Frost tonight forecast,Car and travel,On the road,crazy,Daily,Handheld,Cold / fridge,3,5,4,6,8,4,4,8,54.4,8.5,31.99,64,5.2,9,13,74,9.4
-3014,9214,Packing list (crazy),Items forgotten,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
-3033,9219,Subway pole (crazy),Hands today,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
-3337,1636,Dashboard bobblehead,Bobble intensity equals road roughness,Car and travel,On the road,crazy,Daily,Pocket,Dry indoor,3,5,3,7,9,3,4,8,53.8,6.0,22.99,65,4.7,9,11,80,13.0
-3362,1643,Antenna ball,Speed and parking spot finder,Car and travel,On the road,crazy,Daily,Pocket,Outdoor / UV,3,5,4,6,9,3,4,8,53.3,8.0,29.99,64,7.3,10,9,80,10.0
-3374,1699,Life ring,Last inspection and water temp,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,3,5,3,5,6,7,5,8,53.3,9.5,34.99,63,7.3,11,32,62,8.6
-3557,1696,Boat cleat,Line tension,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,7,5,5,8,52.7,9.0,32.99,63,6.8,10,32,68,9.1
-3569,1646,Wheel chock,Slip warning,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,5,7,6,4,8,52.7,8.0,28.99,63,7.3,10,17,68,10.3
-3574,1677,Air pump hose cap,PSI target for your car,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,8,4,4,8,52.4,8.0,29.99,64,7.3,10,17,74,10.0
-3582,1652,Bus seat,Next stop and seat time,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,4,4,8,52.4,7.5,27.99,64,3.5,8,18,74,10.7
-3583,1695,Camper door latch,Locked and inside temp,Car and travel,On the road,crazy,Daily,Handheld,Outdoor / UV,3,5,4,5,8,4,4,8,52.4,10.0,36.99,64,6.8,10,14,74,8.1
-3589,1667,Cruise ship cabin card,Next port and time,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
-3601,1664,Hotel room door hanger,Room service ETA,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
-3605,1684,Parking ticket envelope,Fine due date,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
-3609,1648,Pothole marker cone,Pothole depth,Car and travel,On the road,crazy,Daily,Pocket,Outdoor / UV,3,5,4,5,8,4,4,8,52.4,8.0,28.99,63,7.3,10,9,74,10.3
-3709,1700,Dock line,Tension and tide,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,7,4,5,8,51.6,9.0,32.99,63,6.8,10,32,68,9.1
-3769,1689,Tailgate,Load and latch check,Car and travel,On the road,crazy,Weekly,Large,Outdoor / UV,3,5,4,5,8,5,4,8,51.6,14.0,50.99,63,6.8,10,58,74,5.9
-3831,1682,Car emergency kit,Expired items,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,6,5,6,51.1,7.5,27.99,64,3.5,8,36,68,10.7
-4034,1644,Car cover,Hail and sap warning,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,4,4,8,50.4,10.0,36.99,64,6.8,10,29,74,8.1
-4049,1690,Tonneau cover,Cargo temp and rain inside,Car and travel,On the road,crazy,Weekly,Large,Outdoor / UV,3,5,4,5,8,4,4,8,50.4,14.0,50.99,63,6.8,10,58,74,5.9
-4865,1640,Bumper sticker,Changing slogan and miles driven,Car and travel,On the road,crazy,Daily,Pocket,Outdoor / UV,2,5,3,6,9,2,4,8,48.0,8.5,31.99,64,7.9,11,9,80,6.3
-5340,9158,Bumper sticker (crazy),Drivers who honked in agreement,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
-5343,9156,Car air freshener tree (crazy),Scent left vs days hung,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
-5344,9160,Car antenna ball (crazy),Parking lot finds,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
-5345,9185,Car door ding,Dings this year,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
-5346,9173,Car trash (crazy),Wrappers on the floor,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
-5393,9154,Hula dashboard doll,Hip sways per mile,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
-5410,9171,Lost french fry under seat,Days lost,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
-5496,1651,Paper billboard,Changing message strip,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,2,4,4,5,7,3,6,6,46.9,14.0,48.99,61,6.8,10,29,63,4.1
-5516,1635,Fuzzy dice,Road bumps counted and pothole map,Car and travel,On the road,crazy,Daily,Pocket,Dry indoor,2,4,3,6,9,2,4,8,46.7,6.0,21.99,63,4.7,9,11,75,9.1
-5554,1672,Car seat cup tray,Snacks left for the kids,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,2,4,8,46.2,7.5,26.99,62,3.5,8,18,75,7.4
-5612,1657,Airplane armrest,Armrest ownership timer lol,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,2,5,3,6,9,2,4,8,46.0,8.0,29.99,64,4.1,9,36,80,6.7
-5626,1668,Ferry railing,Wave height,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,2,4,4,5,7,4,4,6,45.8,14.0,48.99,61,6.8,10,29,63,4.1
-5661,9161,Car eyelashes,Winks,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5662,9172,Car floor coin,Coins found,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5663,9168,Car karaoke songbook,Songs sung,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5665,9182,Car manual (crazy),Pages read,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5666,9186,Car scratch,Length and blame,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5667,9183,Car seat crumbs,Crumb density,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5668,9170,Car seat cup (sticky),Spills absorbed,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5669,9187,Car wax shine,Days of shine,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5670,9184,Car window crack,Air gap width,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5671,9159,Car window flag,Flag flaps and wind speed,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5699,9155,Dashboard saint statue,Miles blessed,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5731,9179,Drive-thru napkin stash,Napkins hoarded,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5750,9153,Fuzzy dice (crazy),Turns taken while dangling,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5752,9175,Gas station receipt pile,Receipts in the door,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5755,9181,Glovebox map (unfolded),Times refolded wrong,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5780,9180,Ketchup packet (glovebox),Years in glovebox,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5836,9178,Parking lot cart (lonely),Minutes before someone returns it,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5862,9189,Rental car mileage card,Miles used,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5901,9157,Steering wheel cover (fuzzy),Hands sweat level,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-5916,9176,Toll coin cup,Coins,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
-6051,1669,Gondola bar,Lift time and height,Car and travel,On the road,crazy,Weekly,Pocket,Cold / fridge,2,4,4,5,8,3,4,8,45.3,6.5,22.99,62,5.8,9,15,69,8.7
-6077,9206,Airplane barf bag,Uses (hopefully zero),Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6078,9208,Airplane seat recline button,Reclines and complaints,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6275,9234,Hot air balloon basket,Altitude and launches,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6313,9211,Luggage carousel bag (unclaimed),Laps on carousel,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6394,9203,Postcard (unsent),Days unsent,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6409,9198,Roadside attraction ticket,Giant things seen,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6472,9213,Suitcase (overstuffed),Zipper strain,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6477,9225,Tandem bike seat (back),Pedals not done,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6494,9217,Train window (crazy),Cows counted,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6496,9215,Travel neck pillow (crazy),Naps achieved,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6508,9193,Van life plant,Miles traveled by the plant,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
-6532,1641,License plate screw,Theft tamper alert,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,8,4,4,8,44.9,8.5,29.99,62,7.9,11,17,69,6.7
-6551,1637,Steering wheel knob,Turn count and hand temp,Car and travel,On the road,crazy,Daily,Pocket,Dry indoor,2,4,3,5,8,2,4,8,44.7,6.0,20.99,61,4.7,9,11,69,9.5
-6588,1663,Travel neck pillow clip,Sleep minutes,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
-6628,1697,Boat fender,Bump count,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,2,4,3,5,8,3,4,8,43.8,9.5,32.99,61,7.3,11,32,69,6.1
-6632,1681,Jumper cable bag,Last used and cable health,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,2,4,4,5,7,4,4,6,43.8,8.0,27.99,61,7.3,10,17,63,7.1
-6636,1687,Ride-share tip jar,Tips tonight,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,5,6,43.8,7.5,26.99,62,3.5,8,36,69,7.4
-6650,9207,Airplane peanuts pack,Peanuts per pack,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6651,9216,Airport moving walkway,People walking on it,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6656,9244,Anchor charm,Voyages,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6682,9237,Banana boat handle,Riders thrown off,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-6718,9224,Bike basket (flowers),Flowers carried,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6719,9222,Bike bell (crazy),Rings ignored,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6720,9223,Bike spoke bead,Clicks per mile,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6771,9220,Bus seat gum,Gum pieces,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6783,9192,Camper van bed,Nights,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6789,9239,Canoe seat (crazy),Tips,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-6795,9174,"Car key (spare, hidden)",Days hidden and where,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6796,9162,Car reindeer antlers,Holiday miles,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6797,9163,Car roof cargo bag,Highway flaps,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-6921,9231,Dog sled runner,Miles mushed,Car and travel,Road,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
-7056,9233,Gondola seat,Songs sung by the gondolier,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7099,9197,Highway rest stop bench,Stretches,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7106,9232,Horse carriage seat,Rides,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7122,9210,In-flight magazine,Pages read,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7131,9236,Jet ski seat,Rides,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-7191,9242,Life ring (decor),Rescues claimed,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7193,9243,Lighthouse model,Ships guided,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7256,9196,Motel ice bucket (crazy),Ice runs,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7257,9195,Motel key (crazy),Rooms stayed,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7329,9204,Passport stamp (crazy),Stamps,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7335,9238,Pedal boat seat,Pedals,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-7367,9246,Pirate flag,Days flying,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7372,9205,Plane window shade,Clouds counted,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7398,9241,Pool raft (pizza),Floats,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-7426,9190,RV bunk,Nights slept,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7427,9191,RV window shade,Sunrises seen,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7430,9240,Raft (inflatable),Patches,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
-7453,9194,Road atlas page (crazy),Pages torn,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7460,9247,Rocket model,Launches,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7461,9228,Roller skate key,Skates tightened,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7484,9229,Scooter bell,Rings,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7499,9245,Ship bell (crazy),Rings,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7512,9227,Skateboard sticker,Stickers,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7539,9230,Snowmobile seat,Snow miles,Car and travel,Road,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
-7550,9201,Souvenir magnet (crazy),Magnets on the fridge,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7551,9202,Souvenir snow globe (crazy),Shakes,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7552,9200,Souvenir spoon (crazy),States collected,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7553,9248,Space shuttle toy,Missions,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7578,9212,Suitcase wheel (broken),Drags,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7598,9221,Taxi divider,Fares,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7649,9218,Train ticket punch,Punches,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7679,9226,Unicycle (commute),Commutes survived,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7735,9199,World's largest ball of twine (souvenir),Twine feet,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7745,9235,Zeppelin model,Flights imagined,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
-7802,1678,Car wash token,Wash time left,Car and travel,On the road,crazy,Weekly,Pocket,Wet / splash,2,4,4,5,8,3,4,6,42.7,7.0,24.99,62,7.3,10,19,69,8.0
-7819,1665,Hotel ice bucket,Ice melt and refill,Car and travel,On the road,crazy,Weekly,Pocket,Cold / fridge,2,4,4,5,8,3,4,6,42.7,6.5,22.99,62,5.8,9,15,69,8.7
-7820,1666,Hotel safe key,Items locked inside,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
-7828,1701,Paddle boat pedal,Distance pedaled,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,2,4,3,5,8,2,4,8,42.7,9.5,32.99,61,7.3,11,32,69,6.1
-8873,1683,Road atlas,You are here (on paper),Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,2,4,8,40.0,6.0,20.99,61,4.7,9,22,75,4.8
-9923,1676,Gas station squeegee,Windshield cleaned count,Car and travel,On the road,crazy,Daily,Pocket,Wet / splash,1,3,3,5,8,1,3,6,35.8,7.5,25.99,61,7.9,11,10,64,3.8
-9936,1702,Canoe yoke,Portage distance,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,1,3,3,5,7,2,3,6,34.9,10.5,35.99,61,7.3,11,29,58,2.8
-9940,1645,Tow hook cover,Tow count,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,7,2,3,6,34.9,8.5,28.99,60,7.9,11,17,58,3.4
-9977,1661,Seat belt extender,Flight time,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8
+133,1642,Tire valve cap,Tire pressure readout on the cap with a low-pressure color change,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,7,8,8,8,6,7,6,3,76.2,6.0,25.99,69,5.1,5,17,77,26.9
+744,1671,Bike share basket,Load in the basket against its limit and minutes left in the ride period,Car and travel,On the road,crazy,Daily,Handheld,Outdoor / UV,5,6,5,6,8,5,6,8,66.0,9.5,36.99,65,6.2,9,14,79,13.5
+806,1649,Highway mile marker,Distance to the next exit and reported delay ahead,Car and travel,On the road,crazy,Many times a day,Large,Outdoor / UV,5,6,4,5,7,5,7,8,65.6,14.0,52.99,64,6.8,10,14,73,9.4
+890,1659,Luggage tag,"Flight number, last scan location and owner contact",Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,5,6,5,7,8,4,6,8,64.9,5.0,19.99,66,3.6,7,22,79,25.0
+1116,9165,Kids trip progress card,"Kilometers and minutes left to the destination, for the back seat",Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,3,6,6,8,5,3,4,9,63.1,7.0,27.99,66,6.2,8,9,61,10.7
+1252,1685,Parking garage ticket,Time parked and fee owed so far,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,5,7,8,4,6,8,62.2,5.0,19.99,66,3.6,7,22,79,20.0
+1509,1650,Deer crossing sign,Animal movement detected near the road in the past hour,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,4,6,4,5,7,6,6,8,60.9,14.0,52.99,64,6.8,10,29,73,7.5
+1700,1673,Back seat organizer,"Tablet charge, snacks left and the next rest stop",Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,4,6,4,6,9,4,5,8,59.6,7.5,28.99,65,3.5,8,18,85,13.8
+1708,1653,Train seat tray,Next station and minutes to the passenger's destination,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,4,6,4,6,8,4,5,8,59.6,7.5,28.99,65,3.5,8,18,79,13.8
+1832,1698,Anchor line,Line paid out in meters and an anchor-drag alert,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,4,6,4,5,7,7,5,8,58.9,9.0,33.99,64,6.8,10,32,73,11.8
+1838,1691,Hitch pin,"Pin through the receiver and lock engaged, checked before towing",Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,4,6,4,5,7,7,5,8,58.9,8.0,29.99,64,7.3,10,17,73,13.3
+1841,1639,Trailer safety chain,"Both chains hooked and crossed, with slack measured",Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,7,7,5,8,58.9,10.0,37.99,64,6.8,10,29,73,10.5
+1852,1647,Parking curb stop,Centimeters between the tire and the stop as the car pulls in,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,4,6,4,5,8,5,5,8,58.7,14.0,52.99,64,6.8,10,29,79,7.5
+1855,1686,Valet ticket,"Car requested, retrieving or at the curb, with minutes remaining",Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,4,6,8,4,6,8,58.7,5.5,20.99,65,4.1,8,22,79,19.1
+1993,1662,Boarding pass holder,"Gate, boarding time and any gate change",Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,5,6,8,3,5,8,58.0,5.0,19.99,66,3.6,7,22,79,20.0
+2003,9169,Backseat divider,Seat belt fastened on each side and cabin temperature in the rear,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
+2005,9188,Car wash ticket,Washes remaining on the pass and days since the last wash,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
+2030,9177,Parking location card,"Level, row and space where the car is parked",Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,58.0,7.0,26.99,65,6.2,8,9,56,7.4
+2076,1692,Kayak roof strap,Strap tension at bow and stern and a slack warning,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,8,6,5,8,57.8,10.0,37.99,64,6.8,10,29,79,10.5
+2080,1693,RV awning arm,Arm lock engaged or not and awning pitch angle,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,7,6,5,8,57.8,10.0,37.99,64,6.8,10,29,73,10.5
+2092,1655,Airplane tray table,Flight time remaining and seat belt sign status,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,4,5,8,57.6,7.5,28.99,65,3.5,8,36,79,13.8
+2094,1660,Baggage claim carousel ticket,Carousel number for this flight and minutes until bags arrive,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,4,6,4,6,8,4,5,8,57.6,5.5,20.99,65,4.1,8,22,79,19.1
+2107,1658,Overhead bin latch,"Latch closed or open, shown to cabin crew down the aisle",Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,4,5,8,57.6,7.5,28.99,65,3.5,8,36,79,13.8
+2110,1675,Road trip cooler,Interior temperature and hours of ice remaining,Car and travel,On the road,crazy,Weekly,Handheld,Cold / fridge,4,6,4,6,8,4,5,8,57.6,8.5,32.99,65,5.2,9,25,79,12.1
+2112,1656,Seatback pocket,Item left in the pocket alert at arrival,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,9,4,5,8,57.6,7.5,28.99,65,3.5,8,36,85,13.8
+2117,1670,Taxi seat,Fare so far and minutes to the destination,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,4,6,4,6,8,4,5,8,57.6,7.5,28.99,65,3.5,8,36,79,13.8
+2198,1688,Truck bed liner,Load weight in the bed and a shifting-load alert,Car and travel,On the road,crazy,Weekly,Large,Outdoor / UV,4,6,4,5,8,5,5,8,56.7,14.0,52.99,64,6.8,10,58,79,7.5
+2226,1638,Manual gear shift knob,Shifts this trip and clutch slip detected,Car and travel,On the road,crazy,Many times a day,Pocket,Dry indoor,3,5,4,6,8,3,5,8,56.4,5.5,20.99,65,4.1,8,5,74,14.3
+2249,9166,License plate game card,States spotted out of fifty,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,56.4,7.5,28.99,65,6.8,9,9,56,6.9
+2260,9167,Road trip bingo card,Squares marked and squares needed for a line,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,56.4,7.5,28.99,65,6.8,9,9,56,6.9
+2261,9164,Road trip snack bag,Snacks remaining and kilometers to the next stop,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,56.4,7.5,28.99,65,6.8,9,9,56,6.9
+2548,9209,Aisle seat armrest,"Armrest released for a transfer or locked, shown to cabin crew",Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,2,5,6,8,5,2,4,9,56.0,7.0,26.99,65,6.2,8,17,56,7.4
+2741,1694,RV sewer hose,Tank level and days until dumping is due,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,4,6,4,5,7,4,5,8,55.6,10.0,37.99,64,6.8,10,29,73,10.5
+2940,1674,Kids car window shade,UV index on the child's side and shade fully down or not,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,3,5,4,6,8,4,4,8,54.4,7.5,27.99,64,3.5,8,18,74,10.7
+2948,1679,Snow brush,Snow depth cleared from the roof and glass temperature,Car and travel,On the road,crazy,Daily,Handheld,Cold / fridge,3,5,4,6,8,4,4,8,54.4,8.5,31.99,64,5.2,9,13,74,9.4
+2949,1654,Subway pole,Next stop and how crowded the next car is,Car and travel,On the road,crazy,Many times a day,Handheld,Dry indoor,3,5,4,5,8,4,4,8,54.4,7.5,27.99,64,3.5,8,9,74,10.7
+2957,1680,Windshield ice shield,Forecast frost tonight and shield fitted or not,Car and travel,On the road,crazy,Daily,Handheld,Cold / fridge,3,5,4,6,8,4,4,8,54.4,8.5,31.99,64,5.2,9,13,74,9.4
+3036,9219,Transit grab pole,Time the pole was last disinfected,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3037,9214,Travel packing checklist,"Items checked at the door before leaving: passport, charger, medication",Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,2,5,5,8,5,2,4,9,54.4,7.5,28.99,65,6.8,9,17,56,6.9
+3337,1636,Dashboard inclinometer,Pitch and roll of the vehicle in degrees,Car and travel,On the road,crazy,Daily,Pocket,Dry indoor,3,5,3,7,9,3,4,8,53.8,6.0,22.99,65,4.7,9,11,80,13.0
+3362,1643,Antenna safety flag,Flag raised or down and vehicle speed,Car and travel,On the road,crazy,Daily,Pocket,Outdoor / UV,3,5,4,6,9,3,4,8,53.3,8.0,29.99,64,7.3,10,9,80,10.0
+3374,1699,Life ring,Date of the last inspection and line attached or missing,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,3,5,3,5,6,7,5,8,53.3,9.5,34.99,63,7.3,11,32,62,8.6
+3557,1696,Boat cleat,Line tension on the cleat and a surge warning,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,7,5,5,8,52.7,9.0,32.99,63,6.8,10,32,68,9.1
+3569,1646,Wheel chock,Chock position against the tire and slip detected,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,5,7,6,4,8,52.7,8.0,28.99,63,7.3,10,17,68,10.3
+3575,1677,Air pump hose cap,Target pressure for the vehicle and pressure measured,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,3,5,4,6,8,4,4,8,52.4,8.0,29.99,64,7.3,10,17,74,10.0
+3582,1652,Bus seat,Seat reserved from and to which stops,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,3,5,4,5,8,4,4,8,52.4,7.5,27.99,64,3.5,8,18,74,10.7
+3583,1695,Camper door latch,Locked or unlocked and temperature inside the camper,Car and travel,On the road,crazy,Daily,Handheld,Outdoor / UV,3,5,4,5,8,4,4,8,52.4,10.0,36.99,64,6.8,10,14,74,8.1
+3589,1667,Cruise ship cabin card,"Next port, arrival time and all-aboard time",Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3601,1664,Hotel room door hanger,Service requested and estimated delivery time,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3605,1684,Parking ticket envelope,Fine amount and the pay-by date,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,3,5,4,6,8,3,5,8,52.4,5.5,20.99,65,4.1,8,22,74,14.3
+3609,1648,Pothole marker cone,Pothole depth in centimeters and date reported,Car and travel,On the road,crazy,Daily,Pocket,Outdoor / UV,3,5,4,5,8,4,4,8,52.4,8.0,28.99,63,7.3,10,9,74,10.3
+3706,1700,Dock line,Line tension and tide height,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,3,5,4,5,7,4,5,8,51.6,9.0,32.99,63,6.8,10,32,68,9.1
+3771,1689,Tailgate,Latched or open and load resting on the tailgate,Car and travel,On the road,crazy,Weekly,Large,Outdoor / UV,3,5,4,5,8,5,4,8,51.6,14.0,50.99,63,6.8,10,58,74,5.9
+3830,1682,Car emergency kit,Items in the kit past expiry and the next to expire,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,3,5,4,5,7,6,5,6,51.1,7.5,27.99,64,3.5,8,36,68,10.7
+4034,1644,Car cover,Cover secured or flapping and hail expected,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,3,5,4,5,8,4,4,8,50.4,10.0,36.99,64,6.8,10,29,74,8.1
+4049,1690,Tonneau cover,Cover latched and moisture detected inside the bed,Car and travel,On the road,crazy,Weekly,Large,Outdoor / UV,3,5,4,5,8,4,4,8,50.4,14.0,50.99,63,6.8,10,58,74,5.9
+4865,1640,Bumper sticker,Kilometers driven since the sticker was applied,Car and travel,On the road,crazy,Daily,Pocket,Outdoor / UV,2,5,3,6,9,2,4,8,48.0,8.5,31.99,64,7.9,11,9,80,6.3
+5341,9173,Car litter bag,Fill level and days since emptied,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5357,9154,Dashboard compass ball,Heading and vehicle pitch on hills,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5387,9156,Hanging air freshener,Days hung and scent remaining,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5416,9185,Parking distance marker,Gap to the next car in centimeters,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5418,9158,Parking permit decal,Zone and expiry date,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5437,9160,Roof antenna mast cap,Antenna height for garage clearance,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5479,9171,Under-seat storage tray,Items stored under the seat,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,47.1,8.5,31.99,64,7.9,11,9,51,3.1
+5496,1651,Paper billboard,Advertiser message strip and the date it was posted,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,2,4,4,5,7,3,6,6,46.9,14.0,48.99,61,6.8,10,29,63,4.1
+5519,1635,Rearview mirror tag,Parking permit number and expiry,Car and travel,On the road,crazy,Daily,Pocket,Dry indoor,2,4,3,6,9,2,4,8,46.7,6.0,21.99,63,4.7,9,11,75,9.1
+5555,1672,Car seat cup tray,Snacks remaining on the tray and drink upright or tipped,Car and travel,On the road,crazy,Daily,Handheld,Dry indoor,2,4,4,5,9,2,4,8,46.2,7.5,26.99,62,3.5,8,18,75,7.4
+5612,1657,Airplane armrest,"Seat row, and armrest up or down",Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,2,5,3,6,9,2,4,8,46.0,8.0,29.99,64,4.1,9,36,80,6.7
+5626,1668,Ferry railing,Wave height and deck wet warning,Car and travel,On the road,crazy,Daily,Large,Outdoor / UV,2,4,4,5,7,4,4,6,45.8,14.0,48.99,61,6.8,10,29,63,4.1
+5659,9159,Car window flag,Flag attached or lost and vehicle speed,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5661,9178,Cart corral chain,Carts chained in the corral and coin locks engaged,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5685,9170,Cup holder coaster,Spill detected and days since washed,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5688,9155,Dashboard medal,Trip distance and hours driven today,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5741,9175,Fuel receipt clip,Receipts held and liters logged this month,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5746,9180,Glovebox condiment tin,Packets inside and the oldest date,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5747,9179,Glovebox napkin holder,Napkins remaining,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5748,9181,Glovebox road atlas,Page for the current region,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5758,9161,Headlight cover,Lens clouding in percent,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5822,9153,Mirror hang tag,Tag hanging or removed while driving,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5836,9182,Owner's manual tab set,Page for the warning light selected,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5838,9187,Paint sealant bottle,Date applied and months of protection left,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5842,9172,Parking meter coin tube,Coins remaining for meters,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5869,9189,Rental car mileage card,Kilometers used out of the rental allowance,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5873,9168,Road trip playlist card,Songs planned and hours of music,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5882,9183,Seat crevice guard,Debris collected and days since vacuuming,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5904,9157,Steering wheel lock bar,Lock engaged or off and the time it was set,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5919,9176,Toll coin cup,Coins in the cup by value,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+5920,9186,Touch-up paint pen,Paint code and applications remaining,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+6021,9184,Window vent visor,Window gap in millimeters and rain detected,Car and travel,Road,crazy,Daily,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,45.8,8.5,30.99,63,7.9,11,9,46,3.2
+6051,1669,Gondola bar,Minutes to the top station and height above ground,Car and travel,On the road,crazy,Weekly,Pocket,Cold / fridge,2,4,4,5,8,3,4,8,45.3,6.5,22.99,62,5.8,9,15,69,8.7
+6078,9206,Airsickness bag,Bag present in the pocket or used,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6127,9193,Camper van plant holder,Soil moisture and pot secured for driving,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6199,9213,Expandable suitcase,Weight against the airline limit and zipper strain,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6265,9234,Hot air balloon basket,Altitude and burner fuel remaining,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6272,9215,Inflatable neck pillow,Air pressure and minutes worn,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6371,9203,Postcard stamp card,Postage paid or needed and the date written,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6401,9198,Roadside attraction ticket,Attraction name and visit date stamped,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6418,9208,Seat recline indicator,"Seat upright or reclined, for cabin crew checks",Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6472,9225,Tandem stoker seat,Rear rider cadence and effort share,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6492,9217,Train window sill,Next station and minutes to arrival,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6500,9211,Unclaimed baggage tag,"Flight, date found and storage shelf",Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,4,3,8,5,1,3,9,45.1,8.5,31.99,64,7.9,11,17,51,3.1
+6532,1641,License plate screw,Screw tampered with or secure,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,2,4,3,5,8,4,4,8,44.9,8.5,29.99,62,7.9,11,17,69,6.7
+6551,1637,Steering wheel knob,Knob secure on the wheel and turns this trip,Car and travel,On the road,crazy,Daily,Pocket,Dry indoor,2,4,3,5,8,2,4,8,44.7,6.0,20.99,61,4.7,9,11,69,9.5
+6588,1663,Travel neck pillow clip,Pillow clipped to the bag or missing,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,9,2,4,8,44.2,5.5,19.99,63,4.1,8,22,75,10.0
+6628,1697,Boat fender,Bumps taken and fender pressure,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,2,4,3,5,8,3,4,8,43.8,9.5,32.99,61,7.3,11,32,69,6.1
+6633,1681,Jumper cable bag,Date last used and clamp corrosion,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,2,4,4,5,7,4,4,6,43.8,8.0,27.99,61,7.3,10,17,63,7.1
+6636,1687,Ride-share tip jar,Tips tonight and rides given,Car and travel,On the road,crazy,Weekly,Handheld,Dry indoor,2,4,4,5,8,3,5,6,43.8,7.5,26.99,62,3.5,8,36,69,7.4
+6648,9216,Airport moving walkway,People on the walkway and its direction,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6691,9237,Banana boat handle,Riders aboard and handle grip held,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6716,9223,Bike spoke bead,Wheel revolutions and distance,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6735,9246,Boat courtesy flag,Country visited and flag flying or stowed,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6768,9220,Bus seat cleaning tag,Date the seat was last deep cleaned,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6779,9192,Camper van bed,Nights slept and bed platform locked for driving,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6783,9239,Canoe seat,Paddler weight balance bow to stern,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+6787,9163,Car roof cargo bag,Strap tension and bag flapping detected,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6922,9231,Dog sled runner,Kilometers run and runner wear,Car and travel,Road,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+6988,9224,Flower bike basket,Load in the basket and flowers secured,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+6997,9226,Folding commuter bike latch,Frame latched and kilometers today,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7063,9233,Gondola seat,Minutes remaining in the ride and the route,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7102,9174,Hidden spare car key box,Box attached to the car or fallen off and key inside,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7104,9197,Highway rest stop bench,Minutes rested and time back on the road,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7115,9232,Horse carriage seat,Riders aboard and minutes of the ride,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7123,9210,In-flight magazine,Issue month and the route map page,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7124,9207,In-flight snack pack,Allergens inside in large type,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7127,9240,Inflatable raft,Chamber pressure and patches applied,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7133,9236,Jet ski seat,Engine hours and lanyard attached to the rider,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7186,9243,Lighthouse model,Light character and range of the real lighthouse,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7242,9196,Motel ice bucket,Ice remaining and liner in place,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7243,9195,Motel key fob,Room number and checkout time,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7316,9204,Passport stamp page tab,Visa pages free,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7321,9238,Pedal boat seat,Pedal revolutions and distance,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7343,9205,Plane window shade,Shade up or down for takeoff and landing,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7373,9241,Pool raft,Air pressure and riders against the limit,Car and travel,Road,crazy,Weekly,Pocket,Wet / splash,1,3,3,8,5,1,3,9,43.8,7.5,26.99,62,7.9,11,19,46,3.7
+7403,9190,RV bunk,Nights slept and bunk rail up,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7404,9191,RV window shade,Shade down or up and cabin temperature,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7425,9194,Regional road map book,Page for the current state and route marked,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7449,9247,Rocket model,Launches and altitude of the last,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7450,9228,Roller skate key,Key on its cord or missing,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7474,9229,Scooter bell,Rings this ride,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7514,9227,Skateboard grip tape,Grip wear in percent,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7538,9230,Snowmobile seat,Kilometers ridden and seat temperature,Car and travel,Road,crazy,Weekly,Pocket,Cold / fridge,1,3,3,8,5,1,3,9,43.8,7.0,24.99,62,6.3,10,15,46,4.0
+7553,9200,Souvenir spoon,State or city and year,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7556,9248,Space shuttle toy,Missions flown in play and boosters attached,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7588,9212,Suitcase wheel,Wheel turning or seized and bearing wear,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7614,9221,Taxi divider,Divider window open or closed and fare shown,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7647,9222,Trail bike bell,Bell armed or muted and rings today,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7650,9218,Train ticket punch,Punches made today,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7651,9202,Travel keepsake shelf,Items and the trips they are from,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7652,9201,Travel magnet board,Magnets by country,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7678,9199,Twine ball,Meters of twine remaining,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7693,9244,Voyage log charm,Passages logged and nautical miles,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7698,9242,Wall life ring,Vessel name and home port,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7726,9162,Window flag clip,Clip secure at speed,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7739,9245,Yacht bell rope,Fog signal interval and last strike,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7746,9235,Zeppelin model,Model scale and the airship it represents,Car and travel,Road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,8,5,1,3,9,43.8,8.5,30.99,63,7.9,11,17,46,3.2
+7802,1678,Car wash token,Wash minutes remaining on the token,Car and travel,On the road,crazy,Weekly,Pocket,Wet / splash,2,4,4,5,8,3,4,6,42.7,7.0,24.99,62,7.3,10,19,69,8.0
+7819,1665,Hotel ice bucket,Ice remaining and time of the last refill,Car and travel,On the road,crazy,Weekly,Pocket,Cold / fridge,2,4,4,5,8,3,4,6,42.7,6.5,22.99,62,5.8,9,15,69,8.7
+7820,1666,Hotel safe key,Safe locked with items inside or empty,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,2,4,4,5,8,3,4,6,42.7,5.5,19.99,63,4.1,8,22,69,10.0
+7828,1701,Paddle boat pedal,Distance pedaled this ride,Car and travel,On the road,crazy,Weekly,Handheld,Wet / splash,2,4,3,5,8,2,4,8,42.7,9.5,32.99,61,7.3,11,32,69,6.1
+8873,1683,Road atlas,Current location and the page it is on,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,1,4,3,5,9,2,4,8,40.0,6.0,20.99,61,4.7,9,22,75,4.8
+9923,1676,Gas station squeegee,Windshields cleaned today and fluid level,Car and travel,On the road,crazy,Daily,Pocket,Wet / splash,1,3,3,5,8,1,3,6,35.8,7.5,25.99,61,7.9,11,10,64,3.8
+9936,1702,Canoe yoke,Portage distance carried,Car and travel,On the road,crazy,Weekly,Handheld,Outdoor / UV,1,3,3,5,7,2,3,6,34.9,10.5,35.99,61,7.3,11,29,58,2.8
+9940,1645,Tow hook cover,Cover in place and tows to date,Car and travel,On the road,crazy,Weekly,Pocket,Outdoor / UV,1,3,3,5,7,2,3,6,34.9,8.5,28.99,60,7.9,11,17,58,3.4
+9977,1661,Seat belt extender,Buckled or not and flight time left,Car and travel,On the road,crazy,Weekly,Pocket,Dry indoor,1,3,3,5,8,1,3,6,33.8,6.0,20.99,61,4.7,9,22,64,4.8

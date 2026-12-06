@@ -65,7 +65,7 @@ def order(r):
     return ({"atlas": 0, "img": 1, "clips": 2, "glb": 3, "cad": 4, "movie": 5}.get(top, 6), r)
 
 
-def plan():
+def plan(write=True):
     if not os.path.exists(os.path.join(SITE, "index.html")) or not os.path.exists(os.path.join(SITE, "items.json")):
         return {"ready": False, "why": "out/site is not built yet"}
     st = load(); files = scan(); pub = st.get("files", {})
@@ -83,11 +83,15 @@ def plan():
     else:
         b = batches(data, files) + ([last] if last else [])
     try:
-        built = json.load(open(os.path.join(SITE, "items.json"), encoding="utf-8")).get("meta", {}).get("built")
+        with open(os.path.join(SITE, "items.json"), encoding="utf-8") as f:
+            built = json.load(f).get("meta", {}).get("built")
     except Exception:
         built = None
-    with open(PLAN, "w", encoding="utf-8") as f:
-        json.dump({r: files[r] for r in changed}, f)
+    if write:
+        tmp = PLAN + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({r: files[r] for r in changed}, f)
+        os.replace(tmp, PLAN)
     return {"ready": True, "first": first, "changed": len(changed), "removed": removed, "too_big": too_big,
             "mb": round(sum(files[r][0] for r in changed) / 2 ** 20, 1), "built": built,
             "site_dir": SITE, "batches": b}
@@ -96,29 +100,32 @@ def plan():
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "plan":
-        print(json.dumps(plan()))
+        print(json.dumps(plan(write=True)))
     elif cmd == "mark":
         st = load()
         try:
-            snap = json.load(open(PLAN, encoding="utf-8"))
+            with open(PLAN, encoding="utf-8") as f:
+                snap = json.load(f)
         except Exception:
             snap = {}
+        marked = 0
         for r in sys.argv[2:]:
             if r in snap:
-                st.setdefault("files", {})[r] = snap[r]
-        save(st); print(f"marked {len(sys.argv) - 2}")
+                st.setdefault("files", {})[r] = snap[r]; marked += 1
+        save(st); print(f"marked {marked}/{len(sys.argv) - 2}")
     elif cmd == "forget":
         st = load()
         for r in sys.argv[2:]:
             st.get("files", {}).pop(r, None)
         save(st); print(f"forgot {len(sys.argv) - 2}")
     else:
-        p = plan()
+        p = plan(write=False)
         if not p.get("ready"):
             print(p.get("why"))
         else:
+            warn = f", WARNING {len(p['too_big'])} file(s) > 32 MiB skipped: {p['too_big']}" if p.get("too_big") else ""
             print(f"built {p['built']}: {p['changed']} files to upload ({p['mb']} MB) in {len(p['batches'])} batches, "
-                  f"{len(p['removed'])} to remove{', first publish (replace)' if p['first'] else ''}")
+                  f"{len(p['removed'])} to remove{', first publish (replace)' if p['first'] else ''}{warn}")
 
 
 if __name__ == "__main__":
