@@ -179,6 +179,11 @@ schedule:                       # used by the scheduled task (run_all.bat --unat
   run_while_streaming: true     # while OBS is open (the YouTube stream is up) it runs at any hour, PC in use or not; the dashboard starts it
   not_before: "2026-11-28 03:05"  # local time; scheduled runs before this exit at once (first run: 3:05 AM)
 
+github:                         # the catalog on GitHub Pages (forge/github.py): out/site goes to the gh-pages branch after every site build
+  push_pages: true              # needs Git for Windows signed in to GitHub on this PC; a failed push is logged ("github:") and tried again next build
+  push_every_min: 0             # 0 = every build (site.refresh_min apart, so about two an hour; Pages allows about ten builds an hour)
+  pages_url: https://thisisformuchfun.github.io/Stupid-LCD-Ideas/
+
 site:
   bundle_size: 100              # items per image sheet (10 x 10 tiles)
   clip_bundle: 100              # clips per video file

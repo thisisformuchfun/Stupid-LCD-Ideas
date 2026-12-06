@@ -250,6 +250,12 @@ DRY RUN (no GPU, no Qwen 4)
 
 WHEN IT IS DONE: PUBLISHING
 
+  GitHub Pages (since Dec 6): after every site build the run copies out\site to out\github\pages and pushes it as the
+  gh-pages branch of github.com/thisisformuchfun/Stupid-LCD-Ideas (one commit, replaced each time), in the background.
+  The catalog is at https://thisisformuchfun.github.io/Stupid-LCD-Ideas/ . Settings: github: in config.yaml. It needs
+  Git for Windows signed in to GitHub on this PC. Result of the last push: out\github\push.json; log lines start
+  with "github:". By hand: python -c "from forge import github; github.maybe_push(force=True, wait=True)"
+
   Everything for the page is in out\site, with out\site_manifest.json listing the files and publish batches.
   Open this chat in the Claude desktop app on the PC, add the lcd-forge folder, and say "publish lcd-forge".
   Claude stages out\site (or the out\publish zips from "run.py pack"), checks the page in a browser, and replaces
